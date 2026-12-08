@@ -1,0 +1,51 @@
+{
+  "milestone": 8,
+  "name": "bobs copper plates-oxide",
+  "timestamp": "2026-12-08 21:02:32",
+  "save": "factorio-testworld-bobs copper plates-oxide.zip",
+  "game_version": "2.1.25",
+  "area": [
+    8.1,
+    45.1,
+    31.9,
+    100.9
+  ],
+  "output": {
+    "copper-plate": {
+      "measured_per_s": 33.101,
+      "target_per_s": 33.0
+    },
+    "bob-cobalt-oxide": {
+      "measured_per_s": 7.356,
+      "target_per_s": 7.3
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 150.0,
+    "window_game_s": 250.0
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 23
+  },
+  "rated_max_power_kw": 16841.5,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 459,
+    "pipe": 94,
+    "long-fast-inserter": 69,
+    "fast-inserter": 46,
+    "pipe-to-ground": 36,
+    "bob-electric-chemical-mixing-furnace-2": 23,
+    "creative-mod_inf-provider-chest": 6,
+    "mdrn-ultimate-loader": 6,
+    "bob-ultimate-splitter": 4,
+    "bob-ultimate-underground-belt": 3
+  },
+  "width": 24,
+  "height": 56,
+  "footprint_tiles2": 1344,
+  "belts": 466,
+  "pipes": 130,
+  "inserters": 115
+}
