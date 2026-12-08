@@ -1,0 +1,45 @@
+{
+  "milestone": 15,
+  "name": "bobs petroleum gas sweetening",
+  "timestamp": "2026-12-08 21:42:46",
+  "save": "factorio-testworld-bobs petroleum gas sweetening.zip",
+  "game_version": "2.1.25",
+  "area": [
+    68.0,
+    160.0,
+    80.0,
+    190.0
+  ],
+  "output": {
+    "petroleum-gas": {
+      "measured_per_s": 699.784,
+      "target_per_s": 696.0
+    },
+    "bob-hydrogen-sulfide": {
+      "measured_per_s": 524.838,
+      "target_per_s": 522.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 10
+  },
+  "rated_max_power_kw": 4960.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 72,
+    "pipe-to-ground": 39,
+    "bob-chemical-plant-4": 10,
+    "bob-storage-tank-all-corners-4": 8
+  },
+  "width": 12,
+  "height": 30,
+  "footprint_tiles2": 360,
+  "belts": 0,
+  "pipes": 111,
+  "inserters": 0
+}
