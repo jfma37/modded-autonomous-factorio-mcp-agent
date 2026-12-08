@@ -1,0 +1,41 @@
+{
+  "milestone": 28,
+  "name": "bobs ammonia",
+  "timestamp": "2026-12-08 21:59:14",
+  "save": "factorio-testworld-bobs ammonia.zip",
+  "game_version": "2.1.25",
+  "area": [
+    30.0,
+    345.0,
+    41.0,
+    379.0
+  ],
+  "output": {
+    "ammonia": {
+      "measured_per_s": 699.06,
+      "target_per_s": 696.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 10
+  },
+  "rated_max_power_kw": 4960.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 58,
+    "pipe-to-ground": 42,
+    "bob-chemical-plant-4": 10,
+    "bob-storage-tank-all-corners-4": 9
+  },
+  "width": 11,
+  "height": 34,
+  "footprint_tiles2": 374,
+  "belts": 0,
+  "pipes": 100,
+  "inserters": 0
+}
