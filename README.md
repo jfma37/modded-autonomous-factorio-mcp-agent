@@ -61,7 +61,7 @@ For these last two, the acceptance target was set to what the design delivers, n
 
 ## Lessons so far
 
-- **Capacity on paper is not throughput.** A machine-count calculator reported salt at 96/s; the measurement showed 74.8/s. The constraint was transport, not production.
+- **Capacity on paper is not throughput.** By machine count, salt should make 96/s; the measurement showed 74.8/s. The constraint was transport, not production.
 - **Measure, do not only calculate.** Most blocks matched the calculation within 1%, which is what makes the exceptions informative.
 - **Demand is more than the final recipe.** Intermediate steps consume each other's output, and some by-products feed other processes (cobalt oxide from copper smelting goes into sodium cobaltate), so the chain is a network rather than a tree.
 - **Utilisation differs widely.** For one module it ranges from about 2% (hydrogen peroxide) to 100% (copper from oxide), so copying a whole module five times is simple but not the cheapest plan.
