@@ -1,0 +1,43 @@
+{
+  "milestone": 5,
+  "name": "bobs aluminum plates",
+  "timestamp": "2026-12-08 20:55:39",
+  "save": "factorio-testworld-bobs aluminum plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    127.1,
+    -34.9,
+    141.9,
+    -21.1
+  ],
+  "output": {
+    "bob-aluminium-plate": {
+      "measured_per_s": 17.474,
+      "target_per_s": 17.4
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electrolyser-5": 8
+  },
+  "rated_max_power_kw": 28263.2,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 53,
+    "fast-inserter": 16,
+    "long-fast-inserter": 8,
+    "bob-electrolyser-5": 8,
+    "creative-mod_inf-provider-chest": 4,
+    "mdrn-ultimate-loader": 4
+  },
+  "width": 15,
+  "height": 14,
+  "footprint_tiles2": 210,
+  "belts": 53,
+  "pipes": 0,
+  "inserters": 24
+}
