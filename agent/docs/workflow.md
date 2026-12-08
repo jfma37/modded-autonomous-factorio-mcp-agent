@@ -1,0 +1,40 @@
+# Workflow
+
+Design offline, verify in a headless Factorio 2.1 test world. Full write-up with diagram: see the project doc "Robot brain 4 agent workflow".
+
+## Layout of this repo
+| Path | Role |
+|---|---|
+| `mod/tesi-bridge/` | Factorio mod. Remote interface `tesi` (clear, place sources, import blueprint, measure, status). Copy into the game's `mods/` folder |
+| `mcp_server/` | MCP server + RCON client. 9 tools, no movement/mining/crafting |
+| `tesi/` | `blueprint.py` encode/decode, `validate.py` offline checker (sizes from `../data/all-items.json` only) |
+| `tools/testworld.py` | Runs the local server on `factorio-testworld` (`serve`, `play`, `stop`, `smoke`) |
+| `tests/` | `python -m pytest tests` |
+
+## One-time setup (on your PC)
+0. Isolated game copy: copy the Steam `Factorio` folder to `../factorio-test/` (outside this repo). In the copy only, set `config-path.cfg` to `config-path=__PATH__executable__/../../config` and `use-system-read-write-data-directories=false`, so `%APPDATA%\Factorio` is not used.
+1. Mods: your enabled mods and `mod-settings.dat` copied into `../factorio-test/mods/`, plus `tesi-bridge`. Editor Extensions 2.7.1 loads on 2.1.25.
+2. The only world is `factorio-testworld` (an Editor Extensions Test World scenario saved from the test copy's client). Nothing is built or measured anywhere else.
+3. `python tools/testworld.py smoke` tries every bridge action on a throwaway copy of it. The server listens on 127.0.0.1 only and uses the password in `../.rcon-password`.
+4. Env for the MCP server: `FACTORIO_RCON_PASSWORD`, optionally `TESI_REGISTRY` (default `../data/all-items.json`); run `python -m mcp_server.server`.
+5. Register it in Claude Code (`claude mcp add tesi -- python -m mcp_server.server`) or let a Remote Control session do it.
+
+## Watch and guide in the game client
+1. `tools\start-server.cmd` (keep the window open). Work is kept between sessions; `--fresh` rebuilds from the scenario.
+2. `tools\play.cmd` opens the test copy's client and joins `127.0.0.1:34197`. You arrive in the map editor.
+3. `tools\stop-server.cmd` saves and quits.
+
+Saving: while the server runs it does a plain Save of `factorio-testworld` every 10 minutes. "Save as" (`testworld.py save-as BLUEPRINT`, or the `save_as` tool; the file is `factorio-testworld-<blueprint name>.zip`) is used only when the owner asks or a blueprint is completed.
+
+Power: only Editor Extensions infinity substations, wired into one network with a single infinity accumulator. Build first, then `place_power` over the area, then `check_power`.
+
+The client's master volume is set to 2% in `factorio-test/config/config-client.ini` (`[sound] master-volume=0.02`).
+
+## Loop
+1. Offline: balance, lay out, `validate_blueprint`, export `0e...`.
+2. In game: `clear_area` -> `place_source` per boundary item -> `import_blueprint` -> `set_speed` up -> warm-up -> `start_measure` -> poll `measure_result` -> `get_status`.
+3. Below 1.0/s: use the status histogram to find the starved group, go back to step 1.
+
+## Known gaps
+- Validator does not check belt/pipe connectivity; its power check only sees substations in the blueprint.
+- Stage 2 (ore patches + drills) tools are not written yet.

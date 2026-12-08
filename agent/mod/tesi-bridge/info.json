@@ -1,0 +1,9 @@
+{
+  "name": "tesi-bridge",
+  "version": "0.1.0",
+  "title": "Tesi bridge",
+  "author": "jfma37",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0"],
+  "description": "RCON-driven test bridge: import blueprints, place boundary sources, measure throughput. No player movement needed."
+}

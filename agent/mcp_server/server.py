@@ -1,0 +1,121 @@
+"""MCP server: a handful of build/measure tools, no movement, mining or crafting.
+
+Env: FACTORIO_RCON_HOST, FACTORIO_RCON_PORT, FACTORIO_RCON_PASSWORD, TESI_REGISTRY (default: ../data/all-items.json).
+Run: python -m mcp_server.server
+"""
+import json, os
+from pathlib import Path
+from mcp.server.fastmcp import FastMCP
+
+from tesi.blueprint import decode
+from tesi.saves import log_snapshot, snapshot_name
+from tesi.validate import load_power, load_sizes, validate, validate_power
+from .rcon import Rcon
+
+mcp = FastMCP("tesi-factorio")
+_rcon = None
+
+
+def rcon() -> Rcon:
+    global _rcon
+    if _rcon is None:
+        _rcon = Rcon(os.environ.get("FACTORIO_RCON_HOST", "127.0.0.1"),
+                     int(os.environ.get("FACTORIO_RCON_PORT", "27015")),
+                     os.environ.get("FACTORIO_RCON_PASSWORD", ""))
+    return _rcon
+
+
+@mcp.tool()
+def validate_blueprint(blueprint_string: str, relative_inserter_vectors: bool = True,
+                       check_power: bool = False) -> str:
+    """Offline check (no game): unknown prototypes, collisions, inserter endpoints.
+    check_power: every electric entity must lie in the supply area of a substation in the blueprint."""
+    default = Path(__file__).resolve().parents[2] / "data" / "all-items.json"
+    sizes = load_sizes(os.environ.get("TESI_REGISTRY", default))
+    errs = validate(decode(blueprint_string), sizes, relative_inserter_vectors)
+    if check_power:
+        errs += validate_power(decode(blueprint_string), sizes, *load_power(os.environ.get("TESI_REGISTRY", default)))
+    return json.dumps({"ok": not errs, "errors": errs[:50], "error_count": len(errs)})
+
+
+@mcp.tool()
+def clear_area(x1: float, y1: float, x2: float, y2: float, substations: bool = False) -> str:
+    """Destroy entities in the rectangle, keeping Editor Extensions ones.
+    substations=True also removes added substations (rerun place_power afterwards)."""
+    return rcon().call("clear_area", x1, y1, x2, y2, substations)
+
+
+@mcp.tool()
+def place_source(kind: str, name: str, x: float, y: float, count: int = 100) -> str:
+    """Boundary supply: kind='item' (infinity chest) or 'fluid' (infinity pipe)."""
+    return rcon().call("place_source", kind, name, x, y, count)
+
+
+@mcp.tool()
+def import_blueprint(blueprint_string: str, x: float, y: float) -> str:
+    """Build a whole blueprint at x,y in one call (no reach limit)."""
+    return rcon().call("import_blueprint", blueprint_string, x, y)
+
+
+@mcp.tool()
+def read_area(x1: float, y1: float, x2: float, y2: float) -> str:
+    """Export what is actually built as a blueprint string (compare with the plan)."""
+    return rcon().call("read_area", x1, y1, x2, y2)
+
+
+@mcp.tool()
+def start_measure(item: str, window_ticks: int, x: float, y: float) -> str:
+    """Start counting `item` arriving in the output container at x,y."""
+    return rcon().call("start_measure", item, window_ticks, x, y)
+
+
+@mcp.tool()
+def measure_result() -> str:
+    """items/s so far; `done` is true once window_ticks have elapsed."""
+    return rcon().call("result")
+
+
+@mcp.tool()
+def get_status(x1: float, y1: float, x2: float, y2: float) -> str:
+    """Histogram of assembler statuses (working / no_ingredients / full_output ...)."""
+    return rcon().call("get_status", x1, y1, x2, y2)
+
+
+@mcp.tool()
+def set_speed(speed: float) -> str:
+    """Game speed multiplier. Measure in ticks, never wall-clock."""
+    return rcon().call("set_speed", speed)
+
+
+@mcp.tool()
+def place_power(x1: float, y1: float, x2: float, y2: float) -> str:
+    """Cover the rectangle with wired infinity substations (one accumulator). Call after building."""
+    return rcon().call("place_power", x1, y1, x2, y2)
+
+
+@mcp.tool()
+def check_power(x1: float, y1: float, x2: float, y2: float) -> str:
+    """Unpowered electric entities in the area, and the number of substation networks (must be 1)."""
+    return rcon().call("check_power", x1, y1, x2, y2)
+
+
+@mcp.tool()
+def save_as(blueprint_name: str) -> str:
+    """Snapshot named factorio-testworld-<blueprint_name>. ONLY when the owner asks or that
+    blueprint is completed. Never overwrites."""
+    saves = Path(__file__).resolve().parents[2] / "factorio-test" / "saves"
+    name = snapshot_name(blueprint_name, saves)
+    reply = rcon().call("save_as", name)
+    if '"ok":true' in reply:
+        log_snapshot(saves, name)
+    return reply
+
+
+@mcp.tool()
+def add_item_sink(x: float, y: float, direction: str) -> str:
+    """Void an item belt: Ultimate loader at (x,y), the free tile after the belt, into a Void Chest."""
+    return rcon().call("add_item_sink", x, y, direction)
+
+
+if __name__ == "__main__":
+    mcp.run()

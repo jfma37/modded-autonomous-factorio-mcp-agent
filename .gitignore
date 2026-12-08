@@ -1,0 +1,11 @@
+# local-only: game copy, saves, venv, secrets
+factorio-test/
+archive/
+.venv/
+.rcon-password
+*.zip
+saves/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log

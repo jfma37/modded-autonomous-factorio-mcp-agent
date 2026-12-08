@@ -1,0 +1,263 @@
+"""Run the isolated test copy of Factorio on localhost. The only world is "factorio-testworld".
+
+    python tools/testworld.py serve          # serve factorio-testworld until stopped (work is kept)
+    python tools/testworld.py serve --fresh  # rebuild it from the scenario (the old save is backed up)
+    python tools/testworld.py play           # open the game client and join the server
+    python tools/testworld.py stop           # save and quit the running server
+    python tools/testworld.py save-as BLUEPRINT   # factorio-testworld-BLUEPRINT, on request or when it is finished
+    python tools/testworld.py smoke          # try every bridge action on a throwaway copy of the world
+
+The scenario is read from ../factorio-test/client-data/scenarios, the served save is
+../factorio-test/saves/factorio-testworld.zip. The RCON password is generated into
+../.rcon-password, outside the repo.
+"""
+import json, os, secrets, shutil, subprocess, sys, time
+from contextlib import contextmanager
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+from mcp_server.rcon import Rcon          # noqa: E402
+from tesi.blueprint import decode, encode  # noqa: E402
+from tesi.saves import WORLD, log_snapshot, snapshot_name  # noqa: E402
+
+ROOT = REPO.parent
+GAME = ROOT / "factorio-test"
+EXE = GAME / "bin" / "x64" / "factorio.exe"
+SAVES = GAME / "saves"
+WORLD_SAVE = SAVES / f"{WORLD}.zip"
+SAVE_EVERY = 600    # wall-clock seconds between plain saves while serving
+PORT = 27015        # RCON (TCP)
+GAME_PORT = 34197   # game (UDP), what the client connects to
+
+
+def password() -> str:
+    f = ROOT / ".rcon-password"
+    if not f.exists():
+        f.write_text(secrets.token_urlsafe(24))
+    return f.read_text().strip()
+
+
+def common():
+    return [str(EXE), "-c", str(GAME / "config" / "config.ini"), "--mod-directory", str(GAME / "mods")]
+
+
+def server_settings() -> Path:
+    f = GAME / "config" / "server-settings.json"
+    s = json.loads((GAME / "data" / "server-settings.example.json").read_text(encoding="utf-8"))
+    s.update(name="tesi-test", visibility={"public": False, "lan": False},
+             require_user_verification=False, auto_pause=False, autosave_interval=0)
+    f.write_text(json.dumps(s, indent=2), encoding="utf-8")
+    return f
+
+
+@contextmanager
+def server(*start: str):
+    """Start a headless server (localhost only), yield an Rcon, quit it on exit."""
+    log = (GAME / "server-console.log").open("w", encoding="utf-8")
+    p = subprocess.Popen(common() + [
+        *start, "--server-settings", str(server_settings()),
+        "--bind", f"127.0.0.1:{GAME_PORT}", "--rcon-bind", f"127.0.0.1:{PORT}", "--rcon-password", password()],
+        stdout=log, stderr=subprocess.STDOUT)
+    try:
+        r = None
+        for _ in range(240):
+            if p.poll() is not None:
+                raise RuntimeError(f"server exited with {p.returncode}, see {log.name}")
+            try:
+                r = Rcon("127.0.0.1", PORT, password())
+                break
+            except OSError:
+                time.sleep(1)
+        if r is None:
+            raise RuntimeError("RCON did not come up")
+        r.run("/sc local x=1")  # first Lua command only warns about achievements
+        r.run("/sc local x=1")
+        yield r
+        if p.poll() is None:
+            try:
+                r.run("/quit")
+            except OSError:
+                pass  # already quitting (stop command or Ctrl+C)
+            p.wait(timeout=120)
+    finally:
+        if p.poll() is None:
+            p.kill()
+            p.wait()
+        log.close()
+
+
+def lua(r: Rcon, code: str) -> str:
+    return r.run("/sc " + " ".join(code.split())).strip()
+
+
+def save_game(r: Rcon, path: Path):
+    """server_save is asynchronous: wait until the file is written and stops growing."""
+    started, last = time.time(), -1
+    r.run(f'/sc game.server_save("{path.stem}")')
+    for _ in range(180):
+        time.sleep(1)
+        done = path.exists() and path.stat().st_mtime >= started - 2
+        size = path.stat().st_size if done else -1
+        if size > 0 and size == last:
+            return
+        last = size
+    raise RuntimeError(f"{path} was not saved")
+
+
+def backup():
+    if WORLD_SAVE.exists():
+        old = ROOT / "archive" / "saves"
+        old.mkdir(parents=True, exist_ok=True)
+        stamp = time.strftime("%Y%m%d-%H%M%S")
+        shutil.copy2(WORLD_SAVE, old / f"{WORLD}-{stamp}.zip")
+
+
+def create_world():
+    """Turn the scenario into the save that is served."""
+    source = GAME / "client-data" / "scenarios" / WORLD
+    shutil.copytree(source, GAME / "scenarios" / WORLD, dirs_exist_ok=True)
+    WORLD_SAVE.unlink(missing_ok=True)  # backup() has already copied it
+    with server("--start-server-load-scenario", WORLD) as r:
+        save_game(r, WORLD_SAVE)
+
+
+def smoke():
+    """Runs on a copy of the world, which is deleted afterwards; the real save is not touched."""
+    if not WORLD_SAVE.exists():
+        create_world()
+    copy = SAVES / "smoke-tmp.zip"
+    shutil.copyfile(WORLD_SAVE, copy)
+    try:
+        with server("--start-server", str(copy)) as r:
+            run_smoke(r)
+    finally:
+        copy.unlink(missing_ok=True)
+
+
+def run_smoke(r: Rcon):
+    def step(name, *args):
+        print(f"{name}: {r.call(name, *args)[:300].strip()}")
+
+    info = json.loads(lua(r, """
+        local s = game.surfaces.nauvis
+        local maxx, n, kinds = 0, 0, {}
+        for _, e in pairs(s.find_entities()) do
+            n = n + 1
+            kinds[e.name] = (kinds[e.name] or 0) + 1
+            maxx = math.max(maxx, e.position.x)
+        end
+        local surfaces = {}
+        for _, v in pairs(game.surfaces) do surfaces[#surfaces + 1] = v.name end
+        rcon.print(helpers.table_to_json{surfaces = surfaces, entities = n, kinds = kinds, maxx = maxx,
+            global_network = s.has_global_electric_network, tile = s.get_tile(0, 0).name})"""))
+    print("world:", info)
+    ox, oy = (int(info["maxx"]) // 32 + 3) * 32, 0  # at least two chunks east of anything on the map
+    area = (ox - 10, oy - 10, ox + 20, oy + 20)
+    print("test area:", area)
+    lua(r, f"local s = game.surfaces.nauvis s.request_to_generate_chunks({{{ox}, {oy}}}, 2) "
+           "s.force_generate_chunk_requests()")
+    step("clear_area", *area)
+    # inserter -> assembler -> inserter -> chest, fed from the west
+    ent = lambda n, name, x, **kw: dict(entity_number=n, name=name, position={"x": x, "y": 0.5}, **kw)
+    bp = encode({"blueprint": {"item": "blueprint", "version": 562949954797568, "entities": [
+        ent(1, "inserter", 1.5, direction=12),
+        ent(2, "assembling-machine-1", 3.5, recipe="iron-gear-wheel"),
+        ent(3, "inserter", 5.5, direction=12),
+        ent(4, "steel-chest", 6.5)]}})
+    step("import_blueprint", bp, ox + 4, oy + 0.5)
+    a, c = (ox + 3.5, oy + 0.5), (ox + 6.5, oy + 0.5)
+    step("place_source", "item", "iron-plate", a[0] - 3, a[1], 100)
+    step("place_source", "fluid", "water", a[0], a[1] + 8)
+    got = decode(json.loads(r.call("read_area", *area))["bp"])["blueprint"]["entities"]
+    print("read_area:", sorted(e["name"] for e in got))
+
+    def measure():
+        step("set_speed", 10)
+        time.sleep(2)
+        step("start_measure", "iron-gear-wheel", 1800, *c)
+        for _ in range(30):
+            time.sleep(1)
+            res = r.call("result")
+            if '"done":true' in res or '"ok":true' not in res:
+                break
+        print("result:", res.strip())
+        step("get_status", *area)
+
+    step("place_power", *area)
+    step("check_power", *area)
+    measure()
+    step("set_speed", 1)
+    # a rectangle far enough to need a chain of substations
+    far = (ox + 150, oy + 150, ox + 270, oy + 200)
+    step("place_power", *far)
+    step("check_power", *far)
+    step("clear_area", *area)
+
+
+# a player who joins becomes admin, with cheat mode, in the map editor (flying, instant building)
+SETUP_PLAYER = """
+    local p = game.get_player("NAME")
+    p.admin = true
+    p.cheat_mode = true
+    if p.controller_type ~= defines.controllers.editor then p.toggle_map_editor() end
+    game.tick_paused = false"""
+
+
+def serve():
+    if "--fresh" in sys.argv:
+        backup()  # the only automatic copy: --fresh would otherwise lose the current save
+    if "--fresh" in sys.argv or not WORLD_SAVE.exists():
+        create_world()
+    with server("--start-server", str(WORLD_SAVE)) as r:
+        print(f"serving {WORLD}: game 127.0.0.1:{GAME_PORT}, RCON 127.0.0.1:{PORT}. "
+              "Stop with stop-server or Ctrl+C", flush=True)
+        done = set()
+        saved = time.monotonic()
+        try:
+            while True:
+                if time.monotonic() - saved >= SAVE_EVERY:
+                    r.run("/server-save")  # plain Save: overwrites the world, no new file
+                    saved = time.monotonic()
+                    print(time.strftime("%H:%M:%S"), "saved", WORLD_SAVE.name, flush=True)
+                names = lua(r, "for _, p in pairs(game.connected_players) do rcon.print(p.name) end").split()
+                for name in set(names) - done:
+                    lua(r, SETUP_PLAYER.replace("NAME", name))
+                    print("set up", name, flush=True)
+                done = set(names)
+                time.sleep(2)
+        except (KeyboardInterrupt, OSError):
+            pass
+    print("server stopped, work saved in", WORLD_SAVE)
+
+
+def play():
+    """Client of the test copy. It needs its own write folder, or it clashes with the server's lock."""
+    cfg = GAME / "config" / "config-client.ini"
+    if not cfg.exists():
+        # absolute paths: __PATH__executable__ would point into Steam if Steam relaunched the game
+        cfg.write_text(f"[path]\nread-data={(GAME / 'data').as_posix()}\n"
+                       f"write-data={(GAME / 'client-data').as_posix()}\n"
+                       "[sound]\nmaster-volume=0.02\n", encoding="utf-8")
+    # stops the Steam build from relaunching the Steam install; Steam looks for it in the working folder
+    (EXE.parent / "steam_appid.txt").write_text("427520")
+    subprocess.Popen([str(EXE), "-c", str(cfg), "--mod-directory", str(GAME / "mods"),
+                      "--mp-connect", f"127.0.0.1:{GAME_PORT}"], cwd=EXE.parent)
+
+
+def save_as():
+    """Save as: only when the owner asks or a blueprint is completed."""
+    name = snapshot_name(" ".join(sys.argv[2:]), SAVES)
+    reply = Rcon("127.0.0.1", PORT, password()).call("save_as", name).strip()
+    if '"ok":true' in reply:
+        log_snapshot(SAVES, name)
+    print(reply)
+
+
+def stop():
+    Rcon("127.0.0.1", PORT, password()).run("/quit")
+    print("stop requested")
+
+
+if __name__ == "__main__":
+    {"smoke": smoke, "serve": serve, "play": play, "stop": stop, "save-as": save_as}[sys.argv[1]]()
