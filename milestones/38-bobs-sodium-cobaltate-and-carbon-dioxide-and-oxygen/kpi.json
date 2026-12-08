@@ -1,0 +1,55 @@
+{
+  "milestone": 38,
+  "name": "bobs sodium cobaltate and carbon dioxide and oxygen",
+  "timestamp": "2026-12-08 22:11:53",
+  "save": "factorio-testworld-bobs sodium cobaltate and carbon dioxide and oxygen.zip",
+  "game_version": "2.1.25",
+  "area": [
+    163.0,
+    414.0,
+    184.0,
+    440.0
+  ],
+  "output": {
+    "bob-sodium-cobaltate": {
+      "measured_per_s": 8.757,
+      "target_per_s": 8.65
+    },
+    "bob-oxygen": {
+      "measured_per_s": 350.273,
+      "target_per_s": 346.0
+    },
+    "bob-carbon-dioxide": {
+      "measured_per_s": 262.734,
+      "target_per_s": 259.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 600.0
+  },
+  "machines": {
+    "bob-chemical-plant-4": 6
+  },
+  "rated_max_power_kw": 6453.4,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 63,
+    "pipe": 31,
+    "pipe-to-ground": 24,
+    "long-fast-inserter": 12,
+    "bob-storage-tank-all-corners-4": 10,
+    "fast-inserter": 6,
+    "bob-chemical-plant-4": 6,
+    "mdrn-ultimate-loader": 5,
+    "creative-mod_inf-provider-chest": 4,
+    "void-chest": 1
+  },
+  "width": 21,
+  "height": 26,
+  "footprint_tiles2": 546,
+  "belts": 63,
+  "pipes": 55,
+  "inserters": 18
+}
