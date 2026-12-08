@@ -21,3 +21,4 @@
 - 19 | 2026-12-08 21:44:55 | bobs synthetic wood | wood 27.97/s (target 27.8) | `factorio-testworld-bobs synthetic wood`
 - 20 | 2026-12-08 21:49:29 | bobs pure water | bob-pure-water 1409.86/s (target 1393.0) | `factorio-testworld-bobs pure water`
 - 21 | 2026-12-08 21:50:11 | bobs salt water electrolysis | bob-chlorine 959.97/s (target 957.0), bob-hydrogen 384.63/s (target 383.0), bob-sodium-hydroxide 38.50/s (target 38.3) | `factorio-testworld-bobs salt water electrolysis`
+- 22 | 2026-12-08 21:50:48 | bobs water electrolysis | bob-hydrogen 1122.08/s (target 1114.0), bob-oxygen 695.56/s (target 696.0) | `factorio-testworld-bobs water electrolysis`

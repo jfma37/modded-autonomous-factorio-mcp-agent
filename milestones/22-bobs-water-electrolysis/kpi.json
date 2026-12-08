@@ -1,0 +1,45 @@
+{
+  "milestone": 22,
+  "name": "bobs water electrolysis",
+  "timestamp": "2026-12-08 21:50:48",
+  "save": "factorio-testworld-bobs water electrolysis.zip",
+  "game_version": "2.1.25",
+  "area": [
+    56.0,
+    249.0,
+    79.0,
+    299.0
+  ],
+  "output": {
+    "bob-hydrogen": {
+      "measured_per_s": 1122.078,
+      "target_per_s": 1114.0
+    },
+    "bob-oxygen": {
+      "measured_per_s": 695.558,
+      "target_per_s": 696.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electrolyser-5": 32
+  },
+  "rated_max_power_kw": 99648.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 199,
+    "pipe-to-ground": 132,
+    "bob-electrolyser-5": 32,
+    "bob-storage-tank-all-corners-4": 28
+  },
+  "width": 23,
+  "height": 50,
+  "footprint_tiles2": 1150,
+  "belts": 0,
+  "pipes": 331,
+  "inserters": 0
+}
