@@ -1,0 +1,41 @@
+{
+  "milestone": 13,
+  "name": "bobs basic oil processing",
+  "timestamp": "2026-12-08 21:40:48",
+  "save": "factorio-testworld-bobs basic oil processing.zip",
+  "game_version": "2.1.25",
+  "area": [
+    8.0,
+    160.0,
+    21.0,
+    205.0
+  ],
+  "output": {
+    "bob-sour-gas": {
+      "measured_per_s": 587.795,
+      "target_per_s": 585.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-oil-refinery-4": 12
+  },
+  "rated_max_power_kw": 16740.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 96,
+    "bob-storage-tank-all-corners-4": 16,
+    "bob-oil-refinery-4": 12,
+    "pipe-to-ground": 2
+  },
+  "width": 13,
+  "height": 45,
+  "footprint_tiles2": 585,
+  "belts": 0,
+  "pipes": 98,
+  "inserters": 0
+}
