@@ -82,6 +82,29 @@ For these last two, the acceptance target was set to what the design delivers, n
 
 **Limits of the analogy.** The game is deterministic: no breakdowns, quality losses, demand uncertainty, lead times, inventory cost or prices, and test inputs are unlimited. Results show the structure of a problem, not figures that transfer to a real plant. The formal optimisation (linear or integer programming, layout search) and a BI dashboard are possible next steps and have not been built.
 
+## Architecture
+
+```
+Claude (cloud)              Author's PC
+  reads data, calculates      Remote Control session
+  writes reports      <-->    MCP server (about 10 tools, no movement, mining or crafting)
+                              RCON on localhost
+                              Factorio 2.1.25 headless server + tesi-bridge mod
+                              world: factorio-testworld (Editor Extensions test world)
+```
+
+Only two things cross between the halves: blueprint data going to the game and measured numbers coming back. The bridge mod turns a few fixed commands (clear an area, place sources, import a blueprint, read back what was built, measure output, report machine status, place and check power, save) into short JSON replies, so the agent never has to type long game console commands.
+
+Power comes only from infinity substations wired into one network with a single infinity accumulator, so an unpowered machine is visible in the status check and blocks acceptance.
+
+## By-products and sinks
+
+Every by-product has a use or a sink, because a blocked output stops the machines behind it.
+
+- Light oil is a fluid and goes to the flare stacks already in the carbon dioxide oil processing blueprint.
+- Ammonium chloride and sodium cobaltate are items. Their output belt ends in a loader that matches the belt tier (`mdrn-ultimate-loader`, 75 items/s) feeding a Void Chest (`void-chest`).
+- A loader cannot move fluids, so a fluid needs its own sink; `void-pipe` only works when placed by hand, which is why it is not used.
+
 ## Repository
 
 | Folder | What is in it |
