@@ -1,0 +1,42 @@
+{
+  "milestone": 10,
+  "name": "bobs powdered silicon",
+  "timestamp": "2026-12-08 21:05:46",
+  "save": "factorio-testworld-bobs powdered silicon.zip",
+  "game_version": "2.1.25",
+  "area": [
+    59.1,
+    45.1,
+    71.9,
+    58.9
+  ],
+  "output": {
+    "bob-silicon-powder": {
+      "measured_per_s": 5.589,
+      "target_per_s": 5.55
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 100.0
+  },
+  "machines": {
+    "bob-assembling-machine-6": 8
+  },
+  "rated_max_power_kw": 5880.8,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 33,
+    "fast-inserter": 16,
+    "bob-assembling-machine-6": 8,
+    "creative-mod_inf-provider-chest": 2,
+    "mdrn-ultimate-loader": 2
+  },
+  "width": 13,
+  "height": 14,
+  "footprint_tiles2": 182,
+  "belts": 33,
+  "pipes": 0,
+  "inserters": 16
+}
