@@ -1,0 +1,41 @@
+{
+  "milestone": 30,
+  "name": "bobs hydrogen peroxide",
+  "timestamp": "2026-12-08 22:00:33",
+  "save": "factorio-testworld-bobs hydrogen peroxide.zip",
+  "game_version": "2.1.25",
+  "area": [
+    71.0,
+    345.0,
+    84.0,
+    367.0
+  ],
+  "output": {
+    "bob-hydrogen-peroxide": {
+      "measured_per_s": 111.895,
+      "target_per_s": 111.4
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 4
+  },
+  "rated_max_power_kw": 1984.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 34,
+    "pipe-to-ground": 18,
+    "bob-storage-tank-all-corners-4": 9,
+    "bob-chemical-plant-4": 4
+  },
+  "width": 13,
+  "height": 22,
+  "footprint_tiles2": 286,
+  "belts": 0,
+  "pipes": 52,
+  "inserters": 0
+}
