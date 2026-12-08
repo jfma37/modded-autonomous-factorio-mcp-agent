@@ -1,0 +1,42 @@
+{
+  "milestone": 3,
+  "name": "bobs tin plates",
+  "timestamp": "2026-12-08 20:49:12",
+  "save": "factorio-testworld-bobs tin plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    74.1,
+    -34.9,
+    101.9,
+    40.9
+  ],
+  "output": {
+    "bob-tin-plate": {
+      "measured_per_s": 124.989,
+      "target_per_s": 124.5
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 100
+  },
+  "rated_max_power_kw": 44788.1,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 440,
+    "fast-inserter": 200,
+    "bob-electric-chemical-mixing-furnace-2": 100,
+    "creative-mod_inf-provider-chest": 4,
+    "mdrn-ultimate-loader": 4
+  },
+  "width": 28,
+  "height": 76,
+  "footprint_tiles2": 2128,
+  "belts": 440,
+  "pipes": 0,
+  "inserters": 200
+}
