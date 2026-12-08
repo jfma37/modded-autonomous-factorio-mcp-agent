@@ -10,8 +10,6 @@ Secondary modded Factorio 2.1.x playthrough. An AI agent designs and validates b
 | `analysis/` | Reports, e.g. `upstream-analysis.md` |
 | `agent/` | Code: `tesi-bridge` mod, MCP server, offline validator, tools, tests, `docs/` |
 
-Not in this repo (kept local, listed in `.gitignore`): `factorio-test/` (isolated game copy with the world save), `archive/` (old test saves), `.venv/`, `.rcon-password` (generated local server password).
-
 ## Play (on a machine that has the local `factorio-test/` copy)
 
 From `agent/tools/`: `start-server.cmd`, then `play.cmd`; `stop-server.cmd` saves and quits.
