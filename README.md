@@ -1,4 +1,4 @@
-# Factorio thesis: Bob's robot brain 4
+# Factorio AI Automation: Bob's robot brain 4
 
 A modded Factorio 2.1 factory used as a small, fully measurable model of a manufacturing supply chain. The target is `bob-robot-brain-4` at 1/s; the current step is one module at 0.2/s, to be copied five times.
 
@@ -125,5 +125,3 @@ On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
 - `stop-server.cmd` saves and quits
 
 Record a finished block with `python agent/tools/testworld.py complete-milestone` (see the workflow notes).
-
-Local only, never committed: `factorio-test/` (game copy and saves), `archive/`, `.venv/`, `.rcon-password`.
