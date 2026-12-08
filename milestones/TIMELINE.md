@@ -8,3 +8,4 @@
 - 06 | 2026-12-08 20:57:57 | bobs titanium plates | bob-titanium-plate 8.75/s (target 8.65) | `factorio-testworld-bobs titanium plates`
 - 07 | 2026-12-08 20:59:13 | bobs silicon plates | bob-silicon-plate 26.23/s (target 26.0) | `factorio-testworld-bobs silicon plates`
 - 08 | 2026-12-08 21:02:32 | bobs copper plates-oxide | copper-plate 33.10/s (target 33.0), bob-cobalt-oxide 7.36/s (target 7.3) | `factorio-testworld-bobs copper plates-oxide`
+- 09 | 2026-12-08 21:04:29 | bobs alumina | bob-alumina 19.98/s (target 19.85) | `factorio-testworld-bobs alumina`

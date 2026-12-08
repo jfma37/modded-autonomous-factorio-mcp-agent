@@ -1,0 +1,43 @@
+{
+  "milestone": 9,
+  "name": "bobs alumina",
+  "timestamp": "2026-12-08 21:04:29",
+  "save": "factorio-testworld-bobs alumina.zip",
+  "game_version": "2.1.25",
+  "area": [
+    38.1,
+    45.1,
+    52.9,
+    61.9
+  ],
+  "output": {
+    "bob-alumina": {
+      "measured_per_s": 19.984,
+      "target_per_s": 19.85
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 10
+  },
+  "rated_max_power_kw": 6807.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 66,
+    "fast-inserter": 20,
+    "long-fast-inserter": 10,
+    "bob-electric-chemical-mixing-furnace-2": 10,
+    "creative-mod_inf-provider-chest": 4,
+    "mdrn-ultimate-loader": 4
+  },
+  "width": 15,
+  "height": 17,
+  "footprint_tiles2": 255,
+  "belts": 66,
+  "pipes": 0,
+  "inserters": 30
+}
