@@ -1,0 +1,54 @@
+{
+  "milestone": 21,
+  "name": "bobs salt water electrolysis",
+  "timestamp": "2026-12-08 21:50:11",
+  "save": "factorio-testworld-bobs salt water electrolysis.zip",
+  "game_version": "2.1.25",
+  "area": [
+    27.0,
+    249.0,
+    46.0,
+    311.0
+  ],
+  "output": {
+    "bob-chlorine": {
+      "measured_per_s": 959.968,
+      "target_per_s": 957.0
+    },
+    "bob-hydrogen": {
+      "measured_per_s": 384.632,
+      "target_per_s": 383.0
+    },
+    "bob-sodium-hydroxide": {
+      "measured_per_s": 38.495,
+      "target_per_s": 38.3
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electrolyser-5": 22
+  },
+  "rated_max_power_kw": 73527.2,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe-to-ground": 182,
+    "pipe": 166,
+    "bob-ultimate-transport-belt": 139,
+    "fast-inserter": 44,
+    "bob-electrolyser-5": 22,
+    "bob-storage-tank-all-corners-4": 20,
+    "mdrn-ultimate-loader": 5,
+    "void-chest": 3,
+    "creative-mod_inf-provider-chest": 2
+  },
+  "width": 19,
+  "height": 62,
+  "footprint_tiles2": 1178,
+  "belts": 139,
+  "pipes": 348,
+  "inserters": 44
+}
