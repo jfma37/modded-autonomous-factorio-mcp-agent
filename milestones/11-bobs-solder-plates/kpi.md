@@ -10,3 +10,5 @@
 | Save | `factorio-testworld-bobs solder plates` |
 | Game | 2.1.25 |
 | Completed | 2026-12-08 21:21:35 |
+
+Note: the 12 furnaces have a nominal rate of 75.43/s. Built as designed with one output belt (75/s capacity), the measured output is about 71/s.
