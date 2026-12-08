@@ -5,13 +5,14 @@
     python tools/testworld.py play           # open the game client and join the server
     python tools/testworld.py stop           # save and quit the running server
     python tools/testworld.py save-as BLUEPRINT   # factorio-testworld-BLUEPRINT, on request or when it is finished
+    python tools/testworld.py complete-milestone NAME --target ITEM=RATE --area X1 Y1 X2 Y2 [--push]
     python tools/testworld.py smoke          # try every bridge action on a throwaway copy of the world
 
 The scenario is read from ../factorio-test/client-data/scenarios, the served save is
 ../factorio-test/saves/factorio-testworld.zip. The RCON password is generated into
 ../.rcon-password, outside the repo.
 """
-import json, os, secrets, shutil, subprocess, sys, time
+import argparse, json, os, secrets, shutil, subprocess, sys, time
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -19,6 +20,7 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
 from mcp_server.rcon import Rcon          # noqa: E402
 from tesi.blueprint import decode, encode  # noqa: E402
+from tesi import milestone  # noqa: E402
 from tesi.saves import WORLD, log_snapshot, snapshot_name  # noqa: E402
 
 ROOT = REPO.parent
@@ -212,6 +214,9 @@ def serve():
     with server("--start-server", str(WORLD_SAVE)) as r:
         print(f"serving {WORLD}: game 127.0.0.1:{GAME_PORT}, RCON 127.0.0.1:{PORT}. "
               "Stop with stop-server or Ctrl+C", flush=True)
+        (SAVES / ".serving").write_text(WORLD_SAVE.stem, encoding="utf-8")
+        for name in milestone.missing_entries(SAVES, ROOT):
+            print("warning: save", name, "has no entry in milestones/TIMELINE.md", flush=True)
         done = set()
         saved = time.monotonic()
         try:
@@ -228,6 +233,8 @@ def serve():
                 time.sleep(2)
         except (KeyboardInterrupt, OSError):
             pass
+        finally:
+            (SAVES / ".serving").unlink(missing_ok=True)
     print("server stopped, work saved in", WORLD_SAVE)
 
 
@@ -254,10 +261,30 @@ def save_as():
     print(reply)
 
 
+def complete_milestone():
+    """A blueprint is built and works: check it, Save as, record in milestones/ and commit."""
+    ap = argparse.ArgumentParser(prog="testworld.py complete-milestone")
+    ap.add_argument("name")
+    ap.add_argument("--target", action="append", required=True, metavar="ITEM=RATE")
+    ap.add_argument("--area", nargs=4, type=float, required=True, metavar=("X1", "Y1", "X2", "Y2"))
+    ap.add_argument("--warmup", type=float, default=120, help="game seconds")
+    ap.add_argument("--window", type=float, default=60, help="game seconds")
+    ap.add_argument("--push", action="store_true", help="also push to " + milestone.BRANCH)
+    a = ap.parse_args(sys.argv[2:])
+    targets = {k: float(v) for k, v in (t.split("=", 1) for t in a.target)}
+    try:
+        print(milestone.complete(Rcon("127.0.0.1", PORT, password()), a.name, targets, a.area, repo=ROOT,
+                                 saves=SAVES, items_json=ROOT / "data" / "all-items.json",
+                                 warmup_s=a.warmup, window_s=a.window, do_push=a.push))
+    except milestone.Refused as why:
+        raise SystemExit(f"milestone refused, nothing saved or committed: {why}")
+
+
 def stop():
     Rcon("127.0.0.1", PORT, password()).run("/quit")
     print("stop requested")
 
 
 if __name__ == "__main__":
-    {"smoke": smoke, "serve": serve, "play": play, "stop": stop, "save-as": save_as}[sys.argv[1]]()
+    {"smoke": smoke, "serve": serve, "play": play, "stop": stop, "save-as": save_as,
+     "complete-milestone": complete_milestone}[sys.argv[1]]()

@@ -13,3 +13,9 @@ Secondary modded Factorio 2.1.x playthrough. An AI agent designs and validates b
 ## Play (on a machine that has the local `factorio-test/` copy)
 
 From `agent/tools/`: `start-server.cmd`, then `play.cmd`; `stop-server.cmd` saves and quits.
+
+## Milestones
+
+When a blueprint is built and works, `python agent/tools/testworld.py complete-milestone` saves the world as `factorio-testworld-<name>` and records the blueprint and its KPIs in `milestones/` (see `agent/docs/workflow.md`).
+
+Local only, never committed: `factorio-test/` (game copy and saves), `archive/`, `.venv/`, `.rcon-password`.

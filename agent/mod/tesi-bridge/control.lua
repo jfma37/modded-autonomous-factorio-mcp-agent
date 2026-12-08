@@ -225,4 +225,35 @@ function M.add_item_sink(x, y, dir)
   return json{ok = power.ok, power = power}
 end
 
+-- Cumulative amount of `item` (or fluid) finished by the crafting machines in the area.
+function M.output_count(x1, y1, x2, y2, item)
+  local total, machines = 0, 0
+  for _, e in pairs(surf().find_entities_filtered{area = {{x1, y1}, {x2, y2}}, type = {"assembling-machine", "furnace", "rocket-silo"}}) do
+    local recipe = e.get_recipe()
+    if recipe then
+      for _, p in pairs(recipe.products) do
+        if p.name == item then
+          local amount = p.amount or (p.amount_min + p.amount_max) / 2
+          total = total + e.products_finished * amount * (p.probability or 1)
+          machines = machines + 1
+        end
+      end
+    end
+  end
+  return json{count = total, tick = game.tick, machines = machines}
+end
+
+-- Machine counts, rated maximum electric power and game version, for milestone KPIs.
+function M.area_info(x1, y1, x2, y2)
+  local machines, watts = {}, 0
+  for _, e in pairs(surf().find_entities_filtered{area = {{x1, y1}, {x2, y2}}}) do
+    if e.name:sub(1, 3) ~= "ee-" and e.name ~= "flare-stack" then
+      if e.type == "assembling-machine" or e.type == "furnace" then machines[e.name] = (machines[e.name] or 0) + 1 end
+      local source = e.prototype.electric_energy_source_prototype
+      if source then watts = watts + ((e.prototype.get_max_energy_usage() or 0) + (source.drain or 0)) * 60 end
+    end
+  end
+  return json{machines = machines, max_power_w = watts, version = script.active_mods["base"]}
+end
+
 remote.add_interface("tesi", M)

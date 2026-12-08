@@ -30,6 +30,9 @@ Power: only Editor Extensions infinity substations, wired into one network with 
 
 The client's master volume is set to 2% in `factorio-test/config/config-client.ini` (`[sound] master-volume=0.02`).
 
+## Milestones (a blueprint is completed and works)
+`python tools/testworld.py complete-milestone NAME --target ITEM=RATE --area X1 Y1 X2 Y2 [--push]` (or the `complete_milestone` tool). In order: refuses unless the server is on `factorio-testworld`, the validator has 0 errors, nothing is unpowered and the measured output reaches every target; then Save as `factorio-testworld-NAME`, writes `milestones/NN-NAME/` (blueprint string, JSON, KPIs) and a line in `milestones/TIMELINE.md`, commits only `milestones/`, and pushes only with `--push` (to `main`, never forced). Saves stay out of git. It is not a Claude Code Stop hook on purpose: a Stop hook fires whenever the agent ends a turn, not when a blueprint is completed. Starting the server warns about snapshots that have no milestone entry.
+
 ## Loop
 1. Offline: balance, lay out, `validate_blueprint`, export `0e...`.
 2. In game: `clear_area` -> `place_source` per boundary item -> `import_blueprint` -> `set_speed` up -> warm-up -> `start_measure` -> poll `measure_result` -> `get_status`.

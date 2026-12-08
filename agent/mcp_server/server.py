@@ -7,6 +7,7 @@ import json, os
 from pathlib import Path
 from mcp.server.fastmcp import FastMCP
 
+from tesi import milestone
 from tesi.blueprint import decode
 from tesi.saves import log_snapshot, snapshot_name
 from tesi.validate import load_power, load_sizes, validate, validate_power
@@ -115,6 +116,20 @@ def save_as(blueprint_name: str) -> str:
 def add_item_sink(x: float, y: float, direction: str) -> str:
     """Void an item belt: Ultimate loader at (x,y), the free tile after the belt, into a Void Chest."""
     return rcon().call("add_item_sink", x, y, direction)
+
+
+@mcp.tool()
+def complete_milestone(name: str, targets: dict[str, float], x1: float, y1: float, x2: float, y2: float,
+                       push: bool = False) -> str:
+    """ONLY for a blueprint that is built in factorio-testworld and works. Checks validator, power and
+    measured output per second, then Save as, records it in milestones/ and commits."""
+    repo = Path(__file__).resolve().parents[2]
+    try:
+        return milestone.complete(rcon(), name, targets, (x1, y1, x2, y2), repo=repo,
+                                  saves=repo / "factorio-test" / "saves",
+                                  items_json=repo / "data" / "all-items.json", do_push=push)
+    except milestone.Refused as why:
+        return json.dumps({"ok": False, "refused": str(why)})
 
 
 if __name__ == "__main__":
