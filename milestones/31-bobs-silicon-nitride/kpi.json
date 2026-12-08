@@ -1,0 +1,45 @@
+{
+  "milestone": 31,
+  "name": "bobs silicon nitride",
+  "timestamp": "2026-12-08 22:01:05",
+  "save": "factorio-testworld-bobs silicon nitride.zip",
+  "game_version": "2.1.25",
+  "area": [
+    94.0,
+    345.0,
+    111.0,
+    362.0
+  ],
+  "output": {
+    "bob-silicon-nitride": {
+      "measured_per_s": 4.294,
+      "target_per_s": 4.2
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 8
+  },
+  "rated_max_power_kw": 4874.8,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 38,
+    "bob-ultimate-transport-belt": 31,
+    "fast-inserter": 16,
+    "pipe-to-ground": 14,
+    "bob-electric-chemical-mixing-furnace-2": 8,
+    "mdrn-ultimate-loader": 3,
+    "creative-mod_inf-provider-chest": 2,
+    "void-chest": 1
+  },
+  "width": 17,
+  "height": 17,
+  "footprint_tiles2": 289,
+  "belts": 31,
+  "pipes": 52,
+  "inserters": 16
+}
