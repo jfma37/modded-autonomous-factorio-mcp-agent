@@ -1,0 +1,47 @@
+{
+  "milestone": 27,
+  "name": "bobs nitrogen",
+  "timestamp": "2026-12-08 21:58:39",
+  "save": "factorio-testworld-bobs nitrogen.zip",
+  "game_version": "2.1.25",
+  "area": [
+    8.0,
+    345.0,
+    20.0,
+    375.0
+  ],
+  "output": {
+    "bob-nitrogen": {
+      "measured_per_s": 419.549,
+      "target_per_s": 418.0
+    },
+    "bob-oxygen": {
+      "measured_per_s": 104.944,
+      "target_per_s": 104.4
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-air-pump-4": 2,
+    "bob-chemical-plant-4": 6
+  },
+  "rated_max_power_kw": 3337.7,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 60,
+    "pipe-to-ground": 24,
+    "bob-storage-tank-all-corners-4": 12,
+    "bob-chemical-plant-4": 6,
+    "bob-air-pump-4": 2
+  },
+  "width": 12,
+  "height": 30,
+  "footprint_tiles2": 360,
+  "belts": 0,
+  "pipes": 86,
+  "inserters": 0
+}

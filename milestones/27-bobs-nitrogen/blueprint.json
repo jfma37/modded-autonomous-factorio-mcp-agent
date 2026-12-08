@@ -1,0 +1,918 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-storage-tank-all-corners-4"
+    },
+    "index": 1
+   },
+   {
+    "signal": {
+     "name": "bob-chemical-plant-4"
+    },
+    "index": 2
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 7.5,
+     "y": 361.5
+    },
+    "infinity_settings": {
+     "name": "bob-nitrogen",
+     "percentage": 0,
+     "temperature": 25,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 2,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 7.5,
+     "y": 369.5
+    },
+    "infinity_settings": {
+     "name": "bob-oxygen",
+     "percentage": 0,
+     "temperature": 25,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 3,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 4,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 348.5
+    }
+   },
+   {
+    "entity_number": 5,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 349.5
+    }
+   },
+   {
+    "entity_number": 6,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 7,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 351.5
+    }
+   },
+   {
+    "entity_number": 8,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 352.5
+    }
+   },
+   {
+    "entity_number": 9,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 353.5
+    }
+   },
+   {
+    "entity_number": 10,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 354.5
+    }
+   },
+   {
+    "entity_number": 11,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 355.5
+    }
+   },
+   {
+    "entity_number": 12,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 356.5
+    }
+   },
+   {
+    "entity_number": 13,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 357.5
+    }
+   },
+   {
+    "entity_number": 14,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 358.5
+    }
+   },
+   {
+    "entity_number": 15,
+    "name": "pipe",
+    "position": {
+     "x": 8.5,
+     "y": 359.5
+    }
+   },
+   {
+    "entity_number": 16,
+    "name": "pipe",
+    "position": {
+     "x": 9.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 9.5,
+     "y": 362.5
+    }
+   },
+   {
+    "entity_number": 18,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 9.5,
+     "y": 365.5
+    }
+   },
+   {
+    "entity_number": 19,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 9.5,
+     "y": 370.5
+    }
+   },
+   {
+    "entity_number": 20,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 9.5,
+     "y": 373.5
+    }
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-air-pump-4",
+    "position": {
+     "x": 10,
+     "y": 346
+    },
+    "direction": 8,
+    "recipe": "bob-liquid-air",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 22,
+    "name": "pipe",
+    "position": {
+     "x": 10.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 23,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 10.5,
+     "y": 350.5
+    },
+    "direction": 12,
+    "recipe": "bob-nitrogen",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 24,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 10.5,
+     "y": 354.5
+    },
+    "direction": 12,
+    "recipe": "bob-nitrogen",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 25,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 10.5,
+     "y": 358.5
+    },
+    "direction": 12,
+    "recipe": "bob-nitrogen",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 26,
+    "name": "pipe",
+    "position": {
+     "x": 11.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 27,
+    "name": "bob-air-pump-4",
+    "position": {
+     "x": 12,
+     "y": 346
+    },
+    "direction": 8,
+    "recipe": "bob-liquid-air",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 28,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 29,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 349.5
+    }
+   },
+   {
+    "entity_number": 30,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 351.5
+    }
+   },
+   {
+    "entity_number": 31,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 12.5,
+     "y": 352.5
+    }
+   },
+   {
+    "entity_number": 32,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 353.5
+    }
+   },
+   {
+    "entity_number": 33,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 12.5,
+     "y": 354.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 34,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 355.5
+    }
+   },
+   {
+    "entity_number": 35,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 12.5,
+     "y": 356.5
+    }
+   },
+   {
+    "entity_number": 36,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 357.5
+    }
+   },
+   {
+    "entity_number": 37,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 12.5,
+     "y": 358.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 38,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 359.5
+    }
+   },
+   {
+    "entity_number": 39,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 12.5,
+     "y": 360.5
+    }
+   },
+   {
+    "entity_number": 40,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 12.5,
+     "y": 362.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 41,
+    "name": "pipe",
+    "position": {
+     "x": 12.5,
+     "y": 363.5
+    }
+   },
+   {
+    "entity_number": 42,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 12.5,
+     "y": 365.5
+    }
+   },
+   {
+    "entity_number": 43,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 12.5,
+     "y": 370.5
+    }
+   },
+   {
+    "entity_number": 44,
+    "name": "pipe",
+    "position": {
+     "x": 13.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 45,
+    "name": "pipe",
+    "position": {
+     "x": 13.5,
+     "y": 349.5
+    }
+   },
+   {
+    "entity_number": 46,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 13.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 47,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 13.5,
+     "y": 352.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 48,
+    "name": "pipe",
+    "position": {
+     "x": 13.5,
+     "y": 353.5
+    }
+   },
+   {
+    "entity_number": 49,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 13.5,
+     "y": 354.5
+    }
+   },
+   {
+    "entity_number": 50,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 13.5,
+     "y": 356.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 51,
+    "name": "pipe",
+    "position": {
+     "x": 13.5,
+     "y": 357.5
+    }
+   },
+   {
+    "entity_number": 52,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 13.5,
+     "y": 358.5
+    }
+   },
+   {
+    "entity_number": 53,
+    "name": "pipe",
+    "position": {
+     "x": 13.5,
+     "y": 363.5
+    }
+   },
+   {
+    "entity_number": 54,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 13.5,
+     "y": 367.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 55,
+    "name": "pipe",
+    "position": {
+     "x": 13.5,
+     "y": 368.5
+    }
+   },
+   {
+    "entity_number": 56,
+    "name": "pipe",
+    "position": {
+     "x": 14.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 57,
+    "name": "pipe",
+    "position": {
+     "x": 14.5,
+     "y": 351.5
+    }
+   },
+   {
+    "entity_number": 58,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 14.5,
+     "y": 352.5
+    }
+   },
+   {
+    "entity_number": 59,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 14.5,
+     "y": 354.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 60,
+    "name": "pipe",
+    "position": {
+     "x": 14.5,
+     "y": 355.5
+    }
+   },
+   {
+    "entity_number": 61,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 14.5,
+     "y": 356.5
+    }
+   },
+   {
+    "entity_number": 62,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 14.5,
+     "y": 358.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 63,
+    "name": "pipe",
+    "position": {
+     "x": 14.5,
+     "y": 359.5
+    }
+   },
+   {
+    "entity_number": 64,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 14.5,
+     "y": 360.5
+    }
+   },
+   {
+    "entity_number": 65,
+    "name": "pipe",
+    "position": {
+     "x": 14.5,
+     "y": 363.5
+    }
+   },
+   {
+    "entity_number": 66,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 14.5,
+     "y": 367.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 67,
+    "name": "pipe",
+    "position": {
+     "x": 14.5,
+     "y": 368.5
+    }
+   },
+   {
+    "entity_number": 68,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 69,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 349.5
+    }
+   },
+   {
+    "entity_number": 70,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 15.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 71,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 351.5
+    }
+   },
+   {
+    "entity_number": 72,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 15.5,
+     "y": 352.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 73,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 353.5
+    }
+   },
+   {
+    "entity_number": 74,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 15.5,
+     "y": 354.5
+    }
+   },
+   {
+    "entity_number": 75,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 355.5
+    }
+   },
+   {
+    "entity_number": 76,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 15.5,
+     "y": 356.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 77,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 357.5
+    }
+   },
+   {
+    "entity_number": 78,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 15.5,
+     "y": 358.5
+    }
+   },
+   {
+    "entity_number": 79,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 359.5
+    }
+   },
+   {
+    "entity_number": 80,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 15.5,
+     "y": 362.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 81,
+    "name": "pipe",
+    "position": {
+     "x": 15.5,
+     "y": 363.5
+    }
+   },
+   {
+    "entity_number": 82,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 15.5,
+     "y": 365.5
+    }
+   },
+   {
+    "entity_number": 83,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 15.5,
+     "y": 370.5
+    }
+   },
+   {
+    "entity_number": 84,
+    "name": "pipe",
+    "position": {
+     "x": 16.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 85,
+    "name": "pipe",
+    "position": {
+     "x": 17.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 86,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 17.5,
+     "y": 350.5
+    },
+    "direction": 4,
+    "recipe": "bob-nitrogen",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 87,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 17.5,
+     "y": 354.5
+    },
+    "direction": 4,
+    "recipe": "bob-nitrogen",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 88,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 17.5,
+     "y": 358.5
+    },
+    "direction": 4,
+    "recipe": "bob-nitrogen",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 89,
+    "name": "pipe",
+    "position": {
+     "x": 18.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 90,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 18.5,
+     "y": 362.5
+    }
+   },
+   {
+    "entity_number": 91,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 18.5,
+     "y": 365.5
+    }
+   },
+   {
+    "entity_number": 92,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 18.5,
+     "y": 370.5
+    }
+   },
+   {
+    "entity_number": 93,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 18.5,
+     "y": 373.5
+    }
+   },
+   {
+    "entity_number": 94,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 95,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 348.5
+    }
+   },
+   {
+    "entity_number": 96,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 349.5
+    }
+   },
+   {
+    "entity_number": 97,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 98,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 351.5
+    }
+   },
+   {
+    "entity_number": 99,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 352.5
+    }
+   },
+   {
+    "entity_number": 100,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 353.5
+    }
+   },
+   {
+    "entity_number": 101,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 354.5
+    }
+   },
+   {
+    "entity_number": 102,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 355.5
+    }
+   },
+   {
+    "entity_number": 103,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 356.5
+    }
+   },
+   {
+    "entity_number": 104,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 357.5
+    }
+   },
+   {
+    "entity_number": 105,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 358.5
+    }
+   },
+   {
+    "entity_number": 106,
+    "name": "pipe",
+    "position": {
+     "x": 19.5,
+     "y": 359.5
+    }
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}
