@@ -10,3 +10,4 @@
 - 08 | 2026-12-08 21:02:32 | bobs copper plates-oxide | copper-plate 33.10/s (target 33.0), bob-cobalt-oxide 7.36/s (target 7.3) | `factorio-testworld-bobs copper plates-oxide`
 - 09 | 2026-12-08 21:04:29 | bobs alumina | bob-alumina 19.98/s (target 19.85) | `factorio-testworld-bobs alumina`
 - 10 | 2026-12-08 21:05:46 | bobs powdered silicon | bob-silicon-powder 5.59/s (target 5.55) | `factorio-testworld-bobs powdered silicon`
+- 11 | 2026-12-08 21:21:35 | bobs solder plates | bob-solder-alloy 70.83/s (target 70.5) | `factorio-testworld-bobs solder plates`

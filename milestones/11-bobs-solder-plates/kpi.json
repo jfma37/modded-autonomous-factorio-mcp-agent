@@ -1,0 +1,43 @@
+{
+  "milestone": 11,
+  "name": "bobs solder plates",
+  "timestamp": "2026-12-08 21:21:35",
+  "save": "factorio-testworld-bobs solder plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    78.1,
+    45.1,
+    92.9,
+    64.9
+  ],
+  "output": {
+    "bob-solder-alloy": {
+      "measured_per_s": 70.833,
+      "target_per_s": 70.5
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 175.0
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 12
+  },
+  "rated_max_power_kw": 7782.8,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 83,
+    "fast-inserter": 24,
+    "long-fast-inserter": 12,
+    "bob-electric-chemical-mixing-furnace-2": 12,
+    "creative-mod_inf-provider-chest": 4,
+    "mdrn-ultimate-loader": 4
+  },
+  "width": 15,
+  "height": 20,
+  "footprint_tiles2": 300,
+  "belts": 83,
+  "pipes": 0,
+  "inserters": 36
+}
