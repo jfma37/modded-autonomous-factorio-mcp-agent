@@ -1,0 +1,44 @@
+{
+  "milestone": 33,
+  "name": "bobs salt",
+  "timestamp": "2026-12-08 22:07:08",
+  "save": "factorio-testworld-bobs salt.zip",
+  "game_version": "2.1.25",
+  "area": [
+    45.0,
+    414.0,
+    56.0,
+    435.0
+  ],
+  "output": {
+    "bob-salt": {
+      "measured_per_s": 74.819,
+      "target_per_s": 74.5
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 12
+  },
+  "rated_max_power_kw": 4913.6,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 36,
+    "bob-ultimate-transport-belt": 17,
+    "bob-electric-chemical-mixing-furnace-2": 12,
+    "fast-inserter": 12,
+    "pipe-to-ground": 2,
+    "mdrn-ultimate-loader": 1,
+    "void-chest": 1
+  },
+  "width": 11,
+  "height": 21,
+  "footprint_tiles2": 231,
+  "belts": 17,
+  "pipes": 38,
+  "inserters": 12
+}
