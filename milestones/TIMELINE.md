@@ -36,3 +36,4 @@
 - 34 | 2026-12-08 22:07:46 | bobs brine | bob-brine 279.83/s (target 278.0) | `factorio-testworld-bobs brine`
 - 35 | 2026-12-08 22:08:20 | bobs ammoniated brine | bob-ammoniated-brine 279.02/s (target 278.0) | `factorio-testworld-bobs ammoniated brine`
 - 36 | 2026-12-08 22:09:40 | bobs sodium bicarbonate and ammonium chloride | bob-sodium-bicarbonate 27.98/s (target 27.8), bob-ammonium-chloride 27.98/s (target 27.8) | `factorio-testworld-bobs sodium bicarbonate and ammonium chloride`
+- 37 | 2026-12-08 22:10:20 | bobs sodium carbonate and carbon dioxide and pure water | bob-sodium-carbonate 14.00/s (target 13.9), bob-carbon-dioxide 349.91/s (target 348.0), bob-pure-water 140.28/s (target 139.0) | `factorio-testworld-bobs sodium carbonate and carbon dioxide and pure water`

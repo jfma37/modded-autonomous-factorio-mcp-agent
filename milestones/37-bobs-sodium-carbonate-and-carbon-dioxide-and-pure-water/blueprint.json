@@ -1,0 +1,971 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-storage-tank-all-corners-4"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "void-chest",
+    "position": {
+     "x": 136.5,
+     "y": 424.5
+    },
+    "infinity_settings": {
+     "remove_unfiltered_items": true
+    }
+   },
+   {
+    "entity_number": 2,
+    "name": "mdrn-ultimate-loader",
+    "position": {
+     "x": 137.5,
+     "y": 424.5
+    },
+    "direction": 12,
+    "type": "input"
+   },
+   {
+    "entity_number": 3,
+    "name": "creative-mod_inf-provider-chest",
+    "position": {
+     "x": 138.5,
+     "y": 414.5
+    },
+    "infinity_settings": {
+     "remove_unfiltered_items": false,
+     "filters": [
+      {
+       "name": "bob-sodium-bicarbonate",
+       "count": 10000,
+       "mode": "at-least",
+       "index": 1
+      }
+     ]
+    }
+   },
+   {
+    "entity_number": 4,
+    "name": "mdrn-ultimate-loader",
+    "position": {
+     "x": 138.5,
+     "y": 415.5
+    },
+    "direction": 8,
+    "type": "output"
+   },
+   {
+    "entity_number": 5,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 416.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 6,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 417.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 7,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 418.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 8,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 419.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 9,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 420.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 10,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 421.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 11,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 138.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 12,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 138.5,
+     "y": 426.5
+    },
+    "infinity_settings": {
+     "name": "bob-carbon-dioxide",
+     "percentage": 0,
+     "temperature": 15,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 13,
+    "name": "fast-inserter",
+    "position": {
+     "x": 139.5,
+     "y": 417.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 14,
+    "name": "fast-inserter",
+    "position": {
+     "x": 139.5,
+     "y": 421.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 15,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 139.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 16,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 139.5,
+     "y": 440.5
+    },
+    "infinity_settings": {
+     "name": "bob-pure-water",
+     "percentage": 0,
+     "temperature": 15,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 140.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 18,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 140.5,
+     "y": 427.5
+    }
+   },
+   {
+    "entity_number": 19,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 140.5,
+     "y": 430.5
+    }
+   },
+   {
+    "entity_number": 20,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 140.5,
+     "y": 435.5
+    }
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 140.5,
+     "y": 438.5
+    }
+   },
+   {
+    "entity_number": 22,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 141.5,
+     "y": 417.5
+    },
+    "direction": 12,
+    "recipe": "bob-sodium-carbonate",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 23,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 141.5,
+     "y": 421.5
+    },
+    "direction": 12,
+    "recipe": "bob-sodium-carbonate",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 24,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 141.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 25,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 142.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 26,
+    "name": "pipe",
+    "position": {
+     "x": 143.5,
+     "y": 416.5
+    }
+   },
+   {
+    "entity_number": 27,
+    "name": "pipe",
+    "position": {
+     "x": 143.5,
+     "y": 418.5
+    }
+   },
+   {
+    "entity_number": 28,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 143.5,
+     "y": 419.5
+    }
+   },
+   {
+    "entity_number": 29,
+    "name": "pipe",
+    "position": {
+     "x": 143.5,
+     "y": 420.5
+    }
+   },
+   {
+    "entity_number": 30,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 143.5,
+     "y": 421.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 31,
+    "name": "pipe",
+    "position": {
+     "x": 143.5,
+     "y": 422.5
+    }
+   },
+   {
+    "entity_number": 32,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 143.5,
+     "y": 423.5
+    }
+   },
+   {
+    "entity_number": 33,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 143.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 34,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 143.5,
+     "y": 427.5
+    }
+   },
+   {
+    "entity_number": 35,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 143.5,
+     "y": 430.5
+    }
+   },
+   {
+    "entity_number": 36,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 143.5,
+     "y": 432.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 37,
+    "name": "pipe",
+    "position": {
+     "x": 143.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 38,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 143.5,
+     "y": 435.5
+    }
+   },
+   {
+    "entity_number": 39,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 143.5,
+     "y": 438.5
+    }
+   },
+   {
+    "entity_number": 40,
+    "name": "pipe",
+    "position": {
+     "x": 144.5,
+     "y": 416.5
+    }
+   },
+   {
+    "entity_number": 41,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 144.5,
+     "y": 417.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 42,
+    "name": "pipe",
+    "position": {
+     "x": 144.5,
+     "y": 420.5
+    }
+   },
+   {
+    "entity_number": 43,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 144.5,
+     "y": 421.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 44,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 144.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 45,
+    "name": "pipe",
+    "position": {
+     "x": 144.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 46,
+    "name": "pipe",
+    "position": {
+     "x": 145.5,
+     "y": 416.5
+    }
+   },
+   {
+    "entity_number": 47,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 145.5,
+     "y": 417.5
+    }
+   },
+   {
+    "entity_number": 48,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 145.5,
+     "y": 419.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 49,
+    "name": "pipe",
+    "position": {
+     "x": 145.5,
+     "y": 420.5
+    }
+   },
+   {
+    "entity_number": 50,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 145.5,
+     "y": 421.5
+    }
+   },
+   {
+    "entity_number": 51,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 145.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 52,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 145.5,
+     "y": 425.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 53,
+    "name": "pipe",
+    "position": {
+     "x": 145.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 54,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 417.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 55,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 418.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 56,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 419.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 57,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 420.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 58,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 421.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 59,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 422.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 60,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 423.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 61,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 146.5,
+     "y": 424.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 62,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 146.5,
+     "y": 427.5
+    }
+   },
+   {
+    "entity_number": 63,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 146.5,
+     "y": 430.5
+    }
+   },
+   {
+    "entity_number": 64,
+    "name": "pipe",
+    "position": {
+     "x": 146.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 65,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 146.5,
+     "y": 435.5
+    }
+   },
+   {
+    "entity_number": 66,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 146.5,
+     "y": 438.5
+    }
+   },
+   {
+    "entity_number": 67,
+    "name": "pipe",
+    "position": {
+     "x": 147.5,
+     "y": 418.5
+    }
+   },
+   {
+    "entity_number": 68,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 147.5,
+     "y": 419.5
+    }
+   },
+   {
+    "entity_number": 69,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 147.5,
+     "y": 421.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 70,
+    "name": "pipe",
+    "position": {
+     "x": 147.5,
+     "y": 422.5
+    }
+   },
+   {
+    "entity_number": 71,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 147.5,
+     "y": 423.5
+    }
+   },
+   {
+    "entity_number": 72,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 147.5,
+     "y": 425.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 73,
+    "name": "pipe",
+    "position": {
+     "x": 147.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 74,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 148.5,
+     "y": 417.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 75,
+    "name": "pipe",
+    "position": {
+     "x": 148.5,
+     "y": 418.5
+    }
+   },
+   {
+    "entity_number": 76,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 148.5,
+     "y": 421.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 77,
+    "name": "pipe",
+    "position": {
+     "x": 148.5,
+     "y": 422.5
+    }
+   },
+   {
+    "entity_number": 78,
+    "name": "pipe",
+    "position": {
+     "x": 148.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 79,
+    "name": "pipe",
+    "position": {
+     "x": 149.5,
+     "y": 416.5
+    }
+   },
+   {
+    "entity_number": 80,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 149.5,
+     "y": 417.5
+    }
+   },
+   {
+    "entity_number": 81,
+    "name": "pipe",
+    "position": {
+     "x": 149.5,
+     "y": 418.5
+    }
+   },
+   {
+    "entity_number": 82,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 149.5,
+     "y": 419.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 83,
+    "name": "pipe",
+    "position": {
+     "x": 149.5,
+     "y": 420.5
+    }
+   },
+   {
+    "entity_number": 84,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 149.5,
+     "y": 421.5
+    }
+   },
+   {
+    "entity_number": 85,
+    "name": "pipe",
+    "position": {
+     "x": 149.5,
+     "y": 422.5
+    }
+   },
+   {
+    "entity_number": 86,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 149.5,
+     "y": 427.5
+    }
+   },
+   {
+    "entity_number": 87,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 149.5,
+     "y": 430.5
+    }
+   },
+   {
+    "entity_number": 88,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 149.5,
+     "y": 432.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 89,
+    "name": "pipe",
+    "position": {
+     "x": 149.5,
+     "y": 433.5
+    }
+   },
+   {
+    "entity_number": 90,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 149.5,
+     "y": 435.5
+    }
+   },
+   {
+    "entity_number": 91,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 149.5,
+     "y": 438.5
+    }
+   },
+   {
+    "entity_number": 92,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 151.5,
+     "y": 417.5
+    },
+    "direction": 4,
+    "recipe": "bob-sodium-carbonate",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 93,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 151.5,
+     "y": 421.5
+    },
+    "direction": 4,
+    "recipe": "bob-sodium-carbonate",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 94,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 152.5,
+     "y": 427.5
+    }
+   },
+   {
+    "entity_number": 95,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 152.5,
+     "y": 430.5
+    }
+   },
+   {
+    "entity_number": 96,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 152.5,
+     "y": 435.5
+    }
+   },
+   {
+    "entity_number": 97,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 152.5,
+     "y": 438.5
+    }
+   },
+   {
+    "entity_number": 98,
+    "name": "fast-inserter",
+    "position": {
+     "x": 153.5,
+     "y": 417.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 99,
+    "name": "fast-inserter",
+    "position": {
+     "x": 153.5,
+     "y": 421.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 100,
+    "name": "creative-mod_inf-provider-chest",
+    "position": {
+     "x": 154.5,
+     "y": 414.5
+    },
+    "infinity_settings": {
+     "remove_unfiltered_items": false,
+     "filters": [
+      {
+       "name": "bob-sodium-bicarbonate",
+       "count": 10000,
+       "mode": "at-least",
+       "index": 1
+      }
+     ]
+    }
+   },
+   {
+    "entity_number": 101,
+    "name": "mdrn-ultimate-loader",
+    "position": {
+     "x": 154.5,
+     "y": 415.5
+    },
+    "direction": 8,
+    "type": "output"
+   },
+   {
+    "entity_number": 102,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 154.5,
+     "y": 416.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 103,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 154.5,
+     "y": 417.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 104,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 154.5,
+     "y": 418.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 105,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 154.5,
+     "y": 419.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 106,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 154.5,
+     "y": 420.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 107,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 154.5,
+     "y": 421.5
+    },
+    "direction": 8
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}
