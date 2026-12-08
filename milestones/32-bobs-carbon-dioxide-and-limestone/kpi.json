@@ -1,0 +1,50 @@
+{
+  "milestone": 32,
+  "name": "bobs carbon dioxide and limestone",
+  "timestamp": "2026-12-08 22:05:59",
+  "save": "factorio-testworld-bobs carbon dioxide and limestone.zip",
+  "game_version": "2.1.25",
+  "area": [
+    6.0,
+    414.0,
+    35.0,
+    452.0
+  ],
+  "output": {
+    "bob-limestone": {
+      "measured_per_s": 42.023,
+      "target_per_s": 41.7
+    },
+    "bob-carbon-dioxide": {
+      "measured_per_s": 1047.337,
+      "target_per_s": 1043.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 24
+  },
+  "rated_max_power_kw": 17642.4,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 163,
+    "pipe-to-ground": 62,
+    "pipe": 60,
+    "fast-inserter": 48,
+    "bob-storage-tank-all-corners-4": 27,
+    "bob-chemical-plant-4": 24,
+    "mdrn-ultimate-loader": 6,
+    "creative-mod_inf-provider-chest": 4,
+    "void-chest": 2
+  },
+  "width": 29,
+  "height": 38,
+  "footprint_tiles2": 1102,
+  "belts": 163,
+  "pipes": 122,
+  "inserters": 48
+}

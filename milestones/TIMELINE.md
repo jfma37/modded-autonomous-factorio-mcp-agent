@@ -31,3 +31,4 @@
 - 29 | 2026-12-08 21:59:53 | bobs nitric oxide nitrogen dioxide and nitric acid | bob-nitric-acid 69.98/s (target 69.4), bob-nitric-oxide 69.92/s (target 69.4), bob-nitrogen-dioxide 69.92/s (target 69.4) | `factorio-testworld-bobs nitric oxide nitrogen dioxide and nitric acid`
 - 30 | 2026-12-08 22:00:33 | bobs hydrogen peroxide | bob-hydrogen-peroxide 111.90/s (target 111.4) | `factorio-testworld-bobs hydrogen peroxide`
 - 31 | 2026-12-08 22:01:05 | bobs silicon nitride | bob-silicon-nitride 4.29/s (target 4.2) | `factorio-testworld-bobs silicon nitride`
+- 32 | 2026-12-08 22:05:59 | bobs carbon dioxide and limestone | bob-limestone 42.02/s (target 41.7), bob-carbon-dioxide 1047.34/s (target 1043.0) | `factorio-testworld-bobs carbon dioxide and limestone`
