@@ -30,6 +30,9 @@ Power: only Editor Extensions infinity substations, wired into one network with 
 
 The client's master volume is set to 2% in `factorio-test/config/config-client.ini` (`[sound] master-volume=0.02`).
 
+## Ending a session
+`tools/save-now.cmd` saves without stopping; `tools/stop-server.cmd` saves and quits. The server saves by itself every 10 minutes while its window is open, so closing that window or losing power loses at most that much. A "Save game" made inside the connected game client is only a local copy, not the world.
+
 ## Milestones (a blueprint is completed and works)
 `python tools/testworld.py complete-milestone NAME --target ITEM=RATE --area X1 Y1 X2 Y2 [--push]` (or the `complete_milestone` tool). In order: refuses unless the server is on `factorio-testworld`, the validator has 0 errors, nothing is unpowered and the measured output reaches every target; then Save as `factorio-testworld-NAME`, writes `milestones/NN-NAME/` (blueprint string, JSON, KPIs) and a line in `milestones/TIMELINE.md`, commits only `milestones/`, and pushes only with `--push` (to `main`, never forced). Saves stay out of git. It is not a Claude Code Stop hook on purpose: a Stop hook fires whenever the agent ends a turn, not when a blueprint is completed. Starting the server warns about snapshots that have no milestone entry.
 

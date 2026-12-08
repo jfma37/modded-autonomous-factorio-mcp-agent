@@ -6,6 +6,7 @@
     python tools/testworld.py stop           # save and quit the running server
     python tools/testworld.py save-as BLUEPRINT   # factorio-testworld-BLUEPRINT, on request or when it is finished
     python tools/testworld.py complete-milestone NAME --target ITEM=RATE --area X1 Y1 X2 Y2 [--push]
+    python tools/testworld.py save             plain Save of the running world, without stopping it
     python tools/testworld.py smoke          # try every bridge action on a throwaway copy of the world
 
 The scenario is read from ../factorio-test/client-data/scenarios, the served save is
@@ -280,11 +281,30 @@ def complete_milestone():
         raise SystemExit(f"milestone refused, nothing saved or committed: {why}")
 
 
+def save_now(r: Rcon = None, world: Path = WORLD_SAVE):
+    """Plain Save of the running world (no Save as), confirmed by the file on disk."""
+    try:
+        r = r or Rcon("127.0.0.1", PORT, password())
+    except OSError:
+        raise SystemExit("NOT saved: the server is not running")
+    before = world.stat().st_mtime
+    r.run("/server-save")
+    last = -1
+    for _ in range(180):
+        time.sleep(1)
+        size = world.stat().st_size if world.exists() and world.stat().st_mtime > before else -1
+        if size > 0 and size == last:
+            print(time.strftime("%H:%M:%S"), "saved", world.name)
+            return
+        last = size
+    raise SystemExit(f"NOT confirmed: {world.name} did not change")
+
+
 def stop():
     Rcon("127.0.0.1", PORT, password()).run("/quit")
     print("stop requested")
 
 
 if __name__ == "__main__":
-    {"smoke": smoke, "serve": serve, "play": play, "stop": stop, "save-as": save_as,
+    {"smoke": smoke, "serve": serve, "save": save_now, "play": play, "stop": stop, "save-as": save_as,
      "complete-milestone": complete_milestone}[sys.argv[1]]()
