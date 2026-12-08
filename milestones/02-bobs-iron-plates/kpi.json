@@ -1,0 +1,42 @@
+{
+  "milestone": 2,
+  "name": "bobs iron plates",
+  "timestamp": "2026-12-08 20:47:23",
+  "save": "factorio-testworld-bobs iron plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    55.1,
+    -34.9,
+    67.9,
+    7.9
+  ],
+  "output": {
+    "iron-plate": {
+      "measured_per_s": 34.986,
+      "target_per_s": 34.8
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 28
+  },
+  "rated_max_power_kw": 12964.8,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 121,
+    "fast-inserter": 56,
+    "bob-electric-chemical-mixing-furnace-2": 28,
+    "creative-mod_inf-provider-chest": 2,
+    "mdrn-ultimate-loader": 2
+  },
+  "width": 13,
+  "height": 43,
+  "footprint_tiles2": 559,
+  "belts": 121,
+  "pipes": 0,
+  "inserters": 56
+}
