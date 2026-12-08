@@ -1,0 +1,51 @@
+{
+  "milestone": 36,
+  "name": "bobs sodium bicarbonate and ammonium chloride",
+  "timestamp": "2026-12-08 22:09:40",
+  "save": "factorio-testworld-bobs sodium bicarbonate and ammonium chloride.zip",
+  "game_version": "2.1.25",
+  "area": [
+    112.0,
+    414.0,
+    128.0,
+    442.0
+  ],
+  "output": {
+    "bob-sodium-bicarbonate": {
+      "measured_per_s": 27.984,
+      "target_per_s": 27.8
+    },
+    "bob-ammonium-chloride": {
+      "measured_per_s": 27.984,
+      "target_per_s": 27.8
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 8
+  },
+  "rated_max_power_kw": 5880.8,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 63,
+    "pipe-to-ground": 37,
+    "pipe": 30,
+    "bob-chemical-plant-4": 8,
+    "fast-inserter": 8,
+    "long-fast-inserter": 8,
+    "bob-ultimate-splitter": 4,
+    "bob-ultimate-underground-belt": 3,
+    "mdrn-ultimate-loader": 2,
+    "void-chest": 2
+  },
+  "width": 16,
+  "height": 28,
+  "footprint_tiles2": 448,
+  "belts": 70,
+  "pipes": 67,
+  "inserters": 16
+}
