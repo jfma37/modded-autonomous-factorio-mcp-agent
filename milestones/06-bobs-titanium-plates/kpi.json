@@ -1,0 +1,43 @@
+{
+  "milestone": 6,
+  "name": "bobs titanium plates",
+  "timestamp": "2026-12-08 20:57:57",
+  "save": "factorio-testworld-bobs titanium plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    148.1,
+    -34.9,
+    164.9,
+    -27.1
+  ],
+  "output": {
+    "bob-titanium-plate": {
+      "measured_per_s": 8.754,
+      "target_per_s": 8.65
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electrolyser-5": 4
+  },
+  "rated_max_power_kw": 16296.8,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 35,
+    "fast-inserter": 8,
+    "long-fast-inserter": 8,
+    "creative-mod_inf-provider-chest": 6,
+    "mdrn-ultimate-loader": 6,
+    "bob-electrolyser-5": 4
+  },
+  "width": 17,
+  "height": 8,
+  "footprint_tiles2": 136,
+  "belts": 35,
+  "pipes": 0,
+  "inserters": 16
+}

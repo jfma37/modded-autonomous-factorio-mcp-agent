@@ -5,3 +5,4 @@
 - 03 | 2026-12-08 20:49:12 | bobs tin plates | bob-tin-plate 124.99/s (target 124.5) | `factorio-testworld-bobs tin plates`
 - 04 | 2026-12-08 20:52:31 | bobs lead plates | bob-lead-plate 50.02/s (target 49.8) | `factorio-testworld-bobs lead plates`
 - 05 | 2026-12-08 20:55:39 | bobs aluminum plates | bob-aluminium-plate 17.47/s (target 17.4) | `factorio-testworld-bobs aluminum plates`
+- 06 | 2026-12-08 20:57:57 | bobs titanium plates | bob-titanium-plate 8.75/s (target 8.65) | `factorio-testworld-bobs titanium plates`
