@@ -1,0 +1,44 @@
+{
+  "milestone": 40,
+  "name": "bobs steel plates",
+  "timestamp": "2026-12-08 22:18:33",
+  "save": "factorio-testworld-bobs steel plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    226.0,
+    414.0,
+    233.0,
+    421.0
+  ],
+  "output": {
+    "steel-plate": {
+      "measured_per_s": 1.249,
+      "target_per_s": 1.2
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 600.0
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 1
+  },
+  "rated_max_power_kw": 1392.6,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 9,
+    "fast-inserter": 2,
+    "pipe": 2,
+    "mdrn-ultimate-loader": 2,
+    "bob-electric-chemical-mixing-furnace-2": 1,
+    "creative-mod_inf-provider-chest": 1,
+    "void-chest": 1
+  },
+  "width": 7,
+  "height": 7,
+  "footprint_tiles2": 49,
+  "belts": 9,
+  "pipes": 2,
+  "inserters": 2
+}
