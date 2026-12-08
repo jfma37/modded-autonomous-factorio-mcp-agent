@@ -1,0 +1,45 @@
+{
+  "milestone": 39,
+  "name": "bobs carbon",
+  "timestamp": "2026-12-08 22:17:04",
+  "save": "factorio-testworld-bobs carbon.zip",
+  "game_version": "2.1.25",
+  "area": [
+    199.0,
+    414.0,
+    216.0,
+    440.0
+  ],
+  "output": {
+    "carbon": {
+      "measured_per_s": 56.071,
+      "target_per_s": 55.6
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 14
+  },
+  "rated_max_power_kw": 7446.4,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 58,
+    "pipe": 50,
+    "pipe-to-ground": 30,
+    "fast-inserter": 28,
+    "bob-electric-chemical-mixing-furnace-2": 14,
+    "mdrn-ultimate-loader": 3,
+    "creative-mod_inf-provider-chest": 2,
+    "void-chest": 1
+  },
+  "width": 17,
+  "height": 26,
+  "footprint_tiles2": 442,
+  "belts": 58,
+  "pipes": 80,
+  "inserters": 28
+}
