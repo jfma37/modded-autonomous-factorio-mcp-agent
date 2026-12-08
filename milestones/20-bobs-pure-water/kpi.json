@@ -1,0 +1,41 @@
+{
+  "milestone": 20,
+  "name": "bobs pure water",
+  "timestamp": "2026-12-08 21:49:29",
+  "save": "factorio-testworld-bobs pure water.zip",
+  "game_version": "2.1.25",
+  "area": [
+    8.0,
+    249.0,
+    17.0,
+    275.0
+  ],
+  "output": {
+    "bob-pure-water": {
+      "measured_per_s": 1409.863,
+      "target_per_s": 1393.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 8
+  },
+  "rated_max_power_kw": 3968.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 52,
+    "bob-storage-tank-all-corners-4": 9,
+    "bob-chemical-plant-4": 8,
+    "pipe-to-ground": 2
+  },
+  "width": 9,
+  "height": 26,
+  "footprint_tiles2": 234,
+  "belts": 0,
+  "pipes": 54,
+  "inserters": 0
+}
