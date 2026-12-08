@@ -28,3 +28,4 @@
 - 26 | 2026-12-08 21:53:37 | bobs gold plates | bob-gold-plate 27.46/s (target 27.3) | `factorio-testworld-bobs gold plates`
 - 27 | 2026-12-08 21:58:39 | bobs nitrogen | bob-nitrogen 419.55/s (target 418.0), bob-oxygen 104.94/s (target 104.4) | `factorio-testworld-bobs nitrogen`
 - 28 | 2026-12-08 21:59:14 | bobs ammonia | ammonia 699.06/s (target 696.0) | `factorio-testworld-bobs ammonia`
+- 29 | 2026-12-08 21:59:53 | bobs nitric oxide nitrogen dioxide and nitric acid | bob-nitric-acid 69.98/s (target 69.4), bob-nitric-oxide 69.92/s (target 69.4), bob-nitrogen-dioxide 69.92/s (target 69.4) | `factorio-testworld-bobs nitric oxide nitrogen dioxide and nitric acid`

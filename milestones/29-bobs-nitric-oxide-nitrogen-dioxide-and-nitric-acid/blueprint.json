@@ -1,0 +1,413 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-storage-tank-all-corners-4"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 347.5
+    },
+    "infinity_settings": {
+     "name": "ammonia",
+     "percentage": 1,
+     "temperature": 15,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 2,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 351.5
+    },
+    "infinity_settings": {
+     "name": "bob-nitric-oxide",
+     "percentage": 0,
+     "temperature": 15,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 3,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 356.5
+    },
+    "infinity_settings": {
+     "name": "bob-oxygen",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 4,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 358.5
+    },
+    "infinity_settings": {
+     "name": "bob-nitric-oxide",
+     "percentage": 1,
+     "temperature": 15,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 5,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 362.5
+    },
+    "infinity_settings": {
+     "name": "bob-nitrogen-dioxide",
+     "percentage": 0,
+     "temperature": 25,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 6,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 367.5
+    },
+    "infinity_settings": {
+     "name": "bob-hydrogen-peroxide",
+     "percentage": 1,
+     "temperature": 15,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 7,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 50.5,
+     "y": 369.5
+    },
+    "infinity_settings": {
+     "name": "bob-nitrogen-dioxide",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 8,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 51.5,
+     "y": 344.5
+    },
+    "infinity_settings": {
+     "name": "bob-oxygen",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 9,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 345.5
+    }
+   },
+   {
+    "entity_number": 10,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 11,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 351.5
+    }
+   },
+   {
+    "entity_number": 12,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 356.5
+    }
+   },
+   {
+    "entity_number": 13,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 358.5
+    }
+   },
+   {
+    "entity_number": 14,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 362.5
+    }
+   },
+   {
+    "entity_number": 15,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 367.5
+    }
+   },
+   {
+    "entity_number": 16,
+    "name": "pipe",
+    "position": {
+     "x": 51.5,
+     "y": 369.5
+    }
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 53.5,
+     "y": 346.5
+    },
+    "direction": 12,
+    "recipe": "bob-nitric-oxide",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 18,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 53.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 19,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 53.5,
+     "y": 357.5
+    },
+    "direction": 12,
+    "recipe": "bob-nitrogen-dioxide",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 20,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 53.5,
+     "y": 361.5
+    }
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 53.5,
+     "y": 368.5
+    },
+    "direction": 12,
+    "recipe": "bob-nitric-acid",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 22,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 53.5,
+     "y": 372.5
+    }
+   },
+   {
+    "entity_number": 23,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 55.5,
+     "y": 344.5
+    },
+    "infinity_settings": {
+     "name": "bob-pure-water",
+     "percentage": 0,
+     "temperature": 15,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 24,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 345.5
+    }
+   },
+   {
+    "entity_number": 25,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 347.5
+    }
+   },
+   {
+    "entity_number": 26,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 348.5
+    }
+   },
+   {
+    "entity_number": 27,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 356.5
+    }
+   },
+   {
+    "entity_number": 28,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 357.5
+    }
+   },
+   {
+    "entity_number": 29,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 358.5
+    }
+   },
+   {
+    "entity_number": 30,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 359.5
+    }
+   },
+   {
+    "entity_number": 31,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 367.5
+    }
+   },
+   {
+    "entity_number": 32,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 368.5
+    }
+   },
+   {
+    "entity_number": 33,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 369.5
+    }
+   },
+   {
+    "entity_number": 34,
+    "name": "pipe",
+    "position": {
+     "x": 55.5,
+     "y": 370.5
+    }
+   },
+   {
+    "entity_number": 35,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 56.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 36,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 56.5,
+     "y": 361.5
+    }
+   },
+   {
+    "entity_number": 37,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 56.5,
+     "y": 372.5
+    }
+   },
+   {
+    "entity_number": 38,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 59.5,
+     "y": 350.5
+    }
+   },
+   {
+    "entity_number": 39,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 59.5,
+     "y": 361.5
+    }
+   },
+   {
+    "entity_number": 40,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 59.5,
+     "y": 372.5
+    }
+   },
+   {
+    "entity_number": 41,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 61.5,
+     "y": 371.5
+    },
+    "infinity_settings": {
+     "name": "bob-nitric-acid",
+     "percentage": 0,
+     "temperature": 25,
+     "mode": "exactly"
+    }
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}

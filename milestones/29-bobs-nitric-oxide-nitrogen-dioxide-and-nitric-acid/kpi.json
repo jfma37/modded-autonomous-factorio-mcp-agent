@@ -1,0 +1,48 @@
+{
+  "milestone": 29,
+  "name": "bobs nitric oxide nitrogen dioxide and nitric acid",
+  "timestamp": "2026-12-08 21:59:53",
+  "save": "factorio-testworld-bobs nitric oxide nitrogen dioxide and nitric acid.zip",
+  "game_version": "2.1.25",
+  "area": [
+    51.0,
+    345.0,
+    61.0,
+    374.0
+  ],
+  "output": {
+    "bob-nitric-acid": {
+      "measured_per_s": 69.981,
+      "target_per_s": 69.4
+    },
+    "bob-nitric-oxide": {
+      "measured_per_s": 69.925,
+      "target_per_s": 69.4
+    },
+    "bob-nitrogen-dioxide": {
+      "measured_per_s": 69.925,
+      "target_per_s": 69.4
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 3
+  },
+  "rated_max_power_kw": 1488.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 19,
+    "bob-storage-tank-all-corners-4": 9,
+    "bob-chemical-plant-4": 3
+  },
+  "width": 10,
+  "height": 29,
+  "footprint_tiles2": 290,
+  "belts": 0,
+  "pipes": 19,
+  "inserters": 0
+}
