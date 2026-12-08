@@ -1,0 +1,50 @@
+{
+  "milestone": 24,
+  "name": "bobs calcium chloride and hydrogen",
+  "timestamp": "2026-12-08 21:52:26",
+  "save": "factorio-testworld-bobs calcium chloride and hydrogen.zip",
+  "game_version": "2.1.25",
+  "area": [
+    108.0,
+    249.0,
+    123.0,
+    284.0
+  ],
+  "output": {
+    "bob-calcium-chloride": {
+      "measured_per_s": 35.004,
+      "target_per_s": 34.8
+    },
+    "bob-hydrogen": {
+      "measured_per_s": 349.879,
+      "target_per_s": 348.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 10
+  },
+  "rated_max_power_kw": 7592.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 63,
+    "pipe-to-ground": 40,
+    "pipe": 28,
+    "fast-inserter": 20,
+    "bob-chemical-plant-4": 10,
+    "bob-storage-tank-all-corners-4": 9,
+    "mdrn-ultimate-loader": 3,
+    "creative-mod_inf-provider-chest": 2,
+    "void-chest": 1
+  },
+  "width": 15,
+  "height": 35,
+  "footprint_tiles2": 525,
+  "belts": 63,
+  "pipes": 68,
+  "inserters": 20
+}

@@ -23,3 +23,4 @@
 - 21 | 2026-12-08 21:50:11 | bobs salt water electrolysis | bob-chlorine 959.97/s (target 957.0), bob-hydrogen 384.63/s (target 383.0), bob-sodium-hydroxide 38.50/s (target 38.3) | `factorio-testworld-bobs salt water electrolysis`
 - 22 | 2026-12-08 21:50:48 | bobs water electrolysis | bob-hydrogen 1122.08/s (target 1114.0), bob-oxygen 695.56/s (target 696.0) | `factorio-testworld-bobs water electrolysis`
 - 23 | 2026-12-08 21:51:46 | bobs hydrogen chloride | bob-hydrogen-chloride 1046.85/s (target 1044.0) | `factorio-testworld-bobs hydrogen chloride`
+- 24 | 2026-12-08 21:52:26 | bobs calcium chloride and hydrogen | bob-calcium-chloride 35.00/s (target 34.8), bob-hydrogen 349.88/s (target 348.0) | `factorio-testworld-bobs calcium chloride and hydrogen`
