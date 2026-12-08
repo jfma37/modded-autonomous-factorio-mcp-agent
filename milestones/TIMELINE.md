@@ -25,3 +25,4 @@
 - 23 | 2026-12-08 21:51:46 | bobs hydrogen chloride | bob-hydrogen-chloride 1046.85/s (target 1044.0) | `factorio-testworld-bobs hydrogen chloride`
 - 24 | 2026-12-08 21:52:26 | bobs calcium chloride and hydrogen | bob-calcium-chloride 35.00/s (target 34.8), bob-hydrogen 349.88/s (target 348.0) | `factorio-testworld-bobs calcium chloride and hydrogen`
 - 25 | 2026-12-08 21:53:05 | bobs ferric chloride solution | bob-ferric-chloride-solution 280.51/s (target 278.0) | `factorio-testworld-bobs ferric chloride solution`
+- 26 | 2026-12-08 21:53:37 | bobs gold plates | bob-gold-plate 27.46/s (target 27.3) | `factorio-testworld-bobs gold plates`

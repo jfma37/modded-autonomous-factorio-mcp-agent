@@ -1,0 +1,45 @@
+{
+  "milestone": 26,
+  "name": "bobs gold plates",
+  "timestamp": "2026-12-08 21:53:37",
+  "save": "factorio-testworld-bobs gold plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    158.0,
+    249.0,
+    175.0,
+    286.0
+  ],
+  "output": {
+    "bob-gold-plate": {
+      "measured_per_s": 27.461,
+      "target_per_s": 27.3
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 22
+  },
+  "rated_max_power_kw": 10875.2,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 94,
+    "pipe": 72,
+    "pipe-to-ground": 46,
+    "fast-inserter": 44,
+    "bob-electric-chemical-mixing-furnace-2": 22,
+    "mdrn-ultimate-loader": 3,
+    "creative-mod_inf-provider-chest": 2,
+    "void-chest": 1
+  },
+  "width": 17,
+  "height": 37,
+  "footprint_tiles2": 629,
+  "belts": 94,
+  "pipes": 118,
+  "inserters": 44
+}
