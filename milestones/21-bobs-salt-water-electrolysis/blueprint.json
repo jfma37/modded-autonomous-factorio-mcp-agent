@@ -1063,27 +1063,6 @@
    },
    {
     "entity_number": 120,
-    "name": "mdrn-ultimate-loader",
-    "position": {
-     "x": 29.5,
-     "y": 293.5
-    },
-    "direction": 8,
-    "type": "input"
-   },
-   {
-    "entity_number": 121,
-    "name": "void-chest",
-    "position": {
-     "x": 29.5,
-     "y": 294.5
-    },
-    "infinity_settings": {
-     "remove_unfiltered_items": true
-    }
-   },
-   {
-    "entity_number": 122,
     "name": "pipe",
     "position": {
      "x": 30.5,
@@ -1091,7 +1070,7 @@
     }
    },
    {
-    "entity_number": 123,
+    "entity_number": 121,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1100,7 +1079,7 @@
     "direction": 4
    },
    {
-    "entity_number": 124,
+    "entity_number": 122,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1109,7 +1088,7 @@
     "direction": 12
    },
    {
-    "entity_number": 125,
+    "entity_number": 123,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1118,7 +1097,7 @@
     "direction": 4
    },
    {
-    "entity_number": 126,
+    "entity_number": 124,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1127,7 +1106,7 @@
     "direction": 4
    },
    {
-    "entity_number": 127,
+    "entity_number": 125,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1136,7 +1115,7 @@
     "direction": 12
    },
    {
-    "entity_number": 128,
+    "entity_number": 126,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1145,7 +1124,7 @@
     "direction": 4
    },
    {
-    "entity_number": 129,
+    "entity_number": 127,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1154,7 +1133,7 @@
     "direction": 4
    },
    {
-    "entity_number": 130,
+    "entity_number": 128,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1163,7 +1142,7 @@
     "direction": 12
    },
    {
-    "entity_number": 131,
+    "entity_number": 129,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1172,7 +1151,7 @@
     "direction": 4
    },
    {
-    "entity_number": 132,
+    "entity_number": 130,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1181,7 +1160,7 @@
     "direction": 4
    },
    {
-    "entity_number": 133,
+    "entity_number": 131,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1190,7 +1169,7 @@
     "direction": 12
    },
    {
-    "entity_number": 134,
+    "entity_number": 132,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1199,7 +1178,7 @@
     "direction": 4
    },
    {
-    "entity_number": 135,
+    "entity_number": 133,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1208,7 +1187,7 @@
     "direction": 4
    },
    {
-    "entity_number": 136,
+    "entity_number": 134,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1217,7 +1196,7 @@
     "direction": 12
    },
    {
-    "entity_number": 137,
+    "entity_number": 135,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1226,7 +1205,7 @@
     "direction": 4
    },
    {
-    "entity_number": 138,
+    "entity_number": 136,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1235,7 +1214,7 @@
     "direction": 4
    },
    {
-    "entity_number": 139,
+    "entity_number": 137,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1244,7 +1223,7 @@
     "direction": 12
    },
    {
-    "entity_number": 140,
+    "entity_number": 138,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1253,7 +1232,7 @@
     "direction": 4
    },
    {
-    "entity_number": 141,
+    "entity_number": 139,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1262,7 +1241,7 @@
     "direction": 4
    },
    {
-    "entity_number": 142,
+    "entity_number": 140,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1271,7 +1250,7 @@
     "direction": 12
    },
    {
-    "entity_number": 143,
+    "entity_number": 141,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1280,7 +1259,7 @@
     "direction": 4
    },
    {
-    "entity_number": 144,
+    "entity_number": 142,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1289,7 +1268,7 @@
     "direction": 4
    },
    {
-    "entity_number": 145,
+    "entity_number": 143,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1298,7 +1277,7 @@
     "direction": 12
    },
    {
-    "entity_number": 146,
+    "entity_number": 144,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1307,7 +1286,7 @@
     "direction": 4
    },
    {
-    "entity_number": 147,
+    "entity_number": 145,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1316,7 +1295,7 @@
     "direction": 4
    },
    {
-    "entity_number": 148,
+    "entity_number": 146,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1325,7 +1304,7 @@
     "direction": 12
    },
    {
-    "entity_number": 149,
+    "entity_number": 147,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1334,7 +1313,7 @@
     "direction": 4
    },
    {
-    "entity_number": 150,
+    "entity_number": 148,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1343,7 +1322,7 @@
     "direction": 4
    },
    {
-    "entity_number": 151,
+    "entity_number": 149,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1352,7 +1331,7 @@
     "direction": 12
    },
    {
-    "entity_number": 152,
+    "entity_number": 150,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1361,7 +1340,7 @@
     "direction": 4
    },
    {
-    "entity_number": 153,
+    "entity_number": 151,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1370,7 +1349,7 @@
     "direction": 4
    },
    {
-    "entity_number": 154,
+    "entity_number": 152,
     "name": "fast-inserter",
     "position": {
      "x": 30.5,
@@ -1379,7 +1358,7 @@
     "direction": 12
    },
    {
-    "entity_number": 155,
+    "entity_number": 153,
     "name": "pipe-to-ground",
     "position": {
      "x": 30.5,
@@ -1388,7 +1367,7 @@
     "direction": 4
    },
    {
-    "entity_number": 156,
+    "entity_number": 154,
     "name": "pipe-to-ground",
     "position": {
      "x": 31.5,
@@ -1397,7 +1376,7 @@
     "direction": 12
    },
    {
-    "entity_number": 157,
+    "entity_number": 155,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 31.5,
@@ -1405,7 +1384,7 @@
     }
    },
    {
-    "entity_number": 158,
+    "entity_number": 156,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 31.5,
@@ -1413,7 +1392,7 @@
     }
    },
    {
-    "entity_number": 159,
+    "entity_number": 157,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 31.5,
@@ -1421,7 +1400,7 @@
     }
    },
    {
-    "entity_number": 160,
+    "entity_number": 158,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 31.5,
@@ -1429,11 +1408,33 @@
     }
    },
    {
-    "entity_number": 161,
+    "entity_number": 159,
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
      "y": 252.5
+    },
+    "direction": 12,
+    "recipe": "bob-salt-water-electrolysis",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 160,
+    "name": "bob-electrolyser-5",
+    "position": {
+     "x": 32.5,
+     "y": 256.5
+    },
+    "direction": 12,
+    "recipe": "bob-salt-water-electrolysis",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 161,
+    "name": "bob-electrolyser-5",
+    "position": {
+     "x": 32.5,
+     "y": 260.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1444,7 +1445,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 256.5
+     "y": 264.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1455,7 +1456,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 260.5
+     "y": 268.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1466,7 +1467,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 264.5
+     "y": 272.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1477,7 +1478,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 268.5
+     "y": 276.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1488,7 +1489,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 272.5
+     "y": 280.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1499,7 +1500,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 276.5
+     "y": 284.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1510,7 +1511,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 280.5
+     "y": 288.5
     },
     "direction": 12,
     "recipe": "bob-salt-water-electrolysis",
@@ -1521,28 +1522,6 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 32.5,
-     "y": 284.5
-    },
-    "direction": 12,
-    "recipe": "bob-salt-water-electrolysis",
-    "recipe_quality": "normal"
-   },
-   {
-    "entity_number": 170,
-    "name": "bob-electrolyser-5",
-    "position": {
-     "x": 32.5,
-     "y": 288.5
-    },
-    "direction": 12,
-    "recipe": "bob-salt-water-electrolysis",
-    "recipe_quality": "normal"
-   },
-   {
-    "entity_number": 171,
-    "name": "bob-electrolyser-5",
-    "position": {
-     "x": 32.5,
      "y": 292.5
     },
     "direction": 12,
@@ -1550,7 +1529,7 @@
     "recipe_quality": "normal"
    },
    {
-    "entity_number": 172,
+    "entity_number": 170,
     "name": "pipe-to-ground",
     "position": {
      "x": 33.5,
@@ -1559,7 +1538,7 @@
     "direction": 12
    },
    {
-    "entity_number": 173,
+    "entity_number": 171,
     "name": "pipe-to-ground",
     "position": {
      "x": 33.5,
@@ -1568,7 +1547,7 @@
     "direction": 12
    },
    {
-    "entity_number": 174,
+    "entity_number": 172,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1576,7 +1555,7 @@
     }
    },
    {
-    "entity_number": 175,
+    "entity_number": 173,
     "name": "fast-inserter",
     "position": {
      "x": 34.5,
@@ -1589,7 +1568,7 @@
     ]
    },
    {
-    "entity_number": 176,
+    "entity_number": 174,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1597,7 +1576,7 @@
     }
    },
    {
-    "entity_number": 177,
+    "entity_number": 175,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1605,7 +1584,7 @@
     }
    },
    {
-    "entity_number": 178,
+    "entity_number": 176,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1613,7 +1592,7 @@
     }
    },
    {
-    "entity_number": 179,
+    "entity_number": 177,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1622,7 +1601,7 @@
     "direction": 8
    },
    {
-    "entity_number": 180,
+    "entity_number": 178,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1630,7 +1609,7 @@
     }
    },
    {
-    "entity_number": 181,
+    "entity_number": 179,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1638,7 +1617,7 @@
     }
    },
    {
-    "entity_number": 182,
+    "entity_number": 180,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1646,7 +1625,7 @@
     }
    },
    {
-    "entity_number": 183,
+    "entity_number": 181,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1655,7 +1634,7 @@
     "direction": 8
    },
    {
-    "entity_number": 184,
+    "entity_number": 182,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1663,7 +1642,7 @@
     }
    },
    {
-    "entity_number": 185,
+    "entity_number": 183,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1671,7 +1650,7 @@
     }
    },
    {
-    "entity_number": 186,
+    "entity_number": 184,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1679,7 +1658,7 @@
     }
    },
    {
-    "entity_number": 187,
+    "entity_number": 185,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1688,7 +1667,7 @@
     "direction": 8
    },
    {
-    "entity_number": 188,
+    "entity_number": 186,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1696,7 +1675,7 @@
     }
    },
    {
-    "entity_number": 189,
+    "entity_number": 187,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1704,7 +1683,7 @@
     }
    },
    {
-    "entity_number": 190,
+    "entity_number": 188,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1712,7 +1691,7 @@
     }
    },
    {
-    "entity_number": 191,
+    "entity_number": 189,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1721,7 +1700,7 @@
     "direction": 8
    },
    {
-    "entity_number": 192,
+    "entity_number": 190,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1729,7 +1708,7 @@
     }
    },
    {
-    "entity_number": 193,
+    "entity_number": 191,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1737,7 +1716,7 @@
     }
    },
    {
-    "entity_number": 194,
+    "entity_number": 192,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1745,7 +1724,7 @@
     }
    },
    {
-    "entity_number": 195,
+    "entity_number": 193,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1754,7 +1733,7 @@
     "direction": 8
    },
    {
-    "entity_number": 196,
+    "entity_number": 194,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1762,7 +1741,7 @@
     }
    },
    {
-    "entity_number": 197,
+    "entity_number": 195,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1770,7 +1749,7 @@
     }
    },
    {
-    "entity_number": 198,
+    "entity_number": 196,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1778,7 +1757,7 @@
     }
    },
    {
-    "entity_number": 199,
+    "entity_number": 197,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1787,7 +1766,7 @@
     "direction": 8
    },
    {
-    "entity_number": 200,
+    "entity_number": 198,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1795,7 +1774,7 @@
     }
    },
    {
-    "entity_number": 201,
+    "entity_number": 199,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1803,7 +1782,7 @@
     }
    },
    {
-    "entity_number": 202,
+    "entity_number": 200,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1811,7 +1790,7 @@
     }
    },
    {
-    "entity_number": 203,
+    "entity_number": 201,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1820,7 +1799,7 @@
     "direction": 8
    },
    {
-    "entity_number": 204,
+    "entity_number": 202,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1828,7 +1807,7 @@
     }
    },
    {
-    "entity_number": 205,
+    "entity_number": 203,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1836,7 +1815,7 @@
     }
    },
    {
-    "entity_number": 206,
+    "entity_number": 204,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1844,7 +1823,7 @@
     }
    },
    {
-    "entity_number": 207,
+    "entity_number": 205,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1853,7 +1832,7 @@
     "direction": 8
    },
    {
-    "entity_number": 208,
+    "entity_number": 206,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1861,7 +1840,7 @@
     }
    },
    {
-    "entity_number": 209,
+    "entity_number": 207,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1869,7 +1848,7 @@
     }
    },
    {
-    "entity_number": 210,
+    "entity_number": 208,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1877,7 +1856,7 @@
     }
    },
    {
-    "entity_number": 211,
+    "entity_number": 209,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1886,7 +1865,7 @@
     "direction": 8
    },
    {
-    "entity_number": 212,
+    "entity_number": 210,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1894,7 +1873,7 @@
     }
    },
    {
-    "entity_number": 213,
+    "entity_number": 211,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1902,7 +1881,7 @@
     }
    },
    {
-    "entity_number": 214,
+    "entity_number": 212,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1910,7 +1889,7 @@
     }
    },
    {
-    "entity_number": 215,
+    "entity_number": 213,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1919,7 +1898,7 @@
     "direction": 8
    },
    {
-    "entity_number": 216,
+    "entity_number": 214,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1927,7 +1906,7 @@
     }
    },
    {
-    "entity_number": 217,
+    "entity_number": 215,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1935,7 +1914,7 @@
     }
    },
    {
-    "entity_number": 218,
+    "entity_number": 216,
     "name": "pipe-to-ground",
     "position": {
      "x": 34.5,
@@ -1944,7 +1923,7 @@
     "direction": 8
    },
    {
-    "entity_number": 219,
+    "entity_number": 217,
     "name": "pipe",
     "position": {
      "x": 34.5,
@@ -1952,7 +1931,7 @@
     }
    },
    {
-    "entity_number": 220,
+    "entity_number": 218,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 34.5,
@@ -1960,7 +1939,7 @@
     }
    },
    {
-    "entity_number": 221,
+    "entity_number": 219,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 34.5,
@@ -1968,7 +1947,7 @@
     }
    },
    {
-    "entity_number": 222,
+    "entity_number": 220,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -1976,7 +1955,7 @@
     }
    },
    {
-    "entity_number": 223,
+    "entity_number": 221,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -1984,7 +1963,7 @@
     }
    },
    {
-    "entity_number": 224,
+    "entity_number": 222,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -1993,7 +1972,7 @@
     "direction": 8
    },
    {
-    "entity_number": 225,
+    "entity_number": 223,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2001,7 +1980,7 @@
     }
    },
    {
-    "entity_number": 226,
+    "entity_number": 224,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2009,7 +1988,7 @@
     }
    },
    {
-    "entity_number": 227,
+    "entity_number": 225,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2022,7 +2001,7 @@
     ]
    },
    {
-    "entity_number": 228,
+    "entity_number": 226,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2031,7 +2010,7 @@
     "direction": 8
    },
    {
-    "entity_number": 229,
+    "entity_number": 227,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2039,7 +2018,7 @@
     }
    },
    {
-    "entity_number": 230,
+    "entity_number": 228,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2047,7 +2026,7 @@
     }
    },
    {
-    "entity_number": 231,
+    "entity_number": 229,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2060,7 +2039,7 @@
     ]
    },
    {
-    "entity_number": 232,
+    "entity_number": 230,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2069,7 +2048,7 @@
     "direction": 8
    },
    {
-    "entity_number": 233,
+    "entity_number": 231,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2077,7 +2056,7 @@
     }
    },
    {
-    "entity_number": 234,
+    "entity_number": 232,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2085,7 +2064,7 @@
     }
    },
    {
-    "entity_number": 235,
+    "entity_number": 233,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2098,7 +2077,7 @@
     ]
    },
    {
-    "entity_number": 236,
+    "entity_number": 234,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2107,7 +2086,7 @@
     "direction": 8
    },
    {
-    "entity_number": 237,
+    "entity_number": 235,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2115,7 +2094,7 @@
     }
    },
    {
-    "entity_number": 238,
+    "entity_number": 236,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2123,7 +2102,7 @@
     }
    },
    {
-    "entity_number": 239,
+    "entity_number": 237,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2136,7 +2115,7 @@
     ]
    },
    {
-    "entity_number": 240,
+    "entity_number": 238,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2145,7 +2124,7 @@
     "direction": 8
    },
    {
-    "entity_number": 241,
+    "entity_number": 239,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2153,7 +2132,7 @@
     }
    },
    {
-    "entity_number": 242,
+    "entity_number": 240,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2161,7 +2140,7 @@
     }
    },
    {
-    "entity_number": 243,
+    "entity_number": 241,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2174,7 +2153,7 @@
     ]
    },
    {
-    "entity_number": 244,
+    "entity_number": 242,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2183,7 +2162,7 @@
     "direction": 8
    },
    {
-    "entity_number": 245,
+    "entity_number": 243,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2191,7 +2170,7 @@
     }
    },
    {
-    "entity_number": 246,
+    "entity_number": 244,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2199,7 +2178,7 @@
     }
    },
    {
-    "entity_number": 247,
+    "entity_number": 245,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2212,7 +2191,7 @@
     ]
    },
    {
-    "entity_number": 248,
+    "entity_number": 246,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2221,7 +2200,7 @@
     "direction": 8
    },
    {
-    "entity_number": 249,
+    "entity_number": 247,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2229,7 +2208,7 @@
     }
    },
    {
-    "entity_number": 250,
+    "entity_number": 248,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2237,7 +2216,7 @@
     }
    },
    {
-    "entity_number": 251,
+    "entity_number": 249,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2250,7 +2229,7 @@
     ]
    },
    {
-    "entity_number": 252,
+    "entity_number": 250,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2259,7 +2238,7 @@
     "direction": 8
    },
    {
-    "entity_number": 253,
+    "entity_number": 251,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2267,7 +2246,7 @@
     }
    },
    {
-    "entity_number": 254,
+    "entity_number": 252,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2275,7 +2254,7 @@
     }
    },
    {
-    "entity_number": 255,
+    "entity_number": 253,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2288,7 +2267,7 @@
     ]
    },
    {
-    "entity_number": 256,
+    "entity_number": 254,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2297,7 +2276,7 @@
     "direction": 8
    },
    {
-    "entity_number": 257,
+    "entity_number": 255,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2305,7 +2284,7 @@
     }
    },
    {
-    "entity_number": 258,
+    "entity_number": 256,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2313,7 +2292,7 @@
     }
    },
    {
-    "entity_number": 259,
+    "entity_number": 257,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2326,7 +2305,7 @@
     ]
    },
    {
-    "entity_number": 260,
+    "entity_number": 258,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2335,7 +2314,7 @@
     "direction": 8
    },
    {
-    "entity_number": 261,
+    "entity_number": 259,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2343,7 +2322,7 @@
     }
    },
    {
-    "entity_number": 262,
+    "entity_number": 260,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
@@ -2351,7 +2330,7 @@
     }
    },
    {
-    "entity_number": 263,
+    "entity_number": 261,
     "name": "fast-inserter",
     "position": {
      "x": 35.5,
@@ -2364,7 +2343,7 @@
     ]
    },
    {
-    "entity_number": 264,
+    "entity_number": 262,
     "name": "pipe",
     "position": {
      "x": 35.5,
@@ -2372,11 +2351,29 @@
     }
    },
    {
-    "entity_number": 265,
+    "entity_number": 263,
     "name": "pipe-to-ground",
     "position": {
      "x": 35.5,
      "y": 302.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 264,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 36.5,
+     "y": 252.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 265,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 36.5,
+     "y": 253.5
     },
     "direction": 8
    },
@@ -2385,7 +2382,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 252.5
+     "y": 254.5
     },
     "direction": 8
    },
@@ -2394,7 +2391,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 253.5
+     "y": 255.5
     },
     "direction": 8
    },
@@ -2403,7 +2400,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 254.5
+     "y": 256.5
     },
     "direction": 8
    },
@@ -2412,7 +2409,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 255.5
+     "y": 257.5
     },
     "direction": 8
    },
@@ -2421,7 +2418,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 256.5
+     "y": 258.5
     },
     "direction": 8
    },
@@ -2430,7 +2427,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 257.5
+     "y": 259.5
     },
     "direction": 8
    },
@@ -2439,7 +2436,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 258.5
+     "y": 260.5
     },
     "direction": 8
    },
@@ -2448,7 +2445,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 259.5
+     "y": 261.5
     },
     "direction": 8
    },
@@ -2457,7 +2454,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 260.5
+     "y": 262.5
     },
     "direction": 8
    },
@@ -2466,7 +2463,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 261.5
+     "y": 263.5
     },
     "direction": 8
    },
@@ -2475,7 +2472,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 262.5
+     "y": 264.5
     },
     "direction": 8
    },
@@ -2484,7 +2481,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 263.5
+     "y": 265.5
     },
     "direction": 8
    },
@@ -2493,7 +2490,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 264.5
+     "y": 266.5
     },
     "direction": 8
    },
@@ -2502,7 +2499,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 265.5
+     "y": 267.5
     },
     "direction": 8
    },
@@ -2511,7 +2508,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 266.5
+     "y": 268.5
     },
     "direction": 8
    },
@@ -2520,7 +2517,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 267.5
+     "y": 269.5
     },
     "direction": 8
    },
@@ -2529,7 +2526,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 268.5
+     "y": 270.5
     },
     "direction": 8
    },
@@ -2538,7 +2535,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 269.5
+     "y": 271.5
     },
     "direction": 8
    },
@@ -2547,7 +2544,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 270.5
+     "y": 272.5
     },
     "direction": 8
    },
@@ -2556,7 +2553,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 271.5
+     "y": 273.5
     },
     "direction": 8
    },
@@ -2565,7 +2562,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 272.5
+     "y": 274.5
     },
     "direction": 8
    },
@@ -2574,7 +2571,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 273.5
+     "y": 275.5
     },
     "direction": 8
    },
@@ -2583,7 +2580,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 274.5
+     "y": 276.5
     },
     "direction": 8
    },
@@ -2592,7 +2589,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 275.5
+     "y": 277.5
     },
     "direction": 8
    },
@@ -2601,7 +2598,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 276.5
+     "y": 278.5
     },
     "direction": 8
    },
@@ -2610,7 +2607,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 277.5
+     "y": 279.5
     },
     "direction": 8
    },
@@ -2619,7 +2616,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 278.5
+     "y": 280.5
     },
     "direction": 8
    },
@@ -2628,7 +2625,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 279.5
+     "y": 281.5
     },
     "direction": 8
    },
@@ -2637,7 +2634,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 280.5
+     "y": 282.5
     },
     "direction": 8
    },
@@ -2646,7 +2643,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 281.5
+     "y": 283.5
     },
     "direction": 8
    },
@@ -2655,7 +2652,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 282.5
+     "y": 284.5
     },
     "direction": 8
    },
@@ -2664,7 +2661,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 283.5
+     "y": 285.5
     },
     "direction": 8
    },
@@ -2673,7 +2670,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 284.5
+     "y": 286.5
     },
     "direction": 8
    },
@@ -2682,7 +2679,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 285.5
+     "y": 287.5
     },
     "direction": 8
    },
@@ -2691,7 +2688,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 286.5
+     "y": 288.5
     },
     "direction": 8
    },
@@ -2700,7 +2697,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 287.5
+     "y": 289.5
     },
     "direction": 8
    },
@@ -2709,7 +2706,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 288.5
+     "y": 290.5
     },
     "direction": 8
    },
@@ -2718,7 +2715,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 289.5
+     "y": 291.5
     },
     "direction": 8
    },
@@ -2727,7 +2724,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 290.5
+     "y": 292.5
     },
     "direction": 8
    },
@@ -2736,7 +2733,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 291.5
+     "y": 293.5
     },
     "direction": 8
    },
@@ -2745,7 +2742,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 292.5
+     "y": 294.5
     },
     "direction": 8
    },
@@ -2754,7 +2751,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 293.5
+     "y": 295.5
     },
     "direction": 8
    },
@@ -2763,7 +2760,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 294.5
+     "y": 296.5
     },
     "direction": 8
    },
@@ -2772,7 +2769,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 295.5
+     "y": 297.5
     },
     "direction": 8
    },
@@ -2781,7 +2778,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 296.5
+     "y": 298.5
     },
     "direction": 8
    },
@@ -2790,7 +2787,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 297.5
+     "y": 299.5
     },
     "direction": 8
    },
@@ -2799,7 +2796,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 298.5
+     "y": 300.5
     },
     "direction": 8
    },
@@ -2808,7 +2805,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 299.5
+     "y": 301.5
     },
     "direction": 8
    },
@@ -2817,7 +2814,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 300.5
+     "y": 302.5
     },
     "direction": 8
    },
@@ -2826,7 +2823,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 301.5
+     "y": 303.5
     },
     "direction": 8
    },
@@ -2835,7 +2832,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 302.5
+     "y": 304.5
     },
     "direction": 8
    },
@@ -2844,7 +2841,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 303.5
+     "y": 305.5
     },
     "direction": 8
    },
@@ -2853,7 +2850,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 304.5
+     "y": 306.5
     },
     "direction": 8
    },
@@ -2862,7 +2859,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 305.5
+     "y": 307.5
     },
     "direction": 8
    },
@@ -2871,30 +2868,12 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 36.5,
-     "y": 306.5
-    },
-    "direction": 8
-   },
-   {
-    "entity_number": 321,
-    "name": "bob-ultimate-transport-belt",
-    "position": {
-     "x": 36.5,
-     "y": 307.5
-    },
-    "direction": 8
-   },
-   {
-    "entity_number": 322,
-    "name": "bob-ultimate-transport-belt",
-    "position": {
-     "x": 36.5,
      "y": 308.5
     },
     "direction": 8
    },
    {
-    "entity_number": 323,
+    "entity_number": 321,
     "name": "mdrn-ultimate-loader",
     "position": {
      "x": 36.5,
@@ -2904,7 +2883,7 @@
     "type": "input"
    },
    {
-    "entity_number": 324,
+    "entity_number": 322,
     "name": "void-chest",
     "position": {
      "x": 36.5,
@@ -2915,7 +2894,7 @@
     }
    },
    {
-    "entity_number": 325,
+    "entity_number": 323,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -2928,7 +2907,7 @@
     ]
    },
    {
-    "entity_number": 326,
+    "entity_number": 324,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -2936,7 +2915,7 @@
     }
    },
    {
-    "entity_number": 327,
+    "entity_number": 325,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -2944,7 +2923,7 @@
     }
    },
    {
-    "entity_number": 328,
+    "entity_number": 326,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -2957,7 +2936,7 @@
     ]
    },
    {
-    "entity_number": 329,
+    "entity_number": 327,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -2966,7 +2945,7 @@
     "direction": 8
    },
    {
-    "entity_number": 330,
+    "entity_number": 328,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -2974,7 +2953,7 @@
     }
    },
    {
-    "entity_number": 331,
+    "entity_number": 329,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -2982,7 +2961,7 @@
     }
    },
    {
-    "entity_number": 332,
+    "entity_number": 330,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -2995,7 +2974,7 @@
     ]
    },
    {
-    "entity_number": 333,
+    "entity_number": 331,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3004,7 +2983,7 @@
     "direction": 8
    },
    {
-    "entity_number": 334,
+    "entity_number": 332,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3012,7 +2991,7 @@
     }
    },
    {
-    "entity_number": 335,
+    "entity_number": 333,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3020,7 +2999,7 @@
     }
    },
    {
-    "entity_number": 336,
+    "entity_number": 334,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3033,7 +3012,7 @@
     ]
    },
    {
-    "entity_number": 337,
+    "entity_number": 335,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3042,7 +3021,7 @@
     "direction": 8
    },
    {
-    "entity_number": 338,
+    "entity_number": 336,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3050,7 +3029,7 @@
     }
    },
    {
-    "entity_number": 339,
+    "entity_number": 337,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3058,7 +3037,7 @@
     }
    },
    {
-    "entity_number": 340,
+    "entity_number": 338,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3071,7 +3050,7 @@
     ]
    },
    {
-    "entity_number": 341,
+    "entity_number": 339,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3080,7 +3059,7 @@
     "direction": 8
    },
    {
-    "entity_number": 342,
+    "entity_number": 340,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3088,7 +3067,7 @@
     }
    },
    {
-    "entity_number": 343,
+    "entity_number": 341,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3096,7 +3075,7 @@
     }
    },
    {
-    "entity_number": 344,
+    "entity_number": 342,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3113,7 +3092,7 @@
     ]
    },
    {
-    "entity_number": 345,
+    "entity_number": 343,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3122,7 +3101,7 @@
     "direction": 8
    },
    {
-    "entity_number": 346,
+    "entity_number": 344,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3130,7 +3109,7 @@
     }
    },
    {
-    "entity_number": 347,
+    "entity_number": 345,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3138,7 +3117,7 @@
     }
    },
    {
-    "entity_number": 348,
+    "entity_number": 346,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3151,7 +3130,7 @@
     ]
    },
    {
-    "entity_number": 349,
+    "entity_number": 347,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3160,7 +3139,7 @@
     "direction": 8
    },
    {
-    "entity_number": 350,
+    "entity_number": 348,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3168,7 +3147,7 @@
     }
    },
    {
-    "entity_number": 351,
+    "entity_number": 349,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3176,7 +3155,7 @@
     }
    },
    {
-    "entity_number": 352,
+    "entity_number": 350,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3189,7 +3168,7 @@
     ]
    },
    {
-    "entity_number": 353,
+    "entity_number": 351,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3198,7 +3177,7 @@
     "direction": 8
    },
    {
-    "entity_number": 354,
+    "entity_number": 352,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3206,7 +3185,7 @@
     }
    },
    {
-    "entity_number": 355,
+    "entity_number": 353,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3214,7 +3193,7 @@
     }
    },
    {
-    "entity_number": 356,
+    "entity_number": 354,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3227,7 +3206,7 @@
     ]
    },
    {
-    "entity_number": 357,
+    "entity_number": 355,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3236,7 +3215,7 @@
     "direction": 8
    },
    {
-    "entity_number": 358,
+    "entity_number": 356,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3244,7 +3223,7 @@
     }
    },
    {
-    "entity_number": 359,
+    "entity_number": 357,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3252,7 +3231,7 @@
     }
    },
    {
-    "entity_number": 360,
+    "entity_number": 358,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3265,7 +3244,7 @@
     ]
    },
    {
-    "entity_number": 361,
+    "entity_number": 359,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3274,7 +3253,7 @@
     "direction": 8
    },
    {
-    "entity_number": 362,
+    "entity_number": 360,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3282,7 +3261,7 @@
     }
    },
    {
-    "entity_number": 363,
+    "entity_number": 361,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3290,7 +3269,7 @@
     }
    },
    {
-    "entity_number": 364,
+    "entity_number": 362,
     "name": "fast-inserter",
     "position": {
      "x": 37.5,
@@ -3303,7 +3282,7 @@
     ]
    },
    {
-    "entity_number": 365,
+    "entity_number": 363,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3312,7 +3291,7 @@
     "direction": 8
    },
    {
-    "entity_number": 366,
+    "entity_number": 364,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3320,7 +3299,7 @@
     }
    },
    {
-    "entity_number": 367,
+    "entity_number": 365,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3328,7 +3307,7 @@
     }
    },
    {
-    "entity_number": 368,
+    "entity_number": 366,
     "name": "pipe",
     "position": {
      "x": 37.5,
@@ -3336,7 +3315,7 @@
     }
    },
    {
-    "entity_number": 369,
+    "entity_number": 367,
     "name": "pipe-to-ground",
     "position": {
      "x": 37.5,
@@ -3345,7 +3324,7 @@
     "direction": 8
    },
    {
-    "entity_number": 370,
+    "entity_number": 368,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3353,7 +3332,7 @@
     }
    },
    {
-    "entity_number": 371,
+    "entity_number": 369,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3361,7 +3340,7 @@
     }
    },
    {
-    "entity_number": 372,
+    "entity_number": 370,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3369,7 +3348,7 @@
     }
    },
    {
-    "entity_number": 373,
+    "entity_number": 371,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3378,7 +3357,7 @@
     "direction": 8
    },
    {
-    "entity_number": 374,
+    "entity_number": 372,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3386,7 +3365,7 @@
     }
    },
    {
-    "entity_number": 375,
+    "entity_number": 373,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3394,7 +3373,7 @@
     }
    },
    {
-    "entity_number": 376,
+    "entity_number": 374,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3402,7 +3381,7 @@
     }
    },
    {
-    "entity_number": 377,
+    "entity_number": 375,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3411,7 +3390,7 @@
     "direction": 8
    },
    {
-    "entity_number": 378,
+    "entity_number": 376,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3419,7 +3398,7 @@
     }
    },
    {
-    "entity_number": 379,
+    "entity_number": 377,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3427,7 +3406,7 @@
     }
    },
    {
-    "entity_number": 380,
+    "entity_number": 378,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3435,7 +3414,7 @@
     }
    },
    {
-    "entity_number": 381,
+    "entity_number": 379,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3444,7 +3423,7 @@
     "direction": 8
    },
    {
-    "entity_number": 382,
+    "entity_number": 380,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3452,7 +3431,7 @@
     }
    },
    {
-    "entity_number": 383,
+    "entity_number": 381,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3460,7 +3439,7 @@
     }
    },
    {
-    "entity_number": 384,
+    "entity_number": 382,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3468,7 +3447,7 @@
     }
    },
    {
-    "entity_number": 385,
+    "entity_number": 383,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3477,7 +3456,7 @@
     "direction": 8
    },
    {
-    "entity_number": 386,
+    "entity_number": 384,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3485,7 +3464,7 @@
     }
    },
    {
-    "entity_number": 387,
+    "entity_number": 385,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3493,7 +3472,7 @@
     }
    },
    {
-    "entity_number": 388,
+    "entity_number": 386,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3501,7 +3480,7 @@
     }
    },
    {
-    "entity_number": 389,
+    "entity_number": 387,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3510,7 +3489,7 @@
     "direction": 8
    },
    {
-    "entity_number": 390,
+    "entity_number": 388,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3518,7 +3497,7 @@
     }
    },
    {
-    "entity_number": 391,
+    "entity_number": 389,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3526,7 +3505,7 @@
     }
    },
    {
-    "entity_number": 392,
+    "entity_number": 390,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3534,7 +3513,7 @@
     }
    },
    {
-    "entity_number": 393,
+    "entity_number": 391,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3543,7 +3522,7 @@
     "direction": 8
    },
    {
-    "entity_number": 394,
+    "entity_number": 392,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3551,7 +3530,7 @@
     }
    },
    {
-    "entity_number": 395,
+    "entity_number": 393,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3559,7 +3538,7 @@
     }
    },
    {
-    "entity_number": 396,
+    "entity_number": 394,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3567,7 +3546,7 @@
     }
    },
    {
-    "entity_number": 397,
+    "entity_number": 395,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3576,7 +3555,7 @@
     "direction": 8
    },
    {
-    "entity_number": 398,
+    "entity_number": 396,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3584,7 +3563,7 @@
     }
    },
    {
-    "entity_number": 399,
+    "entity_number": 397,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3592,7 +3571,7 @@
     }
    },
    {
-    "entity_number": 400,
+    "entity_number": 398,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3600,7 +3579,7 @@
     }
    },
    {
-    "entity_number": 401,
+    "entity_number": 399,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3609,7 +3588,7 @@
     "direction": 8
    },
    {
-    "entity_number": 402,
+    "entity_number": 400,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3617,7 +3596,7 @@
     }
    },
    {
-    "entity_number": 403,
+    "entity_number": 401,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3625,7 +3604,7 @@
     }
    },
    {
-    "entity_number": 404,
+    "entity_number": 402,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3633,7 +3612,7 @@
     }
    },
    {
-    "entity_number": 405,
+    "entity_number": 403,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3642,7 +3621,7 @@
     "direction": 8
    },
    {
-    "entity_number": 406,
+    "entity_number": 404,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3650,7 +3629,7 @@
     }
    },
    {
-    "entity_number": 407,
+    "entity_number": 405,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3658,7 +3637,7 @@
     }
    },
    {
-    "entity_number": 408,
+    "entity_number": 406,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3666,7 +3645,7 @@
     }
    },
    {
-    "entity_number": 409,
+    "entity_number": 407,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3675,7 +3654,7 @@
     "direction": 8
    },
    {
-    "entity_number": 410,
+    "entity_number": 408,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3683,7 +3662,7 @@
     }
    },
    {
-    "entity_number": 411,
+    "entity_number": 409,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3691,7 +3670,7 @@
     }
    },
    {
-    "entity_number": 412,
+    "entity_number": 410,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3699,7 +3678,7 @@
     }
    },
    {
-    "entity_number": 413,
+    "entity_number": 411,
     "name": "pipe-to-ground",
     "position": {
      "x": 38.5,
@@ -3708,7 +3687,7 @@
     "direction": 8
    },
    {
-    "entity_number": 414,
+    "entity_number": 412,
     "name": "pipe",
     "position": {
      "x": 38.5,
@@ -3716,7 +3695,7 @@
     }
    },
    {
-    "entity_number": 415,
+    "entity_number": 413,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 38.5,
@@ -3724,7 +3703,7 @@
     }
    },
    {
-    "entity_number": 416,
+    "entity_number": 414,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 38.5,
@@ -3732,7 +3711,7 @@
     }
    },
    {
-    "entity_number": 417,
+    "entity_number": 415,
     "name": "pipe-to-ground",
     "position": {
      "x": 39.5,
@@ -3741,7 +3720,7 @@
     "direction": 4
    },
    {
-    "entity_number": 418,
+    "entity_number": 416,
     "name": "pipe-to-ground",
     "position": {
      "x": 39.5,
@@ -3750,11 +3729,33 @@
     "direction": 4
    },
    {
-    "entity_number": 419,
+    "entity_number": 417,
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
      "y": 252.5
+    },
+    "direction": 4,
+    "recipe": "bob-salt-water-electrolysis",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 418,
+    "name": "bob-electrolyser-5",
+    "position": {
+     "x": 40.5,
+     "y": 256.5
+    },
+    "direction": 4,
+    "recipe": "bob-salt-water-electrolysis",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 419,
+    "name": "bob-electrolyser-5",
+    "position": {
+     "x": 40.5,
+     "y": 260.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3765,7 +3766,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 256.5
+     "y": 264.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3776,7 +3777,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 260.5
+     "y": 268.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3787,7 +3788,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 264.5
+     "y": 272.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3798,7 +3799,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 268.5
+     "y": 276.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3809,7 +3810,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 272.5
+     "y": 280.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3820,7 +3821,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 276.5
+     "y": 284.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3831,7 +3832,7 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 280.5
+     "y": 288.5
     },
     "direction": 4,
     "recipe": "bob-salt-water-electrolysis",
@@ -3842,28 +3843,6 @@
     "name": "bob-electrolyser-5",
     "position": {
      "x": 40.5,
-     "y": 284.5
-    },
-    "direction": 4,
-    "recipe": "bob-salt-water-electrolysis",
-    "recipe_quality": "normal"
-   },
-   {
-    "entity_number": 428,
-    "name": "bob-electrolyser-5",
-    "position": {
-     "x": 40.5,
-     "y": 288.5
-    },
-    "direction": 4,
-    "recipe": "bob-salt-water-electrolysis",
-    "recipe_quality": "normal"
-   },
-   {
-    "entity_number": 429,
-    "name": "bob-electrolyser-5",
-    "position": {
-     "x": 40.5,
      "y": 292.5
     },
     "direction": 4,
@@ -3871,7 +3850,7 @@
     "recipe_quality": "normal"
    },
    {
-    "entity_number": 430,
+    "entity_number": 428,
     "name": "pipe-to-ground",
     "position": {
      "x": 41.5,
@@ -3880,7 +3859,7 @@
     "direction": 4
    },
    {
-    "entity_number": 431,
+    "entity_number": 429,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 41.5,
@@ -3888,7 +3867,7 @@
     }
    },
    {
-    "entity_number": 432,
+    "entity_number": 430,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 41.5,
@@ -3896,7 +3875,7 @@
     }
    },
    {
-    "entity_number": 433,
+    "entity_number": 431,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 41.5,
@@ -3904,7 +3883,7 @@
     }
    },
    {
-    "entity_number": 434,
+    "entity_number": 432,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 41.5,
@@ -3912,7 +3891,7 @@
     }
    },
    {
-    "entity_number": 435,
+    "entity_number": 433,
     "name": "pipe",
     "position": {
      "x": 42.5,
@@ -3920,7 +3899,7 @@
     }
    },
    {
-    "entity_number": 436,
+    "entity_number": 434,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -3929,7 +3908,7 @@
     "direction": 12
    },
    {
-    "entity_number": 437,
+    "entity_number": 435,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -3938,7 +3917,7 @@
     "direction": 4
    },
    {
-    "entity_number": 438,
+    "entity_number": 436,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -3947,7 +3926,7 @@
     "direction": 12
    },
    {
-    "entity_number": 439,
+    "entity_number": 437,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -3956,7 +3935,7 @@
     "direction": 12
    },
    {
-    "entity_number": 440,
+    "entity_number": 438,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -3965,7 +3944,7 @@
     "direction": 4
    },
    {
-    "entity_number": 441,
+    "entity_number": 439,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -3974,7 +3953,7 @@
     "direction": 12
    },
    {
-    "entity_number": 442,
+    "entity_number": 440,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -3983,7 +3962,7 @@
     "direction": 12
    },
    {
-    "entity_number": 443,
+    "entity_number": 441,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -3992,7 +3971,7 @@
     "direction": 4
    },
    {
-    "entity_number": 444,
+    "entity_number": 442,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4001,7 +3980,7 @@
     "direction": 12
    },
    {
-    "entity_number": 445,
+    "entity_number": 443,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4010,7 +3989,7 @@
     "direction": 12
    },
    {
-    "entity_number": 446,
+    "entity_number": 444,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4019,7 +3998,7 @@
     "direction": 4
    },
    {
-    "entity_number": 447,
+    "entity_number": 445,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4028,7 +4007,7 @@
     "direction": 12
    },
    {
-    "entity_number": 448,
+    "entity_number": 446,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4037,7 +4016,7 @@
     "direction": 12
    },
    {
-    "entity_number": 449,
+    "entity_number": 447,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4046,7 +4025,7 @@
     "direction": 4
    },
    {
-    "entity_number": 450,
+    "entity_number": 448,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4055,7 +4034,7 @@
     "direction": 12
    },
    {
-    "entity_number": 451,
+    "entity_number": 449,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4064,7 +4043,7 @@
     "direction": 12
    },
    {
-    "entity_number": 452,
+    "entity_number": 450,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4073,7 +4052,7 @@
     "direction": 4
    },
    {
-    "entity_number": 453,
+    "entity_number": 451,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4082,7 +4061,7 @@
     "direction": 12
    },
    {
-    "entity_number": 454,
+    "entity_number": 452,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4091,7 +4070,7 @@
     "direction": 12
    },
    {
-    "entity_number": 455,
+    "entity_number": 453,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4100,7 +4079,7 @@
     "direction": 4
    },
    {
-    "entity_number": 456,
+    "entity_number": 454,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4109,7 +4088,7 @@
     "direction": 12
    },
    {
-    "entity_number": 457,
+    "entity_number": 455,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4118,7 +4097,7 @@
     "direction": 12
    },
    {
-    "entity_number": 458,
+    "entity_number": 456,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4127,7 +4106,7 @@
     "direction": 4
    },
    {
-    "entity_number": 459,
+    "entity_number": 457,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4136,7 +4115,7 @@
     "direction": 12
    },
    {
-    "entity_number": 460,
+    "entity_number": 458,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4145,7 +4124,7 @@
     "direction": 12
    },
    {
-    "entity_number": 461,
+    "entity_number": 459,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4154,7 +4133,7 @@
     "direction": 4
    },
    {
-    "entity_number": 462,
+    "entity_number": 460,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4163,7 +4142,7 @@
     "direction": 12
    },
    {
-    "entity_number": 463,
+    "entity_number": 461,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4172,7 +4151,7 @@
     "direction": 12
    },
    {
-    "entity_number": 464,
+    "entity_number": 462,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4181,7 +4160,7 @@
     "direction": 4
    },
    {
-    "entity_number": 465,
+    "entity_number": 463,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4190,7 +4169,7 @@
     "direction": 12
    },
    {
-    "entity_number": 466,
+    "entity_number": 464,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4199,7 +4178,7 @@
     "direction": 12
    },
    {
-    "entity_number": 467,
+    "entity_number": 465,
     "name": "fast-inserter",
     "position": {
      "x": 42.5,
@@ -4208,7 +4187,7 @@
     "direction": 4
    },
    {
-    "entity_number": 468,
+    "entity_number": 466,
     "name": "pipe-to-ground",
     "position": {
      "x": 42.5,
@@ -4217,7 +4196,7 @@
     "direction": 12
    },
    {
-    "entity_number": 469,
+    "entity_number": 467,
     "name": "pipe",
     "position": {
      "x": 43.5,
@@ -4225,7 +4204,7 @@
     }
    },
    {
-    "entity_number": 470,
+    "entity_number": 468,
     "name": "creative-mod_inf-provider-chest",
     "position": {
      "x": 43.5,
@@ -4244,7 +4223,7 @@
     }
    },
    {
-    "entity_number": 471,
+    "entity_number": 469,
     "name": "mdrn-ultimate-loader",
     "position": {
      "x": 43.5,
@@ -4254,11 +4233,29 @@
     "type": "output"
    },
    {
-    "entity_number": 472,
+    "entity_number": 470,
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
      "y": 252.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 471,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 43.5,
+     "y": 253.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 472,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 43.5,
+     "y": 254.5
     },
     "direction": 8
    },
@@ -4267,7 +4264,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 253.5
+     "y": 255.5
     },
     "direction": 8
    },
@@ -4276,7 +4273,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 254.5
+     "y": 256.5
     },
     "direction": 8
    },
@@ -4285,7 +4282,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 255.5
+     "y": 257.5
     },
     "direction": 8
    },
@@ -4294,7 +4291,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 256.5
+     "y": 258.5
     },
     "direction": 8
    },
@@ -4303,7 +4300,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 257.5
+     "y": 259.5
     },
     "direction": 8
    },
@@ -4312,7 +4309,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 258.5
+     "y": 260.5
     },
     "direction": 8
    },
@@ -4321,7 +4318,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 259.5
+     "y": 261.5
     },
     "direction": 8
    },
@@ -4330,7 +4327,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 260.5
+     "y": 262.5
     },
     "direction": 8
    },
@@ -4339,7 +4336,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 261.5
+     "y": 263.5
     },
     "direction": 8
    },
@@ -4348,7 +4345,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 262.5
+     "y": 264.5
     },
     "direction": 8
    },
@@ -4357,7 +4354,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 263.5
+     "y": 265.5
     },
     "direction": 8
    },
@@ -4366,7 +4363,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 264.5
+     "y": 266.5
     },
     "direction": 8
    },
@@ -4375,7 +4372,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 265.5
+     "y": 267.5
     },
     "direction": 8
    },
@@ -4384,7 +4381,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 266.5
+     "y": 268.5
     },
     "direction": 8
    },
@@ -4393,7 +4390,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 267.5
+     "y": 269.5
     },
     "direction": 8
    },
@@ -4402,7 +4399,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 268.5
+     "y": 270.5
     },
     "direction": 8
    },
@@ -4411,7 +4408,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 269.5
+     "y": 271.5
     },
     "direction": 8
    },
@@ -4420,7 +4417,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 270.5
+     "y": 272.5
     },
     "direction": 8
    },
@@ -4429,7 +4426,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 271.5
+     "y": 273.5
     },
     "direction": 8
    },
@@ -4438,7 +4435,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 272.5
+     "y": 274.5
     },
     "direction": 8
    },
@@ -4447,7 +4444,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 273.5
+     "y": 275.5
     },
     "direction": 8
    },
@@ -4456,7 +4453,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 274.5
+     "y": 276.5
     },
     "direction": 8
    },
@@ -4465,7 +4462,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 275.5
+     "y": 277.5
     },
     "direction": 8
    },
@@ -4474,7 +4471,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 276.5
+     "y": 278.5
     },
     "direction": 8
    },
@@ -4483,7 +4480,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 277.5
+     "y": 279.5
     },
     "direction": 8
    },
@@ -4492,7 +4489,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 278.5
+     "y": 280.5
     },
     "direction": 8
    },
@@ -4501,7 +4498,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 279.5
+     "y": 281.5
     },
     "direction": 8
    },
@@ -4510,7 +4507,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 280.5
+     "y": 282.5
     },
     "direction": 8
    },
@@ -4519,7 +4516,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 281.5
+     "y": 283.5
     },
     "direction": 8
    },
@@ -4528,7 +4525,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 282.5
+     "y": 284.5
     },
     "direction": 8
    },
@@ -4537,7 +4534,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 283.5
+     "y": 285.5
     },
     "direction": 8
    },
@@ -4546,7 +4543,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 284.5
+     "y": 286.5
     },
     "direction": 8
    },
@@ -4555,7 +4552,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 285.5
+     "y": 287.5
     },
     "direction": 8
    },
@@ -4564,7 +4561,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 286.5
+     "y": 288.5
     },
     "direction": 8
    },
@@ -4573,7 +4570,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 287.5
+     "y": 289.5
     },
     "direction": 8
    },
@@ -4582,7 +4579,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 288.5
+     "y": 290.5
     },
     "direction": 8
    },
@@ -4591,7 +4588,7 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 289.5
+     "y": 291.5
     },
     "direction": 8
    },
@@ -4600,51 +4597,12 @@
     "name": "bob-ultimate-transport-belt",
     "position": {
      "x": 43.5,
-     "y": 290.5
-    },
-    "direction": 8
-   },
-   {
-    "entity_number": 511,
-    "name": "bob-ultimate-transport-belt",
-    "position": {
-     "x": 43.5,
-     "y": 291.5
-    },
-    "direction": 8
-   },
-   {
-    "entity_number": 512,
-    "name": "bob-ultimate-transport-belt",
-    "position": {
-     "x": 43.5,
      "y": 292.5
     },
     "direction": 8
    },
    {
-    "entity_number": 513,
-    "name": "mdrn-ultimate-loader",
-    "position": {
-     "x": 43.5,
-     "y": 293.5
-    },
-    "direction": 8,
-    "type": "input"
-   },
-   {
-    "entity_number": 514,
-    "name": "void-chest",
-    "position": {
-     "x": 43.5,
-     "y": 294.5
-    },
-    "infinity_settings": {
-     "remove_unfiltered_items": true
-    }
-   },
-   {
-    "entity_number": 515,
+    "entity_number": 511,
     "name": "pipe",
     "position": {
      "x": 44.5,
@@ -4652,11 +4610,47 @@
     }
    },
    {
-    "entity_number": 516,
+    "entity_number": 512,
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
      "y": 251.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 513,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 44.5,
+     "y": 253.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 514,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 44.5,
+     "y": 255.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 515,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 44.5,
+     "y": 257.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 516,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 44.5,
+     "y": 259.5
     },
     "direction": 4
    },
@@ -4665,7 +4659,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 253.5
+     "y": 261.5
     },
     "direction": 4
    },
@@ -4674,7 +4668,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 255.5
+     "y": 263.5
     },
     "direction": 4
    },
@@ -4683,7 +4677,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 257.5
+     "y": 265.5
     },
     "direction": 4
    },
@@ -4692,7 +4686,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 259.5
+     "y": 267.5
     },
     "direction": 4
    },
@@ -4701,7 +4695,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 261.5
+     "y": 269.5
     },
     "direction": 4
    },
@@ -4710,7 +4704,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 263.5
+     "y": 271.5
     },
     "direction": 4
    },
@@ -4719,7 +4713,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 265.5
+     "y": 273.5
     },
     "direction": 4
    },
@@ -4728,7 +4722,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 267.5
+     "y": 275.5
     },
     "direction": 4
    },
@@ -4737,7 +4731,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 269.5
+     "y": 277.5
     },
     "direction": 4
    },
@@ -4746,7 +4740,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 271.5
+     "y": 279.5
     },
     "direction": 4
    },
@@ -4755,7 +4749,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 273.5
+     "y": 281.5
     },
     "direction": 4
    },
@@ -4764,7 +4758,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 275.5
+     "y": 283.5
     },
     "direction": 4
    },
@@ -4773,7 +4767,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 277.5
+     "y": 285.5
     },
     "direction": 4
    },
@@ -4782,7 +4776,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 279.5
+     "y": 287.5
     },
     "direction": 4
    },
@@ -4791,7 +4785,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 281.5
+     "y": 289.5
     },
     "direction": 4
    },
@@ -4800,7 +4794,7 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 283.5
+     "y": 291.5
     },
     "direction": 4
    },
@@ -4809,48 +4803,12 @@
     "name": "pipe-to-ground",
     "position": {
      "x": 44.5,
-     "y": 285.5
-    },
-    "direction": 4
-   },
-   {
-    "entity_number": 534,
-    "name": "pipe-to-ground",
-    "position": {
-     "x": 44.5,
-     "y": 287.5
-    },
-    "direction": 4
-   },
-   {
-    "entity_number": 535,
-    "name": "pipe-to-ground",
-    "position": {
-     "x": 44.5,
-     "y": 289.5
-    },
-    "direction": 4
-   },
-   {
-    "entity_number": 536,
-    "name": "pipe-to-ground",
-    "position": {
-     "x": 44.5,
-     "y": 291.5
-    },
-    "direction": 4
-   },
-   {
-    "entity_number": 537,
-    "name": "pipe-to-ground",
-    "position": {
-     "x": 44.5,
      "y": 293.5
     },
     "direction": 4
    },
    {
-    "entity_number": 538,
+    "entity_number": 534,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 44.5,
@@ -4858,7 +4816,7 @@
     }
    },
    {
-    "entity_number": 539,
+    "entity_number": 535,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 44.5,
@@ -4866,7 +4824,7 @@
     }
    },
    {
-    "entity_number": 540,
+    "entity_number": 536,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 44.5,
@@ -4874,7 +4832,7 @@
     }
    },
    {
-    "entity_number": 541,
+    "entity_number": 537,
     "name": "bob-storage-tank-all-corners-4",
     "position": {
      "x": 44.5,
@@ -4882,7 +4840,7 @@
     }
    },
    {
-    "entity_number": 542,
+    "entity_number": 538,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4890,7 +4848,7 @@
     }
    },
    {
-    "entity_number": 543,
+    "entity_number": 539,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4898,7 +4856,7 @@
     }
    },
    {
-    "entity_number": 544,
+    "entity_number": 540,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4906,7 +4864,7 @@
     }
    },
    {
-    "entity_number": 545,
+    "entity_number": 541,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4914,7 +4872,7 @@
     }
    },
    {
-    "entity_number": 546,
+    "entity_number": 542,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4922,7 +4880,7 @@
     }
    },
    {
-    "entity_number": 547,
+    "entity_number": 543,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4930,7 +4888,7 @@
     }
    },
    {
-    "entity_number": 548,
+    "entity_number": 544,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4938,7 +4896,7 @@
     }
    },
    {
-    "entity_number": 549,
+    "entity_number": 545,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4946,7 +4904,7 @@
     }
    },
    {
-    "entity_number": 550,
+    "entity_number": 546,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4954,7 +4912,7 @@
     }
    },
    {
-    "entity_number": 551,
+    "entity_number": 547,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4962,7 +4920,7 @@
     }
    },
    {
-    "entity_number": 552,
+    "entity_number": 548,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4970,7 +4928,7 @@
     }
    },
    {
-    "entity_number": 553,
+    "entity_number": 549,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4978,7 +4936,7 @@
     }
    },
    {
-    "entity_number": 554,
+    "entity_number": 550,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4986,7 +4944,7 @@
     }
    },
    {
-    "entity_number": 555,
+    "entity_number": 551,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -4994,7 +4952,7 @@
     }
    },
    {
-    "entity_number": 556,
+    "entity_number": 552,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5002,7 +4960,7 @@
     }
    },
    {
-    "entity_number": 557,
+    "entity_number": 553,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5010,7 +4968,7 @@
     }
    },
    {
-    "entity_number": 558,
+    "entity_number": 554,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5018,7 +4976,7 @@
     }
    },
    {
-    "entity_number": 559,
+    "entity_number": 555,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5026,7 +4984,7 @@
     }
    },
    {
-    "entity_number": 560,
+    "entity_number": 556,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5034,7 +4992,7 @@
     }
    },
    {
-    "entity_number": 561,
+    "entity_number": 557,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5042,7 +5000,7 @@
     }
    },
    {
-    "entity_number": 562,
+    "entity_number": 558,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5050,7 +5008,7 @@
     }
    },
    {
-    "entity_number": 563,
+    "entity_number": 559,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5058,7 +5016,7 @@
     }
    },
    {
-    "entity_number": 564,
+    "entity_number": 560,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5066,7 +5024,7 @@
     }
    },
    {
-    "entity_number": 565,
+    "entity_number": 561,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5074,7 +5032,7 @@
     }
    },
    {
-    "entity_number": 566,
+    "entity_number": 562,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5082,7 +5040,7 @@
     }
    },
    {
-    "entity_number": 567,
+    "entity_number": 563,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5090,7 +5048,7 @@
     }
    },
    {
-    "entity_number": 568,
+    "entity_number": 564,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5098,7 +5056,7 @@
     }
    },
    {
-    "entity_number": 569,
+    "entity_number": 565,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5106,7 +5064,7 @@
     }
    },
    {
-    "entity_number": 570,
+    "entity_number": 566,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5114,7 +5072,7 @@
     }
    },
    {
-    "entity_number": 571,
+    "entity_number": 567,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5122,7 +5080,7 @@
     }
    },
    {
-    "entity_number": 572,
+    "entity_number": 568,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5130,7 +5088,7 @@
     }
    },
    {
-    "entity_number": 573,
+    "entity_number": 569,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5138,7 +5096,7 @@
     }
    },
    {
-    "entity_number": 574,
+    "entity_number": 570,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5146,7 +5104,7 @@
     }
    },
    {
-    "entity_number": 575,
+    "entity_number": 571,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5154,7 +5112,7 @@
     }
    },
    {
-    "entity_number": 576,
+    "entity_number": 572,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5162,7 +5120,7 @@
     }
    },
    {
-    "entity_number": 577,
+    "entity_number": 573,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5170,7 +5128,7 @@
     }
    },
    {
-    "entity_number": 578,
+    "entity_number": 574,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5178,7 +5136,7 @@
     }
    },
    {
-    "entity_number": 579,
+    "entity_number": 575,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5186,7 +5144,7 @@
     }
    },
    {
-    "entity_number": 580,
+    "entity_number": 576,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5194,7 +5152,7 @@
     }
    },
    {
-    "entity_number": 581,
+    "entity_number": 577,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5202,7 +5160,7 @@
     }
    },
    {
-    "entity_number": 582,
+    "entity_number": 578,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5210,7 +5168,7 @@
     }
    },
    {
-    "entity_number": 583,
+    "entity_number": 579,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5218,7 +5176,7 @@
     }
    },
    {
-    "entity_number": 584,
+    "entity_number": 580,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5226,7 +5184,7 @@
     }
    },
    {
-    "entity_number": 585,
+    "entity_number": 581,
     "name": "pipe",
     "position": {
      "x": 45.5,
@@ -5234,7 +5192,7 @@
     }
    },
    {
-    "entity_number": 586,
+    "entity_number": 582,
     "name": "pipe",
     "position": {
      "x": 45.5,
