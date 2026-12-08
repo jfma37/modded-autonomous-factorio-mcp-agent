@@ -1,0 +1,43 @@
+{
+  "milestone": 7,
+  "name": "bobs silicon plates",
+  "timestamp": "2026-12-08 20:59:13",
+  "save": "factorio-testworld-bobs silicon plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    171.1,
+    -34.9,
+    187.9,
+    -15.1
+  ],
+  "output": {
+    "bob-silicon-plate": {
+      "measured_per_s": 26.232,
+      "target_per_s": 26.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electrolyser-5": 12
+  },
+  "rated_max_power_kw": 43106.4,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 125,
+    "fast-inserter": 24,
+    "long-fast-inserter": 24,
+    "bob-electrolyser-5": 12,
+    "creative-mod_inf-provider-chest": 6,
+    "mdrn-ultimate-loader": 6
+  },
+  "width": 17,
+  "height": 20,
+  "footprint_tiles2": 340,
+  "belts": 125,
+  "pipes": 0,
+  "inserters": 48
+}
