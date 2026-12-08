@@ -1,0 +1,42 @@
+{
+  "milestone": 1,
+  "name": "bobs copper plates-ores",
+  "timestamp": "2026-12-08 20:40:45",
+  "save": "factorio-testworld-bobs copper plates-ores.zip",
+  "game_version": "2.1.25",
+  "area": [
+    8.1,
+    -34.9,
+    48.9,
+    33.9
+  ],
+  "output": {
+    "copper-plate": {
+      "measured_per_s": 172.676,
+      "target_per_s": 172.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 138
+  },
+  "rated_max_power_kw": 62038.9,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 603,
+    "fast-inserter": 276,
+    "bob-electric-chemical-mixing-furnace-2": 138,
+    "creative-mod_inf-provider-chest": 6,
+    "mdrn-ultimate-loader": 6
+  },
+  "width": 41,
+  "height": 70,
+  "footprint_tiles2": 2870,
+  "belts": 603,
+  "pipes": 0,
+  "inserters": 276
+}
