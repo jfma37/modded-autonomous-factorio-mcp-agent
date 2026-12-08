@@ -1,0 +1,44 @@
+{
+  "milestone": 19,
+  "name": "bobs synthetic wood",
+  "timestamp": "2026-12-08 21:44:55",
+  "save": "factorio-testworld-bobs synthetic wood.zip",
+  "game_version": "2.1.25",
+  "area": [
+    160.0,
+    160.0,
+    171.0,
+    170.0
+  ],
+  "output": {
+    "wood": {
+      "measured_per_s": 27.969,
+      "target_per_s": 27.8
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 4
+  },
+  "rated_max_power_kw": 2703.2,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 16,
+    "bob-ultimate-transport-belt": 6,
+    "bob-chemical-plant-4": 4,
+    "fast-inserter": 4,
+    "pipe-to-ground": 2,
+    "mdrn-ultimate-loader": 1,
+    "void-chest": 1
+  },
+  "width": 11,
+  "height": 10,
+  "footprint_tiles2": 110,
+  "belts": 6,
+  "pipes": 18,
+  "inserters": 4
+}
