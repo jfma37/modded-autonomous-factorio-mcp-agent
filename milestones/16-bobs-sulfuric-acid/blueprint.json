@@ -1,0 +1,213 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-storage-tank-all-corners-4"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 89.5,
+     "y": 162.5
+    },
+    "infinity_settings": {
+     "name": "bob-hydrogen-sulfide",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 2,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 90.5,
+     "y": 159.5
+    },
+    "infinity_settings": {
+     "name": "bob-oxygen",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 3,
+    "name": "pipe",
+    "position": {
+     "x": 90.5,
+     "y": 160.5
+    }
+   },
+   {
+    "entity_number": 4,
+    "name": "pipe",
+    "position": {
+     "x": 90.5,
+     "y": 162.5
+    }
+   },
+   {
+    "entity_number": 5,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 92.5,
+     "y": 161.5
+    },
+    "direction": 12,
+    "recipe": "bob-sulfuric-acid-3",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 6,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 94.5,
+     "y": 159.5
+    },
+    "infinity_settings": {
+     "name": "sulfuric-acid",
+     "percentage": 0,
+     "temperature": 25,
+     "mode": "exactly"
+    }
+   },
+   {
+    "entity_number": 7,
+    "name": "pipe",
+    "position": {
+     "x": 94.5,
+     "y": 160.5
+    }
+   },
+   {
+    "entity_number": 8,
+    "name": "pipe",
+    "position": {
+     "x": 94.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 9,
+    "name": "pipe",
+    "position": {
+     "x": 94.5,
+     "y": 162.5
+    }
+   },
+   {
+    "entity_number": 10,
+    "name": "pipe",
+    "position": {
+     "x": 95.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 11,
+    "name": "pipe",
+    "position": {
+     "x": 96.5,
+     "y": 160.5
+    }
+   },
+   {
+    "entity_number": 12,
+    "name": "pipe",
+    "position": {
+     "x": 96.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 13,
+    "name": "pipe",
+    "position": {
+     "x": 96.5,
+     "y": 162.5
+    }
+   },
+   {
+    "entity_number": 14,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 98.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 15,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 98.5,
+     "y": 164.5
+    }
+   },
+   {
+    "entity_number": 16,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 98.5,
+     "y": 167.5
+    }
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 101.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 18,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 101.5,
+     "y": 164.5
+    }
+   },
+   {
+    "entity_number": 19,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 101.5,
+     "y": 167.5
+    }
+   },
+   {
+    "entity_number": 20,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 104.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 104.5,
+     "y": 164.5
+    }
+   },
+   {
+    "entity_number": 22,
+    "name": "bob-storage-tank-all-corners-4",
+    "position": {
+     "x": 104.5,
+     "y": 167.5
+    }
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}

@@ -15,3 +15,4 @@
 - 13 | 2026-12-08 21:40:48 | bobs basic oil processing | bob-sour-gas 587.79/s (target 585.0) | `factorio-testworld-bobs basic oil processing`
 - 14 | 2026-12-08 21:42:07 | bobs carbon dioxide mediated oil processing | heavy-oil 417.36/s (target 418.0), light-oil 278.17/s (target 278.0), bob-sour-gas 173.85/s (target 174.0) | `factorio-testworld-bobs carbon dioxide mediated oil processing`
 - 15 | 2026-12-08 21:42:46 | bobs petroleum gas sweetening | petroleum-gas 699.78/s (target 696.0), bob-hydrogen-sulfide 524.84/s (target 522.0) | `factorio-testworld-bobs petroleum gas sweetening`
+- 16 | 2026-12-08 21:43:20 | bobs sulfuric acid | sulfuric-acid 174.94/s (target 174.0) | `factorio-testworld-bobs sulfuric acid`

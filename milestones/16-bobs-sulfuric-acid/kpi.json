@@ -1,0 +1,40 @@
+{
+  "milestone": 16,
+  "name": "bobs sulfuric acid",
+  "timestamp": "2026-12-08 21:43:20",
+  "save": "factorio-testworld-bobs sulfuric acid.zip",
+  "game_version": "2.1.25",
+  "area": [
+    90.0,
+    160.0,
+    106.0,
+    169.0
+  ],
+  "output": {
+    "sulfuric-acid": {
+      "measured_per_s": 174.939,
+      "target_per_s": 174.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 1
+  },
+  "rated_max_power_kw": 496.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 9,
+    "bob-storage-tank-all-corners-4": 9,
+    "bob-chemical-plant-4": 1
+  },
+  "width": 16,
+  "height": 9,
+  "footprint_tiles2": 144,
+  "belts": 0,
+  "pipes": 9,
+  "inserters": 0
+}
