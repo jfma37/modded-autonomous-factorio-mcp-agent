@@ -1,0 +1,46 @@
+{
+  "milestone": 12,
+  "name": "bobs silver and glass smelting",
+  "timestamp": "2026-12-08 21:22:10",
+  "save": "factorio-testworld-bobs silver and glass smelting.zip",
+  "game_version": "2.1.25",
+  "area": [
+    99.1,
+    45.1,
+    111.9,
+    69.9
+  ],
+  "output": {
+    "bob-silver-plate": {
+      "measured_per_s": 9.97,
+      "target_per_s": 9.93
+    },
+    "bob-glass": {
+      "measured_per_s": 9.97,
+      "target_per_s": 9.93
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 16
+  },
+  "rated_max_power_kw": 7821.6,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 67,
+    "fast-inserter": 32,
+    "bob-electric-chemical-mixing-furnace-2": 16,
+    "creative-mod_inf-provider-chest": 2,
+    "mdrn-ultimate-loader": 2
+  },
+  "width": 13,
+  "height": 25,
+  "footprint_tiles2": 325,
+  "belts": 67,
+  "pipes": 0,
+  "inserters": 32
+}

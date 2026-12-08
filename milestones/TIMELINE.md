@@ -11,3 +11,4 @@
 - 09 | 2026-12-08 21:04:29 | bobs alumina | bob-alumina 19.98/s (target 19.85) | `factorio-testworld-bobs alumina`
 - 10 | 2026-12-08 21:05:46 | bobs powdered silicon | bob-silicon-powder 5.59/s (target 5.55) | `factorio-testworld-bobs powdered silicon`
 - 11 | 2026-12-08 21:21:35 | bobs solder plates | bob-solder-alloy 70.83/s (target 70.5) | `factorio-testworld-bobs solder plates`
+- 12 | 2026-12-08 21:22:10 | bobs silver and glass smelting | bob-silver-plate 9.97/s (target 9.93), bob-glass 9.97/s (target 9.93) | `factorio-testworld-bobs silver and glass smelting`
