@@ -1,0 +1,44 @@
+{
+  "milestone": 18,
+  "name": "bobs resin",
+  "timestamp": "2026-12-08 21:44:27",
+  "save": "factorio-testworld-bobs resin.zip",
+  "game_version": "2.1.25",
+  "area": [
+    139.0,
+    160.0,
+    150.0,
+    178.0
+  ],
+  "output": {
+    "bob-resin": {
+      "measured_per_s": 28.067,
+      "target_per_s": 27.8
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 8
+  },
+  "rated_max_power_kw": 4924.4,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 32,
+    "bob-ultimate-transport-belt": 14,
+    "bob-chemical-plant-4": 8,
+    "fast-inserter": 8,
+    "pipe-to-ground": 2,
+    "mdrn-ultimate-loader": 1,
+    "void-chest": 1
+  },
+  "width": 11,
+  "height": 18,
+  "footprint_tiles2": 198,
+  "belts": 14,
+  "pipes": 34,
+  "inserters": 8
+}

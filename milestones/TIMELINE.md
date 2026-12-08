@@ -17,3 +17,4 @@
 - 15 | 2026-12-08 21:42:46 | bobs petroleum gas sweetening | petroleum-gas 699.78/s (target 696.0), bob-hydrogen-sulfide 524.84/s (target 522.0) | `factorio-testworld-bobs petroleum gas sweetening`
 - 16 | 2026-12-08 21:43:20 | bobs sulfuric acid | sulfuric-acid 174.94/s (target 174.0) | `factorio-testworld-bobs sulfuric acid`
 - 17 | 2026-12-08 21:43:56 | bobs plastic bars | plastic-bar 70.00/s (target 69.6) | `factorio-testworld-bobs plastic bars`
+- 18 | 2026-12-08 21:44:27 | bobs resin | bob-resin 28.07/s (target 27.8) | `factorio-testworld-bobs resin`
