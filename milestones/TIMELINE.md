@@ -33,3 +33,4 @@
 - 31 | 2026-12-08 22:01:05 | bobs silicon nitride | bob-silicon-nitride 4.29/s (target 4.2) | `factorio-testworld-bobs silicon nitride`
 - 32 | 2026-12-08 22:05:59 | bobs carbon dioxide and limestone | bob-limestone 42.02/s (target 41.7), bob-carbon-dioxide 1047.34/s (target 1043.0) | `factorio-testworld-bobs carbon dioxide and limestone`
 - 33 | 2026-12-08 22:07:08 | bobs salt | bob-salt 74.82/s (target 74.5) | `factorio-testworld-bobs salt`
+- 34 | 2026-12-08 22:07:46 | bobs brine | bob-brine 279.83/s (target 278.0) | `factorio-testworld-bobs brine`

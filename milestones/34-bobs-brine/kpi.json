@@ -1,0 +1,45 @@
+{
+  "milestone": 34,
+  "name": "bobs brine",
+  "timestamp": "2026-12-08 22:07:46",
+  "save": "factorio-testworld-bobs brine.zip",
+  "game_version": "2.1.25",
+  "area": [
+    66.0,
+    414.0,
+    81.0,
+    434.0
+  ],
+  "output": {
+    "bob-brine": {
+      "measured_per_s": 279.826,
+      "target_per_s": 278.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 4
+  },
+  "rated_max_power_kw": 3185.2,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 30,
+    "pipe-to-ground": 18,
+    "bob-ultimate-transport-belt": 10,
+    "bob-storage-tank-all-corners-4": 9,
+    "fast-inserter": 4,
+    "bob-chemical-plant-4": 4,
+    "creative-mod_inf-provider-chest": 2,
+    "mdrn-ultimate-loader": 2
+  },
+  "width": 15,
+  "height": 20,
+  "footprint_tiles2": 300,
+  "belts": 10,
+  "pipes": 48,
+  "inserters": 4
+}
