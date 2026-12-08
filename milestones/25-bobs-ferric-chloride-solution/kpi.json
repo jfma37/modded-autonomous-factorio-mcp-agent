@@ -1,0 +1,45 @@
+{
+  "milestone": 25,
+  "name": "bobs ferric chloride solution",
+  "timestamp": "2026-12-08 21:53:05",
+  "save": "factorio-testworld-bobs ferric chloride solution.zip",
+  "game_version": "2.1.25",
+  "area": [
+    133.0,
+    249.0,
+    148.0,
+    268.0
+  ],
+  "output": {
+    "bob-ferric-chloride-solution": {
+      "measured_per_s": 280.511,
+      "target_per_s": 278.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 4
+  },
+  "rated_max_power_kw": 3185.2,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 28,
+    "pipe-to-ground": 18,
+    "bob-storage-tank-all-corners-4": 15,
+    "bob-ultimate-transport-belt": 8,
+    "fast-inserter": 4,
+    "bob-chemical-plant-4": 4,
+    "creative-mod_inf-provider-chest": 2,
+    "mdrn-ultimate-loader": 2
+  },
+  "width": 15,
+  "height": 19,
+  "footprint_tiles2": 285,
+  "belts": 8,
+  "pipes": 46,
+  "inserters": 4
+}
