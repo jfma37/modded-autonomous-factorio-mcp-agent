@@ -1,0 +1,1083 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-chemical-plant-4"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 116.5,
+     "y": 159.5
+    },
+    "infinity_settings": {
+     "name": "bob-chlorine",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 2,
+    "name": "pipe",
+    "position": {
+     "x": 116.5,
+     "y": 160.5
+    }
+   },
+   {
+    "entity_number": 3,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 4,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 164.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 5,
+    "name": "pipe",
+    "position": {
+     "x": 116.5,
+     "y": 165.5
+    }
+   },
+   {
+    "entity_number": 6,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 166.5
+    }
+   },
+   {
+    "entity_number": 7,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 168.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 8,
+    "name": "pipe",
+    "position": {
+     "x": 116.5,
+     "y": 169.5
+    }
+   },
+   {
+    "entity_number": 9,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 170.5
+    }
+   },
+   {
+    "entity_number": 10,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 172.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 11,
+    "name": "pipe",
+    "position": {
+     "x": 116.5,
+     "y": 173.5
+    }
+   },
+   {
+    "entity_number": 12,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 174.5
+    }
+   },
+   {
+    "entity_number": 13,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 176.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 14,
+    "name": "pipe",
+    "position": {
+     "x": 116.5,
+     "y": 177.5
+    }
+   },
+   {
+    "entity_number": 15,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 178.5
+    }
+   },
+   {
+    "entity_number": 16,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 116.5,
+     "y": 180.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 17,
+    "name": "pipe",
+    "position": {
+     "x": 116.5,
+     "y": 181.5
+    }
+   },
+   {
+    "entity_number": 18,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 160.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 19,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 162.5
+    }
+   },
+   {
+    "entity_number": 20,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 163.5
+    }
+   },
+   {
+    "entity_number": 21,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 165.5
+    }
+   },
+   {
+    "entity_number": 22,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 166.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 23,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 167.5
+    }
+   },
+   {
+    "entity_number": 24,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 168.5
+    }
+   },
+   {
+    "entity_number": 25,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 169.5
+    }
+   },
+   {
+    "entity_number": 26,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 170.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 27,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 171.5
+    }
+   },
+   {
+    "entity_number": 28,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 172.5
+    }
+   },
+   {
+    "entity_number": 29,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 173.5
+    }
+   },
+   {
+    "entity_number": 30,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 174.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 31,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 175.5
+    }
+   },
+   {
+    "entity_number": 32,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 176.5
+    }
+   },
+   {
+    "entity_number": 33,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 177.5
+    }
+   },
+   {
+    "entity_number": 34,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 178.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 35,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 179.5
+    }
+   },
+   {
+    "entity_number": 36,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 180.5
+    }
+   },
+   {
+    "entity_number": 37,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 181.5
+    }
+   },
+   {
+    "entity_number": 38,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 117.5,
+     "y": 182.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 39,
+    "name": "pipe",
+    "position": {
+     "x": 117.5,
+     "y": 183.5
+    }
+   },
+   {
+    "entity_number": 40,
+    "name": "infinity-pipe",
+    "position": {
+     "x": 117.5,
+     "y": 184.5
+    },
+    "infinity_settings": {
+     "name": "petroleum-gas",
+     "percentage": 1,
+     "temperature": 25,
+     "mode": "at-least"
+    }
+   },
+   {
+    "entity_number": 41,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 118.5,
+     "y": 162.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 42,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 119.5,
+     "y": 166.5
+    },
+    "direction": 12,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 43,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 119.5,
+     "y": 170.5
+    },
+    "direction": 12,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 44,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 119.5,
+     "y": 174.5
+    },
+    "direction": 12,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 45,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 119.5,
+     "y": 178.5
+    },
+    "direction": 12,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 46,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 119.5,
+     "y": 182.5
+    },
+    "direction": 12,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 47,
+    "name": "fast-inserter",
+    "position": {
+     "x": 121.5,
+     "y": 166.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 48,
+    "name": "fast-inserter",
+    "position": {
+     "x": 121.5,
+     "y": 170.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 49,
+    "name": "fast-inserter",
+    "position": {
+     "x": 121.5,
+     "y": 174.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 50,
+    "name": "fast-inserter",
+    "position": {
+     "x": 121.5,
+     "y": 178.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 51,
+    "name": "fast-inserter",
+    "position": {
+     "x": 121.5,
+     "y": 182.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 52,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 166.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 53,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 167.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 54,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 168.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 55,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 169.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 56,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 170.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 57,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 171.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 58,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 172.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 59,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 173.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 60,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 174.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 61,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 175.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 62,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 176.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 63,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 177.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 64,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 178.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 65,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 179.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 66,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 180.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 67,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 181.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 68,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 182.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 69,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 122.5,
+     "y": 183.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 70,
+    "name": "mdrn-ultimate-loader",
+    "position": {
+     "x": 122.5,
+     "y": 184.5
+    },
+    "direction": 8,
+    "type": "input"
+   },
+   {
+    "entity_number": 71,
+    "name": "void-chest",
+    "position": {
+     "x": 122.5,
+     "y": 185.5
+    },
+    "infinity_settings": {
+     "remove_unfiltered_items": true
+    }
+   },
+   {
+    "entity_number": 72,
+    "name": "fast-inserter",
+    "position": {
+     "x": 123.5,
+     "y": 166.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 73,
+    "name": "fast-inserter",
+    "position": {
+     "x": 123.5,
+     "y": 170.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 74,
+    "name": "fast-inserter",
+    "position": {
+     "x": 123.5,
+     "y": 174.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 75,
+    "name": "fast-inserter",
+    "position": {
+     "x": 123.5,
+     "y": 178.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 76,
+    "name": "fast-inserter",
+    "position": {
+     "x": 123.5,
+     "y": 182.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 77,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 125.5,
+     "y": 166.5
+    },
+    "direction": 4,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 78,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 125.5,
+     "y": 170.5
+    },
+    "direction": 4,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 79,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 125.5,
+     "y": 174.5
+    },
+    "direction": 4,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 80,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 125.5,
+     "y": 178.5
+    },
+    "direction": 4,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 81,
+    "name": "bob-chemical-plant-4",
+    "position": {
+     "x": 125.5,
+     "y": 182.5
+    },
+    "direction": 4,
+    "recipe": "plastic-bar",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 82,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 126.5,
+     "y": 162.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 83,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 160.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 84,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 162.5
+    }
+   },
+   {
+    "entity_number": 85,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 163.5
+    }
+   },
+   {
+    "entity_number": 86,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 164.5
+    }
+   },
+   {
+    "entity_number": 87,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 165.5
+    }
+   },
+   {
+    "entity_number": 88,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 166.5
+    }
+   },
+   {
+    "entity_number": 89,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 167.5
+    }
+   },
+   {
+    "entity_number": 90,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 168.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 91,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 169.5
+    }
+   },
+   {
+    "entity_number": 92,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 170.5
+    }
+   },
+   {
+    "entity_number": 93,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 171.5
+    }
+   },
+   {
+    "entity_number": 94,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 172.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 95,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 173.5
+    }
+   },
+   {
+    "entity_number": 96,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 174.5
+    }
+   },
+   {
+    "entity_number": 97,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 175.5
+    }
+   },
+   {
+    "entity_number": 98,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 176.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 99,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 177.5
+    }
+   },
+   {
+    "entity_number": 100,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 178.5
+    }
+   },
+   {
+    "entity_number": 101,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 179.5
+    }
+   },
+   {
+    "entity_number": 102,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 127.5,
+     "y": 180.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 103,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 181.5
+    }
+   },
+   {
+    "entity_number": 104,
+    "name": "pipe",
+    "position": {
+     "x": 127.5,
+     "y": 183.5
+    }
+   },
+   {
+    "entity_number": 105,
+    "name": "pipe",
+    "position": {
+     "x": 128.5,
+     "y": 160.5
+    }
+   },
+   {
+    "entity_number": 106,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 161.5
+    }
+   },
+   {
+    "entity_number": 107,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 162.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 108,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 166.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 109,
+    "name": "pipe",
+    "position": {
+     "x": 128.5,
+     "y": 167.5
+    }
+   },
+   {
+    "entity_number": 110,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 168.5
+    }
+   },
+   {
+    "entity_number": 111,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 170.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 112,
+    "name": "pipe",
+    "position": {
+     "x": 128.5,
+     "y": 171.5
+    }
+   },
+   {
+    "entity_number": 113,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 172.5
+    }
+   },
+   {
+    "entity_number": 114,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 174.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 115,
+    "name": "pipe",
+    "position": {
+     "x": 128.5,
+     "y": 175.5
+    }
+   },
+   {
+    "entity_number": 116,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 176.5
+    }
+   },
+   {
+    "entity_number": 117,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 178.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 118,
+    "name": "pipe",
+    "position": {
+     "x": 128.5,
+     "y": 179.5
+    }
+   },
+   {
+    "entity_number": 119,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 180.5
+    }
+   },
+   {
+    "entity_number": 120,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 128.5,
+     "y": 182.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 121,
+    "name": "pipe",
+    "position": {
+     "x": 128.5,
+     "y": 183.5
+    }
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}

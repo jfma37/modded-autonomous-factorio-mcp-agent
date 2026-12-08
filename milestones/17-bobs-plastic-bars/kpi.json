@@ -1,0 +1,44 @@
+{
+  "milestone": 17,
+  "name": "bobs plastic bars",
+  "timestamp": "2026-12-08 21:43:56",
+  "save": "factorio-testworld-bobs plastic bars.zip",
+  "game_version": "2.1.25",
+  "area": [
+    116.0,
+    160.0,
+    129.0,
+    186.0
+  ],
+  "output": {
+    "plastic-bar": {
+      "measured_per_s": 69.997,
+      "target_per_s": 69.6
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 10
+  },
+  "rated_max_power_kw": 6035.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe-to-ground": 43,
+    "pipe": 36,
+    "bob-ultimate-transport-belt": 18,
+    "bob-chemical-plant-4": 10,
+    "fast-inserter": 10,
+    "mdrn-ultimate-loader": 1,
+    "void-chest": 1
+  },
+  "width": 13,
+  "height": 26,
+  "footprint_tiles2": 338,
+  "belts": 18,
+  "pipes": 79,
+  "inserters": 10
+}
