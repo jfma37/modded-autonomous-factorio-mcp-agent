@@ -1,0 +1,42 @@
+{
+  "milestone": 4,
+  "name": "bobs lead plates",
+  "timestamp": "2026-12-08 20:52:31",
+  "save": "factorio-testworld-bobs lead plates.zip",
+  "game_version": "2.1.25",
+  "area": [
+    108.1,
+    -34.9,
+    120.9,
+    25.9
+  ],
+  "output": {
+    "bob-lead-plate": {
+      "measured_per_s": 50.024,
+      "target_per_s": 49.8
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 40
+  },
+  "rated_max_power_kw": 18108.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "bob-ultimate-transport-belt": 175,
+    "fast-inserter": 80,
+    "bob-electric-chemical-mixing-furnace-2": 40,
+    "creative-mod_inf-provider-chest": 2,
+    "mdrn-ultimate-loader": 2
+  },
+  "width": 13,
+  "height": 61,
+  "footprint_tiles2": 793,
+  "belts": 175,
+  "pipes": 0,
+  "inserters": 80
+}
