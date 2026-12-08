@@ -1,0 +1,50 @@
+{
+  "milestone": 14,
+  "name": "bobs carbon dioxide mediated oil processing",
+  "timestamp": "2026-12-08 21:42:07",
+  "save": "factorio-testworld-bobs carbon dioxide mediated oil processing.zip",
+  "game_version": "2.1.25",
+  "area": [
+    31.0,
+    160.0,
+    58.0,
+    215.0
+  ],
+  "output": {
+    "heavy-oil": {
+      "measured_per_s": 417.363,
+      "target_per_s": 418.0
+    },
+    "light-oil": {
+      "measured_per_s": 278.167,
+      "target_per_s": 278.0
+    },
+    "bob-sour-gas": {
+      "measured_per_s": 173.854,
+      "target_per_s": 174.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-oil-refinery-4": 10
+  },
+  "rated_max_power_kw": 13950.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 124,
+    "pipe-to-ground": 108,
+    "flare-stack": 36,
+    "bob-storage-tank-all-corners-4": 36,
+    "bob-oil-refinery-4": 10
+  },
+  "width": 27,
+  "height": 55,
+  "footprint_tiles2": 1485,
+  "belts": 0,
+  "pipes": 232,
+  "inserters": 0
+}
