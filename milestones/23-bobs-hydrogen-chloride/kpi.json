@@ -1,0 +1,41 @@
+{
+  "milestone": 23,
+  "name": "bobs hydrogen chloride",
+  "timestamp": "2026-12-08 21:51:46",
+  "save": "factorio-testworld-bobs hydrogen chloride.zip",
+  "game_version": "2.1.25",
+  "area": [
+    89.0,
+    249.0,
+    100.0,
+    289.0
+  ],
+  "output": {
+    "bob-hydrogen-chloride": {
+      "measured_per_s": 1046.85,
+      "target_per_s": 1044.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 12
+  },
+  "rated_max_power_kw": 5952.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 67,
+    "pipe-to-ground": 52,
+    "bob-chemical-plant-4": 12,
+    "bob-storage-tank-all-corners-4": 9
+  },
+  "width": 11,
+  "height": 40,
+  "footprint_tiles2": 440,
+  "belts": 0,
+  "pipes": 119,
+  "inserters": 0
+}
