@@ -34,3 +34,4 @@
 - 32 | 2026-12-08 22:05:59 | bobs carbon dioxide and limestone | bob-limestone 42.02/s (target 41.7), bob-carbon-dioxide 1047.34/s (target 1043.0) | `factorio-testworld-bobs carbon dioxide and limestone`
 - 33 | 2026-12-08 22:07:08 | bobs salt | bob-salt 74.82/s (target 74.5) | `factorio-testworld-bobs salt`
 - 34 | 2026-12-08 22:07:46 | bobs brine | bob-brine 279.83/s (target 278.0) | `factorio-testworld-bobs brine`
+- 35 | 2026-12-08 22:08:20 | bobs ammoniated brine | bob-ammoniated-brine 279.02/s (target 278.0) | `factorio-testworld-bobs ammoniated brine`

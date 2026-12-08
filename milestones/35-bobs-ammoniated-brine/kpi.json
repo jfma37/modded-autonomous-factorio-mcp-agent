@@ -1,0 +1,41 @@
+{
+  "milestone": 35,
+  "name": "bobs ammoniated brine",
+  "timestamp": "2026-12-08 22:08:20",
+  "save": "factorio-testworld-bobs ammoniated brine.zip",
+  "game_version": "2.1.25",
+  "area": [
+    91.0,
+    414.0,
+    102.0,
+    444.0
+  ],
+  "output": {
+    "bob-ammoniated-brine": {
+      "measured_per_s": 279.025,
+      "target_per_s": 278.0
+    }
+  },
+  "measurement": {
+    "warmup_game_s": 120,
+    "window_game_s": 60
+  },
+  "machines": {
+    "bob-chemical-plant-4": 8
+  },
+  "rated_max_power_kw": 3968.0,
+  "validator_errors": 0,
+  "unpowered": 0,
+  "entities": {
+    "pipe": 47,
+    "pipe-to-ground": 36,
+    "bob-storage-tank-all-corners-4": 9,
+    "bob-chemical-plant-4": 8
+  },
+  "width": 11,
+  "height": 30,
+  "footprint_tiles2": 330,
+  "belts": 0,
+  "pipes": 83,
+  "inserters": 0
+}
