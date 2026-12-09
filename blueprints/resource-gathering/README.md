@@ -1,0 +1,33 @@
+# Resource gathering arrays
+
+Replaces the temporary infinity chests that fed the smelting and chemicals blueprints with real mining. Everything is built in `factorio-testworld` (Editor Extensions scenario). Done so far: copper, iron, coal, stone.
+
+## The array blueprint
+
+`ore drilling.txt`: 72 `bob-mining-drill-4` ("Electric mining drill 5": speed 8, 5x5 area, 8 module slots) in 4 columns of 18, two drills per belt tile row, 4 `bob-ultimate-transport-belt` outputs on the east edge. Footprint about 29 x 33 tiles. Each drill holds 8 `creative-mod_super-speed-module` (+2000% speed).
+
+## Method (same for every ore)
+
+1. **Patch:** paint the ore's *infinite* variant (`creative-mod_infinite-<ore>`), square brush 30, intensity 8000 (amount 8000 per tile), a little larger than the array.
+2. **Array:** top-left of the first array is 90 tiles north and 90 tiles west of the top-left corner of "bobs copper plates-ores" (x -82, y -125). Each next array sits 30 tiles further west on the same row (pitch 59): copper x -82, iron -141, coal -200, stone -259.
+3. **Modules:** importing a blueprint by script does not fill its module requests, so the 8 modules are inserted into each drill in the same step as the import.
+4. **Power:** Editor Extensions super substations in the gaps between arrays, wired to the one network (single infinity accumulator).
+5. **Feed lines:** the 4 output belts leave east. The bottom belt turns south first, the next one a few tiles later, and so on (staircase), so lines never cross. Lines then run as rows with 4 tiles between parallel lines, and drop to the input points as vertical legs. The farthest target takes the upper row, so legs do not cross either. Undergrounds are used only to hop real obstacles (the copper trunk, or a blueprint edge at an input). The old chest and loader at each input is replaced by belts.
+6. **Check:** every furnace/plant of the fed blueprint is working, the production rate equals the blueprint's nominal rate, and the belts at the inputs carry only the right ore.
+
+## Results
+
+| Array | Ore | Feeds | Result |
+|---|---|---|---|
+| copper | copper-ore | copper plates-ores (6 inputs), copper plates-oxide (2 inputs) via 4 splitters | 198 ore/s, 206 plate/s |
+| iron | iron-ore | iron plates (2 inputs), ferric chloride (2 inputs) | 35.0 plate/s |
+| coal | coal | carbon (2 inputs, 2 of the 4 array belts used) | 56.0 carbon/s |
+| stone | stone | carbon dioxide and limestone (4 inputs) | 42.0 limestone/s |
+
+Supply exceeds demand in every case (belts back up, many drills wait), so no blueprint starves.
+
+## Lessons
+
+- Do not route lines with a path-search tool: it produced short underground hops everywhere and ran between blueprints. Plan rows and legs by hand and use undergrounds only at obstacles.
+- Check each input before replacing it: some chests have pipes directly above them (ferric chloride, carbon), so those inputs are entered from the side.
+- Substations placed by `place_power` include trunk extras; keep only those that cover the arrays and keep the network wired.
