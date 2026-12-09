@@ -59,3 +59,12 @@
 - 41.13 | 2026-12-09 13:24:04 | all arrays moved 300 tiles north, rerouted with splitter taps | `factorio-testworld-resource arrays north 300`
 - 41.14 | 2026-12-09 13:31:56 | routing below the arrays instead of a north bus, arrays reordered | `factorio-testworld-resource arrays below`
 - 41.15 | 2026-12-09 14:10:50 | water (192 offshore pumps) and crude oil (64 pumpjacks) arrays, continuous pipes, inline Pump 4 | `factorio-testworld-water and crude oil`
+
+## Connection saves (milestone 42: products travel between the blocks)
+
+- 42.01 | 2026-12-09 19:07 | pure water pipes and salt belt | `factorio-testworld-connections 1 pure water and salt`
+- 42.02 | 2026-12-09 19:26 | chlorine, hydrogen and oxygen pipes | `factorio-testworld-connections 2 chlorine hydrogen oxygen`
+- 42.03 | 2026-12-09 19:36 | nitrogen, ammonia, hydrogen peroxide and nitric loops | `factorio-testworld-connections 3 nitrogen group`
+- 42.04 | 2026-12-09 19:53 | brine, CO2, bicarbonate, carbonate and cobalt oxide | `factorio-testworld-connections 4 soda chain`
+- 42.05 | 2026-12-09 20:13 | HCl, limestone belts and the oil chain | `factorio-testworld-connections 6 hcl limestone oil`
+- 42.06 | 2026-12-09 21:05 | calcium chloride, carbon, alumina, sodium hydroxide, silicon, tin, lead and iron belts; limestone re-routed; all 40 blocks working | `factorio-testworld-connections 8 smelting inputs and last belts`
