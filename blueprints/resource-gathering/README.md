@@ -1,6 +1,6 @@
 # Resource gathering arrays
 
-Replaces the temporary infinity chests that fed the smelting and chemicals blueprints with real mining. Everything is built in `factorio-testworld` (Editor Extensions scenario). Done so far: copper, iron, coal, stone.
+Replaces the temporary infinity chests that fed the smelting and chemicals blueprints with real mining. Everything is built in `factorio-testworld` (Editor Extensions scenario). Done so far: copper, iron, coal, stone, tin.
 
 ## The array blueprint
 
@@ -9,7 +9,7 @@ Replaces the temporary infinity chests that fed the smelting and chemicals bluep
 ## Method (same for every ore)
 
 1. **Patch:** paint the ore's *infinite* variant (`creative-mod_infinite-<ore>`), square brush 30, intensity 8000 (amount 8000 per tile), a little larger than the array.
-2. **Array:** top-left of the first array is 90 tiles north and 90 tiles west of the top-left corner of "bobs copper plates-ores" (x -82, y -125). Each next array sits 30 tiles further west on the same row (pitch 59): copper x -82, iron -141, coal -200, stone -259.
+2. **Array:** top-left of the first array is 90 tiles north and 90 tiles west of the top-left corner of "bobs copper plates-ores" (x -82, y -125). Each next array sits 30 tiles further west on the same row (pitch 59): copper x -82, iron -141, coal -200, stone -259, tin -318.
 3. **Modules:** importing a blueprint by script does not fill its module requests, so the 8 modules are inserted into each drill in the same step as the import.
 4. **Power:** Editor Extensions super substations in the gaps between arrays, wired to the one network (single infinity accumulator).
 5. **Feed lines:** the 4 output belts leave east. The bottom belt turns south first, the next one a few tiles later, and so on (staircase), so lines never cross. Lines then run as rows with 4 tiles between parallel lines, and drop to the input points as vertical legs. The farthest target takes the upper row, so legs do not cross either. Undergrounds are used only to hop real obstacles (the copper trunk, or a blueprint edge at an input). The old chest and loader at each input is replaced by belts.
@@ -23,8 +23,12 @@ Replaces the temporary infinity chests that fed the smelting and chemicals bluep
 | iron | iron-ore | iron plates (2 inputs), ferric chloride (2 inputs) | 35.0 plate/s |
 | coal | coal | carbon (2 inputs, 2 of the 4 array belts used) | 56.0 carbon/s |
 | stone | stone | carbon dioxide and limestone (4 inputs) | 42.0 limestone/s |
+| tin | bob-tin-ore | tin plates (4 inputs, one array belt each) | 125 ore/s, 124.95 plate/s |
 
 Supply exceeds demand in every case (belts back up, many drills wait), so no blueprint starves.
+
+### Tin: north bus
+Farther-west arrays send their lines over the north instead of down the west side: each output belt turns north in the gap east of the array (legs 4 tiles apart, leftmost leg farthest north), runs east along rows y -131.5 to -143.5 above every other array, and drops straight down at its input x. No undergrounds were needed.
 
 ## Lessons
 
