@@ -124,4 +124,6 @@ On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
 - `save-now.cmd` saves without stopping
 - `stop-server.cmd` saves and quits
 
+> **Steam:** if the game was downloaded and is played through Steam, keep Steam open (unless that is really not possible) while using these commands. With Steam closed, rejoining a session after a period of time can run into issues.
+
 Record a finished block with `python agent/tools/testworld.py complete-milestone` (see the workflow notes).
