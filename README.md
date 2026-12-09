@@ -111,6 +111,7 @@ Every by-product has a use or a sink, because a blocked output stops the machine
 |---|---|
 | `blueprints/components/` | Component blueprint book |
 | `blueprints/intermediates/` | Smelting and chemicals blueprint books |
+| `blueprints/resource-gathering/` | Ore drilling blueprint: a realistic resource supply, to be used instead of infinity chests |
 | `data/` | `all-items.json` (recipe and item export), its index, the factory planner export |
 | `analysis/` | Calculation reports |
 | `milestones/` | One folder per accepted block (blueprint, KPIs) and `TIMELINE.md` |
