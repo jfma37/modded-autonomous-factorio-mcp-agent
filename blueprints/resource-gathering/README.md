@@ -1,6 +1,6 @@
 # Resource gathering arrays
 
-Replaces the temporary infinity chests that fed the smelting and chemicals blueprints with real mining. Everything is built in `factorio-testworld` (Editor Extensions scenario). Done so far: copper, iron, coal, stone, tin, lead, gold, quartz.
+Replaces the temporary infinity chests that fed the smelting and chemicals blueprints with real mining. Everything is built in `factorio-testworld` (Editor Extensions scenario). Done so far: copper, iron, coal, stone, tin, lead, gold, quartz, silver.
 
 ## The array blueprint
 
@@ -9,7 +9,7 @@ Replaces the temporary infinity chests that fed the smelting and chemicals bluep
 ## Method (same for every ore)
 
 1. **Patch:** paint the ore's *infinite* variant (`creative-mod_infinite-<ore>`), square brush 30, intensity 8000 (amount 8000 per tile), a little larger than the array.
-2. **Array:** top-left of the first array is 90 tiles north and 90 tiles west of the top-left corner of "bobs copper plates-ores" (x -82, y -125). Each next array sits 30 tiles further west on the same row (pitch 59): copper x -82, iron -141, coal -200, stone -259, tin -318, lead -377, gold -436, quartz -495.
+2. **Array:** top-left of the first array is 90 tiles north and 90 tiles west of the top-left corner of "bobs copper plates-ores" (x -82, y -125). Each next array sits 30 tiles further west on the same row (pitch 59): copper x -82, iron -141, coal -200, stone -259, tin -318, lead -377, gold -436, quartz -495, silver -554.
 3. **Modules:** importing a blueprint by script does not fill its module requests, so the 8 modules are inserted into each drill in the same step as the import.
 4. **Power:** Editor Extensions super substations in the gaps between arrays, wired to the one network (single infinity accumulator).
 5. **Feed lines:** the 4 output belts leave east. The bottom belt turns south first, the next one a few tiles later, and so on (staircase), so lines never cross. Lines then run as rows with 4 tiles between parallel lines, and drop to the input points as vertical legs. The farthest target takes the upper row, so legs do not cross either. Undergrounds are used only to hop real obstacles (the copper trunk, or a blueprint edge at an input). The old chest and loader at each input is replaced by belts.
@@ -27,6 +27,7 @@ Replaces the temporary infinity chests that fed the smelting and chemicals bluep
 | lead | bob-lead-ore | lead plates (2 inputs, 2 of the 4 array belts used) | 49.7 ore/s, 50.0 plate/s |
 | gold | bob-gold-ore | gold plates (2 inputs, 2 of the 4 array belts used) | 27.8 ore/s, 27.5 plate/s |
 | quartz | bob-quartz | quartz inputs (2 on the first row, 2 of the 4 array belts used) | 26.3 quartz/s, all consumers working |
+| silver | bob-silver-ore | silver ore (1 input of the second row, 1 of the 4 array belts used) | 9.8 ore/s, furnaces working |
 
 Supply exceeds demand in every case (belts back up, many drills wait), so no blueprint starves.
 
@@ -38,6 +39,9 @@ Gold feeds a mid-factory blueprint, so its two lines go down the west side (legs
 
 ### Quartz and rutile: north bus, second tier
 Quartz and rutile also take the north bus, on rows above lead (y -155.5 to -167.5). Rows are ordered by the x of their input, not by array, so no row passes over a leg that drops at a smaller x: q187 -167.5, q171 -163.5, r164 -159.5, r148 -155.5. The two rutile rows therefore have to cross the two quartz legs: one underground pair per row covers both legs (real crossing, 6 tiles).
+
+### Silver and bauxite: west corridor, band rows
+Silver and bauxite feed the second smelting row, so their lines go down the west side and east along the free band under the first row at rows y 43.5 (silver, farthest input), 47.5 and 51.5 (bauxite). Each row hops once under each of the gold, stone, coal, iron and copper leg groups it crosses (5 hops per row, real crossings), then drops to its input at y 70.5.
 
 ## Lessons
 
