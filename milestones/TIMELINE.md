@@ -40,3 +40,4 @@
 - 38 | 2026-12-08 22:11:53 | bobs sodium cobaltate and carbon dioxide and oxygen | bob-sodium-cobaltate 8.76/s (target 8.65), bob-oxygen 350.27/s (target 346.0), bob-carbon-dioxide 262.73/s (target 259.0) | `factorio-testworld-bobs sodium cobaltate and carbon dioxide and oxygen`
 - 39 | 2026-12-08 22:17:04 | bobs carbon | carbon 56.07/s (target 55.6) | `factorio-testworld-bobs carbon`
 - 40 | 2026-12-08 22:18:33 | bobs steel plates | steel-plate 1.25/s (target 1.2) | `factorio-testworld-bobs steel plates`
+- 41 | 2026-12-09 | resource gathering | 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feeding all 34 ore and 5 fluid inputs, no infinity chests left | `milestones/41-resource-gathering/kpi.md`
