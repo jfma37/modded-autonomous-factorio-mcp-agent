@@ -35,6 +35,19 @@ Replaces the temporary infinity chests that fed the smelting and chemicals bluep
 
 All 34 inputs carry only the right ore and every consumer is working. Supply exceeds demand in every case (belts back up, many drills wait), so no blueprint starves. Total: about 13,600 belt, underground and splitter entities for the routing.
 
+## Water and crude oil
+
+Blueprints: `water pumps.txt` (192 `offshore-pump` on 16 painted water blocks, one `bob-pump-4` output) and `crude oil pumpjacks.txt` (64 `bob-pumpjack-3` on one `crude-oil` resource each, one `bob-pump-4` output).
+
+- **Placement.** The water array stands where the blueprint was saved: x -747..-704, y -338..-297, exactly 30 tiles west of the stone patch and on the same row as the ore arrays. The oil array is 30 tiles west of the water array (x -810..-777, y -338..-309), shifted from its saved position (x -1030) to keep the same spacing and row.
+- **Painting.** Water: the 7x7 interior of each 10x10 pump block (784 `water` tiles); the pumps stand on land at the block edges and face the water. Oil: one `crude-oil` resource (amount 300000, 100% yield) under each pumpjack centre. Pipes and pumps come from the blueprints.
+- **Power.** One super substation per array (water pump at x -687, oil at x -793), chained by hand with two more in between; a chain of 21 more along x -741 and y 203 powers the inline pumps.
+- **Pipes.** Continuous `pipe` everywhere; `pipe-to-ground` only where a belt or pipe is in the way (a hop is only allowed when the next tile is an obstacle and the whole obstructed run is skipped). The old infinity pipes at the five inputs are replaced by plain pipes.
+  - Oil, 1,276 entities: down x -778 (468 tiles), east along y 159 (4 one-tile hops under the stone, coal, gold and iron legs) to the refinery input at (8.5, 159.5), then 31 tiles east along y 158 to the second input (38.5, 159.5).
+  - Water, 1,613 entities: down x -705 (one hop under the oil row), east along y 248 (2 hops under legs) to (8.5, 248.5); a branch down x -2 (one hop under the coal row) and east along y 399/400 to (45.5, 413.5); a second branch east along y 410 (one hop under a coal drop) to (199.5, 413.5).
+- **Pump 4 every 200 tiles.** At most 189 pipe entities (an underground pair counts two) between pumps. Oil: 6 inline pumps (x -777.5 at y -118 and 72, then y 159.5 at x -675, -482, -291, -101). Water: 8 inline pumps (x -704.5 at y -107 and 83, then y 248.5 at x -677, -485, -295, -105, then (-1.5, 335) and (114, 410.5) on the branches).
+- **Check.** Crude oil or water arrives at every input pipe, all 14 inline pumps and both array pumps work, all 734 working machines of the factory keep working, and fluid production matches consumption.
+
 ## Lessons
 
 - Do not route lines with a path-search tool: it produced short underground hops everywhere and ran between blueprints. Plan rows and legs by hand and use undergrounds only at obstacles.
