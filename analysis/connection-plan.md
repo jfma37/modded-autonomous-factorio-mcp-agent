@@ -1,4 +1,4 @@
-# Connecting the intermediate blocks: plan (nothing built yet)
+# Connecting the intermediate blocks: plan and build log
 
 Goal: every intermediate product travels from the block that makes it to the blocks that use it, and the temporary input chests, infinity pipes and void chests are removed. Rates are per second for one module at 0.2/s (the "copies" of the [upstream analysis](upstream-analysis.md) times each block's full-rate input and output). Positions are the ports found in the live `factorio-testworld` (second smelting row already includes +25 y).
 
@@ -138,3 +138,48 @@ After each step: all machines of the factory still working, every changed input 
 - **Re-routed limestone (I5b).** The step 5 limestone line to copper oxide never delivered: its first hop landed turning at (-5, 62) (an underground exit cannot turn) and a second hop at x 2 spanned the salt line's underground belts. Re-planned with a router that checks underground belts (no turning at a landing, no hop endpoint inside another hop on the same axis, no hop over another underground belt on that line). 164 entities.
 - **Check.** A world-wide scan pairs every underground belt: 370 entities, 184 pairs, 0 hop conflicts. Two unpaired inputs, (19, 121) and (119, 436), are part of the owner's blueprints and were left alone.
 - **Lessons.** (1) A router waypoint that lands on a hop exit must not turn there. (2) Underground belts of opposite direction on the same line break pairing when one sits inside the other's span; the planner now reads every underground belt of the world before routing. (3) A shared output with two consumers needs the surplus drain behind the last consumer, as the sink stays part of the design.
+
+### Step 9: everything re-laid as tidy lanes (done 2026-12-09, Save as `connections 9 tidy lanes`)
+
+The owner found the step 1 to 8 routing messy (each line routed on its own, bends everywhere) and asked for the same style as the resource gathering: fixed lanes, straight streets, splitter taps, easy to extend when the factory scales. All 8,472 connection entities were removed (the blueprints, the ore, water and crude lines, the intended sinks and the port drains stayed) and every network was rebuilt from one plan: 9,662 entities (6,070 belts, 244 underground belts, 25 splitters, 3,208 pipes, 108 pipe-to-ground, 7 Pump 4), 5 surplus drains and the sodium hydroxide sink.
+
+![Lane layout](connection-lanes.png)
+
+Picture: orange belts, green pipes, red underground belts, yellow splitters, pale green pipe-to-ground, blue pumps, grey blocks, dark blue ore and water lines.
+
+**Layout rules.**
+
+- Each network has its own street (a straight vertical run) and its own lane (a straight horizontal run in the band above the consumers). Consumers are fed by real splitter taps on the lane; the last consumer is the lane end.
+- Streets are bundled side by side at pitch 2 (pipes need one free tile from any other fluid). The order inside a bundle is chosen so that lanes leaving a bundle do not cross the others; where a crossing cannot be avoided, the whole bundle is crossed by one underground pass instead of one per line.
+- Where an ore input sits right next to a carbon input (titanium, silicon plates, copper oxide), a tap from one side cannot reach it, so the lane ends in a tee: an S-facing splitter with one leg going west and one going east.
+- Fluid ports approached by a pipe-to-ground pair may use the port tile itself as the pair end, which keeps the short port branches straight.
+
+**Streets and lanes.**
+
+| Network | Street | Lane (consumers) |
+|---|---|---|
+| Limestone | west street x -10 | y 55 (copper oxide 12, 27) |
+| Limestone to calcium chloride | west street x -6 | y 235 (110, 122) |
+| Carbon to copper oxide | west street x -12 | tee at x 19, y 47 (11, 28) |
+| Salt | west street x -14 | y 243, splitter at (37, 249) (29, 43); brine branch x 60, y 392 (68, 78) |
+| CO2 to CO2 oil processing | west street x -8 (pipe) | y 152 (37, 56), drain at (61, 152) |
+| Carbon to the smelting row | east bus x 238 | y -56, tees for silicon (179), titanium (156) and aluminum (134) |
+| Alumina | east bus x 237 | y -48 (140, 128) |
+| Calcium chloride | gap x 104, east bus x 236 | y -44, tees for silicon (179) and titanium (155) |
+| Iron | y 45, east bus x 240 | y 405 (steel 232) |
+| Sodium hydroxide | gaps x 47, 62, 56 | y 55 (52, 38), sink at the lane end (34, 55) |
+| Silicon plate, lead, tin | x 179, x 114, x 80 and 95 | y 47 (71, 59), y 55 (92, 78), straight drops |
+| Silicon powder | y 134, street x 130 | y 334 (108, 96) |
+| Cobalt oxide | y 130, street x 190 | y 394 (183, 165) |
+| Bicarbonate, sodium carbonate | x 132, x 158 | y 396 (138, 154), y 398 (166, 182) |
+| Chlorine | x 24 | y 146 (plastic 116); y 240 (HCl 89, gold 157) |
+| Hydrogen | x 22 north and south, x 85 | collector y 316; y 136 to copper oxide; x 30 ammonia; x 85 HCl and H2O2 |
+| Pure water | x 4 | y 245 (27, 56); y 330, x 64, y 396 (brine 66); carbonate and nitric outputs join |
+| Oxygen A, B, C | x 82; x 3 and 44; y 446 and x 234 | y 151 (sulfuric 90); y 342 (nitric 51, 50, H2O2 71); steel 233; drains at each lane end |
+| Nitrogen, ammonia, H2O2 | x 6; y 382 and x 42; y 376 and x 46 | y 340 (30, 94); ammoniated brine 91, nitric 50; nitric 50 |
+| Oil chain | sour gas y 218 and x 66; heavy oil x 64 | heavy oil y 149 (139, 160); petroleum gas y 153 (plastic 117); hydrogen sulfide y 157 (sulfuric 89) |
+| Soda chain fluids | short | brine y 449, ammoniated brine y 446, CO2 y 406 (bicarbonate 112, drain at 109) |
+
+**Check.** Planned layout validated before building (no overlap, no belt feeding another network, every underground and pipe-to-ground paired, no pipe touching another fluid). In the world: every pipe network holds exactly one fluid and every port is filled, all underground belts pair except the two owner's blueprint ones, every source belt is fed by its block, and all 40 blocks have working machines. Machines that wait are the ones fed below their full rate at 0.2/s (plastic waits on petroleum gas, the sweetening on sour gas).
+
+**Lessons.** (1) Planning every network as a lane and street first, then all the drops last, lets each drop pass under the lanes it crosses with one underground pair. (2) Sixteen belts of the old cobalt oxide line at x 5 (y 217 to 231 and 386 to 387) were empty and had been counted as ore line; they were found by the underground pairing scan and removed. (3) The carbonate output starts one tile further east than recorded (137, 424): the block belt turns there.
