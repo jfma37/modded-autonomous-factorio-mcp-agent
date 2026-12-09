@@ -101,3 +101,13 @@ After each step: all machines of the factory still working, every changed input 
 - **Oxygen A, B, C (F4).** A: water electrolysis to sulfuric via the gap x 82 (193 entities, 1 pump). B: nitrogen block to the two nitric inputs and H2O2 (140 entities). C: cobaltate block to the steel input along y 453 and x 236 (192 entities, 1 pump). Each line ends in a surplus stub drain (infinity pipe, at-most) after the last consumer. 19 temporary infinity pipes replaced.
 - **Check.** HCl block 12/12 working, sulfuric, steel, plastic, gold, copper oxide working. H2O2 and the nitric chain still wait for the nitrogen block (nitrogen has no consumer yet, so the nitrogen block, which also makes the oxygen, is throttled): step 3.
 - **Lesson.** A 0% "exactly" drain at the end of a consumer line starves the consumers (pipe level near zero never fills a machine box). Stub drains use "at-most" to keep a line level.
+
+### Step 3: nitrogen group (done 2026-12-09, Save as `connections 3 nitrogen group`)
+
+- **Nitrogen (F6)**: from (7, 361) up the west edge, east along y 341 above the row to the ammonia input (30, 347), and on to silicon nitride (94, 344). 107 entities, several short hops under the oxygen and hydrogen lines.
+- **Ammonia (F7)**: from (31, 379) east along y 382, up the gap x 42 to the nitric chain input (50, 347), and a branch along y 382 and down x 91 to the ammoniated brine input (91, 413). 128 entities.
+- **Hydrogen peroxide (F8)**: from (74, 367) below the nitric chain and up the gap x 44 to (50, 367). 63 entities.
+- **Nitric loops (F9)**: nitric oxide (50, 351) to (50, 358) and nitrogen dioxide (50, 362) to (50, 369), 13 entities each, closed with pipes inside the gap and a hop under the oxygen line.
+- **Pure water (F1 rest)**: the nitric chain pure water output (55, 344) goes east on y 343, down x 63 with a hop under the H2O2 and ammonia lines, and joins the pure water line to brine at (62, 395). 56 entities.
+- **Check**: nitrogen, ammonia, silicon nitride, brine and ammoniated brine blocks working; the nitric chain starts once its oxygen and H2O2 arrive (nitric acid made).
+- **Lesson**: the router must never re-enter a tile of its own route (a hop landing was reused and created a pipe on a pipe-to-ground, which broke the nitric oxide loop). Fixed by hand; one similar overlap in the oxygen A line at (82, 159) works and is left as it is.
