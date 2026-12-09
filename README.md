@@ -8,7 +8,8 @@ A modded Factorio 2.1 factory used as a small, fully measurable model of a manuf
 |---|---|
 | Recipe and demand analysis for one 0.2/s module | Done, calculated ([analysis](analysis/upstream-analysis.md)) |
 | Smelting (12) and chemical (28) blueprints | Built and measured, each on its own ([milestones](milestones/TIMELINE.md)) |
-| Connections between those blocks | Not built |
+| Connections from the resource arrays to the smelting and chemical blocks | Built (all 34 ore and 5 fluid inputs, see below) |
+| Connections between the smelting and chemical blocks themselves | Not built |
 | Real resource extraction (mining, pumping) | Built and measured: 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feed all 34 ore and 5 fluid inputs ([milestone 41](milestones/41-resource-gathering/kpi.md), [method](blueprints/resource-gathering/README.md)) |
 | Component blueprints and final assembly | Not built |
 | End-to-end 0.2/s, then 1.0/s | Not measured |
