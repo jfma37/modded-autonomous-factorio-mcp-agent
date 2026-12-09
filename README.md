@@ -8,12 +8,13 @@ A modded Factorio 2.1 factory used as a small, fully measurable model of a manuf
 |---|---|
 | Recipe and demand analysis for one 0.2/s module | Done, calculated ([analysis](analysis/upstream-analysis.md)) |
 | Smelting (12) and chemical (28) blueprints | Built and measured, each on its own ([milestones](milestones/TIMELINE.md)) |
-| Connections between those blocks | Not built |
-| Real resource extraction (mining, pumping) | Planning |
+| Connections from the resource arrays to the smelting and chemical blocks | Built (all 34 ore and 5 fluid inputs, see below) |
+| Connections between the smelting and chemical blocks themselves | Not built |
+| Real resource extraction (mining, pumping) | Built and measured: 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feed all 34 ore and 5 fluid inputs ([milestone 41](milestones/41-resource-gathering/kpi.md), [method](blueprints/resource-gathering/README.md)) |
 | Component blueprints and final assembly | Not built |
 | End-to-end 0.2/s, then 1.0/s | Not measured |
 
-Inputs to each block currently come from unlimited test sources and outputs go to void sinks. The measured rates show what each block can do, not what the connected chain delivers.
+Raw inputs (ores, water, crude oil) now come from real mining and pumping arrays on infinite patches; intermediate inputs still come from unlimited test sources, and outputs go to void sinks. The measured rates show what each block can do, not what the connected chain delivers.
 
 Totals for the 40 built blocks: 678 production machines, 1,215 inserters, 3,058 belt entities, 2,638 pipe and pump entities, 22,644 tiles² (sum of each block's bounding box) and 597 MW rated maximum power.
 

@@ -40,3 +40,22 @@
 - 38 | 2026-12-08 22:11:53 | bobs sodium cobaltate and carbon dioxide and oxygen | bob-sodium-cobaltate 8.76/s (target 8.65), bob-oxygen 350.27/s (target 346.0), bob-carbon-dioxide 262.73/s (target 259.0) | `factorio-testworld-bobs sodium cobaltate and carbon dioxide and oxygen`
 - 39 | 2026-12-08 22:17:04 | bobs carbon | carbon 56.07/s (target 55.6) | `factorio-testworld-bobs carbon`
 - 40 | 2026-12-08 22:18:33 | bobs steel plates | steel-plate 1.25/s (target 1.2) | `factorio-testworld-bobs steel plates`
+- 41 | 2026-12-09 | resource gathering | 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feeding all 34 ore and 5 fluid inputs, no infinity chests left | `milestones/41-resource-gathering/kpi.md`
+
+## Resource gathering saves (steps of milestone 41)
+
+- 41.01 | 2026-12-09 12:43:59 | copper, iron, coal and stone arrays with feed lines | `factorio-testworld-resource arrays copper iron coal stone`
+- 41.02 | 2026-12-09 12:52:23 | tin array | `factorio-testworld-resource array tin`
+- 41.03 | 2026-12-09 12:52:36 | lead array | `factorio-testworld-resource array lead`
+- 41.04 | 2026-12-09 12:52:48 | gold array | `factorio-testworld-resource array gold`
+- 41.05 | 2026-12-09 13:02:49 | quartz array | `factorio-testworld-resource array quartz`
+- 41.06 | 2026-12-09 13:03:02 | silver array | `factorio-testworld-resource array silver`
+- 41.07 | 2026-12-09 13:03:14 | bauxite array | `factorio-testworld-resource array bauxite`
+- 41.08 | 2026-12-09 13:03:26 | rutile array | `factorio-testworld-resource array rutile`
+- 41.09 | 2026-12-09 13:07:08 | quartz: third line to the second-row input | `factorio-testworld-resource array quartz-2`
+- 41.10 | 2026-12-09 13:07:20 | silver: band rows corrected | `factorio-testworld-resource array silver-2`
+- 41.11 | 2026-12-09 13:07:32 | bauxite: band rows corrected | `factorio-testworld-resource array bauxite-2`
+- 41.12 | 2026-12-09 13:07:44 | rutile: band rows corrected | `factorio-testworld-resource array rutile-2`
+- 41.13 | 2026-12-09 13:24:04 | all arrays moved 300 tiles north, rerouted with splitter taps | `factorio-testworld-resource arrays north 300`
+- 41.14 | 2026-12-09 13:31:56 | routing below the arrays instead of a north bus, arrays reordered | `factorio-testworld-resource arrays below`
+- 41.15 | 2026-12-09 14:10:50 | water (192 offshore pumps) and crude oil (64 pumpjacks) arrays, continuous pipes, inline Pump 4 | `factorio-testworld-water and crude oil`
