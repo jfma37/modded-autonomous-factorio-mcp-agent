@@ -26,9 +26,9 @@ Replaces the temporary infinity chests that fed the smelting and chemicals bluep
 | tin | bob-tin-ore | tin plates (4 inputs, one array belt each) | 125 ore/s, 124.95 plate/s |
 | lead | bob-lead-ore | lead plates (2 inputs, 2 of the 4 array belts used) | 49.7 ore/s, 50.0 plate/s |
 | gold | bob-gold-ore | gold plates (2 inputs, 2 of the 4 array belts used) | 27.8 ore/s, 27.5 plate/s |
-| quartz | bob-quartz | quartz inputs (2 on the first row, 2 of the 4 array belts used) | 26.3 quartz/s, all consumers working |
-| silver | bob-silver-ore | silver ore (1 input of the second row, 1 of the 4 array belts used) | 9.8 ore/s, furnaces working |
-| bauxite | bob-bauxite-ore | bauxite ore (2 inputs of the second row, 2 of the 4 array belts used) | 19.8 ore/s, furnaces working |
+| quartz | bob-quartz | quartz inputs (2 on the first row via the north bus, 1 on the second row via the band; 3 of the 4 array belts used) | 36.6 quartz/s, all consumers working |
+| silver | bob-silver-ore | silver ore (1 input of the second row, 1 of the 4 array belts used) | 10.2 ore/s, furnaces working |
+| bauxite | bob-bauxite-ore | bauxite ore (2 inputs of the second row, 2 of the 4 array belts used) | 20.1 ore/s, furnaces working |
 | rutile | bob-rutile-ore | rutile ore (2 first-row inputs, 2 of the 4 array belts used) | 8.7 ore/s, consumers working |
 
 Supply exceeds demand in every case (belts back up, many drills wait), so no blueprint starves.
@@ -43,7 +43,7 @@ Gold feeds a mid-factory blueprint, so its two lines go down the west side (legs
 Quartz and rutile also take the north bus, on rows above lead (y -155.5 to -167.5). Rows are ordered by the x of their input, not by array, so no row passes over a leg that drops at a smaller x: q187 -167.5, q171 -163.5, r164 -159.5, r148 -155.5. The two rutile rows therefore have to cross the two quartz legs: one underground pair per row covers both legs (real crossing, 6 tiles).
 
 ### Silver and bauxite: west corridor, band rows
-Silver and bauxite feed the second smelting row, so their lines go down the west side and east along the free band under the first row at rows y 43.5 (silver, farthest input), 47.5 and 51.5 (bauxite). Each row hops once under each of the gold, stone, coal, iron and copper leg groups it crosses (5 hops per row, real crossings), then drops to its input at y 70.5.
+Silver and bauxite feed the second smelting row, so their lines go down the west side and east along the free band under the first row at rows y 43.5 (the third quartz line, farthest input at x 111.5), 47.5 (silver), 51.5 and 55.5 (bauxite). Row y 40.5 and above is blocked by the tin and lead furnaces at x 74 to 108, so the band starts at 43.5. Each row hops once under each of the gold, stone, coal, iron and copper leg groups it crosses (5 hops per row, real crossings), then drops to its input at y 70.5.
 
 ## Lessons
 
