@@ -239,8 +239,24 @@ def serve():
     print("server stopped, work saved in", WORLD_SAVE)
 
 
+def player_name() -> str:
+    """The one name the client joins with, kept in config/player-name.txt (local, not in git)."""
+    f = GAME / "config" / "player-name.txt"
+    return f.read_text(encoding="utf-8").strip() if f.exists() else ""
+
+
 def play():
-    """Client of the test copy. It needs its own write folder, or it clashes with the server's lock."""
+    """Client of the test copy. It needs its own write folder, or it clashes with the server's lock.
+
+    Without Steam running the client has no name and the server makes a new, empty character for it,
+    so the name is fixed here: the world keeps the same character, inventory and editor mode.
+    """
+    name = player_name()
+    if name:
+        (GAME / "client-data").mkdir(exist_ok=True)
+        (GAME / "client-data" / "player-data.json").write_text(json.dumps({"service-username": name}))
+    else:
+        print("warning: no config/player-name.txt, the client joins under whatever name Steam gives it")
     cfg = GAME / "config" / "config-client.ini"
     if not cfg.exists():
         # absolute paths: __PATH__executable__ would point into Steam if Steam relaunched the game
@@ -300,11 +316,49 @@ def save_now(r: Rcon = None, world: Path = WORLD_SAVE):
     raise SystemExit(f"NOT confirmed: {world.name} did not change")
 
 
+def give_books(r: Rcon = None, player: str = ""):
+    """Put the blueprint books from blueprints/ into a player's inventory in the running world.
+
+    Nothing is deleted or built; a book whose label the inventory already has is not added twice.
+    """
+    r = r or Rcon("127.0.0.1", PORT, password())
+    player = player or player_name()
+    if not player:
+        raise SystemExit("give-books: no player name (config/player-name.txt)")
+    if lua(r, f'rcon.print(game.get_player("{player}") ~= nil)') != "true":
+        raise SystemExit(f"give-books: the world has no player {player!r}")
+    for book in sorted((ROOT / "blueprints").rglob("*.txt")):
+        text = book.read_text(encoding="utf-8").strip()
+        if not text.startswith("0"):
+            continue
+        lua(r, "storage.tmp_book = ''")
+        for i in range(0, len(text), 2500):  # RCON packets are small
+            lua(r, f"storage.tmp_book = storage.tmp_book .. '{text[i:i + 2500]}'")
+        print(book.name, "->", lua(r, f"""
+            local inv = game.get_player("{player}").get_main_inventory()
+            local s = inv.find_empty_stack()
+            if not s then rcon.print("no free slot") return end
+            s.set_stack{{name = "blueprint-book"}}
+            local rc = s.import_stack(storage.tmp_book)
+            storage.tmp_book = nil
+            if rc == -1 then s.clear() rcon.print("import failed") return end
+            local label = s.label
+            for i = 1, #inv do
+                local o = inv[i]
+                if o.valid_for_read and o.is_blueprint_book and o.label == label and (o.item_number or 0) ~= (s.item_number or 0) then
+                    s.clear()
+                    rcon.print("already there: " .. tostring(label))
+                    return
+                end
+            end
+            rcon.print("added: " .. tostring(label))"""))
+
+
 def stop():
     Rcon("127.0.0.1", PORT, password()).run("/quit")
     print("stop requested")
 
 
 if __name__ == "__main__":
-    {"smoke": smoke, "serve": serve, "save": save_now, "play": play, "stop": stop, "save-as": save_as,
+    {"smoke": smoke, "serve": serve, "save": save_now, "give-books": give_books, "play": play, "stop": stop, "save-as": save_as,
      "complete-milestone": complete_milestone}[sys.argv[1]]()
