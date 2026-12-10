@@ -1,0 +1,33 @@
+{
+  "milestone": "49.01",
+  "name": "tesi bobs cpus",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components cpus.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    128,
+    367.1,
+    146.1
+  ],
+  "placed_entities": 181,
+  "expected_entities": 181,
+  "machines": {
+    "bob-electronics-machine-3": 7
+  },
+  "rated_max_power_kw": 4264.4,
+  "entities": {
+    "bob-ultimate-transport-belt": 122,
+    "long-fast-inserter": 21,
+    "pipe": 14,
+    "pipe-to-ground": 10,
+    "bob-electronics-machine-3": 7,
+    "fast-inserter": 7
+  },
+  "width": 17,
+  "height": 18,
+  "footprint_tiles2": 306,
+  "belts": 122,
+  "pipes": 24,
+  "inserters": 28
+}
