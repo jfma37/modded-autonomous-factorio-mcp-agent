@@ -85,3 +85,4 @@
 - 53.01 | 2026-12-10 13:50 | tesi bobs advanced circuit substrate placed, 648/648 entities, not routed | `factorio-testworld-components advanced circuit substrate`
 - 54.01 | 2026-12-10 13:50 | tesi bobs processing substrate placed, 304/304 entities, not routed | `factorio-testworld-components processing substrate`
 - 55.01 | 2026-12-10 13:50 | tesi bobs advanced processing substrate placed, 160/160 entities, not routed | `factorio-testworld-components advanced processing substrate`
+- 59.01 | 2026-12-10 13:55 | tesi bobs basic circuit placed, 117/116 entities, not routed | `factorio-testworld-components basic circuit`
