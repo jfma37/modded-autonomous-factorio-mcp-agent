@@ -1,0 +1,31 @@
+{
+  "milestone": "61.01",
+  "name": "tesi bobs advanced circuit board",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components advanced circuit board-2.zip",
+  "game_version": "2.1.25",
+  "area": [
+    457,
+    276,
+    481.1,
+    312.1
+  ],
+  "placed_entities": 560,
+  "expected_entities": 560,
+  "machines": {
+    "bob-electronics-machine-3": 20
+  },
+  "rated_max_power_kw": 13370.0,
+  "entities": {
+    "bob-ultimate-transport-belt": 440,
+    "long-fast-inserter": 60,
+    "fast-inserter": 40,
+    "bob-electronics-machine-3": 20
+  },
+  "width": 24,
+  "height": 36,
+  "footprint_tiles2": 864,
+  "belts": 440,
+  "pipes": 0,
+  "inserters": 100
+}
