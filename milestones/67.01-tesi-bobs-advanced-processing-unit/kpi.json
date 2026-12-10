@@ -1,0 +1,33 @@
+{
+  "milestone": "67.01",
+  "name": "tesi bobs advanced processing unit",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components advanced processing unit.zip",
+  "game_version": "2.1.25",
+  "area": [
+    551,
+    329,
+    568.1,
+    338.1
+  ],
+  "placed_entities": 96,
+  "expected_entities": 96,
+  "machines": {
+    "bob-electronics-machine-3": 4
+  },
+  "rated_max_power_kw": 2436.8,
+  "entities": {
+    "bob-ultimate-transport-belt": 62,
+    "long-fast-inserter": 12,
+    "pipe": 8,
+    "pipe-to-ground": 6,
+    "bob-electronics-machine-3": 4,
+    "fast-inserter": 4
+  },
+  "width": 17,
+  "height": 9,
+  "footprint_tiles2": 153,
+  "belts": 62,
+  "pipes": 14,
+  "inserters": 16
+}
