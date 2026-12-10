@@ -96,3 +96,4 @@
 - 67.01 | 2026-12-10 13:58 | tesi bobs advanced processing unit placed, 96/96 entities, not routed | `factorio-testworld-components advanced processing unit`
 - 68.01 | 2026-12-10 13:59 | tesi bobs module case placed, 16/16 entities, not routed | `factorio-testworld-components module case`
 - 69.01 | 2026-12-10 14:00 | robot brain 4 0-2s placed, 21/20 entities, not routed | `factorio-testworld-components robot brain 4 0-2s`
+- 70 | 2026-12-10 14:18 | copper plate routes to copper wires | 484 entities | `factorio-testworld-copper plate routes to copper wires`
