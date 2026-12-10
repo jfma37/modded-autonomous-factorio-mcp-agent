@@ -1,0 +1,523 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-ultimate-transport-belt"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "wooden-chest",
+    "position": {
+     "x": 550.5,
+     "y": 235.5
+    }
+   },
+   {
+    "entity_number": 2,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 551.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 3,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 551.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 4,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 552,
+     "y": 238
+    },
+    "recipe": "electronic-circuit",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 5,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 552.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 6,
+    "name": "fast-inserter",
+    "position": {
+     "x": 552.5,
+     "y": 236.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 7,
+    "name": "fast-inserter",
+    "position": {
+     "x": 552.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 8,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 552.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 9,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 552.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 10,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 553.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 11,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 553.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 12,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 553.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 13,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 554.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 14,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 554.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 15,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 554.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 16,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 554.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 555,
+     "y": 238
+    },
+    "recipe": "electronic-circuit",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 18,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 555.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 19,
+    "name": "fast-inserter",
+    "position": {
+     "x": 555.5,
+     "y": 236.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 20,
+    "name": "fast-inserter",
+    "position": {
+     "x": 555.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 555.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 22,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 555.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 23,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 556.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 24,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 556.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 25,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 556.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 26,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 557.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 27,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 557.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 28,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 557.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 29,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 557.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 30,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 558,
+     "y": 238
+    },
+    "recipe": "electronic-circuit",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 31,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 558.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 32,
+    "name": "fast-inserter",
+    "position": {
+     "x": 558.5,
+     "y": 236.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 33,
+    "name": "fast-inserter",
+    "position": {
+     "x": 558.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 34,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 558.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 35,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 558.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 36,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 559.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 37,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 559.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 38,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 559.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 39,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 560.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 40,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 560.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 41,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 560.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 42,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 560.5,
+     "y": 241.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 43,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 561,
+     "y": 238
+    },
+    "recipe": "electronic-circuit",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 44,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 561.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 45,
+    "name": "fast-inserter",
+    "position": {
+     "x": 561.5,
+     "y": 236.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 46,
+    "name": "fast-inserter",
+    "position": {
+     "x": 561.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 47,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 561.5,
+     "y": 240.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 48,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 562.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 49,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 563.5,
+     "y": 235.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 50,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 235.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 51,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 236.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 52,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 237.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 53,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 238.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 54,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 239.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 55,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 240.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 56,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 564.5,
+     "y": 241.5
+    },
+    "direction": 8
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}

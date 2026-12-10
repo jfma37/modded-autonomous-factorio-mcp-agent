@@ -1,0 +1,32 @@
+{
+  "milestone": "64.01",
+  "name": "tesi bobs electronic circuit",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components electronic circuit.zip",
+  "game_version": "2.1.25",
+  "area": [
+    551,
+    235,
+    565.1,
+    242.1
+  ],
+  "placed_entities": 56,
+  "expected_entities": 55,
+  "machines": {
+    "bob-electronics-machine-3": 4
+  },
+  "rated_max_power_kw": 2199.6,
+  "entities": {
+    "bob-ultimate-transport-belt": 39,
+    "fast-inserter": 8,
+    "long-fast-inserter": 4,
+    "bob-electronics-machine-3": 4,
+    "wooden-chest": 1
+  },
+  "width": 15,
+  "height": 7,
+  "footprint_tiles2": 105,
+  "belts": 39,
+  "pipes": 0,
+  "inserters": 12
+}
