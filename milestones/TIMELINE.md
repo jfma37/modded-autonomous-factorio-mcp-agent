@@ -76,3 +76,4 @@
 - 44.01 | 2026-12-10 13:31 | tesi bobs solder placed, 130/130 entities, not routed | `factorio-testworld-components solder`
 - 45.01 | 2026-12-10 13:38 | tesi bobs silicon wafer placed, 413/413 entities, not routed | `factorio-testworld-components silicon wafer`
 - 46.01 | 2026-12-10 13:41 | tesi bobs basic electronic components placed, 426/425 entities, not routed | `factorio-testworld-components basic electronic components`
+- 47.01 | 2026-12-10 13:42 | tesi bobs transistors placed, 534/534 entities, not routed | `factorio-testworld-components transistors`

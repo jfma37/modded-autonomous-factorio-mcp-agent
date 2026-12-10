@@ -1,0 +1,31 @@
+{
+  "milestone": "47.01",
+  "name": "tesi bobs transistors",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components transistors.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    20,
+    375.1,
+    52.1
+  ],
+  "placed_entities": 534,
+  "expected_entities": 534,
+  "machines": {
+    "bob-electronics-machine-3": 28
+  },
+  "rated_max_power_kw": 17057.6,
+  "entities": {
+    "bob-ultimate-transport-belt": 394,
+    "fast-inserter": 56,
+    "long-fast-inserter": 56,
+    "bob-electronics-machine-3": 28
+  },
+  "width": 25,
+  "height": 32,
+  "footprint_tiles2": 800,
+  "belts": 394,
+  "pipes": 0,
+  "inserters": 112
+}
