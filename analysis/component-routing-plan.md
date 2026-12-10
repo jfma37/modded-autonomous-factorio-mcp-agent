@@ -24,3 +24,9 @@ Sources: the three copper plate belts of "copper plates-ores" (about 57.5/s each
 - Placed: 385 belts, 47 underground pairs (983 tiles under the factory), 5 splitters.
 - Verified in game: both lanes of all five input belts are full of copper plates, 25 of 25 machines reach full output (output belts back up because the products are not routed yet).
 - Power: 5 `ee-super-substation` at (210,2), (262,2), (279,-26), (279,36), (279,98), wired in one chain from (158,2); `check_power` over x 289..325, y -40..150: 321 consumers, 0 unpowered, one network, one accumulator.
+
+## Silicon plates to the silicon wafer (group 2, done)
+
+Source: the silicon plate belt (x 179, flowing south from the silicon plates block, 26.25/s, the rest feeds powdered silicon and silicon nitride). A splitter replaces the belt tile (179,-8); its second output starts a branch that runs under the factory in a straight chain of 23-tile undergrounds down x 180 to y 88, then east to the comb at x 288 (one splitter tap per row for the five input belts). The 50/50 splitter is demand driven: the other consumers use about 6/s, the wafer block takes the rest (up to 20.3/s for 29 machines).
+
+Verified in game: both lanes of all five input belts full of silicon plates, 29 of 29 assembling machines at full output (outputs are not routed yet).
