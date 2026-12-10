@@ -1,0 +1,31 @@
+{
+  "milestone": "62.01",
+  "name": "tesi bobs processing board",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components processing board-2.zip",
+  "game_version": "2.1.25",
+  "area": [
+    457,
+    337,
+    479.1,
+    357.1
+  ],
+  "placed_entities": 307,
+  "expected_entities": 307,
+  "machines": {
+    "bob-electronics-machine-3": 10
+  },
+  "rated_max_power_kw": 7278.0,
+  "entities": {
+    "bob-ultimate-transport-belt": 237,
+    "long-fast-inserter": 40,
+    "fast-inserter": 20,
+    "bob-electronics-machine-3": 10
+  },
+  "width": 22,
+  "height": 20,
+  "footprint_tiles2": 440,
+  "belts": 237,
+  "pipes": 0,
+  "inserters": 60
+}
