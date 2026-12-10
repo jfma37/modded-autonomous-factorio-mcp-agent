@@ -1,0 +1,18 @@
+{
+  "milestone": "74",
+  "name": "surface belts instead of chained undergrounds",
+  "kind": "routing (checked in game)",
+  "save": "factorio-testworld-surface belts instead of chained undergrounds.zip",
+  "entities": {
+    "bob-ultimate-transport-belt": 3039,
+    "bob-ultimate-splitter": 16,
+    "bob-ultimate-underground-belt": 114
+  },
+  "facts": {
+    "belts": 3039,
+    "underground pairs": 57,
+    "splitters": 16,
+    "change": "all routes of milestones 70-73 re-planned with ordinary belts, 2..10-tile undergrounds only to cross obstacles",
+    "verified": "all input belts of the six blocks full on both lanes as before (steel one lane), 321 consumers powered, 0 unpowered"
+  }
+}
