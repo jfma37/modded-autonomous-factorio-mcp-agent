@@ -1,0 +1,20 @@
+{
+  "rule": "Per machine row the belt-fed ingredients are sorted by amount per craft, largest first (ties in recipe order), and assigned to the row's input belts from nearest to farthest (top-near, bottom-near, then reach 2, reach 3). The smallest amount ends on the farthest belt (long inserter). Fluids come by pipe. Change an entry below and re-run the planner to swap two items.",
+  "blocks": {
+    "basic electronic components": {"bot reach 1": "bob-tinned-copper-cable", "bot reach 2": "carbon"},
+    "transistors": {"top reach 1": "bob-tinned-copper-cable", "bot reach 1": "bob-silicon-wafer", "bot reach 2": "plastic-bar"},
+    "integrated electronics": {"bot reach 1": "bob-tinned-copper-cable", "bot reach 2": "bob-silicon-wafer", "bot reach 3": "plastic-bar", "pipe": "sulfuric-acid"},
+    "cpus": {"bot reach 1": "bob-silicon-wafer", "bot reach 2": "bob-gilded-copper-cable", "bot reach 3": "bob-silicon-nitride", "pipe": "sulfuric-acid"},
+    "wooden board": {"bot reach 1": "wood"},
+    "phenolic board": {"bot reach 1": "wood", "bot reach 2": "bob-resin"},
+    "fibreglass": {"bot reach 1": "plastic-bar", "bot reach 2": "bob-glass"},
+    "advanced circuit substrate": {"bot reach 1": "bob-phenolic-board", "bot reach 2": "copper-plate", "bot reach 3": "bob-tin-plate", "pipe": "bob-ferric-chloride-solution"},
+    "processing substrate": {"bot reach 1": "bob-fibreglass-board", "bot reach 2": "copper-plate", "bot reach 3": "bob-silver-plate", "pipe": "bob-ferric-chloride-solution"},
+    "advanced processing substrate": {"bot reach 1": "copper-plate", "bot reach 2": "bob-gold-plate", "bot reach 3": "bob-fibreglass-board", "pipe": "bob-ferric-chloride-solution"},
+    "electronic circuit": {"bot reach 1": "cp-electronic-circuit-board", "bot reach 2": "iron-plate"},
+    "advanced circuit": {"top reach 1": "copper-cable", "bot reach 1": "electronic-circuit", "bot reach 2": "cp-advanced-circuit-board", "bot reach 3": "bob-aluminium-plate"},
+    "processing unit": {"bot reach 1": "advanced-circuit", "bot reach 2": "cp-processing-board", "bot reach 3": "bob-titanium-plate", "pipe": "sulfuric-acid"},
+    "advanced processing unit": {"bot reach 1": "electronic-circuit", "top reach 2": "bob-gold-plate", "bot reach 2": "cp-advanced-processing-board + processing-unit (one belt, two lanes: assumed)", "pipe": "bob-nitric-acid"}
+  },
+  "no raw inputs": ["basic circuit", "electronic circuit board", "advanced circuit board", "processing board", "advanced processing board", "robot brain 4"]
+}

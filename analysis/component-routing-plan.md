@@ -78,3 +78,46 @@ Assumption flagged for the owner: in the tinned, gilded and solder blocks the fa
 All routes of milestones 70 to 73 were removed and re-planned with a router that prefers ordinary ultimate belts: a belt may hop under an obstacle (belt, pipe, machine area, earlier route) only as a short underground (up to 9 tiles under), at a fixed cost so it is used only when going around costs more. Machines and a 1-tile margin around them are closed to surface belts. Splitter taps, combs and merges are unchanged, so all ports and rates are as before.
 
 Result: 3,039 belts (including combs and lanes), 57 underground pairs (was 136 chained pairs of up to 23 tiles), 16 splitters. Both lanes of every input belt are full again, 321 consumers powered, none unpowered.
+
+## Raw inputs of the x 350 and x 551 blocks (milestones 75 to 79)
+
+Which belt of a machine row carries which item is not in the book, so the rule is kept in one file, [component-input-map.json](component-input-map.json): the belt-fed ingredients of a row are sorted by amount per craft (largest first, ties in recipe order) and handed to the row's belts from the nearest to the farthest, so the smallest amount lands on the long-inserter belt. The blocks at x 457 and x 634 have no raw input and are untouched. In the advanced processing unit block four items share three belts, so the processing unit is assumed to share a belt with the board (one lane each); the gold goes alone on the top reach-2 belt.
+
+Layout: one trunk per item in the free strip x 322..349 west of the blocks (a splitter in front of every tap, a branch east to each port, short underground hops only under belts or pipes), sources are taps on the producer lines or the producers' own temporary sinks. Trunk columns: x 338 plastic, carbon and copper (separate row ranges), x 341 silicon nitride, x 343 wood, tin, silver and gold, x 330 for the two long pipe trunks. At x 551 each item has a single line, aluminium a trunk at x 544.
+
+| # | Items | Source | Ports | Belts / ug pairs / splitters |
+|---|---|---|---|---|
+| 75 | wood, resin | wood sink replaced, tap on the resin line at (145,177) | wooden board 1, phenolic 2 | 418 / 6 / 2 |
+| 76 | silicon nitride, plastic | nitride sink replaced, tap on the plastic line at (135,184) | cpus 2; transistors 4, integrated 4, fibreglass 1 | 1069 / 9 / 10 |
+| 77 | carbon, tin, silver, glass | tap on the carbon line (238,-41), tap on tin (120,53), silver and glass sink replaced by a filter splitter | basic electronic components 5; advanced substrate 4; processing substrate 2; fibreglass 1 | 1395 / 15 / 11 |
+| 78 | copper, gold, iron, aluminium, titanium | taps on copper line C (42,36), gold (167,285) and (173,285), iron (240,227); aluminium and titanium sinks replaced | substrates 8 copper + 2 gold; electronic circuit, advanced circuit 2, processing unit, advanced processing unit | 3355 / 34 / 13 |
+| 79 | sulfuric acid, ferric chloride, nitric acid | the three infinity drain pipes replaced by pipe | 7 + 8 + 1 pipe ports, 10 pumps (bob-pump-4, at most every 180 tiles), 20 substations | 1652 pipes, 100 pipe-to-ground, 10 pumps |
+
+Totals of part B: 6,237 belts, 64 underground belt pairs, 36 splitters, 1,652 pipes, 50 pipe-to-ground pairs, 10 pumps, 20 substations (all wired into the single accumulator network; 742 consumers at x 350 and 159 at x 551 powered, 0 unpowered; the 27 unpowered consumers in the check range belong to the unrouted x 457 block and were not part of this task).
+
+Pipe rule used by the planner: no new pipe is adjacent to a pipe of another fluid (flood fill over the planned and existing network shows 0 shared tiles between the three fluids), pipe-to-ground only to cross belts or pipes, a pipe-to-ground never lands next to a turn.
+
+### Rates: needed at full draw vs supplied
+
+Needed is machine count x crafting speed x amount per craft; supplied is the producer's design output from [upstream-analysis.md](upstream-analysis.md), and "arrives" is what the belts or pipes showed in game after the routing (belts back up because no product leaves the blocks yet).
+
+| Item | Needed /s (blocks) | Producer makes /s | Other users | Arrives |
+|---|---|---|---|---|
+| carbon | 26.0 | 56.0 | smelters 22, one tap | both lanes full |
+| plastic bar | 57.6 | 70.0 | module case 0.4 | both lanes full |
+| silicon nitride | 4.0 | 4.3 | none | both lanes full |
+| wood | 24.0 | 28.0 | none | nothing: wood block has no heavy oil (pipe F16 not built) |
+| resin | 8.0 | 28.0 | solder 12.4 | both lanes full |
+| glass | 8.0 | 10.0 | none | lane 2 full (filter splitter keeps one lane) |
+| silver plate | 9.6 | 10.0 | none | lane 1 full |
+| copper plate | 38.4 | 205 (3 x 57.5 + oxide 33) | wires 133.4 | both lanes full (tap on line C leaves the two 75/s wire trunks about 75 + 75) |
+| tin plate | 19.2 | 125 | tinned wires 54.8 | both lanes full |
+| gold plate | 20.3 | 27.5 | gilded wires 4.8 | both lanes full (tight: 25.1 of 27.5) |
+| iron plate | 32.0 | 35.0 | steel 0.4 | both lanes full (tight) |
+| aluminium plate | 16.0 | 17.5 | none | both lanes full |
+| titanium plate | 8.0 | 8.8 | none | both lanes full |
+| sulfuric acid | 138 | 175 | none | the sulfuric acid block has fluid_ingredient_shortage (hydrogen sulfide and oxygen pipes F4/F15 not built): ports connected but only a trickle arrives |
+| ferric chloride | 192 | 280 | none | full (100) at every port |
+| nitric acid | 5.3 | 70 | none | nothing: the nitric chain has fluid_ingredient_shortage (ammonia/peroxide/nitrogen not built) |
+
+Not producible yet, upstream of this task: wood (heavy oil), sulfuric acid (hydrogen sulfide and oxygen), nitric acid (nitric chain inputs). Nothing is wrong with the routes: the lines are in place and will fill once those producers run.
