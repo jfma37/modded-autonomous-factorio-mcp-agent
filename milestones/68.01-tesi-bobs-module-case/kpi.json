@@ -1,0 +1,31 @@
+{
+  "milestone": "68.01",
+  "name": "tesi bobs module case",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components module case.zip",
+  "game_version": "2.1.25",
+  "area": [
+    291,
+    140,
+    295.1,
+    147.1
+  ],
+  "placed_entities": 16,
+  "expected_entities": 16,
+  "machines": {
+    "bob-electronics-machine-3": 1
+  },
+  "rated_max_power_kw": 549.9,
+  "entities": {
+    "bob-ultimate-transport-belt": 12,
+    "fast-inserter": 2,
+    "long-fast-inserter": 1,
+    "bob-electronics-machine-3": 1
+  },
+  "width": 4,
+  "height": 7,
+  "footprint_tiles2": 28,
+  "belts": 12,
+  "pipes": 0,
+  "inserters": 3
+}

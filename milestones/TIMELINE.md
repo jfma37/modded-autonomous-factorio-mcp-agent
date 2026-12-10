@@ -94,3 +94,4 @@
 - 65.01 | 2026-12-10 13:58 | tesi bobs advanced circuit placed, 312/312 entities, not routed | `factorio-testworld-components advanced circuit`
 - 66.01 | 2026-12-10 13:58 | tesi bobs processing unit placed, 122/122 entities, not routed | `factorio-testworld-components processing unit`
 - 67.01 | 2026-12-10 13:58 | tesi bobs advanced processing unit placed, 96/96 entities, not routed | `factorio-testworld-components advanced processing unit`
+- 68.01 | 2026-12-10 13:59 | tesi bobs module case placed, 16/16 entities, not routed | `factorio-testworld-components module case`
