@@ -92,3 +92,4 @@
 - 63.01 | 2026-12-10 13:55 | tesi bobs advanced processing board placed, 266/266 entities, not routed | `factorio-testworld-components advanced processing board-2`
 - 64.01 | 2026-12-10 13:58 | tesi bobs electronic circuit placed, 56/55 entities, not routed | `factorio-testworld-components electronic circuit`
 - 65.01 | 2026-12-10 13:58 | tesi bobs advanced circuit placed, 312/312 entities, not routed | `factorio-testworld-components advanced circuit`
+- 66.01 | 2026-12-10 13:58 | tesi bobs processing unit placed, 122/122 entities, not routed | `factorio-testworld-components processing unit`
