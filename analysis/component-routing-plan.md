@@ -121,3 +121,31 @@ Needed is machine count x crafting speed x amount per craft; supplied is the pro
 | nitric acid | 5.3 | 70 | none | nothing: the nitric chain has fluid_ingredient_shortage (ammonia/peroxide/nitrogen not built) |
 
 Not producible yet, upstream of this task: wood (heavy oil), sulfuric acid (hydrogen sulfide and oxygen), nitric acid (nitric chain inputs). Nothing is wrong with the routes: the lines are in place and will fill once those producers run.
+
+## Update: product routing, stalls and throughput cap (milestones 80-86)
+
+Upstream gaps closed (milestone 80): the wood, sulfuric acid and nitric acid shortages were co-product stalls, not missing pipes. Petroleum gas and nitrogen were full, so the sweetening and nitrogen blocks stopped making hydrogen sulfide and oxygen. Two infinity-pipe stub drains (at most 20%) at (76.5,155.5) and (5.5,361.5) fix it. Sulfuric and nitric acid are 100 at every port.
+
+Silver and glass (milestone 81): lane doublers (splitter, two side-loads, a short underground hop) give each of the two lines both lanes, at (116,95) and (243,96).
+
+Product routing (milestones 82-84): one trunk per (item, face) with splitter taps, planned and validated by script (0 overlaps, every port reached), then verified in game.
+
+| Stage | Links | Ports |
+|---|---|---|
+| 82 | cables, wafers and boards into the x 291 and x 350 blocks | 35 |
+| 83 | x 350 products, solder and copper cable into the five x 457 boards blocks | 48 |
+| 84 | x 457 products into the x 551 blocks, x 551 products into robot brain 4 | 48 |
+
+- The advanced processing unit port carries two items on one belt: advanced processing board on one lane and processing unit on the other (lane merge at (546,340)).
+- A splitter at (571,309) feeds processing unit to both that port and robot brain 4.
+- The robot brain 4 output goes into a steel chest at (638.5,244.5) via a fast inserter, so throughput can be counted.
+- Two substations at (440,352) and (445,394) power the last 27 consumers of the x 457 block (0 unpowered of 1596).
+- One belt tile at (463,236) was missing in the electronic circuit board block and was bridged.
+
+Milestone 85-86 findings:
+- Spare producer output belts are side-loaded into the second lane of the product trunks (22 merges).
+- Sodium hydroxide, a by-product of the salt-water electrolysers, backed up and stopped them, then chlorine, then plastic (plastic needs chlorine). Two infinity chests with fast inserters at (38,87) and (52,87) void it.
+- Lane doublers on the 2 tinned and 3 copper cable lines.
+- Measured 0.072 robot brain 4/s over 1173 game seconds (739 made), against a 0.2/s target.
+
+Throughput cap: every producer output belt carries only one lane, because the output inserters drop on one side. That is 37.5/s per belt. The tinned block has 2 output belts (75/s against 164.5/s needed), the copper cable blocks 3 (112/s against 267/s). Every item sits at about 36% of its demand, and robot brain 4 needs 2 advanced processing units each. A lane doubler spreads items over both lanes but adds no throughput. Without re-aiming output inserters or adding belts the module tops out near 0.09/s.
