@@ -1,0 +1,33 @@
+{
+  "milestone": "58.01",
+  "name": "tesi bobs advanced processing substrate",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components advanced processing substrate.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    365,
+    364.1,
+    383.1
+  ],
+  "placed_entities": 160,
+  "expected_entities": 160,
+  "machines": {
+    "bob-electronics-machine-3": 6
+  },
+  "rated_max_power_kw": 3655.2,
+  "entities": {
+    "bob-ultimate-transport-belt": 110,
+    "long-fast-inserter": 18,
+    "pipe": 12,
+    "pipe-to-ground": 8,
+    "bob-electronics-machine-3": 6,
+    "fast-inserter": 6
+  },
+  "width": 14,
+  "height": 18,
+  "footprint_tiles2": 252,
+  "belts": 110,
+  "pipes": 20,
+  "inserters": 24
+}

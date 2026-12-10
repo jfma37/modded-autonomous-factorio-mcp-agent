@@ -1,0 +1,1498 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-ultimate-transport-belt"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 350.5,
+     "y": 370.5
+    },
+    "direction": 8,
+    "drop_position": [
+     1.203125,
+     -1.203125
+    ],
+    "pickup_position": [
+     0,
+     3
+    ]
+   },
+   {
+    "entity_number": 2,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 350.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 3,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 350.5,
+     "y": 379.5
+    },
+    "direction": 8,
+    "drop_position": [
+     1.203125,
+     -1.203125
+    ],
+    "pickup_position": [
+     0,
+     3
+    ]
+   },
+   {
+    "entity_number": 4,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 350.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 5,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 6,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 351.5,
+     "y": 367.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 7,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 351.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 8,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 9,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 10,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 11,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 351.5,
+     "y": 376.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 12,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 351.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 13,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 14,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 15,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 352,
+     "y": 369
+    },
+    "recipe": "bob-multi-layer-circuit-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 16,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 352,
+     "y": 378
+    },
+    "recipe": "bob-multi-layer-circuit-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 18,
+    "name": "pipe",
+    "position": {
+     "x": 352.5,
+     "y": 366.5
+    }
+   },
+   {
+    "entity_number": 19,
+    "name": "pipe",
+    "position": {
+     "x": 352.5,
+     "y": 367.5
+    }
+   },
+   {
+    "entity_number": 20,
+    "name": "fast-inserter",
+    "position": {
+     "x": 352.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 22,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 23,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 24,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 25,
+    "name": "pipe",
+    "position": {
+     "x": 352.5,
+     "y": 375.5
+    }
+   },
+   {
+    "entity_number": 26,
+    "name": "pipe",
+    "position": {
+     "x": 352.5,
+     "y": 376.5
+    }
+   },
+   {
+    "entity_number": 27,
+    "name": "fast-inserter",
+    "position": {
+     "x": 352.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 28,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 29,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 30,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 31,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 32,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 353.5,
+     "y": 366.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 33,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 34,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 35,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 36,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 37,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 353.5,
+     "y": 375.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 38,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 39,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 40,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 41,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 42,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 354.5,
+     "y": 370.5
+    },
+    "direction": 8,
+    "drop_position": [
+     1.203125,
+     -1.203125
+    ],
+    "pickup_position": [
+     0,
+     3
+    ]
+   },
+   {
+    "entity_number": 43,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 44,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 45,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 46,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 47,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 354.5,
+     "y": 379.5
+    },
+    "direction": 8,
+    "drop_position": [
+     1.203125,
+     -1.203125
+    ],
+    "pickup_position": [
+     0,
+     3
+    ]
+   },
+   {
+    "entity_number": 48,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 49,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 50,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 51,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 52,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 355.5,
+     "y": 366.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 53,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 355.5,
+     "y": 367.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 54,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 355.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 55,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 56,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 57,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 58,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 59,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 355.5,
+     "y": 375.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 60,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 355.5,
+     "y": 376.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 61,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 355.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 62,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 63,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 64,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 65,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 356,
+     "y": 369
+    },
+    "recipe": "bob-multi-layer-circuit-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 66,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 356,
+     "y": 378
+    },
+    "recipe": "bob-multi-layer-circuit-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 67,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 68,
+    "name": "pipe",
+    "position": {
+     "x": 356.5,
+     "y": 366.5
+    }
+   },
+   {
+    "entity_number": 69,
+    "name": "pipe",
+    "position": {
+     "x": 356.5,
+     "y": 367.5
+    }
+   },
+   {
+    "entity_number": 70,
+    "name": "fast-inserter",
+    "position": {
+     "x": 356.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 71,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 72,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 73,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 74,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 75,
+    "name": "pipe",
+    "position": {
+     "x": 356.5,
+     "y": 375.5
+    }
+   },
+   {
+    "entity_number": 76,
+    "name": "pipe",
+    "position": {
+     "x": 356.5,
+     "y": 376.5
+    }
+   },
+   {
+    "entity_number": 77,
+    "name": "fast-inserter",
+    "position": {
+     "x": 356.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 78,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 79,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 80,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 81,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 82,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 357.5,
+     "y": 366.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 83,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 84,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 85,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 86,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 87,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 357.5,
+     "y": 375.5
+    },
+    "direction": 12
+   },
+   {
+    "entity_number": 88,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 89,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 90,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 357.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 91,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 92,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 358.5,
+     "y": 370.5
+    },
+    "direction": 8,
+    "drop_position": [
+     1.203125,
+     -1.203125
+    ],
+    "pickup_position": [
+     0,
+     3
+    ]
+   },
+   {
+    "entity_number": 93,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 94,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 95,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 96,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 97,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 358.5,
+     "y": 379.5
+    },
+    "direction": 8,
+    "drop_position": [
+     1.203125,
+     -1.203125
+    ],
+    "pickup_position": [
+     0,
+     3
+    ]
+   },
+   {
+    "entity_number": 98,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 99,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 100,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 358.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 101,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 102,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 359.5,
+     "y": 366.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 103,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 359.5,
+     "y": 367.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 104,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 359.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 105,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 106,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 107,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 108,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 109,
+    "name": "pipe-to-ground",
+    "position": {
+     "x": 359.5,
+     "y": 375.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 110,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 359.5,
+     "y": 376.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 111,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 359.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 112,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 113,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 114,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 359.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 115,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 360,
+     "y": 369
+    },
+    "recipe": "bob-multi-layer-circuit-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 116,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 360,
+     "y": 378
+    },
+    "recipe": "bob-multi-layer-circuit-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 117,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 118,
+    "name": "pipe",
+    "position": {
+     "x": 360.5,
+     "y": 366.5
+    }
+   },
+   {
+    "entity_number": 119,
+    "name": "pipe",
+    "position": {
+     "x": 360.5,
+     "y": 367.5
+    }
+   },
+   {
+    "entity_number": 120,
+    "name": "fast-inserter",
+    "position": {
+     "x": 360.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 121,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 371.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 122,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 372.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 123,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 373.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 124,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 125,
+    "name": "pipe",
+    "position": {
+     "x": 360.5,
+     "y": 375.5
+    }
+   },
+   {
+    "entity_number": 126,
+    "name": "pipe",
+    "position": {
+     "x": 360.5,
+     "y": 376.5
+    }
+   },
+   {
+    "entity_number": 127,
+    "name": "fast-inserter",
+    "position": {
+     "x": 360.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 128,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 380.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 129,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 381.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 130,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 360.5,
+     "y": 382.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 131,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 361.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 132,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 361.5,
+     "y": 374.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 133,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 365.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 134,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 374.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 135,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 375.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 136,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 376.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 137,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 377.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 138,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 378.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 139,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 140,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 380.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 141,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 381.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 142,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 362.5,
+     "y": 382.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 143,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 365.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 144,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 366.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 145,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 367.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 146,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 368.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 147,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 369.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 148,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 370.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 149,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 371.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 150,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 372.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 151,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 373.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 152,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 374.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 153,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 375.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 154,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 376.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 155,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 377.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 156,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 378.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 157,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 379.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 158,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 380.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 159,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 381.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 160,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 363.5,
+     "y": 382.5
+    },
+    "direction": 8
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}
