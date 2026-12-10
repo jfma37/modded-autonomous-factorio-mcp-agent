@@ -107,3 +107,4 @@
 - 78 | 2026-12-10 15:06 | copper, gold, iron, aluminium and titanium to substrates, advanced circuit, processing unit and advanced processing unit | 3436 entities | `factorio-testworld-copper- gold- iron- aluminium and titanium to substrates- advanced circuit- processing unit and advanced processing unit`
 - 79 | 2026-12-10 15:16 | fluid pipes for sulfuric acid, ferric chloride and nitric acid, pumps and substations | 1782 entities | `factorio-testworld-fluid pipes for sulfuric acid- ferric chloride and nitric acid- pumps and substations`
 - 80 | 2026-12-10 19:36 | surplus drains on petroleum gas and nitrogen lines | 2 entities | `factorio-testworld-surplus drains on petroleum gas and nitrogen lines`
+- 81 | 2026-12-10 19:42 | silver and glass separated into two full-lane lines | 30 entities | `factorio-testworld-silver and glass separated into two full-lane lines`
