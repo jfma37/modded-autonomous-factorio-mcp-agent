@@ -102,3 +102,4 @@
 - 73 | 2026-12-10 14:24 | solder alloy, resin, plastic and steel routes to solder and module case | 151 entities | `factorio-testworld-solder alloy- resin- plastic and steel routes to solder and module case`
 - 74 | 2026-12-10 14:36 | surface belts instead of chained undergrounds | 3169 entities | `factorio-testworld-surface belts instead of chained undergrounds`
 - 75 | 2026-12-10 14:46 | wood and resin to wooden and phenolic boards | 432 entities | `factorio-testworld-wood and resin to wooden and phenolic boards`
+- 76 | 2026-12-10 14:50 | silicon nitride and plastic to cpus, transistors, integrated electronics and fibreglass | 1097 entities | `factorio-testworld-silicon nitride and plastic to cpus- transistors- integrated electronics and fibreglass`
