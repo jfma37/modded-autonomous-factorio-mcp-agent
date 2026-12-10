@@ -88,3 +88,4 @@
 - 56.01 | 2026-12-10 13:50 | tesi bobs advanced circuit substrate placed, 648/648 entities, not routed | `factorio-testworld-components advanced circuit substrate`
 - 57.01 | 2026-12-10 13:50 | tesi bobs processing substrate placed, 304/304 entities, not routed | `factorio-testworld-components processing substrate`
 - 58.01 | 2026-12-10 13:50 | tesi bobs advanced processing substrate placed, 160/160 entities, not routed | `factorio-testworld-components advanced processing substrate`
+- 56-58 note | 2026-12-10 | the advanced circuit board, processing board and advanced processing board placed in 53-55 were removed at Joseph's request and replaced by the advanced circuit substrate, processing substrate and advanced processing substrate (56-58); 53-55 are superseded
