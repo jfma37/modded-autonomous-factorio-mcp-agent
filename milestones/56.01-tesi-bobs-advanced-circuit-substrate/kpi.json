@@ -1,0 +1,33 @@
+{
+  "milestone": "56.01",
+  "name": "tesi bobs advanced circuit substrate",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components advanced circuit substrate.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    261,
+    378.1,
+    297.1
+  ],
+  "placed_entities": 648,
+  "expected_entities": 648,
+  "machines": {
+    "bob-electronics-machine-3": 24
+  },
+  "rated_max_power_kw": 14620.8,
+  "entities": {
+    "bob-ultimate-transport-belt": 440,
+    "long-fast-inserter": 72,
+    "pipe": 48,
+    "pipe-to-ground": 40,
+    "bob-electronics-machine-3": 24,
+    "fast-inserter": 24
+  },
+  "width": 28,
+  "height": 36,
+  "footprint_tiles2": 1008,
+  "belts": 440,
+  "pipes": 88,
+  "inserters": 96
+}
