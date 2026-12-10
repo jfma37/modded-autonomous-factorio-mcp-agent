@@ -1,0 +1,30 @@
+{
+  "milestone": "45.01",
+  "name": "tesi bobs silicon wafer",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components silicon wafer.zip",
+  "game_version": "2.1.25",
+  "area": [
+    291,
+    90,
+    320.1,
+    125.1
+  ],
+  "placed_entities": 413,
+  "expected_entities": 413,
+  "machines": {
+    "bob-assembling-machine-6": 29
+  },
+  "rated_max_power_kw": 17823.4,
+  "entities": {
+    "bob-ultimate-transport-belt": 326,
+    "fast-inserter": 58,
+    "bob-assembling-machine-6": 29
+  },
+  "width": 29,
+  "height": 35,
+  "footprint_tiles2": 1015,
+  "belts": 326,
+  "pipes": 0,
+  "inserters": 58
+}
