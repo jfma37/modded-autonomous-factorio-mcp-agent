@@ -68,4 +68,5 @@
 - 42.04 | 2026-12-09 19:53 | brine, CO2, bicarbonate, carbonate and cobalt oxide | `factorio-testworld-connections 4 soda chain`
 - 42.05 | 2026-12-09 20:13 | HCl, limestone belts and the oil chain | `factorio-testworld-connections 6 hcl limestone oil`
 - 42.06 | 2026-12-09 21:05 | calcium chloride, carbon, alumina, sodium hydroxide, silicon, tin, lead and iron belts; limestone re-routed; all 40 blocks working | `factorio-testworld-connections 8 smelting inputs and last belts`
-- 42.07 | 2026-12-09 21:49 | all connections re-laid as tidy lanes and streets (9,662 entities), all 40 blocks working | `factorio-testworld-connections 9 tidy lanes`
+- 42.07 | 2026-12-09 21:43 | snapshot of the connections before the re-lay as tidy lanes and streets | `factorio-testworld-conn-before-reroute`
+- 42.08 | 2026-12-09 21:49 | all connections re-laid as tidy lanes and streets (9,662 entities), all 40 blocks working | `factorio-testworld-connections 9 tidy lanes`
