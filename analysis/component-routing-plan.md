@@ -149,3 +149,37 @@ Milestone 85-86 findings:
 - Measured 0.072 robot brain 4/s over 1173 game seconds (739 made), against a 0.2/s target.
 
 Throughput cap: every producer output belt carries only one lane, because the output inserters drop on one side. That is 37.5/s per belt. The tinned block has 2 output belts (75/s against 164.5/s needed), the copper cable blocks 3 (112/s against 267/s). Every item sits at about 36% of its demand, and robot brain 4 needs 2 advanced processing units each. A lane doubler spreads items over both lanes but adds no throughput. Without re-aiming output inserters or adding belts the module tops out near 0.09/s.
+
+## Final KPI (milestone 88, world factorio-testworld)
+
+Robot brain 4 output, measured by a steel chest at (638.5,244.5): 0.128/s steady over 1591 game seconds (1554 made in total). Target 0.2/s per module, so 64%.
+
+| Step | Robot brain 4 /s |
+|---|---|
+| all routing placed (milestone 84) | 0.042 |
+| spare producer belts merged, substations (85) | 0.063 |
+| lane doublers on cable lines, sodium hydroxide voided (86) | 0.072 |
+| output inserters re-aimed to both lanes (87, approved by Joseph) | 0.090 |
+| electronic components trunks cross-linked (88) | 0.128 |
+
+| KPI | Value (component area x 285..700, y -80..480) |
+|---|---|
+| Machines, electronics machine 3 / assembling machine 6 | 253 / 29 |
+| Inserters, fast / long fast | 486 / 541 |
+| Belts / underground belts (pieces) / splitters | 16377 / 616 / 109 |
+| Pipes / pipe-to-ground | 1283 / 192 |
+| Pumps | 6 |
+| Super substations | 21, all on the one infinity accumulator network; 0 unpowered of 1596 consumers |
+| Power, whole network, average over one minute | about 361 MW |
+
+Items per second at the last measurement against the 0.2/s demand: tinned cable 115 (164.5), copper cable 177 (267), basic electronic components 121-135 (182), electronic components 92 (124), integrated electronics 44 (67), wafers 79 (121), solder 39 (62).
+
+Tidy audit (step 4): no belt dead end lies away from an inserter (160 belt ends, all next to a pickup or a block row); the routes were validated with zero bounding-box collisions before each placement; no belt crosses a block. I did not re-route working trunks, because moving a loaded trunk risked stalling the module for no throughput gain.
+
+Bottlenecks left, with fixes:
+1. Tinned cable: the two cable input lines of the tinned block carry at most 150/s against 164.5/s needed, and some of its machines wait for cable. Fix: a third cable line into the tinned block, or a second tinned block.
+2. Copper plate into copper cable: 3 cable machines wait for plate. Fix: a second copper plate tap on the wire blocks.
+3. Electronic components and integrated electronics: starved by tinned cable, so processing board, processing unit and advanced processing unit follow. Fix with the tinned fix above.
+4. Solder: one machine waits for solder alloy.
+5. Heavy items on single trunks (basic electronic components 182/s needs three trunk belts at 75/s). Fix: parallel trunks for basic electronic components and electronic components.
+6. By-products: sodium hydroxide (voided by two infinity chests), petroleum gas and nitrogen (infinity-pipe drains) must keep a sink, or the electrolysers, sweetening and nitrogen blocks stall.
