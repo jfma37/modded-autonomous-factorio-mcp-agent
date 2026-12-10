@@ -99,3 +99,4 @@
 - 70 | 2026-12-10 14:18 | copper plate routes to copper wires | 484 entities | `factorio-testworld-copper plate routes to copper wires`
 - 71 | 2026-12-10 14:19 | silicon plate route to silicon wafer | 68 entities | `factorio-testworld-silicon plate route to silicon wafer`
 - 72 | 2026-12-10 14:21 | tin and gold plate routes to tinned and gilded wires | 132 entities | `factorio-testworld-tin and gold plate routes to tinned and gilded wires`
+- 73 | 2026-12-10 14:24 | solder alloy, resin, plastic and steel routes to solder and module case | 151 entities | `factorio-testworld-solder alloy- resin- plastic and steel routes to solder and module case`
