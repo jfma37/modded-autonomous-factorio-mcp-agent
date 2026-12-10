@@ -1,0 +1,18 @@
+{
+  "milestone": "72",
+  "name": "tin and gold plate routes to tinned and gilded wires",
+  "kind": "routing (checked in game)",
+  "save": "factorio-testworld-tin and gold plate routes to tinned and gilded wires.zip",
+  "entities": {
+    "bob-ultimate-splitter": 4,
+    "bob-ultimate-transport-belt": 62,
+    "bob-ultimate-underground-belt": 66
+  },
+  "facts": {
+    "tin": "two splitter taps at (80,40) and (95,40) on the tin plate belts, merged to one 75/s trunk, comb x 288 feeds far belts y 16 and y 23",
+    "gold": "loader+void chest at (166.5,284.5) removed, direct line to far belt (291,45)",
+    "tin arriving": "far belts full, both lanes",
+    "gold arriving": "far belt full, both lanes",
+    "machines": "tinned 10 and gilded 1 wait for copper-cable (not routed yet, as asked)"
+  }
+}
