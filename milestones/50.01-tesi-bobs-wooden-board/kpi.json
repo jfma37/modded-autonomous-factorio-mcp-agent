@@ -1,0 +1,30 @@
+{
+  "milestone": "50.01",
+  "name": "tesi bobs wooden board",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components wooden board.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    196,
+    357.1,
+    202.1
+  ],
+  "placed_entities": 21,
+  "expected_entities": 21,
+  "machines": {
+    "bob-electronics-machine-3": 2
+  },
+  "rated_max_power_kw": 981.2,
+  "entities": {
+    "bob-ultimate-transport-belt": 15,
+    "fast-inserter": 4,
+    "bob-electronics-machine-3": 2
+  },
+  "width": 7,
+  "height": 6,
+  "footprint_tiles2": 42,
+  "belts": 15,
+  "pipes": 0,
+  "inserters": 4
+}

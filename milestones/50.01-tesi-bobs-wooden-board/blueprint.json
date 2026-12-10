@@ -1,0 +1,213 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-ultimate-transport-belt"
+    },
+    "index": 1
+   },
+   {
+    "signal": {
+     "name": "bob-electronics-machine-3"
+    },
+    "index": 2
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "fast-inserter",
+    "position": {
+     "x": 350.5,
+     "y": 200.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 2,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 350.5,
+     "y": 201.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 3,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 351,
+     "y": 199
+    },
+    "recipe": "bob-wooden-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 4,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 196.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 5,
+    "name": "fast-inserter",
+    "position": {
+     "x": 351.5,
+     "y": 197.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 6,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 351.5,
+     "y": 201.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 7,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 196.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 8,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 352.5,
+     "y": 201.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 9,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 196.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 10,
+    "name": "fast-inserter",
+    "position": {
+     "x": 353.5,
+     "y": 200.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 11,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 353.5,
+     "y": 201.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 12,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 354,
+     "y": 199
+    },
+    "recipe": "bob-wooden-board",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 13,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 354.5,
+     "y": 196.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 14,
+    "name": "fast-inserter",
+    "position": {
+     "x": 354.5,
+     "y": 197.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 15,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 355.5,
+     "y": 196.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 16,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 196.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 17,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 197.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 18,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 198.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 19,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 199.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 20,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 200.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 21,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 356.5,
+     "y": 201.5
+    },
+    "direction": 8
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}
