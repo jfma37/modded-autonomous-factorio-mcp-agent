@@ -1,0 +1,33 @@
+{
+  "milestone": "48.01",
+  "name": "tesi bobs integrated electronics",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components integrated electronics.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    72,
+    376.1,
+    108.1
+  ],
+  "placed_entities": 598,
+  "expected_entities": 598,
+  "machines": {
+    "bob-electronics-machine-3": 22
+  },
+  "rated_max_power_kw": 13402.4,
+  "entities": {
+    "bob-ultimate-transport-belt": 408,
+    "long-fast-inserter": 66,
+    "pipe": 44,
+    "pipe-to-ground": 36,
+    "bob-electronics-machine-3": 22,
+    "fast-inserter": 22
+  },
+  "width": 26,
+  "height": 36,
+  "footprint_tiles2": 936,
+  "belts": 408,
+  "pipes": 80,
+  "inserters": 88
+}
