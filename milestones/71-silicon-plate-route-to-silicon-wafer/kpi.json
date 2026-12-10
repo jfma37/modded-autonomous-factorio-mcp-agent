@@ -1,0 +1,17 @@
+{
+  "milestone": "71",
+  "name": "silicon plate route to silicon wafer",
+  "kind": "routing (checked in game)",
+  "save": "factorio-testworld-silicon plate route to silicon wafer.zip",
+  "entities": {
+    "bob-ultimate-splitter": 5,
+    "bob-ultimate-transport-belt": 45,
+    "bob-ultimate-underground-belt": 18
+  },
+  "facts": {
+    "source": "splitter tap on the silicon plate belt at (179,-8), branch output",
+    "belts/undergrounds/splitters": "see routes.json",
+    "input belts full": "5 of 5, both lanes",
+    "machines": "29/29 full_output"
+  }
+}
