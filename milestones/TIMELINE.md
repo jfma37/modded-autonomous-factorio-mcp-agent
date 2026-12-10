@@ -70,3 +70,6 @@
 - 42.06 | 2026-12-09 21:05 | calcium chloride, carbon, alumina, sodium hydroxide, silicon, tin, lead and iron belts; limestone re-routed; all 40 blocks working | `factorio-testworld-connections 8 smelting inputs and last belts`
 - 42.07 | 2026-12-09 21:43 | snapshot of the connections before the re-lay as tidy lanes and streets | `factorio-testworld-conn-before-reroute`
 - 42.08 | 2026-12-09 21:49 | all connections re-laid as tidy lanes and streets (9,662 entities), all 40 blocks working | `factorio-testworld-connections 9 tidy lanes`
+- 43.01 | 2026-12-10 13:30 | tesi bobs copper wires placed, 310/310 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints`
+- 43.02 | 2026-12-10 13:30 | tesi bobs tinned copper wires placed, 142/142 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints`
+- 43.03 | 2026-12-10 13:30 | tesi bobs gilded copper wires placed, 16/16 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints`

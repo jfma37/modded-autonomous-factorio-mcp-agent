@@ -1,0 +1,31 @@
+{
+  "milestone": "43.02",
+  "name": "tesi bobs tinned copper wires",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components 1-3 copper wire blueprints.zip",
+  "game_version": "2.1.25",
+  "area": [
+    291,
+    10,
+    308.1,
+    24.1
+  ],
+  "placed_entities": 142,
+  "expected_entities": 142,
+  "machines": {
+    "bob-electronics-machine-3": 10
+  },
+  "rated_max_power_kw": 5499.0,
+  "entities": {
+    "bob-ultimate-transport-belt": 102,
+    "fast-inserter": 20,
+    "long-fast-inserter": 10,
+    "bob-electronics-machine-3": 10
+  },
+  "width": 17,
+  "height": 14,
+  "footprint_tiles2": 238,
+  "belts": 102,
+  "pipes": 0,
+  "inserters": 30
+}

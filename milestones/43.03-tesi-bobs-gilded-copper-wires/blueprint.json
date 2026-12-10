@@ -1,0 +1,161 @@
+{
+ "blueprint": {
+  "icons": [
+   {
+    "signal": {
+     "name": "bob-ultimate-transport-belt"
+    },
+    "index": 1
+   }
+  ],
+  "entities": [
+   {
+    "entity_number": 1,
+    "name": "long-fast-inserter",
+    "position": {
+     "x": 291.5,
+     "y": 43.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 2,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 291.5,
+     "y": 45.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 3,
+    "name": "bob-electronics-machine-3",
+    "position": {
+     "x": 292,
+     "y": 42
+    },
+    "recipe": "bob-gilded-copper-cable",
+    "recipe_quality": "normal"
+   },
+   {
+    "entity_number": 4,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 292.5,
+     "y": 39.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 5,
+    "name": "fast-inserter",
+    "position": {
+     "x": 292.5,
+     "y": 40.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 6,
+    "name": "fast-inserter",
+    "position": {
+     "x": 292.5,
+     "y": 43.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 7,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 292.5,
+     "y": 44.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 8,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 292.5,
+     "y": 45.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 9,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 293.5,
+     "y": 39.5
+    },
+    "direction": 4
+   },
+   {
+    "entity_number": 10,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 39.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 11,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 40.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 12,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 41.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 13,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 42.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 14,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 43.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 15,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 44.5
+    },
+    "direction": 8
+   },
+   {
+    "entity_number": 16,
+    "name": "bob-ultimate-transport-belt",
+    "position": {
+     "x": 294.5,
+     "y": 45.5
+    },
+    "direction": 8
+   }
+  ],
+  "item": "blueprint",
+  "version": 562954250027018
+ }
+}
