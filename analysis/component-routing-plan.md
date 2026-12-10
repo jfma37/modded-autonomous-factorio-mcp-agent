@@ -38,3 +38,37 @@ Verified in game: both lanes of all five input belts full of silicon plates, 29 
 - The copper-cable inputs (near belts) are not connected, as asked.
 
 Verified in game: both lanes of the three far belts full (tin, tin, gold). The 10 tinned and the 1 gilded machine report `item_ingredient_shortage`, which is the missing copper cable.
+
+## Solder alloy, resin, plastic and steel (group 4, done)
+
+- Solder alloy (near belts (292,66), (292,73)): the solder plate block's own sink removed, one line, trunk x 289 with a tap for row 66 and the end row 73. Resin (far belts (291,67), (291,74)): the resin block's own sink removed, trunk x 286, tap row 67 goes under the alloy trunk in a 2-tile underground hop, end row 74.
+- Module case: the plastic block's sink (122.5,184.5) and the steel block's sink (231.5,420.5) removed, one line each: plastic to (291,145) and steel to (291,146). Both items go to the machine through its two inserters, so which belt carries which does not matter here.
+- Verified in game: all four solder input belts full on both lanes (alloy, resin), plastic full, steel on one lane; 9 of 9 solder machines and the module case machine reach full output.
+
+## Final KPIs (milestones 70 to 73)
+
+| Group | Belts | Underground pairs (tiles under the factory) | Splitters |
+|---|---|---|---|
+| Copper plates (ore A, B, C + oxide) | 385 | 47 (983) | 5 |
+| Silicon plates | 45 | 9 (192) | 5 |
+| Tin plates | 51 | 17 (387) | 4 |
+| Gold plates | 11 | 16 (339) | 0 |
+| Solder alloy and resin | 47 | 23 (453) | 2 |
+| Plastic and steel | 8 | 24 (511) | 0 |
+| Total | 547 | 136 (2,865) | 16 |
+
+Substations: 5 new `ee-super-substation`, all in the single wired network with the one infinity accumulator.
+
+| Input | Supplied by | Delivered (checked) | Needed per 0.2/s module |
+|---|---|---|---|
+| copper plate | ores 3 x 57.5/s + oxide 33/s, two 75/s trunks | both lanes full on 5 belts | 133.4/s |
+| tin plate | two taps on 2 x 62.5/s, one 75/s trunk | both lanes full on 2 belts | 54.8/s |
+| gold plate | the gold block's own belt | both lanes full | 4.8/s |
+| silicon plate | splitter tap on the 26.25/s belt | both lanes full on 5 belts | up to 20.3/s |
+| solder alloy | solder plate block (about 71/s) | both lanes full on 2 belts | 49.4/s |
+| resin | resin block | both lanes full on 2 belts | 12.4/s |
+| plastic bar, steel plate | their blocks | belts full | 0.4 + 0.4/s |
+
+"Delivered (checked)" means the input belts are saturated (backed up) because no product leaves the blocks yet, so supply is at least what the machines draw. Steady-state rates will be measured once the outputs are routed. Not routed on purpose: every product (copper cable into the tinned and gilded near belts, all outputs).
+
+Assumption flagged for the owner: in the tinned, gilded and solder blocks the far belts (long inserter) carry the secondary item (tin, gold, resin) and the near belts the bulk item (copper cable, solder alloy). Swapping would not break anything, since the machines take any ingredient from any inserter, only the rates per inserter change.
