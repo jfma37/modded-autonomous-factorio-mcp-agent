@@ -1,0 +1,13 @@
+game s 59.6
+in fast r1                  13.14 items/s (crafts  4.38/s)
+in long-fast r2             11.88 items/s (crafts  3.96/s)
+in long-fast r3             11.03 items/s (crafts  3.68/s)
+in express r1               29.96 items/s (crafts  9.99/s)
+in long-express r2          29.96 items/s (crafts  9.99/s)
+in long-express r3          26.33 items/s (crafts  8.78/s)
+out fast p1d1.2             13.14 items/s (crafts  4.38/s)
+out long-fast p2d2.2        13.14 items/s (crafts  4.38/s)
+out long-fast p1d3.2         8.11 items/s (crafts  2.70/s)
+out express p1d1.2          26.18 items/s (crafts  8.73/s)
+out long-express p2d2.2     26.18 items/s (crafts  8.73/s)
+out long-express p1d3.2     17.47 items/s (crafts  5.82/s)

@@ -1,0 +1,9 @@
+import sys,importlib; sys.path.insert(0,'.')
+from rc import rc
+import model
+from patch import remove,place,apply,validate
+r=rc(); E=model.load()
+for mn in sys.argv[1:]:
+    a,b=importlib.import_module(mn).build(E)
+    assert not validate(apply(E,a,b),b)
+    print(mn,'removed',remove(r,a),'of',len(a),place(r,b))

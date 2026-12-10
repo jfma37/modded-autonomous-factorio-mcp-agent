@@ -1,0 +1,10 @@
+# world dumps and run outputs: rebuilt by dump.py, samp.lua and livewin.py
+comp*.txt
+samp.txt
+mstat_*.txt
+prod_*.json
+audit_*.json
+lbt.json
+kpi_*.json
+routes89.json
+__pycache__/

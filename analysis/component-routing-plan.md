@@ -183,3 +183,129 @@ Bottlenecks left, with fixes:
 4. Solder: one machine waits for solder alloy.
 5. Heavy items on single trunks (basic electronic components 182/s needs three trunk belts at 75/s). Fix: parallel trunks for basic electronic components and electronic components.
 6. By-products: sodium hydroxide (voided by two infinity chests), petroleum gas and nitrogen (infinity-pipe drains) must keep a sink, or the electrolysers, sweetening and nitrogen blocks stall.
+
+## Ratio audit and capacity fixes (milestone 89)
+
+Goal: every component block must deliver what 0.2 robot brain 4 per second needs. A component counts as keeping up when the smallest of these covers the need:
+- machine speed;
+- input inserters;
+- output inserters;
+- the belt lanes between producer and consumer.
+
+### How it was checked
+
+1. **Inserter bench in the world.** Each inserter type was timed on a test bench for 60 game seconds, then the bench was removed. Hand size was 7 before the research and 8 after it.
+2. **Script model** (`audit` + lane-level max-flow over the dumped entities):
+   - per machine: the minimum of machine speed, input inserter flow (a max-flow over the inserters and the items they carry) and output inserter flow;
+   - per item: a max-flow from the producer output inserters, over the belt graph (37.5/s per lane, side-loads onto one lane, splitters shared, undergrounds paired), to the consumer input inserters.
+3. **Live statistics:** machine status sampled every game second, plus products finished, over 1000+ game seconds.
+
+Research: `inserter-capacity-bonus-8` raised one level (stack bonus 6 → 7, bulk 17 → 20).
+
+| Inserter (bench, items/s) | Hand 7 | Hand 8 |
+|---|---|---|
+| fast, belt → machine | 13.1 | 13.8 |
+| long fast, belt → machine (2 tiles) | 11.9 | 12.9 |
+| express, belt → machine | 30.0 | 32.0 |
+| long express, belt → machine (2 tiles) | 30.0 | 32.0 |
+| fast, machine → belt | 13.1 | 14.5 |
+| long fast, machine → belt (3.2 tiles) | 8.1 | 9.1 |
+| express, machine → belt | 26.2 | 28.2 |
+| long express, machine → belt (3.2 tiles) | 17.5 | 19.2 |
+| bulk express, belt → machine / machine → belt | | 45 / 33 |
+
+### What the audit found (live, before the fixes)
+
+Robot brain 4 ran at 0.15/s. Every item sat at about 73% of its need, and most machines were "output full". So the whole chain was being held back from the end, along this path:
+- robot brain 4 waited for advanced processing units (32% of the time);
+- advanced processing units waited for advanced processing boards (73%);
+- the boards waited for integrated electronics (45%).
+
+The script model showed six transport or inserter limits behind it:
+
+| # | Limit | Cause | Fix (coordinates are tiles) |
+|---|---|---|---|
+| A | advanced processing board | 2 of 6 output inserters dropped boards onto the solder belts (owner blueprint) | re-aimed to the output rows 382/393; 6 of 6 machines run |
+| B | tinned cable 137.5/s, gilded 13.8/s (need 164.5 / 14.4) | fast inserters cap a tinned machine at 13.8/s | 48 inserters → express at the same positions and vectors: tinned 30, gilded 3, copper cable outputs 15 |
+| C | tinned cable belts 150/s, copper cable lanes 139/s | two output belts, one cable feed | third tinned row: 3 machines at (292..298,29), express inserters; tin from the row B tin belt (x 304), cable from a splitter on the gilded cable belt (305,37); output by row 26 → x 323 → splitter merge into the x 334 trunk at (334,48); the old lane doubler at x 304..306 removed |
+| D1 | integrated electronics 49.5/s (need 67.2) | three of four producer columns side-loaded onto the same lane of x 375 | the x 373 and x 372 merges now cross under x 375 and side-load from the east (rows 115/116 and 119/120) |
+| D2 | solder 51/s to boards (need 61.8) | the second solder row fed robot brain 4 only | splitter linking the two solder lines at (305..306,80) |
+| D3 | silicon wafer 108.6/s (need 120.6) | two wafer rows side-loaded onto one lane twice | wafer row 4 now joins row 1 through a splitter at (324,124..125); wafer row 3 crosses under x 318 and side-loads from the east (rows 128/129) |
+| D4 | basic electronic components 152.4/s (need 181.6) | five producer columns each reached a fixed subset of boards | 8 splitters at rows -5..-2, x 365..369, balance the five columns |
+| E | robot brain 4 itself: one machine at exactly 0.2/s | no headroom | second robot brain 4 machine at (641,239), the four input belts extended (two undergrounds under the output column) |
+
+No machine count was short for any component (every recipe had 60-80% use at 0.2/s). The shortfalls were all in inserters and belt lanes.
+
+After A-E, robot brain 4 measured 0.19/s. Two more transport fixes followed:
+
+| # | Limit | Cause | Fix |
+|---|---|---|---|
+| F | electronic components top rows (y 24/32) waited for tinned cable 75-84% | tinned row A output was short while row B was full | splitter at (306..307,21) balances the row A and row B outputs |
+| G | processing boards waited for electronic components 54-98% | the splitter at (374,59.5) sent most electronic components to the advanced circuit board column | output priority of that splitter set to x 373, the processing board line |
+
+### Measured after the fixes
+
+| Window | Game seconds | Robot brain 4 /s (machine status) | Robot brain 4 /s (production statistics) |
+|---|---|---|---|
+| before (milestone 88 build) | 1208 | 0.15 | |
+| after A-E | 1343 | 0.19 | |
+| after A-G, 1 | 1325 | 0.21 | 0.213 |
+| after A-G, 2 | 1318 | 0.20 | 0.207 |
+
+The target of 0.2 robot brain 4 per second is met. The two robot brain 4 machines now work about 50% of the time, so there is headroom up to 0.4/s at that stage.
+
+### Line balancing (need at 0.2 robot brain 4/s; before → after; measured in window "after A-G, 1")
+
+| Item | Need /s | Machines | Machine cap /s | Inserter cap /s | Belt delivers /s (model) | Measured /s |
+|---|---|---|---|---|---|---|
+| copper cable | 266.9 | 25 | 400.0 | 359.3 → 383.7 | 234.9 → 266.9 | 276.0 |
+| tinned copper cable | 164.5 | 10 → 13 | 240.0 → 312.0 | 137.5 → 312.0 | 130.0 → 164.5 | 171.8 |
+| gilded copper cable | 14.4 | 1 | 24.0 | 13.8 → 24.0 | 13.8 → 14.4 | 12.7 |
+| silicon wafer | 120.6 | 29 | 162.4 | 162.4 | 108.6 → 120.6 | 123.4 |
+| solder | 61.8 | 9 | 90.0 | 90.0 | 51.0 → 61.8 | 63.2 |
+| basic electronic components | 181.6 | 26 | 260.0 | 260.0 | 152.4 → 181.6 | 187.4 |
+| electronic components | 124.0 | 28 | 160.0 | 160.0 | 124.0 | 130.5 |
+| integrated electronics | 67.2 | 22 | 88.0 | 88.0 | 49.5 → 67.2 | 70.0 |
+| processing electronics | 14.4 | 7 | 20.0 | 20.0 | 14.4 | 12.7 |
+| wooden board | 20.8 | 2 | 32.0 | 28.7 | 20.8 | 21.7 |
+| phenolic board | 12.8 | 1 | 16.0 | 14.4 | 12.8 | 13.0 |
+| fibreglass board | 10.0 | 1 | 16.0 | 14.4 | 10.0 | 10.6 |
+| basic circuit board | 20.8 | 8 | 32.0 | 32.0 | 20.8 | 21.6 |
+| circuit board | 12.8 | 24 | 19.2 | 19.2 | 12.8 | 13.0 |
+| superior circuit board | 6.4 | 12 | 9.6 | 9.6 | 6.4 | 7.5 |
+| multi-layer circuit board | 3.6 | 6 | 4.8 | 4.8 | 3.6 | 3.1 |
+| electronic circuit board | 20.8 | 8 | 32.0 | 27.5 | 20.8 | 21.7 |
+| advanced circuit board | 12.8 | 20 | 16.0 | 16.0 | 12.8 | 13.0 |
+| processing board | 6.4 | 10 | 8.0 | 8.0 | 6.4 | 7.4 |
+| advanced processing board | 3.6 | 6 | 4.8 | 4.8 | 1.8 | 3.2 |
+| electronic circuit | 20.8 | 4 | 32.0 | 32.0 | 20.8 | 21.7 |
+| advanced circuit | 6.4 | 12 | 8.0 | 8.0 | 6.4 | 6.5 |
+| processing unit | 1.6 | 5 | 2.0 | 2.0 | 1.6 | 1.7 |
+| advanced processing unit | 0.4 | 4 | 1.1 | 0.5 | 0.4 | 0.4 |
+| module case | 0.2 | 1 | 0.4 | 0.4 | 0.2 | 0.2 |
+
+Notes:
+- The model column for the advanced processing board (1.8) and the advanced processing unit inserter capacity (0.5) are model artifacts. The two advanced processing unit machines at (560,334) and (564,334) had no sampled board on their belts. The real machine maximum is 1.07/s.
+- Gilded cable, processing electronics and multi-layer board measured 12.7, 12.7 and 3.1 in that window, then 14.8, 14.8 and 3.7 in the second. These machines were "output full" 25-40% of the time, so they follow demand, not supply.
+
+### KPI (milestone 89, component area x 280..700, y -80..480)
+
+| KPI | Value |
+|---|---|
+| Robot brain 4 /s | 0.21 and 0.20 (two windows of about 1320 game s), target 0.2 |
+| Machines, electronics machine 3 / assembling machine 6 | 257 / 29 (was 253 / 29: +3 tinned cable, +1 robot brain 4) |
+| Inserters, fast / long fast / express / long express | 452 / 532 / 43 / 14 (was 486 / 541 / 0 / 0) |
+| Belts / underground belts (pieces) / splitters | 17134 / 650 / 121 (was 17049 / 634 / 109 in the same area) |
+| Pipes / pipe-to-ground | 1289 / 193 |
+| Super substations | 22; 0 unpowered of 1615 consumers; one network with the infinity accumulator |
+| Occupied tiles / bounding box | 21939 / x 280..642, y -42..421 |
+| Power, rated maximum in the area | 180.8 MW |
+| Power, average | electronics machines 71.3 MW, assembling machines 13.5 MW, inserters 16.0 MW (network average, all machines of those types) |
+
+### Bottlenecks left
+
+1. Advanced processing board: 3.39 and 3.69/s against 3.6. The third machine of each row (x 471, rows 388 and 399) waits for integrated electronics 59-85% of the time. Fix: give the integrated electronics belt to those rows priority, or feed them from the other end.
+2. Tinned cable machines wait for copper cable 24% of the time, and electronic components wait for tinned cable 18%. Both still deliver above need (172 and 130/s). These are the first limits above 0.2/s.
+3. Copper cable row y -20: one machine waits for copper plate.
+
+Scripts are in `agent/tools/ratio_audit/` (see its README).
