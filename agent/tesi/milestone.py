@@ -236,3 +236,39 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
     _git(repo, "commit", "-m", f"Milestone {step}: placed {', '.join(b[0] for b in blueprints)}\n\n"
                                "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>", "--", "milestones")
     return f"{', '.join(b[0] for b in blueprints)}; save {save}; " + (push(repo) if do_push else "committed locally, not pushed")
+
+
+def record_routes(rcon, name: str, step: str, entities: list, facts: dict, *, repo: Path, saves: Path,
+                  save_name: str = "") -> str:
+    """Routing step (belts, undergrounds, splitters, substations) placed and checked in game: Save as,
+    milestones/<step>-<name>/ (routes.json, kpi.json, kpi.md), TIMELINE line, commit of milestones/ only."""
+    if serving(saves) != WORLD:
+        raise Refused(f"the running server is not on {WORLD}")
+    save = snapshot_name(save_name or name, saves)
+    if not _call(rcon, "save_as", save).get("ok"):
+        raise Refused("Save as failed")
+    for _ in range(120):
+        if (saves / f"{save}.zip").exists():
+            break
+        time.sleep(1)
+    else:
+        raise Refused(f"{save}.zip did not appear")
+    log_snapshot(saves, save)
+    count = collections.Counter(e["name"] for e in entities)
+    folder = repo / "milestones" / f"{step}-{name.replace(' ', '-')}"
+    folder.mkdir()
+    (folder / "routes.json").write_text(json.dumps(entities), encoding="utf-8")
+    kpi = {"milestone": step, "name": name, "kind": "routing (checked in game)", "save": f"{save}.zip",
+           "entities": dict(count), "facts": facts}
+    (folder / "kpi.json").write_text(json.dumps(kpi, indent=2), encoding="utf-8")
+    rows = [("Kind", "routing, items checked arriving in game"), ("Entities", ", ".join(f"{n} x {m}" for m, n in count.items()))]
+    rows += [(k, str(v)) for k, v in facts.items()] + [("Save", f"`{save}`")]
+    (folder / "kpi.md").write_text(f"# Milestone {step}: {name}\n\n| KPI | Value |\n|---|---|\n"
+                                   + "".join(f"| {k} | {v} |\n" for k, v in rows), encoding="utf-8")
+    stamp = time.strftime("%Y-%m-%d %H:%M")
+    with (repo / "milestones" / "TIMELINE.md").open("a", encoding="utf-8") as f:
+        print(f"- {step} | {stamp} | {name} | {sum(count.values())} entities | `{save}`", file=f)
+    _git(repo, "add", "--", "milestones")
+    _git(repo, "commit", "-m", f"Milestone {step}: {name}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+         "--", "milestones")
+    return f"{name}; save {save}; committed locally"
