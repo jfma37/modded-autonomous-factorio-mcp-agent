@@ -181,3 +181,58 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
                                "Co-Authored-By: Claude <noreply@anthropic.com>", "--", "milestones")
     result = push(repo) if do_push else "committed locally, not pushed"
     return f"Milestone {number:02d} {name}: {rates}; save {save}; {result}"
+
+
+def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Path, items_json: Path,
+                     step: str = "", save_name: str = "", do_push: bool = False) -> str:
+    """A component blueprint was PLACED (not routed, so nothing to measure): Save as, then one milestone
+    entry per blueprint. blueprints = [(label, (x1, y1, x2, y2), expected_entities)]. Several blueprints
+    can share one Save as when they were placed together; commits only milestones/."""
+    if serving(saves) != WORLD:
+        raise Refused(f"the running server is not on {WORLD}")
+    sizes = load_sizes(items_json)
+    save = snapshot_name(save_name or name, saves)
+    if not _call(rcon, "save_as", save).get("ok"):
+        raise Refused("Save as failed")
+    for _ in range(120):
+        if (saves / f"{save}.zip").exists():
+            break
+        time.sleep(1)
+    else:
+        raise Refused(f"{save}.zip did not appear")
+    log_snapshot(saves, save)
+    root = repo / "milestones"
+    timeline = root / "TIMELINE.md"
+    lines = []
+    for i, (label, area, expected) in enumerate(blueprints, 1):
+        exported = _call(rcon, "read_area", *area)["bp"]
+        bp = decode(exported)
+        ents = [e for e in bp["blueprint"]["entities"] if e["name"] != "assembler-lamp"]
+        game = _call(rcon, "area_info", *area)
+        kpi = {"milestone": f"{step}.{i:02d}", "name": label, "kind": "placement (not routed, not measured)",
+               "save": f"{save}.zip", "game_version": game["version"], "area": area,
+               "placed_entities": len(ents), "expected_entities": expected,
+               "machines": game["machines"], "rated_max_power_kw": round(game["max_power_w"] / 1000, 1),
+               **layout_kpis(bp, sizes)}
+        folder = root / f"{step}.{i:02d}-{label.replace(' ', '-')}"
+        folder.mkdir()
+        (folder / "blueprint.txt").write_text(exported, encoding="utf-8")
+        (folder / "blueprint.json").write_text(json.dumps(bp, indent=1), encoding="utf-8")
+        (folder / "kpi.json").write_text(json.dumps(kpi, indent=2), encoding="utf-8")
+        rows = [("Kind", "placed only: no routing, no measurement"),
+                ("Entities", f"{len(ents)} placed (blueprint has {expected}; lamps added by the game not counted)"),
+                ("Area", f"x {area[0]}..{area[2]}, y {area[1]}..{area[3]}"),
+                ("Machines", ", ".join(f"{n} x {m}" for m, n in game["machines"].items())),
+                ("Footprint", f"{kpi['width']} x {kpi['height']} = {kpi['footprint_tiles2']} tiles2"),
+                ("Belts / pipes / inserters", f"{kpi['belts']} / {kpi['pipes']} / {kpi['inserters']}"),
+                ("Rated max power", f"{kpi['rated_max_power_kw']} kW"), ("Save", f"`{save}`")]
+        (folder / "kpi.md").write_text(f"# Milestone {step}.{i:02d}: {label}\n\n| KPI | Value |\n|---|---|\n"
+                                       + "".join(f"| {k} | {v} |\n" for k, v in rows), encoding="utf-8")
+        stamp = time.strftime("%Y-%m-%d %H:%M")
+        lines.append(f"- {step}.{i:02d} | {stamp} | {label} placed, {len(ents)}/{expected} entities, not routed | `{save}`")
+    with timeline.open("a", encoding="utf-8") as f:
+        print("\n".join(lines), file=f)
+    _git(repo, "add", "--", "milestones")
+    _git(repo, "commit", "-m", f"Milestone {step}: placed {', '.join(b[0] for b in blueprints)}\n\n"
+                               "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>", "--", "milestones")
+    return f"{', '.join(b[0] for b in blueprints)}; save {save}; " + (push(repo) if do_push else "committed locally, not pushed")
