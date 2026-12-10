@@ -30,3 +30,11 @@ Sources: the three copper plate belts of "copper plates-ores" (about 57.5/s each
 Source: the silicon plate belt (x 179, flowing south from the silicon plates block, 26.25/s, the rest feeds powdered silicon and silicon nitride). A splitter replaces the belt tile (179,-8); its second output starts a branch that runs under the factory in a straight chain of 23-tile undergrounds down x 180 to y 88, then east to the comb at x 288 (one splitter tap per row for the five input belts). The 50/50 splitter is demand driven: the other consumers use about 6/s, the wafer block takes the rest (up to 20.3/s for 29 machines).
 
 Verified in game: both lanes of all five input belts full of silicon plates, 29 of 29 assembling machines at full output (outputs are not routed yet).
+
+## Tin and gold plates to the tinned and gilded wires (group 3, done)
+
+- Tin: two splitter taps on the two tin plate belts of the tin block, at (80,40) and (95,40) (just under the block, above the first street), each branch runs under the streets, the two branches merge in a splitter at x 272 into one trunk (75/s against 54.8/s needed), comb at x 288 with one tap for the two far belts (291,16) and (291,23).
+- Gold: the gold plate belt's own loader + void chest at (166.5,284.5)/(166.5,285.5) removed, a single line to the far belt (291,45); 4.8/s needed.
+- The copper-cable inputs (near belts) are not connected, as asked.
+
+Verified in game: both lanes of the three far belts full (tin, tin, gold). The 10 tinned and the 1 gilded machine report `item_ingredient_shortage`, which is the missing copper cable.
