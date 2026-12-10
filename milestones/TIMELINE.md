@@ -111,3 +111,4 @@
 - 82 | 2026-12-10 19:55 | cables, wafers and boards into the x 291 and x 350 blocks | 1285 entities | `factorio-testworld-cables- wafers and boards into the x 291 and x 350 blocks`
 - 83 | 2026-12-10 20:07 | x 350 products and solder, copper cable into the five x 457 boards blocks | 4661 entities | `factorio-testworld-x 350 products and solder- copper cable into the five x 457 boards blocks`
 - 84 | 2026-12-10 20:11 | x 457 products into the x 551 blocks and x 551 products into robot brain 4 | 2478 entities | `factorio-testworld-x 457 products into the x 551 blocks and x 551 products into robot brain 4`
+- 85 | 2026-12-10 20:21 | second producer belts side-loaded onto the full trunks, power for x 457 block, robot brain 4 counter chest | 223 entities | `factorio-testworld-second producer belts side-loaded onto the full trunks- power for x 457 block- robot brain 4 counter chest`
