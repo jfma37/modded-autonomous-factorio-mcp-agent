@@ -1,0 +1,32 @@
+{
+  "milestone": "69.01",
+  "name": "robot brain 4 0-2s",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components robot brain 4 0-2s.zip",
+  "game_version": "2.1.25",
+  "area": [
+    634,
+    235,
+    639.1,
+    243.1
+  ],
+  "placed_entities": 21,
+  "expected_entities": 20,
+  "machines": {
+    "bob-electronics-machine-3": 1
+  },
+  "rated_max_power_kw": 668.5,
+  "entities": {
+    "bob-ultimate-transport-belt": 14,
+    "fast-inserter": 3,
+    "long-fast-inserter": 2,
+    "wooden-chest": 1,
+    "bob-electronics-machine-3": 1
+  },
+  "width": 6,
+  "height": 8,
+  "footprint_tiles2": 48,
+  "belts": 14,
+  "pipes": 0,
+  "inserters": 5
+}
