@@ -72,3 +72,9 @@ Substations: 5 new `ee-super-substation`, all in the single wired network with t
 "Delivered (checked)" means the input belts are saturated (backed up) because no product leaves the blocks yet, so supply is at least what the machines draw. Steady-state rates will be measured once the outputs are routed. Not routed on purpose: every product (copper cable into the tinned and gilded near belts, all outputs).
 
 Assumption flagged for the owner: in the tinned, gilded and solder blocks the far belts (long inserter) carry the secondary item (tin, gold, resin) and the near belts the bulk item (copper cable, solder alloy). Swapping would not break anything, since the machines take any ingredient from any inserter, only the rates per inserter change.
+
+## Rework: surface belts, undergrounds only at obstacles (milestone 74)
+
+All routes of milestones 70 to 73 were removed and re-planned with a router that prefers ordinary ultimate belts: a belt may hop under an obstacle (belt, pipe, machine area, earlier route) only as a short underground (up to 9 tiles under), at a fixed cost so it is used only when going around costs more. Machines and a 1-tile margin around them are closed to surface belts. Splitter taps, combs and merges are unchanged, so all ports and rates are as before.
+
+Result: 3,039 belts (including combs and lanes), 57 underground pairs (was 136 chained pairs of up to 23 tiles), 16 splitters. Both lanes of every input belt are full again, 321 consumers powered, none unpowered.
