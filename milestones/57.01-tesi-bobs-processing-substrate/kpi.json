@@ -1,0 +1,33 @@
+{
+  "milestone": "57.01",
+  "name": "tesi bobs processing substrate",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components processing substrate.zip",
+  "game_version": "2.1.25",
+  "area": [
+    350,
+    322,
+    376.1,
+    340.1
+  ],
+  "placed_entities": 304,
+  "expected_entities": 304,
+  "machines": {
+    "bob-electronics-machine-3": 12
+  },
+  "rated_max_power_kw": 7310.4,
+  "entities": {
+    "bob-ultimate-transport-belt": 200,
+    "long-fast-inserter": 36,
+    "pipe": 24,
+    "pipe-to-ground": 20,
+    "bob-electronics-machine-3": 12,
+    "fast-inserter": 12
+  },
+  "width": 26,
+  "height": 18,
+  "footprint_tiles2": 468,
+  "belts": 200,
+  "pipes": 44,
+  "inserters": 48
+}
