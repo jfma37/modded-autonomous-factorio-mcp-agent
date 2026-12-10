@@ -109,3 +109,4 @@
 - 80 | 2026-12-10 19:36 | surplus drains on petroleum gas and nitrogen lines | 2 entities | `factorio-testworld-surplus drains on petroleum gas and nitrogen lines`
 - 81 | 2026-12-10 19:42 | silver and glass separated into two full-lane lines | 30 entities | `factorio-testworld-silver and glass separated into two full-lane lines`
 - 82 | 2026-12-10 19:55 | cables, wafers and boards into the x 291 and x 350 blocks | 1285 entities | `factorio-testworld-cables- wafers and boards into the x 291 and x 350 blocks`
+- 83 | 2026-12-10 20:07 | x 350 products and solder, copper cable into the five x 457 boards blocks | 4661 entities | `factorio-testworld-x 350 products and solder- copper cable into the five x 457 boards blocks`
