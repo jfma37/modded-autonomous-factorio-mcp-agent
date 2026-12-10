@@ -126,6 +126,6 @@ On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
 - `save-now.cmd` saves without stopping
 - `stop-server.cmd` saves and quits
 
-> **Steam:** if the game was downloaded and is played through Steam, keep Steam open (unless that is really not possible) while using these commands. With Steam closed, rejoining a session after a period of time can run into issues.
+> **Steam:** keeping Steam open is preferred, but not required. `play.cmd` joins under one fixed player name taken from `config/player-name.txt` (written into the client's `player-data.json`) and stops the game from relaunching through the Steam install. So joining with Steam closed gives you the same character, inventory and editor mode, and the world is not affected, because it lives in the server's save. If `config/player-name.txt` is missing, `play.cmd` warns and the client joins under whatever name Steam gives it; without Steam running that creates a new, empty character, so in that case keep Steam open.
 
 Record a finished block with `python agent/tools/testworld.py complete-milestone` (see the workflow notes).
