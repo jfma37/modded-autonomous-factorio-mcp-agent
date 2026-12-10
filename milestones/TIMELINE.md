@@ -104,3 +104,4 @@
 - 75 | 2026-12-10 14:46 | wood and resin to wooden and phenolic boards | 432 entities | `factorio-testworld-wood and resin to wooden and phenolic boards`
 - 76 | 2026-12-10 14:50 | silicon nitride and plastic to cpus, transistors, integrated electronics and fibreglass | 1097 entities | `factorio-testworld-silicon nitride and plastic to cpus- transistors- integrated electronics and fibreglass`
 - 77 | 2026-12-10 14:55 | carbon, tin, silver and glass to basic electronic components and substrates | 1436 entities | `factorio-testworld-carbon- tin- silver and glass to basic electronic components and substrates`
+- 78 | 2026-12-10 15:06 | copper, gold, iron, aluminium and titanium to substrates, advanced circuit, processing unit and advanced processing unit | 3436 entities | `factorio-testworld-copper- gold- iron- aluminium and titanium to substrates- advanced circuit- processing unit and advanced processing unit`
