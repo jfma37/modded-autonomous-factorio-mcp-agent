@@ -1,0 +1,31 @@
+{
+  "milestone": "44.01",
+  "name": "tesi bobs solder",
+  "kind": "placement (not routed, not measured)",
+  "save": "factorio-testworld-components solder.zip",
+  "game_version": "2.1.25",
+  "area": [
+    291,
+    61,
+    307.1,
+    75.1
+  ],
+  "placed_entities": 130,
+  "expected_entities": 130,
+  "machines": {
+    "bob-electronics-machine-3": 9
+  },
+  "rated_max_power_kw": 4949.1,
+  "entities": {
+    "bob-ultimate-transport-belt": 94,
+    "fast-inserter": 18,
+    "long-fast-inserter": 9,
+    "bob-electronics-machine-3": 9
+  },
+  "width": 16,
+  "height": 14,
+  "footprint_tiles2": 224,
+  "belts": 94,
+  "pipes": 0,
+  "inserters": 27
+}
