@@ -1,118 +1,160 @@
 # Milestones
 
-- 01 | 2026-12-08 20:40:45 | bobs copper plates-ores | copper-plate 172.68/s (target 172.0) | `factorio-testworld-bobs copper plates-ores`
-- 02 | 2026-12-08 20:47:23 | bobs iron plates | iron-plate 34.99/s (target 34.8) | `factorio-testworld-bobs iron plates`
-- 03 | 2026-12-08 20:49:12 | bobs tin plates | bob-tin-plate 124.99/s (target 124.5) | `factorio-testworld-bobs tin plates`
-- 04 | 2026-12-08 20:52:31 | bobs lead plates | bob-lead-plate 50.02/s (target 49.8) | `factorio-testworld-bobs lead plates`
-- 05 | 2026-12-08 20:55:39 | bobs aluminum plates | bob-aluminium-plate 17.47/s (target 17.4) | `factorio-testworld-bobs aluminum plates`
-- 06 | 2026-12-08 20:57:57 | bobs titanium plates | bob-titanium-plate 8.75/s (target 8.65) | `factorio-testworld-bobs titanium plates`
-- 07 | 2026-12-08 20:59:13 | bobs silicon plates | bob-silicon-plate 26.23/s (target 26.0) | `factorio-testworld-bobs silicon plates`
-- 08 | 2026-12-08 21:02:32 | bobs copper plates-oxide | copper-plate 33.10/s (target 33.0), bob-cobalt-oxide 7.36/s (target 7.3) | `factorio-testworld-bobs copper plates-oxide`
-- 09 | 2026-12-08 21:04:29 | bobs alumina | bob-alumina 19.98/s (target 19.85) | `factorio-testworld-bobs alumina`
-- 10 | 2026-12-08 21:05:46 | bobs powdered silicon | bob-silicon-powder 5.59/s (target 5.55) | `factorio-testworld-bobs powdered silicon`
-- 11 | 2026-12-08 21:21:35 | bobs solder plates | bob-solder-alloy 70.83/s (target 70.5) | `factorio-testworld-bobs solder plates`
-- 12 | 2026-12-08 21:22:10 | bobs silver and glass smelting | bob-silver-plate 9.97/s (target 9.93), bob-glass 9.97/s (target 9.93) | `factorio-testworld-bobs silver and glass smelting`
-- 13 | 2026-12-08 21:40:48 | bobs basic oil processing | bob-sour-gas 587.79/s (target 585.0) | `factorio-testworld-bobs basic oil processing`
-- 14 | 2026-12-08 21:42:07 | bobs carbon dioxide mediated oil processing | heavy-oil 417.36/s (target 418.0), light-oil 278.17/s (target 278.0), bob-sour-gas 173.85/s (target 174.0) | `factorio-testworld-bobs carbon dioxide mediated oil processing`
-- 15 | 2026-12-08 21:42:46 | bobs petroleum gas sweetening | petroleum-gas 699.78/s (target 696.0), bob-hydrogen-sulfide 524.84/s (target 522.0) | `factorio-testworld-bobs petroleum gas sweetening`
-- 16 | 2026-12-08 21:43:20 | bobs sulfuric acid | sulfuric-acid 174.94/s (target 174.0) | `factorio-testworld-bobs sulfuric acid`
-- 17 | 2026-12-08 21:43:56 | bobs plastic bars | plastic-bar 70.00/s (target 69.6) | `factorio-testworld-bobs plastic bars`
-- 18 | 2026-12-08 21:44:27 | bobs resin | bob-resin 28.07/s (target 27.8) | `factorio-testworld-bobs resin`
-- 19 | 2026-12-08 21:44:55 | bobs synthetic wood | wood 27.97/s (target 27.8) | `factorio-testworld-bobs synthetic wood`
-- 20 | 2026-12-08 21:49:29 | bobs pure water | bob-pure-water 1409.86/s (target 1393.0) | `factorio-testworld-bobs pure water`
-- 21 | 2026-12-08 21:50:11 | bobs salt water electrolysis | bob-chlorine 959.97/s (target 957.0), bob-hydrogen 384.63/s (target 383.0), bob-sodium-hydroxide 38.50/s (target 38.3) | `factorio-testworld-bobs salt water electrolysis`
-- 22 | 2026-12-08 21:50:48 | bobs water electrolysis | bob-hydrogen 1122.08/s (target 1114.0), bob-oxygen 695.56/s (target 696.0) | `factorio-testworld-bobs water electrolysis`
-- 23 | 2026-12-08 21:51:46 | bobs hydrogen chloride | bob-hydrogen-chloride 1046.85/s (target 1044.0) | `factorio-testworld-bobs hydrogen chloride`
-- 24 | 2026-12-08 21:52:26 | bobs calcium chloride and hydrogen | bob-calcium-chloride 35.00/s (target 34.8), bob-hydrogen 349.88/s (target 348.0) | `factorio-testworld-bobs calcium chloride and hydrogen`
-- 25 | 2026-12-08 21:53:05 | bobs ferric chloride solution | bob-ferric-chloride-solution 280.51/s (target 278.0) | `factorio-testworld-bobs ferric chloride solution`
-- 26 | 2026-12-08 21:53:37 | bobs gold plates | bob-gold-plate 27.46/s (target 27.3) | `factorio-testworld-bobs gold plates`
-- 27 | 2026-12-08 21:58:39 | bobs nitrogen | bob-nitrogen 419.55/s (target 418.0), bob-oxygen 104.94/s (target 104.4) | `factorio-testworld-bobs nitrogen`
-- 28 | 2026-12-08 21:59:14 | bobs ammonia | ammonia 699.06/s (target 696.0) | `factorio-testworld-bobs ammonia`
-- 29 | 2026-12-08 21:59:53 | bobs nitric oxide nitrogen dioxide and nitric acid | bob-nitric-acid 69.98/s (target 69.4), bob-nitric-oxide 69.92/s (target 69.4), bob-nitrogen-dioxide 69.92/s (target 69.4) | `factorio-testworld-bobs nitric oxide nitrogen dioxide and nitric acid`
-- 30 | 2026-12-08 22:00:33 | bobs hydrogen peroxide | bob-hydrogen-peroxide 111.90/s (target 111.4) | `factorio-testworld-bobs hydrogen peroxide`
-- 31 | 2026-12-08 22:01:05 | bobs silicon nitride | bob-silicon-nitride 4.29/s (target 4.2) | `factorio-testworld-bobs silicon nitride`
-- 32 | 2026-12-08 22:05:59 | bobs carbon dioxide and limestone | bob-limestone 42.02/s (target 41.7), bob-carbon-dioxide 1047.34/s (target 1043.0) | `factorio-testworld-bobs carbon dioxide and limestone`
-- 33 | 2026-12-08 22:07:08 | bobs salt | bob-salt 74.82/s (target 74.5) | `factorio-testworld-bobs salt`
-- 34 | 2026-12-08 22:07:46 | bobs brine | bob-brine 279.83/s (target 278.0) | `factorio-testworld-bobs brine`
-- 35 | 2026-12-08 22:08:20 | bobs ammoniated brine | bob-ammoniated-brine 279.02/s (target 278.0) | `factorio-testworld-bobs ammoniated brine`
-- 36 | 2026-12-08 22:09:40 | bobs sodium bicarbonate and ammonium chloride | bob-sodium-bicarbonate 27.98/s (target 27.8), bob-ammonium-chloride 27.98/s (target 27.8) | `factorio-testworld-bobs sodium bicarbonate and ammonium chloride`
-- 37 | 2026-12-08 22:10:20 | bobs sodium carbonate and carbon dioxide and pure water | bob-sodium-carbonate 14.00/s (target 13.9), bob-carbon-dioxide 349.91/s (target 348.0), bob-pure-water 140.28/s (target 139.0) | `factorio-testworld-bobs sodium carbonate and carbon dioxide and pure water`
-- 38 | 2026-12-08 22:11:53 | bobs sodium cobaltate and carbon dioxide and oxygen | bob-sodium-cobaltate 8.76/s (target 8.65), bob-oxygen 350.27/s (target 346.0), bob-carbon-dioxide 262.73/s (target 259.0) | `factorio-testworld-bobs sodium cobaltate and carbon dioxide and oxygen`
-- 39 | 2026-12-08 22:17:04 | bobs carbon | carbon 56.07/s (target 55.6) | `factorio-testworld-bobs carbon`
-- 40 | 2026-12-08 22:18:33 | bobs steel plates | steel-plate 1.25/s (target 1.2) | `factorio-testworld-bobs steel plates`
-- 41 | 2026-12-09 | resource gathering | 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feeding all 34 ore and 5 fluid inputs, no infinity chests left | `milestones/41-resource-gathering/kpi.md`
+- 01 | 2026-12-08 20:40:45 | bobs copper plates-ores | copper-plate 172.68/s (target 172.0) | `factorio-testworld-bobs copper plates-ores` | commit 02e7363
+- 02 | 2026-12-08 20:47:23 | bobs iron plates | iron-plate 34.99/s (target 34.8) | `factorio-testworld-bobs iron plates` | commit 09986f5
+- 03 | 2026-12-08 20:49:12 | bobs tin plates | bob-tin-plate 124.99/s (target 124.5) | `factorio-testworld-bobs tin plates` | commit f17b053
+- 04 | 2026-12-08 20:52:31 | bobs lead plates | bob-lead-plate 50.02/s (target 49.8) | `factorio-testworld-bobs lead plates` | commit f9edf97
+- 05 | 2026-12-08 20:55:39 | bobs aluminum plates | bob-aluminium-plate 17.47/s (target 17.4) | `factorio-testworld-bobs aluminum plates` | commit 7ed63dd
+- 06 | 2026-12-08 20:57:57 | bobs titanium plates | bob-titanium-plate 8.75/s (target 8.65) | `factorio-testworld-bobs titanium plates` | commit 286ac34
+- 07 | 2026-12-08 20:59:13 | bobs silicon plates | bob-silicon-plate 26.23/s (target 26.0) | `factorio-testworld-bobs silicon plates` | commit 8fdde66
+- 08 | 2026-12-08 21:02:32 | bobs copper plates-oxide | copper-plate 33.10/s (target 33.0), bob-cobalt-oxide 7.36/s (target 7.3) | `factorio-testworld-bobs copper plates-oxide` | commit ceb9b6b
+- 09 | 2026-12-08 21:04:29 | bobs alumina | bob-alumina 19.98/s (target 19.85) | `factorio-testworld-bobs alumina` | commit ae4443b
+- 10 | 2026-12-08 21:05:46 | bobs powdered silicon | bob-silicon-powder 5.59/s (target 5.55) | `factorio-testworld-bobs powdered silicon` | commit 9784393
+- 11 | 2026-12-08 21:21:35 | bobs solder plates | bob-solder-alloy 70.83/s (target 70.5) | `factorio-testworld-bobs solder plates` | commit db9902d, 689dd92
+- 12 | 2026-12-08 21:22:10 | bobs silver and glass smelting | bob-silver-plate 9.97/s (target 9.93), bob-glass 9.97/s (target 9.93) | `factorio-testworld-bobs silver and glass smelting` | commit b3a4762
+- 13 | 2026-12-08 21:40:48 | bobs basic oil processing | bob-sour-gas 587.79/s (target 585.0) | `factorio-testworld-bobs basic oil processing` | commit 1a99f10
+- 14 | 2026-12-08 21:42:07 | bobs carbon dioxide mediated oil processing | heavy-oil 417.36/s (target 418.0), light-oil 278.17/s (target 278.0), bob-sour-gas 173.85/s (target 174.0) | `factorio-testworld-bobs carbon dioxide mediated oil processing` | commit e6bf51b
+- 15 | 2026-12-08 21:42:46 | bobs petroleum gas sweetening | petroleum-gas 699.78/s (target 696.0), bob-hydrogen-sulfide 524.84/s (target 522.0) | `factorio-testworld-bobs petroleum gas sweetening` | commit 2b46d57
+- 16 | 2026-12-08 21:43:20 | bobs sulfuric acid | sulfuric-acid 174.94/s (target 174.0) | `factorio-testworld-bobs sulfuric acid` | commit 08815da
+- 17 | 2026-12-08 21:43:56 | bobs plastic bars | plastic-bar 70.00/s (target 69.6) | `factorio-testworld-bobs plastic bars` | commit e78e8b3
+- 18 | 2026-12-08 21:44:27 | bobs resin | bob-resin 28.07/s (target 27.8) | `factorio-testworld-bobs resin` | commit 59e2ab7
+- 19 | 2026-12-08 21:44:55 | bobs synthetic wood | wood 27.97/s (target 27.8) | `factorio-testworld-bobs synthetic wood` | commit cc378ff
+- 20 | 2026-12-08 21:49:29 | bobs pure water | bob-pure-water 1409.86/s (target 1393.0) | `factorio-testworld-bobs pure water` | commit 2daab77
+- 21 | 2026-12-08 21:50:11 | bobs salt water electrolysis | bob-chlorine 959.97/s (target 957.0), bob-hydrogen 384.63/s (target 383.0), bob-sodium-hydroxide 38.50/s (target 38.3) | `factorio-testworld-bobs salt water electrolysis` | commit 8887d2a, 48d9c45
+- 22 | 2026-12-08 21:50:48 | bobs water electrolysis | bob-hydrogen 1122.08/s (target 1114.0), bob-oxygen 695.56/s (target 696.0) | `factorio-testworld-bobs water electrolysis` | commit d037eab
+- 23 | 2026-12-08 21:51:46 | bobs hydrogen chloride | bob-hydrogen-chloride 1046.85/s (target 1044.0) | `factorio-testworld-bobs hydrogen chloride` | commit ccfcd6c
+- 24 | 2026-12-08 21:52:26 | bobs calcium chloride and hydrogen | bob-calcium-chloride 35.00/s (target 34.8), bob-hydrogen 349.88/s (target 348.0) | `factorio-testworld-bobs calcium chloride and hydrogen` | commit 95c61cf
+- 25 | 2026-12-08 21:53:05 | bobs ferric chloride solution | bob-ferric-chloride-solution 280.51/s (target 278.0) | `factorio-testworld-bobs ferric chloride solution` | commit 193de04
+- 26 | 2026-12-08 21:53:37 | bobs gold plates | bob-gold-plate 27.46/s (target 27.3) | `factorio-testworld-bobs gold plates` | commit 298f7b4
+- 27 | 2026-12-08 21:58:39 | bobs nitrogen | bob-nitrogen 419.55/s (target 418.0), bob-oxygen 104.94/s (target 104.4) | `factorio-testworld-bobs nitrogen` | commit 0a8562a
+- 28 | 2026-12-08 21:59:14 | bobs ammonia | ammonia 699.06/s (target 696.0) | `factorio-testworld-bobs ammonia` | commit 001baa3
+- 29 | 2026-12-08 21:59:53 | bobs nitric oxide nitrogen dioxide and nitric acid | bob-nitric-acid 69.98/s (target 69.4), bob-nitric-oxide 69.92/s (target 69.4), bob-nitrogen-dioxide 69.92/s (target 69.4) | `factorio-testworld-bobs nitric oxide nitrogen dioxide and nitric acid` | commit ff5ede6
+- 30 | 2026-12-08 22:00:33 | bobs hydrogen peroxide | bob-hydrogen-peroxide 111.90/s (target 111.4) | `factorio-testworld-bobs hydrogen peroxide` | commit 5cfab57
+- 31 | 2026-12-08 22:01:05 | bobs silicon nitride | bob-silicon-nitride 4.29/s (target 4.2) | `factorio-testworld-bobs silicon nitride` | commit 65fa3a8
+- 32 | 2026-12-08 22:05:59 | bobs carbon dioxide and limestone | bob-limestone 42.02/s (target 41.7), bob-carbon-dioxide 1047.34/s (target 1043.0) | `factorio-testworld-bobs carbon dioxide and limestone` | commit 92c60b4
+- 33 | 2026-12-08 22:07:08 | bobs salt | bob-salt 74.82/s (target 74.5) | `factorio-testworld-bobs salt` | commit 9812482
+- 34 | 2026-12-08 22:07:46 | bobs brine | bob-brine 279.83/s (target 278.0) | `factorio-testworld-bobs brine` | commit 0a0b5d9
+- 35 | 2026-12-08 22:08:20 | bobs ammoniated brine | bob-ammoniated-brine 279.02/s (target 278.0) | `factorio-testworld-bobs ammoniated brine` | commit c67325a
+- 36 | 2026-12-08 22:09:40 | bobs sodium bicarbonate and ammonium chloride | bob-sodium-bicarbonate 27.98/s (target 27.8), bob-ammonium-chloride 27.98/s (target 27.8) | `factorio-testworld-bobs sodium bicarbonate and ammonium chloride` | commit 2b2029e
+- 37 | 2026-12-08 22:10:20 | bobs sodium carbonate and carbon dioxide and pure water | bob-sodium-carbonate 14.00/s (target 13.9), bob-carbon-dioxide 349.91/s (target 348.0), bob-pure-water 140.28/s (target 139.0) | `factorio-testworld-bobs sodium carbonate and carbon dioxide and pure water` | commit 8d56fdc
+- 38 | 2026-12-08 22:11:53 | bobs sodium cobaltate and carbon dioxide and oxygen | bob-sodium-cobaltate 8.76/s (target 8.65), bob-oxygen 350.27/s (target 346.0), bob-carbon-dioxide 262.73/s (target 259.0) | `factorio-testworld-bobs sodium cobaltate and carbon dioxide and oxygen` | commit 44c59f2
+- 39 | 2026-12-08 22:17:04 | bobs carbon | carbon 56.07/s (target 55.6) | `factorio-testworld-bobs carbon` | commit 0acdc26
+- 40 | 2026-12-08 22:18:33 | bobs steel plates | steel-plate 1.25/s (target 1.2) | `factorio-testworld-bobs steel plates` | commit 6e49171
+- 41 | 2026-12-09 | resource gathering | 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feeding all 34 ore and 5 fluid inputs, no infinity chests left | `milestones/41-resource-gathering/kpi.md` | commit 7ff3c8b
 
 ## Resource gathering saves (steps of milestone 41)
 
-- 41.01 | 2026-12-09 12:43:59 | copper, iron, coal and stone arrays with feed lines | `factorio-testworld-resource arrays copper iron coal stone`
-- 41.02 | 2026-12-09 12:52:23 | tin array | `factorio-testworld-resource array tin`
-- 41.03 | 2026-12-09 12:52:36 | lead array | `factorio-testworld-resource array lead`
-- 41.04 | 2026-12-09 12:52:48 | gold array | `factorio-testworld-resource array gold`
-- 41.05 | 2026-12-09 13:02:49 | quartz array | `factorio-testworld-resource array quartz`
-- 41.06 | 2026-12-09 13:03:02 | silver array | `factorio-testworld-resource array silver`
-- 41.07 | 2026-12-09 13:03:14 | bauxite array | `factorio-testworld-resource array bauxite`
-- 41.08 | 2026-12-09 13:03:26 | rutile array | `factorio-testworld-resource array rutile`
-- 41.09 | 2026-12-09 13:07:08 | quartz: third line to the second-row input | `factorio-testworld-resource array quartz-2`
-- 41.10 | 2026-12-09 13:07:20 | silver: band rows corrected | `factorio-testworld-resource array silver-2`
-- 41.11 | 2026-12-09 13:07:32 | bauxite: band rows corrected | `factorio-testworld-resource array bauxite-2`
-- 41.12 | 2026-12-09 13:07:44 | rutile: band rows corrected | `factorio-testworld-resource array rutile-2`
-- 41.13 | 2026-12-09 13:24:04 | all arrays moved 300 tiles north, rerouted with splitter taps | `factorio-testworld-resource arrays north 300`
-- 41.14 | 2026-12-09 13:31:56 | routing below the arrays instead of a north bus, arrays reordered | `factorio-testworld-resource arrays below`
-- 41.15 | 2026-12-09 14:10:50 | water (192 offshore pumps) and crude oil (64 pumpjacks) arrays, continuous pipes, inline Pump 4 | `factorio-testworld-water and crude oil`
+- 41.01 | 2026-12-09 12:43:59 | copper, iron, coal and stone arrays with feed lines | `factorio-testworld-resource arrays copper iron coal stone` | commit 4af3494
+- 41.02 | 2026-12-09 12:52:23 | tin array | `factorio-testworld-resource array tin` | commit f79ebac
+- 41.03 | 2026-12-09 12:52:36 | lead array | `factorio-testworld-resource array lead` | commit 56aad28
+- 41.04 | 2026-12-09 12:52:48 | gold array | `factorio-testworld-resource array gold` | commit 398e582
+- 41.05 | 2026-12-09 13:02:49 | quartz array | `factorio-testworld-resource array quartz` | commit 6d7880d
+- 41.06 | 2026-12-09 13:03:02 | silver array | `factorio-testworld-resource array silver` | commit 2ac3fe2
+- 41.07 | 2026-12-09 13:03:14 | bauxite array | `factorio-testworld-resource array bauxite` | commit a3d3672
+- 41.08 | 2026-12-09 13:03:26 | rutile array | `factorio-testworld-resource array rutile` | commit c686d68
+- 41.09 | 2026-12-09 13:07:08 | quartz: third line to the second-row input | `factorio-testworld-resource array quartz-2` | commit 5db3afd
+- 41.10 | 2026-12-09 13:07:20 | silver: band rows corrected | `factorio-testworld-resource array silver-2` | commit 5db3afd
+- 41.11 | 2026-12-09 13:07:32 | bauxite: band rows corrected | `factorio-testworld-resource array bauxite-2` | commit 5db3afd
+- 41.12 | 2026-12-09 13:07:44 | rutile: band rows corrected | `factorio-testworld-resource array rutile-2` | commit 5db3afd
+- 41.13 | 2026-12-09 13:24:04 | all arrays moved 300 tiles north, rerouted with splitter taps | `factorio-testworld-resource arrays north 300` | commit b45076a
+- 41.14 | 2026-12-09 13:31:56 | routing below the arrays instead of a north bus, arrays reordered | `factorio-testworld-resource arrays below` | commit 15322f6
+- 41.15 | 2026-12-09 14:10:50 | water (192 offshore pumps) and crude oil (64 pumpjacks) arrays, continuous pipes, inline Pump 4 | `factorio-testworld-water and crude oil` | commit f809c00
+
+- 42 | 2026-12-09 21:49 | connections between all 40 smelting and chemicals blocks (steps 1-9, below), re-laid as tidy lanes and streets | 9,662 entities | `factorio-testworld-connections 9 tidy lanes` | commit d026094 ... bc1e6ea
 
 ## Connection saves (milestone 42: products travel between the blocks)
 
-- 42.01 | 2026-12-09 19:07 | pure water pipes and salt belt | `factorio-testworld-connections 1 pure water and salt`
-- 42.02 | 2026-12-09 19:26 | chlorine, hydrogen and oxygen pipes | `factorio-testworld-connections 2 chlorine hydrogen oxygen`
-- 42.03 | 2026-12-09 19:36 | nitrogen, ammonia, hydrogen peroxide and nitric loops | `factorio-testworld-connections 3 nitrogen group`
-- 42.04 | 2026-12-09 19:53 | brine, CO2, bicarbonate, carbonate and cobalt oxide | `factorio-testworld-connections 4 soda chain`
-- 42.05 | 2026-12-09 20:13 | HCl, limestone belts and the oil chain | `factorio-testworld-connections 6 hcl limestone oil`
-- 42.06 | 2026-12-09 21:05 | calcium chloride, carbon, alumina, sodium hydroxide, silicon, tin, lead and iron belts; limestone re-routed; all 40 blocks working | `factorio-testworld-connections 8 smelting inputs and last belts`
-- 42.07 | 2026-12-09 21:43 | snapshot of the connections before the re-lay as tidy lanes and streets | `factorio-testworld-conn-before-reroute`
-- 42.08 | 2026-12-09 21:49 | all connections re-laid as tidy lanes and streets (9,662 entities), all 40 blocks working | `factorio-testworld-connections 9 tidy lanes`
-- 43.01 | 2026-12-10 13:30 | tesi bobs copper wires placed, 310/310 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints`
-- 43.02 | 2026-12-10 13:30 | tesi bobs tinned copper wires placed, 142/142 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints`
-- 43.03 | 2026-12-10 13:30 | tesi bobs gilded copper wires placed, 16/16 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints`
-- 44.01 | 2026-12-10 13:31 | tesi bobs solder placed, 130/130 entities, not routed | `factorio-testworld-components solder`
-- 45.01 | 2026-12-10 13:38 | tesi bobs silicon wafer placed, 413/413 entities, not routed | `factorio-testworld-components silicon wafer`
-- 46.01 | 2026-12-10 13:41 | tesi bobs basic electronic components placed, 426/425 entities, not routed | `factorio-testworld-components basic electronic components`
-- 47.01 | 2026-12-10 13:42 | tesi bobs transistors placed, 534/534 entities, not routed | `factorio-testworld-components transistors`
-- 48.01 | 2026-12-10 13:43 | tesi bobs integrated electronics placed, 598/598 entities, not routed | `factorio-testworld-components integrated electronics`
-- 49.01 | 2026-12-10 13:44 | tesi bobs cpus placed, 181/181 entities, not routed | `factorio-testworld-components cpus`
-- 50.01 | 2026-12-10 13:48 | tesi bobs wooden board placed, 21/21 entities, not routed | `factorio-testworld-components wooden board`
-- 51.01 | 2026-12-10 13:48 | tesi bobs phenolic board placed, 16/16 entities, not routed | `factorio-testworld-components phenolic board`
-- 52.01 | 2026-12-10 13:48 | tesi bobs fibreglass placed, 16/16 entities, not routed | `factorio-testworld-components fibreglass`
-- 53.01 | 2026-12-10 13:50 | tesi bobs advanced circuit substrate placed, 648/648 entities, not routed | `factorio-testworld-components advanced circuit substrate`
-- 54.01 | 2026-12-10 13:50 | tesi bobs processing substrate placed, 304/304 entities, not routed | `factorio-testworld-components processing substrate`
-- 55.01 | 2026-12-10 13:50 | tesi bobs advanced processing substrate placed, 160/160 entities, not routed | `factorio-testworld-components advanced processing substrate`
-- 59.01 | 2026-12-10 13:55 | tesi bobs basic circuit placed, 117/116 entities, not routed | `factorio-testworld-components basic circuit`
-- 60.01 | 2026-12-10 13:55 | tesi bobs electronic circuit board placed, 146/146 entities, not routed | `factorio-testworld-components electronic circuit board`
-- 61.01 | 2026-12-10 13:55 | tesi bobs advanced circuit board placed, 560/560 entities, not routed | `factorio-testworld-components advanced circuit board-2`
-- 62.01 | 2026-12-10 13:55 | tesi bobs processing board placed, 307/307 entities, not routed | `factorio-testworld-components processing board-2`
-- 63.01 | 2026-12-10 13:55 | tesi bobs advanced processing board placed, 266/266 entities, not routed | `factorio-testworld-components advanced processing board-2`
-- 64.01 | 2026-12-10 13:58 | tesi bobs electronic circuit placed, 56/55 entities, not routed | `factorio-testworld-components electronic circuit`
-- 65.01 | 2026-12-10 13:58 | tesi bobs advanced circuit placed, 312/312 entities, not routed | `factorio-testworld-components advanced circuit`
-- 66.01 | 2026-12-10 13:58 | tesi bobs processing unit placed, 122/122 entities, not routed | `factorio-testworld-components processing unit`
-- 67.01 | 2026-12-10 13:58 | tesi bobs advanced processing unit placed, 96/96 entities, not routed | `factorio-testworld-components advanced processing unit`
-- 68.01 | 2026-12-10 13:59 | tesi bobs module case placed, 16/16 entities, not routed | `factorio-testworld-components module case`
-- 69.01 | 2026-12-10 14:00 | robot brain 4 0-2s placed, 21/20 entities, not routed | `factorio-testworld-components robot brain 4 0-2s`
-- 70 | 2026-12-10 14:18 | copper plate routes to copper wires | 484 entities | `factorio-testworld-copper plate routes to copper wires`
-- 71 | 2026-12-10 14:19 | silicon plate route to silicon wafer | 68 entities | `factorio-testworld-silicon plate route to silicon wafer`
-- 72 | 2026-12-10 14:21 | tin and gold plate routes to tinned and gilded wires | 132 entities | `factorio-testworld-tin and gold plate routes to tinned and gilded wires`
-- 73 | 2026-12-10 14:24 | solder alloy, resin, plastic and steel routes to solder and module case | 151 entities | `factorio-testworld-solder alloy- resin- plastic and steel routes to solder and module case`
-- 74 | 2026-12-10 14:36 | surface belts instead of chained undergrounds | 3169 entities | `factorio-testworld-surface belts instead of chained undergrounds`
-- 75 | 2026-12-10 14:46 | wood and resin to wooden and phenolic boards | 432 entities | `factorio-testworld-wood and resin to wooden and phenolic boards`
-- 76 | 2026-12-10 14:50 | silicon nitride and plastic to cpus, transistors, integrated electronics and fibreglass | 1097 entities | `factorio-testworld-silicon nitride and plastic to cpus- transistors- integrated electronics and fibreglass`
-- 77 | 2026-12-10 14:55 | carbon, tin, silver and glass to basic electronic components and substrates | 1436 entities | `factorio-testworld-carbon- tin- silver and glass to basic electronic components and substrates`
-- 78 | 2026-12-10 15:06 | copper, gold, iron, aluminium and titanium to substrates, advanced circuit, processing unit and advanced processing unit | 3436 entities | `factorio-testworld-copper- gold- iron- aluminium and titanium to substrates- advanced circuit- processing unit and advanced processing unit`
-- 79 | 2026-12-10 15:16 | fluid pipes for sulfuric acid, ferric chloride and nitric acid, pumps and substations | 1782 entities | `factorio-testworld-fluid pipes for sulfuric acid- ferric chloride and nitric acid- pumps and substations`
-- 80 | 2026-12-10 19:36 | surplus drains on petroleum gas and nitrogen lines | 2 entities | `factorio-testworld-surplus drains on petroleum gas and nitrogen lines`
-- 81 | 2026-12-10 19:42 | silver and glass separated into two full-lane lines | 30 entities | `factorio-testworld-silver and glass separated into two full-lane lines`
-- 82 | 2026-12-10 19:55 | cables, wafers and boards into the x 291 and x 350 blocks | 1285 entities | `factorio-testworld-cables- wafers and boards into the x 291 and x 350 blocks`
-- 83 | 2026-12-10 20:07 | x 350 products and solder, copper cable into the five x 457 boards blocks | 4661 entities | `factorio-testworld-x 350 products and solder- copper cable into the five x 457 boards blocks`
-- 84 | 2026-12-10 20:11 | x 457 products into the x 551 blocks and x 551 products into robot brain 4 | 2478 entities | `factorio-testworld-x 457 products into the x 551 blocks and x 551 products into robot brain 4`
-- 85 | 2026-12-10 20:21 | second producer belts side-loaded onto the full trunks, power for x 457 block, robot brain 4 counter chest | 223 entities | `factorio-testworld-second producer belts side-loaded onto the full trunks- power for x 457 block- robot brain 4 counter chest`
-- 86 | 2026-12-10 20:50 | lane doublers on tinned and copper cable, void chests for sodium hydroxide, balancing splitters | 77 entities | `factorio-testworld-lane doublers on tinned and copper cable- void chests for sodium hydroxide- balancing splitters`
-- 87 | 2026-12-10 21:44 | output inserters re-aimed to fill both lanes of the producer output belts | 0 entities | `factorio-testworld-output inserters re-aimed to fill both lanes of the producer output belts`
-- 88 | 2026-12-10 21:54 | electronic components trunks cross-linked with balancing splitters | 3 entities | `factorio-testworld-electronic components trunks cross-linked with balancing splitters`
-- 89 | 2026-12-10 23:04 | component ratio audit fixes and second robot brain 4 machine | 221 entities | `factorio-testworld-component ratio audit fixes and second robot brain 4 machine`
+- 42.01 | 2026-12-09 19:07 | pure water pipes and salt belt | `factorio-testworld-connections 1 pure water and salt` | commit d026094
+- 42.02 | 2026-12-09 19:26 | chlorine, hydrogen and oxygen pipes | `factorio-testworld-connections 2 chlorine hydrogen oxygen` | commit 0d638c5
+- 42.03 | 2026-12-09 19:36 | nitrogen, ammonia, hydrogen peroxide and nitric loops | `factorio-testworld-connections 3 nitrogen group` | commit 611653b
+- 42.04 | 2026-12-09 19:53 | brine, CO2, bicarbonate, carbonate and cobalt oxide | `factorio-testworld-connections 4 soda chain` | commit 431ed33
+- 42.05 | 2026-12-09 20:13 | HCl, limestone belts and the oil chain (steps 5 and 6; no separate save for step 5) | `factorio-testworld-connections 6 hcl limestone oil` | commit a85072b
+- 42.06 | 2026-12-09 20:57 | steps 7 and 8: calcium chloride, carbon, alumina, sodium hydroxide, silicon, tin, lead and iron belts; limestone re-routed; all 40 blocks working | `factorio-testworld-connections 8 smelting inputs and last belts` | commit 7f885ed
+- 42.07 | 2026-12-09 21:43 | snapshot of the connections before the re-lay as tidy lanes and streets | `factorio-testworld-conn-before-reroute` | commit 5eb69e4
+- 42.08 | 2026-12-09 21:49 | all connections re-laid as tidy lanes and streets (9,662 entities), all 40 blocks working | `factorio-testworld-connections 9 tidy lanes` | commit bc1e6ea
+- 43.01 | 2026-12-10 13:30 | tesi bobs copper wires placed, 310/310 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints` | commit 493cf69
+- 43.02 | 2026-12-10 13:30 | tesi bobs tinned copper wires placed, 142/142 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints` | commit 493cf69
+- 43.03 | 2026-12-10 13:30 | tesi bobs gilded copper wires placed, 16/16 entities, not routed | `factorio-testworld-components 1-3 copper wire blueprints` | commit 493cf69
+- 44.01 | 2026-12-10 13:31 | tesi bobs solder placed, 130/130 entities, not routed | `factorio-testworld-components solder` | commit 4483432
+- 45.01 | 2026-12-10 13:38 | tesi bobs silicon wafer placed, 413/413 entities, not routed | `factorio-testworld-components silicon wafer` | commit 575e657
+- 46.01 | 2026-12-10 13:41 | tesi bobs basic electronic components placed, 426/425 entities, not routed | `factorio-testworld-components basic electronic components` | commit 77cb12d
+- 47.01 | 2026-12-10 13:42 | tesi bobs transistors placed, 534/534 entities, not routed | `factorio-testworld-components transistors` | commit d59d269
+- 48.01 | 2026-12-10 13:43 | tesi bobs integrated electronics placed, 598/598 entities, not routed | `factorio-testworld-components integrated electronics` | commit 46982cc
+- 49.01 | 2026-12-10 13:44 | tesi bobs cpus placed, 181/181 entities, not routed | `factorio-testworld-components cpus` | commit ae285e6
+- 50.01 | 2026-12-10 13:48 | tesi bobs wooden board placed, 21/21 entities, not routed | `factorio-testworld-components wooden board` | commit a49915b
+- 51.01 | 2026-12-10 13:48 | tesi bobs phenolic board placed, 16/16 entities, not routed | `factorio-testworld-components phenolic board` | commit f326f44
+- 52.01 | 2026-12-10 13:48 | tesi bobs fibreglass placed, 16/16 entities, not routed | `factorio-testworld-components fibreglass` | commit 64ae0f9
+- 53.01 | 2026-12-10 13:50 | tesi bobs advanced circuit substrate placed, 648/648 entities, not routed | `factorio-testworld-components advanced circuit substrate` | commit c9d0d71, 2732fb8
+- 54.01 | 2026-12-10 13:50 | tesi bobs processing substrate placed, 304/304 entities, not routed | `factorio-testworld-components processing substrate` | commit d6f6881, 2732fb8
+- 55.01 | 2026-12-10 13:50 | tesi bobs advanced processing substrate placed, 160/160 entities, not routed | `factorio-testworld-components advanced processing substrate` | commit b551cd7, 2732fb8
+## Superseded placements (component boards placed too early, 2026-12-10)
+
+The three board blueprints were first placed as milestones 53-55 at 13:48, before their substrates. They were replaced by the substrates (then numbered 56-58, renumbered 53-55 by commit 2732fb8) and placed again later as milestones 61-63.
+
+- 53.00 | 2026-12-10 13:48:26 | tesi bobs advanced circuit board placed (superseded, see 61.01) | `factorio-testworld-components advanced circuit board` | commit 7f1b5d1
+- 54.00 | 2026-12-10 13:48:27 | tesi bobs processing board placed (superseded, see 62.01) | `factorio-testworld-components processing board` | commit 9c0dc05
+- 55.00 | 2026-12-10 13:48:29 | tesi bobs advanced processing board placed (superseded, see 63.01) | `factorio-testworld-components advanced processing board` | commit 00081f2
+
+## Component placements and routing (continued)
+
+- 59.01 | 2026-12-10 13:55 | tesi bobs basic circuit placed, 117/116 entities, not routed | `factorio-testworld-components basic circuit` | commit 0d78a80
+- 60.01 | 2026-12-10 13:55 | tesi bobs electronic circuit board placed, 146/146 entities, not routed | `factorio-testworld-components electronic circuit board` | commit 2f053c4
+- 61.01 | 2026-12-10 13:55 | tesi bobs advanced circuit board placed, 560/560 entities, not routed | `factorio-testworld-components advanced circuit board-2` | commit bf98443
+- 62.01 | 2026-12-10 13:55 | tesi bobs processing board placed, 307/307 entities, not routed | `factorio-testworld-components processing board-2` | commit 74ba9ae
+- 63.01 | 2026-12-10 13:55 | tesi bobs advanced processing board placed, 266/266 entities, not routed | `factorio-testworld-components advanced processing board-2` | commit 9d741e0
+- 64.01 | 2026-12-10 13:58 | tesi bobs electronic circuit placed, 56/55 entities, not routed | `factorio-testworld-components electronic circuit` | commit 34991df
+- 65.01 | 2026-12-10 13:58 | tesi bobs advanced circuit placed, 312/312 entities, not routed | `factorio-testworld-components advanced circuit` | commit 7d17574
+- 66.01 | 2026-12-10 13:58 | tesi bobs processing unit placed, 122/122 entities, not routed | `factorio-testworld-components processing unit` | commit 21b52a5
+- 67.01 | 2026-12-10 13:58 | tesi bobs advanced processing unit placed, 96/96 entities, not routed | `factorio-testworld-components advanced processing unit` | commit 4ac1553
+- 68.01 | 2026-12-10 13:59 | tesi bobs module case placed, 16/16 entities, not routed | `factorio-testworld-components module case` | commit 949ab6c
+- 69.01 | 2026-12-10 14:00 | robot brain 4 0-2s placed, 21/20 entities, not routed | `factorio-testworld-components robot brain 4 0-2s` | commit 52874b1
+- 70 | 2026-12-10 14:18 | copper plate routes to copper wires | 484 entities | `factorio-testworld-copper plate routes to copper wires` | commit e4a9303
+- 71 | 2026-12-10 14:19 | silicon plate route to silicon wafer | 68 entities | `factorio-testworld-silicon plate route to silicon wafer` | commit 5ae6471
+- 72 | 2026-12-10 14:21 | tin and gold plate routes to tinned and gilded wires | 132 entities | `factorio-testworld-tin and gold plate routes to tinned and gilded wires` | commit a4c2358
+- 73 | 2026-12-10 14:24 | solder alloy, resin, plastic and steel routes to solder and module case | 151 entities | `factorio-testworld-solder alloy- resin- plastic and steel routes to solder and module case` | commit 05198ea
+- 74 | 2026-12-10 14:36 | surface belts instead of chained undergrounds | 3169 entities | `factorio-testworld-surface belts instead of chained undergrounds` | commit 6d54352
+- 75 | 2026-12-10 14:46 | wood and resin to wooden and phenolic boards | 432 entities | `factorio-testworld-wood and resin to wooden and phenolic boards` | commit 40648c0
+- 76 | 2026-12-10 14:50 | silicon nitride and plastic to cpus, transistors, integrated electronics and fibreglass | 1097 entities | `factorio-testworld-silicon nitride and plastic to cpus- transistors- integrated electronics and fibreglass` | commit 7437aca
+- 77 | 2026-12-10 14:55 | carbon, tin, silver and glass to basic electronic components and substrates | 1436 entities | `factorio-testworld-carbon- tin- silver and glass to basic electronic components and substrates` | commit e535f0b
+- 78 | 2026-12-10 15:06 | copper, gold, iron, aluminium and titanium to substrates, advanced circuit, processing unit and advanced processing unit | 3436 entities | `factorio-testworld-copper- gold- iron- aluminium and titanium to substrates- advanced circuit- processing unit and advanced processing unit` | commit a673fa5
+- 79 | 2026-12-10 15:16 | fluid pipes for sulfuric acid, ferric chloride and nitric acid, pumps and substations | 1782 entities | `factorio-testworld-fluid pipes for sulfuric acid- ferric chloride and nitric acid- pumps and substations` | commit 4b3dd5c
+- 80 | 2026-12-10 19:36 | surplus drains on petroleum gas and nitrogen lines | 2 entities | `factorio-testworld-surplus drains on petroleum gas and nitrogen lines` | commit 9d7eb3e
+- 81 | 2026-12-10 19:42 | silver and glass separated into two full-lane lines | 30 entities | `factorio-testworld-silver and glass separated into two full-lane lines` | commit 8411bb1
+- 82 | 2026-12-10 19:55 | cables, wafers and boards into the x 291 and x 350 blocks (first saved at 19:55:24 as `factorio-testworld-product routing 1- cables- wafers and boards into the x 291 and x 350 blocks`) | 1285 entities | `factorio-testworld-cables- wafers and boards into the x 291 and x 350 blocks` | commit adfb744
+- 83 | 2026-12-10 20:07 | x 350 products and solder, copper cable into the five x 457 boards blocks | 4661 entities | `factorio-testworld-x 350 products and solder- copper cable into the five x 457 boards blocks` | commit bf1b4cb
+- 84 | 2026-12-10 20:11 | x 457 products into the x 551 blocks and x 551 products into robot brain 4 | 2478 entities | `factorio-testworld-x 457 products into the x 551 blocks and x 551 products into robot brain 4` | commit 67ae7db
+- 85 | 2026-12-10 20:21 | second producer belts side-loaded onto the full trunks, power for x 457 block, robot brain 4 counter chest | 223 entities | `factorio-testworld-second producer belts side-loaded onto the full trunks- power for x 457 block- robot brain 4 counter chest` | commit ebc4d9d
+- 86 | 2026-12-10 20:50 | lane doublers on tinned and copper cable, two infinity chests with fast inserters voiding sodium hydroxide at (38,87) and (52,87), balancing splitters | 77 entities | `factorio-testworld-lane doublers on tinned and copper cable- void chests for sodium hydroxide- balancing splitters` | commit 69a62b4
+- 87 | 2026-12-10 21:44 | output inserters re-aimed to fill both lanes of the producer output belts (drop vectors only, approved by Joseph; list in analysis/component-routing-plan.md, commit ab648e8) | 0 entities | `factorio-testworld-output inserters re-aimed to fill both lanes of the producer output belts` | commit 8e8dbc3
+- 88 | 2026-12-10 21:54 | electronic components trunks cross-linked with balancing splitters | 3 entities | `factorio-testworld-electronic components trunks cross-linked with balancing splitters` | commit bb38335
+- 89 | 2026-12-10 23:04 | component ratio audit fixes and second robot brain 4 machine: research inserter-capacity-bonus-8 one level (hand 7 -> 8); 2 advanced processing board output inserters re-aimed; 48 inserters upgraded to express; third tinned row; lane and splitter fixes; 0.20-0.21 robot brain 4/s | 221 entities | `factorio-testworld-component ratio audit fixes and second robot brain 4 machine` | commit 8279982
+
+## Other commits (tools, documentation, fixes)
+
+- 2026-12-06 20:02 | Initial commit | cdd9cb4
+- 2026-12-08 19:06 | Add tidied project: blueprints, data, analysis and agent code | 3e2dce3
+- 2026-12-08 20:08 | Update README | 4a816bc
+- 2026-12-08 20:22 | Add complete_milestone: check a built blueprint, Save as, record it in milestones/ | 83b2eb2
+- 2026-12-08 20:25 | Update README | a0b8e34
+- 2026-12-08 22:37 | Add save-now: plain Save of the running world without stopping it | 251a41b
+- 2026-12-08 22:43 | README: status, method, calculations, lessons and real-world applications | eeb58c9
+- 2026-12-08 22:43 | README: correct where the 96/s salt figure comes from | 540de94
+- 2026-12-08 21:44 | README: add architecture and by-product sink sections | 4afdde0
+- 2026-12-08 22:52 | Update README | 22bccd0
+- 2026-12-09 10:43 | README: keep Steam open when the game is played through Steam | d90aa1b
+- 2026-12-09 11:19 | Add resource-gathering blueprint (ore drilling) and document it in the README | 5b8c416
+- 2026-12-09 11:41 | play joins under one fixed name; give-books puts the blueprint books into a player's inventory | 95e2382
+- 2026-12-09 17:43 | TIMELINE: add the resource gathering save snapshots (steps of milestone 41) | 3f950ad
+- 2026-12-09 17:48 | README: status after milestone 41 (real resource extraction) | 515456d
+- 2026-12-09 17:49 | README: separate resource-array connections (built) from block-to-block connections (not built) | 0a27a75
+- 2026-12-10 11:57 | README: Steam is preferred but not required (play joins under a fixed name) | 1e75531
+- 2026-12-10 13:31 | Milestone helper: record_placement for placed-only component blueprints | a66e1e0
+- 2026-12-10 13:50 | TIMELINE: milestones 53-55 (boards) superseded by 56-58 (substrates) | 5ec2648
+- 2026-12-10 14:18 | analysis: component routing plan, copper group | bfd67cb
+- 2026-12-10 14:19 | analysis: silicon plate route | f88be86
+- 2026-12-10 14:21 | analysis: tin and gold routes | 8ffb591
+- 2026-12-10 14:24 | analysis: solder/module case routes and final KPIs | 1140a03
+- 2026-12-10 14:36 | analysis: surface-belt rework | 4e40e0b
+- 2026-12-10 15:17 | analysis: raw input routing for x 350 and x 551 blocks, input map | 22545f7
+- 2026-12-10 21:07 | Document product routing, stalls and the one-lane output cap | 4f4c7a3
+- 2026-12-10 21:55 | Add final KPI table, tidy audit and bottleneck list | 9b8ee7e
