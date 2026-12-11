@@ -1,0 +1,151 @@
+# Blueprint ratios, lane use and the 810 MW power plant (2026-12-11)
+
+This is a new assessment of every blueprint (smelting, chemicals, components, resource arrays and Joseph's new power blueprint). It compares each block with the need at 0.2 robot brain 4/s and with the live game. The table at the end lists every change: what, how, why, and its status.
+
+## Data
+
+- **Power draw.** I measured the electric network over 5 s: 492 MW at 0.2 robot brain 4/s.
+- **Production statistics.** The last game hour, per item.
+- **Machine states.** Every machine in the world, sampled 40 times. Each sample records working, output full, or waiting for a named ingredient.
+- **Lane census.** All 47,453 belts, grouped into 509 belt lines (a line runs from splitter to splitter). I sampled both lanes of every line 30 times.
+- **Static audit of the books.** `agent/tools/bp_audit/bpaudit.py` and `lanecheck.py`. Both now read every book: components, smelting, chemicals, power and resources.
+
+## 1. The 810 MW power blueprint
+
+| | |
+|---|---|
+| Entities | 90 `bob-boiler-5`, 90 `bob-steam-turbine-3`, 249 pipes, 80 underground pipes, 12 `bob-substation-4` |
+| Size | 62 x 53 tiles |
+| Boiler | burns chemical fuel at 9 MW (efficiency 100%) and heats water to 765 °C: 9,000 kW / (0.2 kJ x 750 °C) = 60 steam/s |
+| Turbine | 60 steam/s at 765 °C gives 9 MW |
+| Ratio | 1 boiler : 1 turbine, so 90 x 9 MW = 810 MW |
+| Water | 90 x 60 = 5,400/s at full load. An offshore pump gives 1,200/s, a Pump 4 moves 4,800/s. |
+| Fuel at full load | coal (4 MJ): 202.5/s |
+| Defect | the boilers burn solid fuel, but the blueprint has no inserters and no belts, so none of the 90 boilers can get fuel |
+
+**Load today.** The factory draws 492 MW, which is 61% of 810 MW. That needs 123 coal/s and 3,280 water/s.
+
+| Machine type | MW |
+|---|---|
+| electrolyser 5 | 157.3 |
+| electric chemical mixing furnace 2 | 96.2 |
+| electronics machine 3 | 71.3 |
+| mining drill 4 (with speed modules) | 66.7 |
+| chemical plant 4 | 46.6 |
+| oil refinery 4 | 20.7 |
+| inserters | 16.0 |
+| assembling machine 6 | 14.4 |
+| pumpjacks, pumps, air pumps, loaders, lamps | 2.6 |
+| **Total** | **492** |
+
+**At 1.0 robot brain 4/s.** The draw grows with production, so about 5 x 492 = about 2,460 MW.
+- That is 3.04 plants of 810 MW. Four plants would give a 32% margin.
+- Coal: 615/s, which is more than two coal arrays.
+- Water for power: 16,400/s.
+
+**Coal supply.** The coal array has 72 drills. Each mines 8 x (1 + 20 speed bonus) = 168 coal/s, so the array is limited by its belts, not its drills.
+- Only one of its four collector belts goes to the factory (the carbon block uses 20.9 coal/s).
+- The other three collector belts end in front of the array and stand full.
+- Those three belts carry 3 x 75 = 225 coal/s. That is enough for the plant at full load (202.5/s), so no new array is needed.
+
+## 2. Ratios of every block at 0.2/s
+
+**Smelting and chemicals.** Capacity is the block's machines against the need, from the copy column of `analysis/upstream-analysis.md`. The live state comes from 40 samples.
+
+| Block | Capacity / need | Live state | Verdict |
+|---|---|---|---|
+| copper plates from oxide | **100%** | working 90%, output full 9% | The only block with no headroom. Its cobalt oxide goes to the soda chain (sodium cobaltate), which waits for CO2. |
+| sodium cobaltate | 119% | waits for sodium carbonate 26% | starved by the soda chain |
+| sodium bicarbonate | 159% | **waits for CO2 37%** | CO2 is made in surplus (66,900/min made, 37,800/min used, the rest drained), but not enough reaches these plants |
+| sodium carbonate | 159% | waits for sodium bicarbonate 45% | follows bicarbonate |
+| brine | 159% | **waits for salt 11%** | the salt block has 227% capacity and is output-full 58%: the salt belt does not deliver enough |
+| salt water electrolysis | 159% | waits for salt 5% | same salt belt |
+| all other 36 recipes | 137% to over 600% | working or output full, none waits more than 2% | OK |
+
+**Components.** From the last measurement (1,327 game seconds) and the 40 samples:
+
+| Item | Capacity / need | Waits for |
+|---|---|---|
+| basic circuit board | 154% | **copper cable 32%** (last two machines of each row) |
+| electronic circuit board | 154% | basic circuit board 33% |
+| electronic circuit | 154% | electronic circuit board 31% |
+| advanced processing unit | 268% | **electronic circuit 60%** now (processing units in the previous window) |
+| tinned copper cable | 190% | **copper cable 31%** (rows A and B) |
+| electronic components | 129% | tinned cable 15% |
+| processing board | 125% | electronic components 14% |
+| processing unit | 125% | processing boards 15% |
+| copper cable | 150% | copper plate 7% (rows -14 and -8) |
+| wooden board | 154% | wood 10% |
+| phenolic board | 125% | wood and resin 10% |
+| all others | 125% to 200% | under 5% |
+
+**What this means.** Every item is made at 103-106% of its need: robot brain 4 made 0.209/s in the last game hour. But the green circuit chain now runs at its belt limit.
+- The basic circuit board rows get all their copper cable on one belt: 64.5/s against a need of 62.4/s, on a belt that carries 75/s.
+- When that belt runs short, the basic circuit boards wait, then the electronic circuit boards, then the electronic circuits, and the advanced processing unit waits for electronic circuits.
+- The cable machines themselves have headroom: they are output-full 22% of the time.
+
+## 3. Lane use
+
+The census sorts all 509 belt lines by lane use:
+
+| Lane use | Lines | Tiles |
+|---|---|---|
+| both lanes, balanced within 2:1 | 318 | 35,776 |
+| both lanes, one under half of the other | 154 | 9,946 |
+| **one lane only** | **34** | **1,726** |
+| empty | 3 | 5 |
+
+- **The 154 unbalanced lines** are input trunks that stand full on one lane, for example titanium plate and aluminium plate. That lane is supply waiting in front of the consumers, not lost capacity. The other lane moves.
+- **The 34 one-lane lines** are all low-rate products, where one lane (37.5/s) carries the whole flow:
+  - one machine with one output inserter: module case 0.2/s, steel 0.2/s, gilded cable 14.4/s, phenolic board 12.8/s, fibreglass 10/s, robot brain 4;
+  - furnace columns that all drop on one lane: glass and silver, copper and cobalt oxide from the oxide block, and sodium bicarbonate and ammonium chloride.
+- **The 3 empty lines** are stub belts: (35..37,55), (19,121) and (119,436).
+
+The book audit finds the same one-lane outputs in the blueprints:
+- copper plates from oxide: 4 output belts;
+- sodium bicarbonate and ammonium chloride: 4 output belts;
+- steel plates;
+- gilded wires, phenolic board, fibreglass, wooden board, module case and robot brain 4: one output inserter each (wooden board: 2 machines on the same lane).
+
+## 4. Changes
+
+Status: **done in world**, **done in fixed book**, **not started**, **no change needed**, or **proposed** (needs Joseph). The work was put on standby at 16:19 (Joseph's request); the statuses below are as of milestone 92.
+
+| # | Blueprint | Problem | Fix (entities, vectors, counts) | Why (numbers) | Status |
+|---|---|---|---|---|---|
+| P1 | steam turbines power 810MW | 90 boilers, no fuel inserters, no fuel belt | Fixed copy: widen the gap between the two boiler columns of each pair to 3 tiles (inserter, belt, inserter). Add 90 fast inserters (one per boiler), 3 coal belts of 46 tiles (one per pair), and a coal input with a splitter for each pair. Extend the water pipes across the wider gaps and keep the 12 substations covering the inserters. | 30 boilers per belt x 2.25 coal/s = 67.5/s, 90% of a belt (37.5/s per lane, 15 boilers per lane) | done in fixed book: `blueprints/power/810MW steam turbines (fixed).txt`, script `agent/tools/power/fixpower.py`, audit 0 issues |
+| P2 | power plant in the world | no plant | Place the fixed plant north of the resource arrays. Coal comes from the 3 unused coal collector belts (225/s). Water comes from one painted 10x10 block with 12 offshore pumps (Joseph's water pump block, 14,400/s). Wire it to the factory network and keep the infinity accumulator connected. | 492 MW today = 61% load, 123 coal/s, 3,280 water/s | done in world (milestone 92): 543 MW from the turbines, all 90 boilers and turbines working; the infinity accumulator was switched from primary to tertiary output (same settings) so it is only the backup |
+| C1 | component routing (basic circuit board cable) | one cable trunk feeds both board rows: 64.5/s for 62.4/s, the last machines wait 32% | A splitter on the advanced circuit cable trunk (y 11), which has spare cable, branches 1 belt down x 452. A merge splitter at (452..453, ~16) feeds it into the board trunk x 453, and the second output is left blocked. | The board trunk can then run full at 75/s = 120% of need. The advanced circuit trunk carries 25.6/s of need and stands full. | done in world; so far the branch carries only left-lane cable (the board trunk's left lane was already full), so its effect depends on the lane fix below; not yet measured |
+| C2 | component routing (tinned cable rows A, B) | cable feed belts about 66% full, tinned machines wait for cable 31% | More cable to the rows A and B feed columns (splitter priority in the cable balancer, or a second feed). | 5 tinned machines per row could use 120 cable/s on a belt that carries 75/s | not started as a separate change; the cable lane and plate fixes (L-cable, C7) raise the cable on every column |
+| C3 | component routing (electronic components rows 24/32) | the tinned trunk x 347 is at its belt limit (need 73.5/s on 75/s) | A second tinned feed from row C's spare tinned cable | row C is output-full 36% | not started |
+| C4 | chemicals: CO2 to sodium bicarbonate | waits for CO2 37% while CO2 is drained as surplus | Find where the CO2 pipe runs short and feed it from the CO2 surplus (a pipe link or a pump) | frees the soda chain, so cobalt oxide is used up and the oxide furnaces run 100% | done in world: the CO2 drain at (109.5,406.5) raised from 20% to 60%; 3 minutes later the bicarbonate plants still waited for CO2 30-50%, so the CO2 supply itself is short: not resolved |
+| C5 | chemicals: salt to brine and salt water electrolysis | wait for salt 11% and 5% | Re-aim or add salt output drops, or a second salt feed | the salt block is output-full 58% | no change needed: the salt belts are full on both lanes; the short waits are inserter gaps, and both blocks are output-full about 30% of the time |
+| C6 | components: wood to wooden and phenolic boards | wait for wood 10% | Check the wood belt and its lane use (wood trunk L1 1.4, L2 3.9 items per tile) | | not started |
+| C7 | components: copper plate to cable rows -14/-8 | machines x298/x301 wait 38-54% | Check the plate feed of these two rows | | done in world: a second plate belt from the free output of the plate splitter (272,-22..-21) along y -23 and x 287, merged into the x 288 column by a splitter at (287..288,-16); not yet measured |
+| LC | copper cable rows (world) | each row drops 3 machines on the left lane and 2 on the right: left offered 48/s for 37.5, the x 304 machine stands output-full, the right lane carries 32/s | a second output inserter (bob-express-inserter) at (303.5, row) for the x 304 machine of each of the 5 rows, dropping on the right lane; the 10 fast output inserters of rows -14/-8 become express (fast: 13.8/s, below a machine's 16/s) | 37.5 + 37.5 = 75/s per row instead of 69.5/s | done in world; not yet measured |
+| L1 | copper plates-oxide | 4 output belts, each filled on one lane | Every second output inserter drops on the other lane (drop vector mirrored across the belt centre). Fixed book and world. | uses both lanes | not started |
+| L2 | sodium bicarbonate and ammonium chloride | 4 output belts, one lane each | same as L1 | uses both lanes | not started |
+| L3 | silver and glass (world) | glass and silver lines one lane each since milestone 81 | every second furnace drops on the other lane | uses both lanes | not started |
+| L4 | gilded wires, phenolic, fibreglass, module case, steel, robot brain 4 | one machine and one output inserter, so one lane | a second output inserter on the other lane where a tile is free; wooden board: mirror one of its 2 drops | uses both lanes | not started |
+| L5 | world | 3 empty stub belts | remove (5 belts) | tidy | not started |
+| R1 | copper plates from oxide | 100% of need, no headroom | proposed: 3 more furnaces (23 to 26) for 113%, after C4 frees the cobalt oxide | the only block under 110% | proposed, not started |
+
+## Status at standby (2026-12-11 16:19, milestone 92)
+
+- **Done in world:**
+  - the 810 MW plant on coal;
+  - the accumulator as backup;
+  - C1, C4 and C7;
+  - the cable lane inserters (LC).
+- **Plant reading (5 s):**
+  - turbines 542.6 MW and accumulator 0 MW, against a consumption of 542.6 MW;
+  - from that: coal 135.7/s and water 3,617/s.
+- **Not started:**
+  - the CO2 supply shortfall (C4 is not resolved);
+  - the wood feed (C6);
+  - the second tinned feed (C3);
+  - the lane fixes L1-L5;
+  - the fixed copies of the smelting and chemicals books;
+  - the 2 game hour measurement of robot brain 4.
+
+  None of the changes made since milestone 91 has been measured over time yet.

@@ -1,2 +1,3 @@
-audit_result.json
+audit_result*.json
 __pycache__/
+lanecheck_result.json

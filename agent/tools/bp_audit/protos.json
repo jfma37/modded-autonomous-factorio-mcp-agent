@@ -1,0 +1,82 @@
+{
+ "size": {
+  "creative-mod_inf-provider-chest": [
+   1,
+   1
+  ],
+  "mdrn-ultimate-loader": [
+   1,
+   1
+  ],
+  "bob-electric-chemical-mixing-furnace-2": [
+   3,
+   3
+  ],
+  "bob-electrolyser-5": [
+   3,
+   3
+  ],
+  "bob-assembling-machine-6": [
+   3,
+   3
+  ],
+  "bob-storage-tank-all-corners-4": [
+   3,
+   3
+  ],
+  "bob-chemical-plant-4": [
+   3,
+   3
+  ],
+  "bob-air-pump-4": [
+   2,
+   2
+  ],
+  "bob-oil-refinery-4": [
+   5,
+   5
+  ],
+  "flare-stack": [
+   1,
+   1
+  ],
+  "bob-substation-4": [
+   2,
+   2
+  ],
+  "bob-steam-turbine-3": [
+   3,
+   5
+  ],
+  "bob-boiler-5": [
+   3,
+   2
+  ],
+  "bob-mining-drill-4": [
+   3,
+   3
+  ],
+  "offshore-pump": [
+   1,
+   1
+  ],
+  "bob-pump-4": [
+   1,
+   2
+  ],
+  "bob-pumpjack-3": [
+   3,
+   3
+  ]
+ },
+ "machine_types": [
+  "bob-air-pump-4",
+  "bob-assembling-machine-6",
+  "bob-boiler-5",
+  "bob-chemical-plant-4",
+  "bob-electric-chemical-mixing-furnace-2",
+  "bob-electrolyser-5",
+  "bob-oil-refinery-4",
+  "flare-stack"
+ ]
+}

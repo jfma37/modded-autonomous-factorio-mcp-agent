@@ -1,0 +1,21 @@
+[
+ "substation (10,570) moved to (15,570), off the middle coal belt column",
+ "substation (10,589) moved to (1.0,591.0), out of the middle gap",
+ "substation (10,602) moved to (23.0,600.0), out of the middle gap",
+ "substation (10,621) moved to (15,621), off the middle coal belt column",
+ "pipe row y 571: 2 pipe(s) added where it crosses a widened gap",
+ "pipe row y 619: 2 pipe(s) added where it crosses a widened gap",
+ "pipe row y 571: 1 pipe(s) added where it crosses a widened gap",
+ "pipe row y 619: 1 pipe(s) added where it crosses a widened gap",
+ "pipe row y 571: 2 pipe(s) added where it crosses a widened gap",
+ "pipe row y 619: 2 pipe(s) added where it crosses a widened gap",
+ "underground pipe (-15.5..-3.5, y 572.5) split in two in the gap row: -15.5..-10.5 and -9.5..-3.5",
+ "underground pipe (6.5..18.5, y 572.5) split in two in the gap row: 6.5..11.5 and 12.5..18.5",
+ "underground pipe (28.5..40.5, y 572.5) split in two in the gap row: 28.5..33.5 and 34.5..40.5",
+ "underground pipe (-15.5..-3.5, y 618.5) split in two in the gap row: -15.5..-10.5 and -9.5..-3.5",
+ "underground pipe (6.5..18.5, y 618.5) split in two in the gap row: 6.5..11.5 and 12.5..18.5",
+ "underground pipe (28.5..40.5, y 618.5) split in two in the gap row: 28.5..33.5 and 34.5..40.5",
+ "90 fast inserters added, one per boiler",
+ "water inlets: pipes at (-12,569..570) and (36,569..570) on the top water row",
+ "copper wires: 16 of Joseph's 21 kept, 0 added for the moved substations; all 12 substations in one network: True"
+]

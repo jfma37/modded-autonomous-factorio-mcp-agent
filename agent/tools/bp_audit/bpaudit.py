@@ -1,4 +1,4 @@
-"""Static audit of every blueprint in the component book: inserters that pick or drop on nothing,
+"""Static audit of every blueprint in a book (components, smelting, chemicals, power): inserters that pick or drop on nothing,
 products dropped onto input belts (they clog them), machines with no output or missing inputs,
 output belts filled on one lane only, side-loads.
 usage: python bpaudit.py [book.txt]"""
@@ -7,7 +7,9 @@ ROOT=pathlib.Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/'agent')); sys.path.insert(0,str(ROOT/'agent'/'tools'/'ratio_audit'))
 from tesi import blueprint as B
 D={0:(0,-1),4:(1,0),8:(0,1),12:(-1,0)}
-SIZE={'bob-electronics-machine-3':2,'bob-assembling-machine-6':3}
+SIZE={'bob-electronics-machine-3':(2,2),'bob-assembling-machine-6':(3,3)}
+_P=json.load(open(ROOT/'agent'/'tools'/'bp_audit'/'protos.json'))
+SIZE.update({k:tuple(v) for k,v in _P['size'].items()}); MACH=set(_P['machine_types'])|{'bob-electronics-machine-3','bob-assembling-machine-6'}
 RECIPES=json.load(open(ROOT/'agent'/'tools'/'bp_audit'/'recipes.json')) if (ROOT/'agent'/'tools'/'bp_audit'/'recipes.json').exists() else {}
 def ins_vectors(e):
     d=e.get('direction',0); reach=2 if e['name'].startswith('long') else 1
@@ -24,7 +26,9 @@ def to_model(ents):
         elif 'underground' in n: t='underground-belt'
         elif 'transport-belt' in n: t='transport-belt'
         elif 'inserter' in n: t='inserter'
-        elif n in SIZE: t='assembling-machine'
+        elif n in MACH: t='assembling-machine'
+        elif n in SIZE: t='box'
+        elif 'pipe' in n: t='pipe'
         else: t='other'
         m=dict(name=n,type=t,x=x,y=y,dir=d,x2=e.get('type',''),rec=e.get('recipe',''),un=e['entity_number'],pu='',dr='')
         if t=='inserter':
@@ -32,9 +36,11 @@ def to_model(ents):
         out.append(m)
     return out
 def tiles(m):
-    if m['type']=='assembling-machine':
-        s=SIZE[m['name']]; x0=m['x']-s/2; y0=m['y']-s/2
-        return [(math.floor(x0)+i,math.floor(y0)+j) for i in range(s) for j in range(s)]
+    if m['type'] in ('assembling-machine','box'):
+        w,h=SIZE[m['name']]
+        if m['dir'] in (4,12): w,h=h,w
+        x0=m['x']-w/2; y0=m['y']-h/2
+        return [(math.floor(x0+0.01)+i,math.floor(y0+0.01)+j) for i in range(w) for j in range(h)]
     if m['type']=='splitter':
         if m['dir'] in (0,8): return [(math.floor(m['x']-0.5),math.floor(m['y'])),(math.floor(m['x']+0.5),math.floor(m['y']))]
         return [(math.floor(m['x']),math.floor(m['y']-0.5)),(math.floor(m['x']),math.floor(m['y']+0.5))]
@@ -60,6 +66,8 @@ def audit(bp,recipe):
         if P is not None and P['type']=='assembling-machine' and Dd is not None and Dd['type'] in ('transport-belt','underground-belt','splitter'):
             mo[P['un']].append((e,dt)); role[e['un']]='out'
         elif Dd is not None and Dd['type']=='assembling-machine' and P is not None and P['type'] in ('transport-belt','underground-belt','splitter'):
+            mi[Dd['un']].append((e,pt)); role[e['un']]='in'
+        elif Dd is not None and Dd['type']=='assembling-machine' and P is not None and P['type']=='box':
             mi[Dd['un']].append((e,pt)); role[e['un']]='in'
         elif P is not None and Dd is not None: issues.append(('inserter between %s and %s'%(P['type'],Dd['type']),e['name'],e['x'],e['y']))
     # downstream walk on tiles
@@ -88,9 +96,15 @@ def audit(bp,recipe):
     byun={m['un']:m for m in machines}
     for m in machines:
         r=m['rec']
-        if not r: issues.append(('machine without recipe',m['name'],m['x'],m['y'])); continue
-        if not mo[m['un']]: issues.append(('machine with no output inserter',r,m['x'],m['y']))
-        if not mi[m['un']]: issues.append(('machine with no input inserter',r,m['x'],m['y']))
+        if m['name']=='bob-boiler-5' or 'boiler' in m['name']:
+            if not mi[m['un']]: issues.append(('boiler with no fuel inserter',m['name'],m['x'],m['y']))
+            continue
+        if not r:
+            if m['name']!='flare-stack': issues.append(('machine without recipe',m['name'],m['x'],m['y']))
+            continue
+        rr=recipe(r)
+        if not mo[m['un']] and (rr is None or (len(rr)>2 and rr[2]) or (len(rr)==2 and rr[0])): issues.append(('machine with no output inserter',r,m['x'],m['y']))
+        if not mi[m['un']] and (rr is None or rr[1]): issues.append(('machine with no input inserter',r,m['x'],m['y']))
         prod=recipe(r)[0] if recipe(r) else None
         for e,dt in mo[m['un']]:
             seen,ends=downstream(dt)
@@ -126,11 +140,12 @@ def recipe(r):
     return None
 if __name__=='__main__':
     f=sys.argv[1] if len(sys.argv)>1 else str(ROOT/'blueprints'/'components'/'components automation blueprint book.txt')
-    bk=B.decode(open(f).read().strip())['blueprint_book']
+    d=B.decode(open(f,encoding='utf-8').read().strip())
+    bk=d['blueprint_book'] if 'blueprint_book' in d else {'blueprints':[d]}
     res={}
     for b in bk['blueprints']:
         bp=b['blueprint']; iss,info=audit(bp,recipe)
         res[bp['label']]=dict(info=info,issues=[[str(x) for x in i] for i in iss])
         print('==',bp['label'],info,len(iss),'issues')
         for i in iss: print('   ',*i)
-    json.dump(res,open(pathlib.Path(__file__).parent/'audit_result.json','w'),indent=1)
+    json.dump(res,open(pathlib.Path(__file__).parent/('audit_result_%s.json'%pathlib.Path(f).stem.split()[0 if 'components' in f else -3 if 'book' in f else 0]),'w'),indent=1)

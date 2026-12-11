@@ -200,5 +200,339 @@
    "bob-tinned-copper-cable",
    "bob-silicon-wafer"
   ]
+ ],
+ "bob-silver-plate": [
+  "bob-silver-plate",
+  [
+   "bob-silver-ore"
+  ],
+  [
+   "bob-silver-plate"
+  ]
+ ],
+ "bob-glass": [
+  "bob-glass",
+  [
+   "bob-quartz"
+  ],
+  [
+   "bob-glass"
+  ]
+ ],
+ "iron-plate": [
+  "iron-plate",
+  [
+   "iron-ore"
+  ],
+  [
+   "iron-plate"
+  ]
+ ],
+ "bob-lead-plate": [
+  "bob-lead-plate",
+  [
+   "bob-lead-ore"
+  ],
+  [
+   "bob-lead-plate"
+  ]
+ ],
+ "bob-tin-plate": [
+  "bob-tin-plate",
+  [
+   "bob-tin-ore"
+  ],
+  [
+   "bob-tin-plate"
+  ]
+ ],
+ "copper-plate": [
+  "copper-plate",
+  [
+   "copper-ore"
+  ],
+  [
+   "copper-plate"
+  ]
+ ],
+ "bob-cobalt-oxide-from-copper": [
+  "copper-plate",
+  [
+   "copper-ore",
+   "carbon",
+   "bob-limestone"
+  ],
+  [
+   "copper-plate",
+   "bob-cobalt-oxide"
+  ]
+ ],
+ "bob-alumina": [
+  "bob-alumina",
+  [
+   "bob-bauxite-ore",
+   "bob-sodium-hydroxide"
+  ],
+  [
+   "bob-alumina"
+  ]
+ ],
+ "bob-aluminium-plate": [
+  "bob-aluminium-plate",
+  [
+   "carbon",
+   "bob-alumina"
+  ],
+  [
+   "bob-aluminium-plate"
+  ]
+ ],
+ "bob-silicon-plate": [
+  "bob-silicon-plate",
+  [
+   "bob-quartz",
+   "carbon",
+   "bob-calcium-chloride"
+  ],
+  [
+   "bob-silicon-plate"
+  ]
+ ],
+ "bob-titanium-plate": [
+  "bob-titanium-plate",
+  [
+   "bob-rutile-ore",
+   "carbon",
+   "bob-calcium-chloride"
+  ],
+  [
+   "bob-titanium-plate"
+  ]
+ ],
+ "bob-silicon-powder": [
+  "bob-silicon-powder",
+  [
+   "bob-silicon-plate"
+  ],
+  [
+   "bob-silicon-powder"
+  ]
+ ],
+ "bob-solder-alloy-lead": [
+  "bob-solder-alloy",
+  [
+   "bob-tin-plate",
+   "bob-lead-plate"
+  ],
+  [
+   "bob-solder-alloy"
+  ]
+ ],
+ "bob-limestone": [
+  "bob-limestone",
+  [
+   "stone"
+  ],
+  [
+   "bob-limestone"
+  ]
+ ],
+ "bob-salt": [
+  "bob-salt",
+  [],
+  [
+   "bob-salt"
+  ]
+ ],
+ "carbon": [
+  "carbon",
+  [
+   "coal"
+  ],
+  [
+   "carbon"
+  ]
+ ],
+ "bob-sodium-bicarbonate": [
+  "bob-sodium-bicarbonate",
+  [],
+  [
+   "bob-sodium-bicarbonate",
+   "bob-ammonium-chloride"
+  ]
+ ],
+ "bob-sodium-carbonate": [
+  "bob-sodium-carbonate",
+  [
+   "bob-sodium-bicarbonate"
+  ],
+  [
+   "bob-sodium-carbonate"
+  ]
+ ],
+ "bob-sodium-cobaltate": [
+  "bob-sodium-cobaltate",
+  [
+   "bob-cobalt-oxide",
+   "bob-sodium-carbonate"
+  ],
+  [
+   "bob-sodium-cobaltate"
+  ]
+ ],
+ "bob-gold-plate": [
+  "bob-gold-plate",
+  [
+   "bob-gold-ore"
+  ],
+  [
+   "bob-gold-plate"
+  ]
+ ],
+ "bob-salt-water-electrolysis": [
+  "bob-sodium-hydroxide",
+  [
+   "bob-salt"
+  ],
+  [
+   "bob-sodium-hydroxide"
+  ]
+ ],
+ "bob-water-electrolysis": [
+  null,
+  [],
+  []
+ ],
+ "bob-pure-water": [
+  null,
+  [],
+  []
+ ],
+ "bob-ferric-chloride-solution": [
+  null,
+  [
+   "iron-ore"
+  ],
+  []
+ ],
+ "bob-liquid-air": [
+  null,
+  [],
+  []
+ ],
+ "bob-nitrogen": [
+  null,
+  [],
+  []
+ ],
+ "bob-brine": [
+  null,
+  [
+   "bob-salt"
+  ],
+  []
+ ],
+ "bob-ammoniated-brine": [
+  null,
+  [],
+  []
+ ],
+ "plastic-bar": [
+  "plastic-bar",
+  [],
+  [
+   "plastic-bar"
+  ]
+ ],
+ "bob-synthetic-wood": [
+  "wood",
+  [],
+  [
+   "wood"
+  ]
+ ],
+ "bob-resin-oil": [
+  "bob-resin",
+  [],
+  [
+   "bob-resin"
+  ]
+ ],
+ "bob-petroleum-gas-sweetening": [
+  null,
+  [],
+  []
+ ],
+ "basic-oil-processing": [
+  null,
+  [],
+  []
+ ],
+ "bob-carbon-dioxide-oil-processing": [
+  null,
+  [],
+  []
+ ],
+ "bob-sulfuric-acid-3": [
+  null,
+  [],
+  []
+ ],
+ "bob-silicon-nitride": [
+  "bob-silicon-nitride",
+  [
+   "bob-silicon-powder"
+  ],
+  [
+   "bob-silicon-nitride"
+  ]
+ ],
+ "ammonia": [
+  null,
+  [],
+  []
+ ],
+ "bob-calcium-chloride": [
+  "bob-calcium-chloride",
+  [
+   "bob-limestone"
+  ],
+  [
+   "bob-calcium-chloride"
+  ]
+ ],
+ "bob-nitric-oxide": [
+  null,
+  [],
+  []
+ ],
+ "bob-nitrogen-dioxide": [
+  null,
+  [],
+  []
+ ],
+ "bob-nitric-acid": [
+  null,
+  [],
+  []
+ ],
+ "bob-hydrogen-chloride": [
+  null,
+  [],
+  []
+ ],
+ "bob-hydrogen-peroxide": [
+  null,
+  [],
+  []
+ ],
+ "steel-plate": [
+  "steel-plate",
+  [
+   "iron-plate"
+  ],
+  [
+   "steel-plate"
+  ]
  ]
 }

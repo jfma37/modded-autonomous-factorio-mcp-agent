@@ -1,0 +1,36 @@
+{
+  "milestone": "92",
+  "name": "810 MW coal power plant and copper cable fixes",
+  "kind": "810 MW coal power plant (Joseph's blueprint, fixed copy) and copper cable fixes (checked in game)",
+  "save": "factorio-testworld-810 MW coal power plant and copper cable fixes.zip",
+  "entities": {
+    "bob-ultimate-splitter": 3,
+    "bob-ultimate-transport-belt": 345,
+    "bob-express-inserter": 15,
+    "bob-ultimate-underground-belt": 8,
+    "bob-substation-4": 12,
+    "pipe": 355,
+    "pipe-to-ground": 92,
+    "bob-steam-turbine-3": 90,
+    "bob-boiler-5": 90,
+    "fast-inserter": 90,
+    "offshore-pump": 12
+  },
+  "removed_entities": 14,
+  "facts": {
+    "power plant": "blueprints/power/810MW steam turbines (fixed).txt placed at offset (-615,-966): x -636..-570, y -397..-344; 90 bob-boiler-5, 90 bob-steam-turbine-3, 90 fast inserters, 12 bob-substation-4 on the factory network",
+    "water": "one painted 10x10 block (49 water tiles, 12 offshore pumps, 14,400/s) at x -608..-598, y -412..-402, header pipe y -398 to the two inlets",
+    "coal": "the three coal collector belts that ended at x -585 (rows y -304/-305/-306) extended north to the three coal inputs (x -625, -603, -581, y -344); 186 belts",
+    "infinity accumulator": "primary output -> tertiary output at (3,1), same settings: the turbines supply the factory, the accumulator only covers a shortfall",
+    "copper cable lanes": "5 bob-express-inserter at (303.5, row) dropping on the right lane for the x 304 machine of each cable row; 10 fast output inserters of rows -14/-8 -> bob-express-inserter, same vectors",
+    "copper plate": "free north output of the plate splitter (272,-22..-21): belts y -23, x 287 (underground under y -21), splitter facing south at (287..288,-16), output priority east",
+    "basic circuit board cable": "splitter on the y 11 advanced circuit cable trunk at x 450 (priority y 11), branch y 12 / x 452, merge splitter facing south at (452..453,16) (priority x 453)",
+    "CO2 drain": "infinity pipe (109.5,406.5) at most 0.2 -> 0.6"
+  },
+  "kpi": {},
+  "measured": {
+    "power (5 s, 16:19)": "steam turbines 542.6 MW, infinity accumulator 0 MW, consumption 542.6 MW; all 90 boilers and 90 turbines working, 12 offshore pumps working",
+    "coal (computed)": "542.6 MW / 4 MJ = 135.7 coal/s; water 542.6/9 x 60 = 3,617/s",
+    "robot brain 4": "not measured after these changes (the 2 game hour measurement was not started: standby)"
+  }
+}
