@@ -128,6 +128,7 @@ The three board blueprints were first placed as milestones 53-55 at 13:48, befor
 - 87 | 2026-12-10 21:44 | output inserters re-aimed to fill both lanes of the producer output belts (drop vectors only, approved by Joseph; list in analysis/component-routing-plan.md, commit ab648e8) | 0 entities | `factorio-testworld-output inserters re-aimed to fill both lanes of the producer output belts` | commit 8e8dbc3
 - 88 | 2026-12-10 21:54 | electronic components trunks cross-linked with balancing splitters | 3 entities | `factorio-testworld-electronic components trunks cross-linked with balancing splitters` | commit bb38335
 - 89 | 2026-12-10 23:04 | component ratio audit fixes and second robot brain 4 machine: research inserter-capacity-bonus-8 one level (hand 7 -> 8); 2 advanced processing board output inserters re-aimed; 48 inserters upgraded to express; third tinned row; lane and splitter fixes; 0.20-0.21 robot brain 4/s | 221 entities | `factorio-testworld-component ratio audit fixes and second robot brain 4 machine` | commit 8279982
+- 90 | 2026-12-11 12:50 | every lane merge in the component area replaced by splitter balancing: 4 lane doublers removed, 26 side-loads replaced by 21 merge splitters | 53 entities | `factorio-testworld-every lane merge replaced by splitter balancing`
 
 ## Other commits (tools, documentation, fixes)
 

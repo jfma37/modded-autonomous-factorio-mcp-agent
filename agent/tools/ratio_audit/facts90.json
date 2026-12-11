@@ -1,0 +1,336 @@
+{
+ "kind": "belt balancing (checked in game)",
+ "time": "2026-12-11 12:50",
+ "timeline_text": "every lane merge in the component area replaced by splitter balancing: 4 lane doublers removed, 26 side-loads replaced by 21 merge splitters",
+ "extra_routes": [
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 306.5,
+   "y": -0.5,
+   "direction": 12
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 305.5,
+   "y": -0.5,
+   "direction": 12
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 307.5,
+   "y": 7.5,
+   "direction": 12
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 306.5,
+   "y": 7.5,
+   "direction": 12
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 308.5,
+   "y": 18.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 308.5,
+   "y": 19.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 308.5,
+   "y": 40.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 309.5,
+   "y": 40.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 375.0,
+   "y": 111.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 373.5,
+   "y": 114.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 374.5,
+   "y": 114.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 375.0,
+   "y": 115.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 372.5,
+   "y": 118.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 373.5,
+   "y": 118.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 374.5,
+   "y": 118.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 375.0,
+   "y": 119.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 318.0,
+   "y": 128.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 366.5,
+   "y": 13.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 367.5,
+   "y": 13.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 368.5,
+   "y": 13.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-underground-belt",
+   "x": 367.5,
+   "y": 12.5,
+   "direction": 8,
+   "type": "input"
+  },
+  {
+   "name": "bob-ultimate-underground-belt",
+   "x": 367.5,
+   "y": 14.5,
+   "direction": 8,
+   "type": "output"
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 369.0,
+   "y": 14.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 62.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 63.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 64.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 65.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 66.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 67.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 68.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 69.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 377.5,
+   "y": 70.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 378.5,
+   "y": 71.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 317.5,
+   "y": 143.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 318.0,
+   "y": 144.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 366.0,
+   "y": 149.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 470.0,
+   "y": 213.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 473.5,
+   "y": 252.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 576.0,
+   "y": 283.5,
+   "direction": 8
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 379.5,
+   "y": 299.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 383.5,
+   "y": 299.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 384.5,
+   "y": 299.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 387.5,
+   "y": 299.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 388.5,
+   "y": 299.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 483.5,
+   "y": 313.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 487.5,
+   "y": 313.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 488.5,
+   "y": 313.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-transport-belt",
+   "x": 491.5,
+   "y": 313.5,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 492.5,
+   "y": 313.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 378.5,
+   "y": 341.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 481.5,
+   "y": 358.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 366.5,
+   "y": 384.0,
+   "direction": 4
+  },
+  {
+   "name": "bob-ultimate-splitter",
+   "x": 478.5,
+   "y": 405.0,
+   "direction": 4
+  }
+ ],
+ "removed_extra": 95,
+ "facts": {
+  "found": "34 side-loads in the component area (x 280..700, y -80..480): 8 in the 4 lane doublers of milestone 86, 22 second-producer-belt merges of milestone 85, 3 merges of milestone 89 (integrated electronics rows 116/120, wafer row 129 plus its underground side entry), 2 in the advanced processing board blueprint (row 382/393 drop stubs), 2 in the advanced processing board / processing unit mixed belt at (546,340)",
+  "lane doublers": "removed at copper cable (304,-1), (305,7), (308,20) and tinned cable (310,40): the belt now runs straight; the producer output inserters already fill both lanes (milestone 87)",
+  "merge splitters": "19 trunk merges rebuilt as splitter merges (the branch runs parallel into the splitter's second input, the second output is left open so everything continues on the trunk, lanes preserved): basic circuit (470,213), electronic circuit board (473,251), advanced circuit (576,283), circuit board (379/383/387,298), advanced circuit board (483/487/491,312), superior board (378,340), processing board (481,357), multi-layer board (366,383), advanced processing board (478,404), processing electronics (366,149), wafer (318,143), integrated electronics (375,111)",
+  "hand-made merges": "integrated electronics x373 and x372 shift east into splitters at (374..375,115) and (374..375,119); wafer x317 into x318 by a splitter at (317..318,128) (the underground side entry removed); basic electronic components x365 into x369 by a splitter at (368..369,14), x367 dips under row 13; electronic components branch x377 runs on the surface to row 70 and merges by a splitter at (378,70..71)",
+  "kept": "the mixed belt at (546,340) carries advanced processing boards on one lane and processing units on the other on purpose; the two drop stubs in the advanced processing board blueprint are fixed with that blueprint",
+  "validation": "0 collisions, 0 inserters losing their pickup or drop, model deliveries unchanged at need; in game every merge output carries items, no belt stopped"
+ }
+}

@@ -10,3 +10,8 @@ routes89.json
 __pycache__/
 anal_*.txt
 livewin_*.log
+sideloads.json
+spl_out.json
+routes9*.json
+sl_*.txt
+comp_pre_*.txt
