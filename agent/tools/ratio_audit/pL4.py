@@ -1,5 +1,6 @@
 """Milestone 93, L3 and L4.
-L3 silver and glass: silver furnaces (x 102.5) drop on the east half of belt x 105 and glass furnaces (x 108.5)
+L3 silver and glass (REVERTED in the world: silver and glass share belt x 105 and a filter splitter sorts them;
+with both items on both lanes a backed-up glass line blocks silver, so keep one item per lane): silver furnaces (x 102.5) drop on the east half of belt x 105 and glass furnaces (x 108.5)
 on the west half; the glass filter splitter at (105..106,95) then sends each item to its own line, one lane each.
 Every second furnace of each column now drops on the other half, so both lines carry their item on both lanes.
 L4 one machine, one output inserter, one lane: gilded copper cable (292,42), module case (292,143),
