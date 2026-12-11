@@ -1,0 +1,210 @@
+{
+ "tesi bobs copper wires": {
+  "entities": 310,
+  "recipes": {
+   "copper-cable": 25
+  },
+  "belts": 235,
+  "inserters": 50
+ },
+ "tesi bobs tinned copper wires": {
+  "entities": 142,
+  "recipes": {
+   "bob-tinned-copper-cable": 10
+  },
+  "belts": 102,
+  "inserters": 30
+ },
+ "tesi bobs gilded copper wires": {
+  "entities": 16,
+  "recipes": {
+   "bob-gilded-copper-cable": 1
+  },
+  "belts": 12,
+  "inserters": 3
+ },
+ "tesi bobs solder": {
+  "entities": 130,
+  "recipes": {
+   "bob-solder": 9
+  },
+  "belts": 94,
+  "inserters": 27
+ },
+ "tesi bobs basic electronic components": {
+  "entities": 425,
+  "recipes": {
+   "bob-basic-electronic-components": 26
+  },
+  "belts": 321,
+  "inserters": 78
+ },
+ "tesi bobs transistors": {
+  "entities": 534,
+  "recipes": {
+   "bob-electronic-components": 28
+  },
+  "belts": 394,
+  "inserters": 112
+ },
+ "tesi bobs integrated electronics": {
+  "entities": 598,
+  "recipes": {
+   "bob-integrated-electronics": 22
+  },
+  "belts": 408,
+  "inserters": 88
+ },
+ "tesi bobs cpus": {
+  "entities": 181,
+  "recipes": {
+   "bob-processing-electronics": 7
+  },
+  "belts": 122,
+  "inserters": 28
+ },
+ "tesi bobs wooden board": {
+  "entities": 21,
+  "recipes": {
+   "bob-wooden-board": 2
+  },
+  "belts": 15,
+  "inserters": 4
+ },
+ "tesi bobs phenolic board": {
+  "entities": 16,
+  "recipes": {
+   "bob-phenolic-board": 1
+  },
+  "belts": 12,
+  "inserters": 3
+ },
+ "tesi bobs fibreglass": {
+  "entities": 16,
+  "recipes": {
+   "bob-fibreglass-board": 1
+  },
+  "belts": 12,
+  "inserters": 3
+ },
+ "tesi bobs advanced circuit substrate": {
+  "entities": 648,
+  "recipes": {
+   "bob-circuit-board": 24
+  },
+  "belts": 440,
+  "inserters": 96
+ },
+ "tesi bobs processing substrate": {
+  "entities": 304,
+  "recipes": {
+   "bob-superior-circuit-board": 12
+  },
+  "belts": 200,
+  "inserters": 48
+ },
+ "tesi bobs advanced processing substrate": {
+  "entities": 160,
+  "recipes": {
+   "bob-multi-layer-circuit-board": 6
+  },
+  "belts": 110,
+  "inserters": 24
+ },
+ "tesi bobs electronic circuit board": {
+  "entities": 146,
+  "recipes": {
+   "cp-electronic-circuit-board": 8
+  },
+  "belts": 106,
+  "inserters": 32
+ },
+ "tesi bobs advanced circuit board": {
+  "entities": 560,
+  "recipes": {
+   "cp-advanced-circuit-board": 20
+  },
+  "belts": 440,
+  "inserters": 100
+ },
+ "tesi bobs processing board": {
+  "entities": 307,
+  "recipes": {
+   "cp-processing-board": 10
+  },
+  "belts": 237,
+  "inserters": 60
+ },
+ "tesi bobs advanced processing board": {
+  "entities": 266,
+  "recipes": {
+   "cp-advanced-processing-board": 6
+  },
+  "belts": 218,
+  "inserters": 42
+ },
+ "tesi bobs basic circuit": {
+  "entities": 116,
+  "recipes": {
+   "bob-basic-circuit-board": 8
+  },
+  "belts": 84,
+  "inserters": 24
+ },
+ "tesi bobs electronic circuit": {
+  "entities": 55,
+  "recipes": {
+   "electronic-circuit": 4
+  },
+  "belts": 39,
+  "inserters": 12
+ },
+ "tesi bobs advanced circuit": {
+  "entities": 312,
+  "recipes": {
+   "advanced-circuit": 12
+  },
+  "belts": 240,
+  "inserters": 60
+ },
+ "tesi bobs processing unit": {
+  "entities": 122,
+  "recipes": {
+   "processing-unit": 5
+  },
+  "belts": 79,
+  "inserters": 20
+ },
+ "tesi bobs advanced processing unit": {
+  "entities": 96,
+  "recipes": {
+   "bob-advanced-processing-unit": 4
+  },
+  "belts": 62,
+  "inserters": 16
+ },
+ "tesi bobs module case": {
+  "entities": 16,
+  "recipes": {
+   "bob-module-case": 1
+  },
+  "belts": 12,
+  "inserters": 3
+ },
+ "tesi bobs silicon wafer": {
+  "entities": 413,
+  "recipes": {
+   "bob-silicon-wafer": 29
+  },
+  "belts": 326,
+  "inserters": 58
+ },
+ "robot brain 4 0-2s": {
+  "entities": 20,
+  "recipes": {
+   "bob-robot-brain-4": 1
+  },
+  "belts": 14,
+  "inserters": 5
+ }
+}

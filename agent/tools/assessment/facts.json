@@ -1,0 +1,1131 @@
+{
+ "rows": [
+  {
+   "area": "upstream",
+   "block": "bobs copper plates-ores",
+   "recipe": "copper-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 138,
+   "exact": 100.7,
+   "built": 138,
+   "copies": 0.73,
+   "need_1": 552,
+   "act": {
+    "working": 79,
+    "full_output": 21,
+    "item_ingredient_shortage": 0
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs iron plates",
+   "recipe": "iron-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 28,
+   "exact": 17.1,
+   "built": 28,
+   "copies": 0.61,
+   "need_1": 112,
+   "act": {
+    "working": 61,
+    "full_output": 38,
+    "item_ingredient_shortage": 0
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs tin plates",
+   "recipe": "bob-tin-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 100,
+   "exact": 68.0,
+   "built": 100,
+   "copies": 0.68,
+   "need_1": 400,
+   "act": {
+    "working": 71,
+    "full_output": 29,
+    "item_ingredient_shortage": 0
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs lead plates",
+   "recipe": "bob-lead-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 40,
+   "exact": 25.2,
+   "built": 40,
+   "copies": 0.63,
+   "need_1": 160,
+   "act": {
+    "working": 63,
+    "full_output": 36,
+    "item_ingredient_shortage": 0
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs aluminum plates",
+   "recipe": "bob-aluminium-plate",
+   "machine": "bob-electrolyser-5",
+   "design": 8,
+   "exact": 5.8,
+   "built": 8,
+   "copies": 0.73,
+   "need_1": 32,
+   "act": {
+    "working": 77,
+    "full_output": 23
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs titanium plates",
+   "recipe": "bob-titanium-plate",
+   "machine": "bob-electrolyser-5",
+   "design": 4,
+   "exact": 2.9,
+   "built": 4,
+   "copies": 0.73,
+   "need_1": 16,
+   "act": {
+    "working": 78,
+    "full_output": 22
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs silicon plates",
+   "recipe": "bob-silicon-plate",
+   "machine": "bob-electrolyser-5",
+   "design": 12,
+   "exact": 8.3,
+   "built": 12,
+   "copies": 0.69,
+   "need_1": 48,
+   "act": {
+    "working": 71,
+    "full_output": 29
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs copper plates-oxide",
+   "recipe": "bob-cobalt-oxide-from-copper",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 23,
+   "exact": 23.0,
+   "built": 23,
+   "copies": 1.0,
+   "need_1": 115,
+   "act": {
+    "working": 90,
+    "full_output": 10
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs alumina",
+   "recipe": "bob-alumina",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 10,
+   "exact": 6.4,
+   "built": 10,
+   "copies": 0.64,
+   "need_1": 40,
+   "act": {
+    "working": 70,
+    "full_output": 30
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs powedered silicon",
+   "recipe": "bob-silicon-powder",
+   "machine": "bob-assembling-machine-6",
+   "design": 8,
+   "exact": 4.2,
+   "built": 8,
+   "copies": 0.52,
+   "need_1": 24,
+   "act": {
+    "working": 53,
+    "full_output": 47
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs solder plates",
+   "recipe": "bob-solder-alloy-lead",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 12,
+   "exact": 7.8,
+   "built": 12,
+   "copies": 0.65,
+   "need_1": 48,
+   "act": {
+    "working": 66,
+    "full_output": 34
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs silver and glass smelting",
+   "recipe": "bob-silver-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 8,
+   "exact": 5.1,
+   "built": 8,
+   "copies": 0.64,
+   "need_1": 32,
+   "act": {
+    "working": 72,
+    "full_output": 28
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs silver and glass smelting",
+   "recipe": "bob-glass",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 8,
+   "exact": 5.1,
+   "built": 8,
+   "copies": 0.64,
+   "need_1": 32,
+   "act": {
+    "working": 53,
+    "full_output": 47
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs basic oil processing",
+   "recipe": "basic-oil-processing",
+   "machine": "bob-oil-refinery-4",
+   "design": 12,
+   "exact": 6.6,
+   "built": 12,
+   "copies": 0.55,
+   "need_1": 36,
+   "act": {
+    "working": 54,
+    "full_output": 46
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs carbon dioxide mediated oil processing",
+   "recipe": "bob-carbon-dioxide-oil-processing",
+   "machine": "bob-oil-refinery-4",
+   "design": 10,
+   "exact": 6.5,
+   "built": 10,
+   "copies": 0.65,
+   "need_1": 40,
+   "act": {
+    "working": 64,
+    "full_output": 36
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs petroluem gas sweetening",
+   "recipe": "bob-petroleum-gas-sweetening",
+   "machine": "bob-chemical-plant-4",
+   "design": 10,
+   "exact": 6.2,
+   "built": 10,
+   "copies": 0.62,
+   "need_1": 40,
+   "act": {
+    "full_output": 25,
+    "working": 75
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs sulfuric acid",
+   "recipe": "bob-sulfuric-acid-3",
+   "machine": "bob-chemical-plant-4",
+   "design": 1,
+   "exact": 0.6,
+   "built": 1,
+   "copies": 0.59,
+   "need_1": 3,
+   "act": {
+    "working": 88,
+    "full_output": 12
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs plastic bars",
+   "recipe": "plastic-bar",
+   "machine": "bob-chemical-plant-4",
+   "design": 10,
+   "exact": 6.2,
+   "built": 10,
+   "copies": 0.62,
+   "need_1": 40,
+   "act": {
+    "working": 69,
+    "full_output": 31
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs resin",
+   "recipe": "bob-resin-oil",
+   "machine": "bob-chemical-plant-4",
+   "design": 8,
+   "exact": 5.4,
+   "built": 8,
+   "copies": 0.67,
+   "need_1": 32,
+   "act": {
+    "working": 73,
+    "full_output": 27
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs synthetic wood",
+   "recipe": "bob-synthetic-wood",
+   "machine": "bob-chemical-plant-4",
+   "design": 4,
+   "exact": 2.4,
+   "built": 4,
+   "copies": 0.6,
+   "need_1": 12,
+   "act": {
+    "working": 62,
+    "full_output": 38
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs pure water",
+   "recipe": "bob-pure-water",
+   "machine": "bob-chemical-plant-4",
+   "design": 8,
+   "exact": 2.9,
+   "built": 8,
+   "copies": 0.36,
+   "need_1": 16,
+   "act": {
+    "working": 47,
+    "full_output": 53
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs salt water electrolysis",
+   "recipe": "bob-salt-water-electrolysis",
+   "machine": "bob-electrolyser-5",
+   "design": 22,
+   "exact": 13.9,
+   "built": 22,
+   "copies": 0.63,
+   "need_1": 88,
+   "act": {
+    "full_output": 28,
+    "working": 63,
+    "item_ingredient_shortage": 9
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs water eletrolysis",
+   "recipe": "bob-water-electrolysis",
+   "machine": "bob-electrolyser-5",
+   "design": 32,
+   "exact": 9.9,
+   "built": 32,
+   "copies": 0.31,
+   "need_1": 64,
+   "act": {
+    "working": 57,
+    "full_output": 43
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs hydrogen chloride",
+   "recipe": "bob-hydrogen-chloride",
+   "machine": "bob-chemical-plant-4",
+   "design": 12,
+   "exact": 7.9,
+   "built": 12,
+   "copies": 0.66,
+   "need_1": 48,
+   "act": {
+    "working": 71,
+    "full_output": 29
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs calcium chloride and hydrogen",
+   "recipe": "bob-calcium-chloride",
+   "machine": "bob-chemical-plant-4",
+   "design": 10,
+   "exact": 7.0,
+   "built": 10,
+   "copies": 0.7,
+   "need_1": 40,
+   "act": {
+    "working": 74,
+    "full_output": 26
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs ferric chloride solution",
+   "recipe": "bob-ferric-chloride-solution",
+   "machine": "bob-chemical-plant-4",
+   "design": 4,
+   "exact": 1.9,
+   "built": 4,
+   "copies": 0.47,
+   "need_1": 12,
+   "act": {
+    "full_output": 53,
+    "working": 44,
+    "item_ingredient_shortage": 3
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs gold plates",
+   "recipe": "bob-gold-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 22,
+   "exact": 12.8,
+   "built": 22,
+   "copies": 0.58,
+   "need_1": 66,
+   "act": {
+    "working": 59,
+    "full_output": 41
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs nitrogen",
+   "recipe": "bob-nitrogen",
+   "machine": "bob-chemical-plant-4",
+   "design": 6,
+   "exact": 3.7,
+   "built": 6,
+   "copies": 0.61,
+   "need_1": 24,
+   "act": {
+    "working": 100
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs nitrogen",
+   "recipe": "bob-liquid-air",
+   "machine": "bob-air-pump-4",
+   "design": 2,
+   "exact": 1.2,
+   "built": 2,
+   "copies": 0.61,
+   "need_1": 8,
+   "act": {
+    "full_output": 44,
+    "working": 56
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs ammonia",
+   "recipe": "ammonia",
+   "machine": "bob-chemical-plant-4",
+   "design": 10,
+   "exact": 6.3,
+   "built": 10,
+   "copies": 0.63,
+   "need_1": 40,
+   "act": {
+    "full_output": 45,
+    "working": 55
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs nitric oxide and nitrodegn dioxide and nitric acid",
+   "recipe": "bob-nitric-oxide",
+   "machine": "bob-chemical-plant-4",
+   "design": 1,
+   "exact": 0.0,
+   "built": 1,
+   "copies": 0.03,
+   "need_1": 1,
+   "act": {
+    "full_output": 100
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs nitric oxide and nitrodegn dioxide and nitric acid",
+   "recipe": "bob-nitrogen-dioxide",
+   "machine": "bob-chemical-plant-4",
+   "design": 1,
+   "exact": 0.0,
+   "built": 1,
+   "copies": 0.03,
+   "need_1": 1,
+   "act": {
+    "full_output": 88,
+    "working": 12
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs nitric oxide and nitrodegn dioxide and nitric acid",
+   "recipe": "bob-nitric-acid",
+   "machine": "bob-chemical-plant-4",
+   "design": 1,
+   "exact": 0.0,
+   "built": 1,
+   "copies": 0.03,
+   "need_1": 1,
+   "act": {
+    "full_output": 100
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs hydrogen peroxide",
+   "recipe": "bob-hydrogen-peroxide",
+   "machine": "bob-chemical-plant-4",
+   "design": 4,
+   "exact": 0.1,
+   "built": 4,
+   "copies": 0.02,
+   "need_1": 4,
+   "act": {
+    "full_output": 100
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs silicon nitride",
+   "recipe": "bob-silicon-nitride",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 8,
+   "exact": 5.4,
+   "built": 8,
+   "copies": 0.68,
+   "need_1": 32,
+   "act": {
+    "working": 67,
+    "full_output": 33
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs carbon dioxide and limestone",
+   "recipe": "bob-limestone",
+   "machine": "bob-chemical-plant-4",
+   "design": 24,
+   "exact": 16.1,
+   "built": 24,
+   "copies": 0.67,
+   "need_1": 96,
+   "act": {
+    "working": 68,
+    "full_output": 31,
+    "item_ingredient_shortage": 1
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs salt",
+   "recipe": "bob-salt",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 12,
+   "exact": 5.3,
+   "built": 12,
+   "copies": 0.44,
+   "need_1": 36,
+   "act": {
+    "working": 40,
+    "full_output": 60
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs brine",
+   "recipe": "bob-brine",
+   "machine": "bob-chemical-plant-4",
+   "design": 4,
+   "exact": 2.5,
+   "built": 4,
+   "copies": 0.63,
+   "need_1": 16,
+   "act": {
+    "full_output": 47,
+    "working": 44,
+    "item_ingredient_shortage": 9
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs ammoniated brine",
+   "recipe": "bob-ammoniated-brine",
+   "machine": "bob-chemical-plant-4",
+   "design": 8,
+   "exact": 5.0,
+   "built": 8,
+   "copies": 0.63,
+   "need_1": 32,
+   "act": {
+    "working": 59,
+    "full_output": 41
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs sodium bicarbonate and ammonium chloride",
+   "recipe": "bob-sodium-bicarbonate",
+   "machine": "bob-chemical-plant-4",
+   "design": 8,
+   "exact": 5.0,
+   "built": 8,
+   "copies": 0.63,
+   "need_1": 32,
+   "act": {
+    "fluid_ingredient_shortage": 41,
+    "working": 59
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs sodium carbonate and carbon dioxide and pure water",
+   "recipe": "bob-sodium-carbonate",
+   "machine": "bob-chemical-plant-4",
+   "design": 4,
+   "exact": 2.5,
+   "built": 4,
+   "copies": 0.63,
+   "need_1": 16,
+   "act": {
+    "working": 56,
+    "item_ingredient_shortage": 44
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs sodium cobaltate and carbon dioxide and oxygen",
+   "recipe": "bob-sodium-cobaltate",
+   "machine": "bob-chemical-plant-4",
+   "design": 6,
+   "exact": 5.0,
+   "built": 6,
+   "copies": 0.84,
+   "need_1": 30,
+   "act": {
+    "working": 75,
+    "item_ingredient_shortage": 25
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs carbon",
+   "recipe": "carbon",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 14,
+   "exact": 10.1,
+   "built": 14,
+   "copies": 0.72,
+   "need_1": 56,
+   "act": {
+    "working": 76,
+    "full_output": 24
+   }
+  },
+  {
+   "area": "upstream",
+   "block": "bobs steel plates",
+   "recipe": "steel-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "design": 1,
+   "exact": 0.2,
+   "built": 1,
+   "copies": 0.16,
+   "need_1": 1,
+   "act": {
+    "full_output": 88,
+    "working": 12
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs copper wires",
+   "recipe": "copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "design": 25,
+   "built": 25,
+   "need_1": 125,
+   "act": {
+    "working": 69,
+    "item_ingredient_shortage": 8,
+    "full_output": 22
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs tinned copper wires",
+   "recipe": "bob-tinned-copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "design": 10,
+   "built": 13,
+   "need_1": 65,
+   "act": {
+    "working": 50,
+    "item_ingredient_shortage": 31,
+    "full_output": 19
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs gilded copper wires",
+   "recipe": "bob-gilded-copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "design": 1,
+   "built": 1,
+   "need_1": 5,
+   "act": {
+    "working": 75,
+    "full_output": 25
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs solder",
+   "recipe": "bob-solder",
+   "machine": "bob-electronics-machine-3",
+   "design": 9,
+   "built": 9,
+   "need_1": 45,
+   "act": {
+    "working": 74,
+    "full_output": 25,
+    "item_ingredient_shortage": 1
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs basic electronic components",
+   "recipe": "bob-basic-electronic-components",
+   "machine": "bob-electronics-machine-3",
+   "design": 26,
+   "built": 26,
+   "need_1": 130,
+   "act": {
+    "working": 73,
+    "full_output": 26,
+    "item_ingredient_shortage": 1
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs transistors",
+   "recipe": "bob-electronic-components",
+   "machine": "bob-electronics-machine-3",
+   "design": 28,
+   "built": 28,
+   "need_1": 140,
+   "act": {
+    "working": 81,
+    "item_ingredient_shortage": 19
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs integrated electronics",
+   "recipe": "bob-integrated-electronics",
+   "machine": "bob-electronics-machine-3",
+   "design": 22,
+   "built": 22,
+   "need_1": 110,
+   "act": {
+    "working": 78,
+    "full_output": 22
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs cpus",
+   "recipe": "bob-processing-electronics",
+   "machine": "bob-electronics-machine-3",
+   "design": 7,
+   "built": 7,
+   "need_1": 35,
+   "act": {
+    "working": 75,
+    "full_output": 25
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs wooden board",
+   "recipe": "bob-wooden-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 2,
+   "built": 2,
+   "need_1": 10,
+   "act": {
+    "working": 62,
+    "full_output": 19,
+    "item_ingredient_shortage": 19
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs phenolic board",
+   "recipe": "bob-phenolic-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 1,
+   "built": 1,
+   "need_1": 5,
+   "act": {
+    "item_ingredient_shortage": 12,
+    "working": 88
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs fibreglass",
+   "recipe": "bob-fibreglass-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 1,
+   "built": 1,
+   "need_1": 5,
+   "act": {
+    "full_output": 25,
+    "working": 75
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs advanced circuit substrate",
+   "recipe": "bob-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 24,
+   "built": 24,
+   "need_1": 120,
+   "act": {
+    "working": 69,
+    "full_output": 30,
+    "item_ingredient_shortage": 1
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs processing substrate",
+   "recipe": "bob-superior-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 12,
+   "built": 12,
+   "need_1": 60,
+   "act": {
+    "working": 70,
+    "full_output": 30
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs advanced processing substrate",
+   "recipe": "bob-multi-layer-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 6,
+   "built": 6,
+   "need_1": 30,
+   "act": {
+    "working": 79,
+    "full_output": 21
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs electronic circuit board",
+   "recipe": "cp-electronic-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 8,
+   "built": 8,
+   "need_1": 40,
+   "act": {
+    "working": 67,
+    "full_output": 30,
+    "item_ingredient_shortage": 3
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs advanced circuit board",
+   "recipe": "cp-advanced-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 20,
+   "built": 20,
+   "need_1": 100,
+   "act": {
+    "working": 85,
+    "full_output": 15
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs processing board",
+   "recipe": "cp-processing-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 10,
+   "built": 10,
+   "need_1": 50,
+   "act": {
+    "working": 85,
+    "item_ingredient_shortage": 15
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs advanced processing board",
+   "recipe": "cp-advanced-processing-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 6,
+   "built": 6,
+   "need_1": 30,
+   "act": {
+    "full_output": 12,
+    "working": 85,
+    "item_ingredient_shortage": 2
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs basic circuit",
+   "recipe": "bob-basic-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "design": 8,
+   "built": 8,
+   "need_1": 40,
+   "act": {
+    "working": 66,
+    "item_ingredient_shortage": 9,
+    "full_output": 25
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs electronic circuit",
+   "recipe": "electronic-circuit",
+   "machine": "bob-electronics-machine-3",
+   "design": 4,
+   "built": 4,
+   "need_1": 20,
+   "act": {
+    "working": 75,
+    "full_output": 25
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs advanced circuit",
+   "recipe": "advanced-circuit",
+   "machine": "bob-electronics-machine-3",
+   "design": 12,
+   "built": 12,
+   "need_1": 60,
+   "act": {
+    "working": 83,
+    "full_output": 17
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs processing unit",
+   "recipe": "processing-unit",
+   "machine": "bob-electronics-machine-3",
+   "design": 5,
+   "built": 5,
+   "need_1": 25,
+   "act": {
+    "working": 88,
+    "item_ingredient_shortage": 12
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs advanced processing unit",
+   "recipe": "bob-advanced-processing-unit",
+   "machine": "bob-electronics-machine-3",
+   "design": 4,
+   "built": 4,
+   "need_1": 20,
+   "act": {
+    "working": 41,
+    "item_ingredient_shortage": 59
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs module case",
+   "recipe": "bob-module-case",
+   "machine": "bob-electronics-machine-3",
+   "design": 1,
+   "built": 1,
+   "need_1": 5,
+   "act": {
+    "full_output": 75,
+    "working": 25
+   }
+  },
+  {
+   "area": "components",
+   "block": "tesi bobs silicon wafer",
+   "recipe": "bob-silicon-wafer",
+   "machine": "bob-assembling-machine-6",
+   "design": 29,
+   "built": 29,
+   "need_1": 145,
+   "act": {
+    "working": 75,
+    "full_output": 25,
+    "item_ingredient_shortage": 0
+   }
+  },
+  {
+   "area": "components",
+   "block": "robot brain 4 0-2s",
+   "recipe": "bob-robot-brain-4",
+   "machine": "bob-electronics-machine-3",
+   "design": 1,
+   "built": 2,
+   "need_1": 10,
+   "act": {
+    "working": 50,
+    "item_ingredient_shortage": 50
+   }
+  }
+ ],
+ "ext": [
+  {
+   "ore": "copper-ore",
+   "array": "copper",
+   "need_02": 151.7,
+   "need_1": 758.6,
+   "arrays_1": 3,
+   "built": 1
+  },
+  {
+   "ore": "iron-ore",
+   "array": "iron",
+   "need_02": 24.0,
+   "need_1": 119.9,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "tin-ore",
+   "array": "tin",
+   "need_02": 85.0,
+   "need_1": 425.0,
+   "arrays_1": 2,
+   "built": 1
+  },
+  {
+   "ore": "lead-ore",
+   "array": "lead",
+   "need_02": 31.5,
+   "need_1": 157.5,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "gold-ore",
+   "array": "gold",
+   "need_02": 15.9,
+   "need_1": 79.8,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "quartz",
+   "array": "quartz",
+   "need_02": 24.5,
+   "need_1": 122.4,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "silver-ore",
+   "array": "silver",
+   "need_02": 6.4,
+   "need_1": 32.0,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "bauxite-ore",
+   "array": "bauxite",
+   "need_02": 12.8,
+   "need_1": 64.0,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "rutile-ore",
+   "array": "rutile",
+   "need_02": 6.4,
+   "need_1": 32.1,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "coal",
+   "array": "coal",
+   "need_02": 20.2,
+   "need_1": 100.8,
+   "arrays_1": 1,
+   "built": 1
+  },
+  {
+   "ore": "stone",
+   "array": "stone",
+   "need_02": 28.1,
+   "need_1": 140.7,
+   "arrays_1": 1,
+   "built": 1
+  }
+ ],
+ "need": {
+  "stone": 28.14,
+  "water": 1660.8,
+  "coal": 20.16,
+  "gold-ore": 15.95,
+  "iron-ore": 23.982,
+  "silver-ore": 6.4,
+  "quartz": 24.478,
+  "lead-ore": 31.5,
+  "tin-ore": 85.0,
+  "copper-ore": 151.725,
+  "bauxite-ore": 12.8,
+  "rutile-ore": 6.424,
+  "crude-oil": 917.0
+ },
+ "up_in": 72,
+ "up_in_1": 253,
+ "comp_in": 79,
+ "fp_missing": [],
+ "extra": [
+  "basic-oil-processing",
+  "bob-liquid-air"
+ ],
+ "upstream_blocks_1": 142,
+ "ent_bp": 17499
+}

@@ -1,0 +1,353 @@
+{
+"bob-pumpjack-3|crude-oil": {
+"waiting_for_space_in_destination": 512
+},
+"offshore-pump|-": {
+"working": 1536
+},
+"bob-mining-drill-4|creative-mod_infinite-stone": {
+"working": 33,
+"waiting_for_space_in_destination": 543
+},
+"bob-mining-drill-4|creative-mod_infinite-coal": {
+"working": 24,
+"waiting_for_space_in_destination": 552
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-gold-ore": {
+"working": 16,
+"waiting_for_space_in_destination": 560
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-bauxite-ore": {
+"working": 24,
+"waiting_for_space_in_destination": 552
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-silver-ore": {
+"waiting_for_space_in_destination": 571,
+"working": 5
+},
+"bob-mining-drill-4|creative-mod_infinite-iron-ore": {
+"waiting_for_space_in_destination": 543,
+"working": 33
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-tin-ore": {
+"waiting_for_space_in_destination": 495,
+"working": 81
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-lead-ore": {
+"waiting_for_space_in_destination": 547,
+"working": 29
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-rutile-ore": {
+"waiting_for_space_in_destination": 552,
+"working": 24
+},
+"bob-mining-drill-4|creative-mod_infinite-bob-quartz": {
+"working": 17,
+"waiting_for_space_in_destination": 559
+},
+"bob-mining-drill-4|creative-mod_infinite-copper-ore": {
+"working": 192,
+"waiting_for_space_in_destination": 384
+},
+"bob-electric-chemical-mixing-furnace-2|copper-plate": {
+"working": 874,
+"full_output": 229,
+"item_ingredient_shortage": 1
+},
+"bob-electric-chemical-mixing-furnace-2|bob-cobalt-oxide-from-copper": {
+"working": 165,
+"full_output": 19
+},
+"bob-oil-refinery-4|basic-oil-processing": {
+"working": 52,
+"full_output": 44
+},
+"flare-stack|light-oil-flaring": {
+"working": 338,
+"no_ingredients": 142
+},
+"bob-chemical-plant-4|bob-pure-water": {
+"working": 30,
+"full_output": 34
+},
+"bob-electrolyser-5|bob-salt-water-electrolysis": {
+"full_output": 49,
+"working": 111,
+"item_ingredient_shortage": 16
+},
+"flare-stack|bob-hydrogen-flaring": {
+"working": 488
+},
+"bob-air-pump-4|bob-liquid-air": {
+"full_output": 7,
+"working": 9
+},
+"bob-chemical-plant-4|bob-nitrogen": {
+"working": 48
+},
+"bob-chemical-plant-4|bob-limestone": {
+"working": 130,
+"full_output": 60,
+"item_ingredient_shortage": 2
+},
+"bob-electric-chemical-mixing-furnace-2|iron-plate": {
+"working": 137,
+"full_output": 86,
+"item_ingredient_shortage": 1
+},
+"bob-electric-chemical-mixing-furnace-2|bob-alumina": {
+"working": 56,
+"full_output": 24
+},
+"bob-assembling-machine-6|bob-silicon-powder": {
+"working": 34,
+"full_output": 30
+},
+"bob-oil-refinery-4|bob-carbon-dioxide-oil-processing": {
+"working": 51,
+"full_output": 29
+},
+"bob-electrolyser-5|bob-water-electrolysis": {
+"working": 147,
+"full_output": 109
+},
+"bob-chemical-plant-4|ammonia": {
+"full_output": 36,
+"working": 44
+},
+"bob-chemical-plant-4|bob-nitric-oxide": {
+"full_output": 8
+},
+"bob-chemical-plant-4|bob-nitrogen-dioxide": {
+"full_output": 7,
+"working": 1
+},
+"bob-chemical-plant-4|bob-nitric-acid": {
+"full_output": 8
+},
+"bob-electric-chemical-mixing-furnace-2|bob-salt": {
+"working": 38,
+"full_output": 58
+},
+"bob-electric-chemical-mixing-furnace-2|bob-tin-plate": {
+"working": 569,
+"full_output": 230,
+"item_ingredient_shortage": 1
+},
+"bob-electric-chemical-mixing-furnace-2|bob-solder-alloy-lead": {
+"working": 63,
+"full_output": 33
+},
+"bob-chemical-plant-4|bob-petroleum-gas-sweetening": {
+"full_output": 20,
+"working": 60
+},
+"bob-chemical-plant-4|bob-sulfuric-acid-3": {
+"working": 7,
+"full_output": 1
+},
+"bob-chemical-plant-4|bob-hydrogen-chloride": {
+"working": 68,
+"full_output": 28
+},
+"bob-chemical-plant-4|bob-hydrogen-peroxide": {
+"full_output": 32
+},
+"bob-chemical-plant-4|bob-brine": {
+"full_output": 15,
+"working": 14,
+"item_ingredient_shortage": 3
+},
+"bob-chemical-plant-4|bob-ammoniated-brine": {
+"working": 38,
+"full_output": 26
+},
+"bob-electric-chemical-mixing-furnace-2|bob-lead-plate": {
+"working": 203,
+"full_output": 116,
+"item_ingredient_shortage": 1
+},
+"bob-electric-chemical-mixing-furnace-2|bob-silver-plate": {
+"working": 46,
+"full_output": 18
+},
+"bob-electric-chemical-mixing-furnace-2|bob-glass": {
+"working": 34,
+"full_output": 30
+},
+"bob-chemical-plant-4|plastic-bar": {
+"working": 55,
+"full_output": 25
+},
+"bob-chemical-plant-4|bob-calcium-chloride": {
+"working": 59,
+"full_output": 21
+},
+"bob-electric-chemical-mixing-furnace-2|bob-silicon-nitride": {
+"working": 43,
+"full_output": 21
+},
+"bob-chemical-plant-4|bob-sodium-bicarbonate": {
+"fluid_ingredient_shortage": 26,
+"working": 38
+},
+"bob-electrolyser-5|bob-aluminium-plate": {
+"working": 49,
+"full_output": 15
+},
+"bob-electrolyser-5|bob-titanium-plate": {
+"working": 25,
+"full_output": 7
+},
+"bob-chemical-plant-4|bob-resin-oil": {
+"working": 47,
+"full_output": 17
+},
+"bob-chemical-plant-4|bob-ferric-chloride-solution": {
+"full_output": 17,
+"working": 14,
+"item_ingredient_shortage": 1
+},
+"bob-chemical-plant-4|bob-sodium-carbonate": {
+"working": 18,
+"item_ingredient_shortage": 14
+},
+"bob-electrolyser-5|bob-silicon-plate": {
+"working": 68,
+"full_output": 28
+},
+"bob-chemical-plant-4|bob-synthetic-wood": {
+"working": 20,
+"full_output": 12
+},
+"bob-electric-chemical-mixing-furnace-2|bob-gold-plate": {
+"working": 104,
+"full_output": 72
+},
+"bob-chemical-plant-4|bob-sodium-cobaltate": {
+"working": 36,
+"item_ingredient_shortage": 12
+},
+"bob-electric-chemical-mixing-furnace-2|carbon": {
+"working": 85,
+"full_output": 27
+},
+"bob-electric-chemical-mixing-furnace-2|steel-plate": {
+"full_output": 7,
+"working": 1
+},
+"bob-electronics-machine-3|copper-cable": {
+"working": 138,
+"item_ingredient_shortage": 17,
+"full_output": 45
+},
+"bob-electronics-machine-3|bob-tinned-copper-cable": {
+"working": 52,
+"item_ingredient_shortage": 32,
+"full_output": 20
+},
+"bob-electronics-machine-3|bob-gilded-copper-cable": {
+"working": 6,
+"full_output": 2
+},
+"bob-electronics-machine-3|bob-solder": {
+"working": 53,
+"full_output": 18,
+"item_ingredient_shortage": 1
+},
+"bob-assembling-machine-6|bob-silicon-wafer": {
+"working": 173,
+"full_output": 58,
+"item_ingredient_shortage": 1
+},
+"bob-electronics-machine-3|bob-module-case": {
+"full_output": 6,
+"working": 2
+},
+"bob-electronics-machine-3|bob-basic-electronic-components": {
+"working": 152,
+"full_output": 54,
+"item_ingredient_shortage": 2
+},
+"bob-electronics-machine-3|bob-electronic-components": {
+"working": 182,
+"item_ingredient_shortage": 42
+},
+"bob-electronics-machine-3|bob-integrated-electronics": {
+"working": 138,
+"full_output": 38
+},
+"bob-electronics-machine-3|bob-processing-electronics": {
+"working": 42,
+"full_output": 14
+},
+"bob-electronics-machine-3|bob-wooden-board": {
+"working": 10,
+"full_output": 3,
+"item_ingredient_shortage": 3
+},
+"bob-electronics-machine-3|bob-phenolic-board": {
+"item_ingredient_shortage": 1,
+"working": 7
+},
+"bob-electronics-machine-3|bob-fibreglass-board": {
+"full_output": 2,
+"working": 6
+},
+"bob-electronics-machine-3|bob-circuit-board": {
+"working": 133,
+"full_output": 58,
+"item_ingredient_shortage": 1
+},
+"bob-electronics-machine-3|bob-superior-circuit-board": {
+"working": 67,
+"full_output": 29
+},
+"bob-electronics-machine-3|bob-multi-layer-circuit-board": {
+"working": 38,
+"full_output": 10
+},
+"bob-electronics-machine-3|bob-basic-circuit-board": {
+"working": 42,
+"item_ingredient_shortage": 6,
+"full_output": 16
+},
+"bob-electronics-machine-3|cp-electronic-circuit-board": {
+"working": 43,
+"full_output": 19,
+"item_ingredient_shortage": 2
+},
+"bob-electronics-machine-3|cp-advanced-circuit-board": {
+"working": 136,
+"full_output": 24
+},
+"bob-electronics-machine-3|cp-processing-board": {
+"working": 68,
+"item_ingredient_shortage": 12
+},
+"bob-electronics-machine-3|cp-advanced-processing-board": {
+"full_output": 6,
+"working": 41,
+"item_ingredient_shortage": 1
+},
+"bob-electronics-machine-3|electronic-circuit": {
+"working": 24,
+"full_output": 8
+},
+"bob-electronics-machine-3|advanced-circuit": {
+"working": 80,
+"full_output": 16
+},
+"bob-electronics-machine-3|processing-unit": {
+"working": 35,
+"item_ingredient_shortage": 5
+},
+"bob-electronics-machine-3|bob-advanced-processing-unit": {
+"working": 13,
+"item_ingredient_shortage": 19
+},
+"bob-electronics-machine-3|bob-robot-brain-4": {
+"working": 8,
+"item_ingredient_shortage": 8
+}
+}

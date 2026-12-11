@@ -1,0 +1,501 @@
+{
+ "bobs silver and glass smelting": {
+  "book": "intermediates",
+  "entities": 119,
+  "names": {
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 67,
+   "fast-inserter": 32,
+   "bob-electric-chemical-mixing-furnace-2": 16
+  }
+ },
+ "bobs iron plates": {
+  "book": "intermediates",
+  "entities": 209,
+  "names": {
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 121,
+   "fast-inserter": 56,
+   "bob-electric-chemical-mixing-furnace-2": 28
+  }
+ },
+ "bobs lead plates": {
+  "book": "intermediates",
+  "entities": 299,
+  "names": {
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 175,
+   "fast-inserter": 80,
+   "bob-electric-chemical-mixing-furnace-2": 40
+  }
+ },
+ "bobs tin plates": {
+  "book": "intermediates",
+  "entities": 748,
+  "names": {
+   "creative-mod_inf-provider-chest": 4,
+   "mdrn-ultimate-loader": 4,
+   "bob-ultimate-transport-belt": 440,
+   "fast-inserter": 200,
+   "bob-electric-chemical-mixing-furnace-2": 100
+  }
+ },
+ "bobs copper plates-ores": {
+  "book": "intermediates",
+  "entities": 1029,
+  "names": {
+   "creative-mod_inf-provider-chest": 6,
+   "mdrn-ultimate-loader": 6,
+   "bob-ultimate-transport-belt": 603,
+   "fast-inserter": 276,
+   "bob-electric-chemical-mixing-furnace-2": 138
+  }
+ },
+ "bobs copper plates-oxide": {
+  "book": "intermediates",
+  "entities": 747,
+  "names": {
+   "pipe": 94,
+   "pipe-to-ground": 36,
+   "creative-mod_inf-provider-chest": 6,
+   "mdrn-ultimate-loader": 6,
+   "bob-ultimate-transport-belt": 459,
+   "fast-inserter": 46,
+   "long-fast-inserter": 69,
+   "bob-electric-chemical-mixing-furnace-2": 23,
+   "bob-ultimate-splitter": 4,
+   "bob-ultimate-underground-belt": 3,
+   "ee-infinity-pipe": 1
+  }
+ },
+ "bobs alumina": {
+  "book": "intermediates",
+  "entities": 114,
+  "names": {
+   "creative-mod_inf-provider-chest": 4,
+   "mdrn-ultimate-loader": 4,
+   "bob-ultimate-transport-belt": 66,
+   "fast-inserter": 20,
+   "long-fast-inserter": 10,
+   "bob-electric-chemical-mixing-furnace-2": 10
+  }
+ },
+ "bobs aluminum plates": {
+  "book": "intermediates",
+  "entities": 93,
+  "names": {
+   "creative-mod_inf-provider-chest": 4,
+   "mdrn-ultimate-loader": 4,
+   "bob-ultimate-transport-belt": 53,
+   "fast-inserter": 16,
+   "long-fast-inserter": 8,
+   "bob-electrolyser-5": 8
+  }
+ },
+ "bobs silicon plates": {
+  "book": "intermediates",
+  "entities": 197,
+  "names": {
+   "creative-mod_inf-provider-chest": 6,
+   "mdrn-ultimate-loader": 6,
+   "bob-ultimate-transport-belt": 125,
+   "fast-inserter": 24,
+   "long-fast-inserter": 24,
+   "bob-electrolyser-5": 12
+  }
+ },
+ "bobs titanium plates": {
+  "book": "intermediates",
+  "entities": 67,
+  "names": {
+   "creative-mod_inf-provider-chest": 6,
+   "mdrn-ultimate-loader": 6,
+   "bob-ultimate-transport-belt": 35,
+   "fast-inserter": 8,
+   "long-fast-inserter": 8,
+   "bob-electrolyser-5": 4
+  }
+ },
+ "bobs powedered silicon": {
+  "book": "intermediates",
+  "entities": 61,
+  "names": {
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 33,
+   "fast-inserter": 16,
+   "bob-assembling-machine-6": 8
+  }
+ },
+ "bobs solder plates": {
+  "book": "intermediates",
+  "entities": 139,
+  "names": {
+   "creative-mod_inf-provider-chest": 4,
+   "mdrn-ultimate-loader": 4,
+   "bob-ultimate-transport-belt": 83,
+   "fast-inserter": 24,
+   "long-fast-inserter": 12,
+   "bob-electric-chemical-mixing-furnace-2": 12
+  }
+ },
+ "bobs carbon dioxide and limestone": {
+  "book": "intermediates",
+  "entities": 392,
+  "names": {
+   "creative-mod_inf-provider-chest": 4,
+   "mdrn-ultimate-loader": 4,
+   "bob-ultimate-transport-belt": 163,
+   "fast-inserter": 48,
+   "pipe": 60,
+   "pipe-to-ground": 62,
+   "bob-storage-tank-all-corners-4": 27,
+   "bob-chemical-plant-4": 24
+  }
+ },
+ "bobs salt": {
+  "book": "intermediates",
+  "entities": 79,
+  "names": {
+   "pipe": 36,
+   "pipe-to-ground": 2,
+   "bob-electric-chemical-mixing-furnace-2": 12,
+   "fast-inserter": 12,
+   "bob-ultimate-transport-belt": 17
+  }
+ },
+ "bobs carbon": {
+  "book": "intermediates",
+  "entities": 184,
+  "names": {
+   "pipe": 50,
+   "pipe-to-ground": 30,
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 58,
+   "fast-inserter": 28,
+   "bob-electric-chemical-mixing-furnace-2": 14
+  }
+ },
+ "bobs sodium bicarbonate and ammonium chloride": {
+  "book": "intermediates",
+  "entities": 161,
+  "names": {
+   "pipe": 30,
+   "pipe-to-ground": 37,
+   "bob-chemical-plant-4": 8,
+   "fast-inserter": 8,
+   "long-fast-inserter": 8,
+   "bob-ultimate-transport-belt": 63,
+   "bob-ultimate-splitter": 4,
+   "bob-ultimate-underground-belt": 3
+  }
+ },
+ "bobs sodium carbonate and carbon dioxide and pure water": {
+  "book": "intermediates",
+  "entities": 103,
+  "names": {
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 28,
+   "fast-inserter": 4,
+   "bob-storage-tank-all-corners-4": 20,
+   "bob-chemical-plant-4": 4,
+   "pipe": 23,
+   "pipe-to-ground": 16,
+   "long-fast-inserter": 4
+  }
+ },
+ "bobs sodium cobaltate and carbon dioxide and oxygen": {
+  "book": "intermediates",
+  "entities": 160,
+  "names": {
+   "creative-mod_inf-provider-chest": 4,
+   "mdrn-ultimate-loader": 4,
+   "bob-ultimate-transport-belt": 63,
+   "fast-inserter": 6,
+   "long-fast-inserter": 12,
+   "bob-storage-tank-all-corners-4": 10,
+   "bob-chemical-plant-4": 6,
+   "pipe": 31,
+   "pipe-to-ground": 24
+  }
+ },
+ "bobs gold plates": {
+  "book": "intermediates",
+  "entities": 282,
+  "names": {
+   "pipe": 72,
+   "pipe-to-ground": 46,
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 94,
+   "fast-inserter": 44,
+   "bob-electric-chemical-mixing-furnace-2": 22
+  }
+ },
+ "bobs salt water electrolysis": {
+  "book": "intermediates",
+  "entities": 577,
+  "names": {
+   "pipe": 166,
+   "pipe-to-ground": 182,
+   "bob-storage-tank-all-corners-4": 20,
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 139,
+   "fast-inserter": 44,
+   "bob-electrolyser-5": 22
+  }
+ },
+ "bobs water eletrolysis": {
+  "book": "intermediates",
+  "entities": 391,
+  "names": {
+   "pipe": 199,
+   "pipe-to-ground": 132,
+   "bob-electrolyser-5": 32,
+   "bob-storage-tank-all-corners-4": 28
+  }
+ },
+ "bobs pure water": {
+  "book": "intermediates",
+  "entities": 71,
+  "names": {
+   "pipe": 52,
+   "pipe-to-ground": 2,
+   "bob-storage-tank-all-corners-4": 9,
+   "bob-chemical-plant-4": 8
+  }
+ },
+ "bobs ferric chloride solution": {
+  "book": "intermediates",
+  "entities": 81,
+  "names": {
+   "pipe": 28,
+   "pipe-to-ground": 18,
+   "bob-storage-tank-all-corners-4": 15,
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 8,
+   "fast-inserter": 4,
+   "bob-chemical-plant-4": 4
+  }
+ },
+ "bobs nitrogen": {
+  "book": "intermediates",
+  "entities": 104,
+  "names": {
+   "pipe": 60,
+   "bob-storage-tank-all-corners-4": 12,
+   "bob-air-pump-4": 2,
+   "bob-chemical-plant-4": 6,
+   "pipe-to-ground": 24
+  }
+ },
+ "bobs brine": {
+  "book": "intermediates",
+  "entities": 79,
+  "names": {
+   "pipe": 30,
+   "pipe-to-ground": 18,
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 10,
+   "fast-inserter": 4,
+   "bob-storage-tank-all-corners-4": 9,
+   "bob-chemical-plant-4": 4
+  }
+ },
+ "bobs ammoniated brine": {
+  "book": "intermediates",
+  "entities": 100,
+  "names": {
+   "pipe": 47,
+   "pipe-to-ground": 36,
+   "bob-storage-tank-all-corners-4": 9,
+   "bob-chemical-plant-4": 8
+  }
+ },
+ "bobs plastic bars": {
+  "book": "intermediates",
+  "entities": 117,
+  "names": {
+   "pipe": 36,
+   "pipe-to-ground": 43,
+   "bob-chemical-plant-4": 10,
+   "fast-inserter": 10,
+   "bob-ultimate-transport-belt": 18
+  }
+ },
+ "bobs synthetic wood": {
+  "book": "intermediates",
+  "entities": 32,
+  "names": {
+   "pipe": 16,
+   "pipe-to-ground": 2,
+   "bob-chemical-plant-4": 4,
+   "fast-inserter": 4,
+   "bob-ultimate-transport-belt": 6
+  }
+ },
+ "bobs resin": {
+  "book": "intermediates",
+  "entities": 64,
+  "names": {
+   "pipe": 32,
+   "pipe-to-ground": 2,
+   "bob-chemical-plant-4": 8,
+   "fast-inserter": 8,
+   "bob-ultimate-transport-belt": 14
+  }
+ },
+ "bobs petroluem gas sweetening": {
+  "book": "intermediates",
+  "entities": 129,
+  "names": {
+   "pipe": 72,
+   "bob-storage-tank-all-corners-4": 8,
+   "bob-chemical-plant-4": 10,
+   "pipe-to-ground": 39
+  }
+ },
+ "bobs basic oil processing": {
+  "book": "intermediates",
+  "entities": 126,
+  "names": {
+   "pipe": 96,
+   "pipe-to-ground": 2,
+   "bob-storage-tank-all-corners-4": 16,
+   "bob-oil-refinery-4": 12
+  }
+ },
+ "bobs carbon dioxide mediated oil processing": {
+  "book": "intermediates",
+  "entities": 314,
+  "names": {
+   "flare-stack": 36,
+   "pipe": 124,
+   "pipe-to-ground": 108,
+   "bob-storage-tank-all-corners-4": 36,
+   "bob-oil-refinery-4": 10
+  }
+ },
+ "bobs sulfuric acid": {
+  "book": "intermediates",
+  "entities": 19,
+  "names": {
+   "pipe": 9,
+   "bob-chemical-plant-4": 1,
+   "bob-storage-tank-all-corners-4": 9
+  }
+ },
+ "bobs silicon nitride": {
+  "book": "intermediates",
+  "entities": 111,
+  "names": {
+   "pipe": 38,
+   "pipe-to-ground": 14,
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 31,
+   "fast-inserter": 16,
+   "bob-electric-chemical-mixing-furnace-2": 8
+  }
+ },
+ "bobs ammonia": {
+  "book": "intermediates",
+  "entities": 119,
+  "names": {
+   "pipe": 58,
+   "pipe-to-ground": 42,
+   "bob-storage-tank-all-corners-4": 9,
+   "bob-chemical-plant-4": 10
+  }
+ },
+ "bobs calcium chloride and hydrogen": {
+  "book": "intermediates",
+  "entities": 174,
+  "names": {
+   "creative-mod_inf-provider-chest": 2,
+   "mdrn-ultimate-loader": 2,
+   "bob-ultimate-transport-belt": 63,
+   "pipe": 28,
+   "pipe-to-ground": 40,
+   "fast-inserter": 20,
+   "bob-chemical-plant-4": 10,
+   "bob-storage-tank-all-corners-4": 9
+  }
+ },
+ "bobs nitric oxide and nitrodegn dioxide and nitric acid": {
+  "book": "intermediates",
+  "entities": 31,
+  "names": {
+   "pipe": 19,
+   "bob-chemical-plant-4": 3,
+   "bob-storage-tank-all-corners-4": 9
+  }
+ },
+ "bobs hydrogen chloride": {
+  "book": "intermediates",
+  "entities": 140,
+  "names": {
+   "pipe": 67,
+   "pipe-to-ground": 52,
+   "bob-storage-tank-all-corners-4": 9,
+   "bob-chemical-plant-4": 12
+  }
+ },
+ "bobs hydrogen peroxide": {
+  "book": "intermediates",
+  "entities": 65,
+  "names": {
+   "pipe": 34,
+   "pipe-to-ground": 18,
+   "bob-storage-tank-all-corners-4": 9,
+   "bob-chemical-plant-4": 4
+  }
+ },
+ "bobs steel plates": {
+  "book": "intermediates",
+  "entities": 16,
+  "names": {
+   "bob-ultimate-transport-belt": 9,
+   "fast-inserter": 2,
+   "bob-electric-chemical-mixing-furnace-2": 1,
+   "pipe": 2,
+   "creative-mod_inf-provider-chest": 1,
+   "mdrn-ultimate-loader": 1
+  }
+ },
+ "ee-electric mining drill 5 ores": {
+  "book": "resource-gathering",
+  "entities": 252,
+  "names": {
+   "bob-mining-drill-4": 72,
+   "bob-ultimate-transport-belt": 180
+  }
+ },
+ "water pumps + 4-8k pump": {
+  "book": "resource-gathering",
+  "entities": 535,
+  "names": {
+   "pipe": 306,
+   "offshore-pump": 192,
+   "pipe-to-ground": 36,
+   "bob-pump-4": 1
+  }
+ },
+ "crude oil pumpjacks + 4-8k pump": {
+  "book": "resource-gathering",
+  "entities": 219,
+  "names": {
+   "pipe": 154,
+   "bob-pumpjack-3": 64,
+   "bob-pump-4": 1
+  }
+ }
+}

@@ -129,7 +129,7 @@ The three board blueprints were first placed as milestones 53-55 at 13:48, befor
 - 88 | 2026-12-10 21:54 | electronic components trunks cross-linked with balancing splitters | 3 entities | `factorio-testworld-electronic components trunks cross-linked with balancing splitters` | commit bb38335
 - 89 | 2026-12-10 23:04 | component ratio audit fixes and second robot brain 4 machine: research inserter-capacity-bonus-8 one level (hand 7 -> 8); 2 advanced processing board output inserters re-aimed; 48 inserters upgraded to express; third tinned row; lane and splitter fixes; 0.20-0.21 robot brain 4/s | 221 entities | `factorio-testworld-component ratio audit fixes and second robot brain 4 machine` | commit 8279982
 - 90 | 2026-12-11 12:50 | every lane merge in the component area replaced by splitter balancing: 4 lane doublers removed, 26 side-loads replaced by 21 merge splitters | 53 entities | `factorio-testworld-every lane merge replaced by splitter balancing` | commit 4c68d1d
-- 91 | 2026-12-11 13:16 | green circuit chain: basic electronic component lines linked and 8 express inserters on the electronic circuit board inputs, a 5-belt splitter balancer on the copper cable outputs, stray tin plates removed from the copper plate belt, the two advanced processing board drop stubs removed, the tinned cable pool splitter set to feed the x347 trunk first, and the oxygen drain at (75.5,342.5) set from 5000% to 20% | 21 entities | `factorio-testworld-green circuit chain fixes and oxygen drain fix`
+- 91 | 2026-12-11 13:16 | green circuit chain: basic electronic component lines linked and 8 express inserters on the electronic circuit board inputs, a 5-belt splitter balancer on the copper cable outputs, stray tin plates removed from the copper plate belt, the two advanced processing board drop stubs removed, the tinned cable pool splitter set to feed the x347 trunk first, and the oxygen drain at (75.5,342.5) set from 5000% to 20% | 21 entities | `factorio-testworld-green circuit chain fixes and oxygen drain fix` | commit 6cd35d0
 
 ## Other commits (tools, documentation, fixes)
 
@@ -160,3 +160,5 @@ The three board blueprints were first placed as milestones 53-55 at 13:48, befor
 - 2026-12-10 15:17 | analysis: raw input routing for x 350 and x 551 blocks, input map | 22545f7
 - 2026-12-10 21:07 | Document product routing, stalls and the one-lane output cap | 4f4c7a3
 - 2026-12-10 21:55 | Add final KPI table, tidy audit and bottleneck list | 9b8ee7e
+- 2026-12-11 12:33 | TIMELINE: commit ids for every entry, the missing milestone 42 line, the superseded 53-55 board placements, the duplicate save of 82, details for 86, 87 and 89, and the other commits | 939d5c2
+- 2026-12-11 | Factory completion assessment at 0.2/s and 1.0/s (analysis/factory-completion-assessment.md, agent/tools/assessment/) and the commit ids of milestones 90 and 91 | this commit
