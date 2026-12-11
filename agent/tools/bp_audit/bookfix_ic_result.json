@@ -1,0 +1,72 @@
+{
+ "intermediate products smelting blueprint book": {
+  "log": [
+   [
+    "bobs copper plates-oxide",
+    "22 output inserters (every second one along each output belt) now drop on the other lane, so each of the 4 output belts is filled on both lanes"
+   ]
+  ],
+  "issues_before": {
+   "bobs silver and glass smelting": 0,
+   "bobs iron plates": 0,
+   "bobs lead plates": 0,
+   "bobs tin plates": 0,
+   "bobs copper plates-ores": 0,
+   "bobs copper plates-oxide": 0,
+   "bobs alumina": 0,
+   "bobs aluminum plates": 0,
+   "bobs silicon plates": 0,
+   "bobs titanium plates": 0,
+   "bobs powedered silicon": 0,
+   "bobs solder plates": 0
+  },
+  "issues_after": {}
+ },
+ "intermediate products chemicals blueprint book": {
+  "log": [
+   [
+    "bobs sodium bicarbonate and ammonium chloride",
+    "8 output inserters (every second one along each output belt) now drop on the other lane, so each of the 4 output belts is filled on both lanes"
+   ],
+   [
+    "bobs steel plates",
+    "added a second output fast-inserter at (127.5,291.5) dropping at (126.70,291.50), the other lane of the same output belt"
+   ],
+   [
+    "bobs steel plates",
+    "entities 16 -> 17"
+   ]
+  ],
+  "issues_before": {
+   "bobs carbon dioxide and limestone": 0,
+   "bobs salt": 0,
+   "bobs carbon": 0,
+   "bobs sodium bicarbonate and ammonium chloride": 0,
+   "bobs sodium carbonate and carbon dioxide and pure water": 0,
+   "bobs sodium cobaltate and carbon dioxide and oxygen": 0,
+   "bobs gold plates": 0,
+   "bobs salt water electrolysis": 0,
+   "bobs water eletrolysis": 0,
+   "bobs pure water": 0,
+   "bobs ferric chloride solution": 0,
+   "bobs nitrogen": 0,
+   "bobs brine": 0,
+   "bobs ammoniated brine": 0,
+   "bobs plastic bars": 0,
+   "bobs synthetic wood": 0,
+   "bobs resin": 0,
+   "bobs petroluem gas sweetening": 0,
+   "bobs basic oil processing": 0,
+   "bobs carbon dioxide mediated oil processing": 0,
+   "bobs sulfuric acid": 0,
+   "bobs silicon nitride": 0,
+   "bobs ammonia": 0,
+   "bobs calcium chloride and hydrogen": 0,
+   "bobs nitric oxide and nitrodegn dioxide and nitric acid": 0,
+   "bobs hydrogen chloride": 0,
+   "bobs hydrogen peroxide": 0,
+   "bobs steel plates": 0
+  },
+  "issues_after": {}
+ }
+}

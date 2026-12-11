@@ -2,7 +2,9 @@
 Fixes: (1) electronic circuit board: missing belt tile (160,43) in the top BEC input row (2 machines got nothing);
 (2) advanced processing board: the middle machine's output inserter dropped boards onto an input belt (row 43/54),
     and the third machine dropped onto a one-tile stub that side-loads the output row: both now drop on the output row, stubs removed;
-(3) producer output belts filled on one lane only: every second output inserter of a belt drops on the other lane."""
+(3) producer output belts filled on one lane only: every second output inserter of a belt drops on the other lane;
+(4) milestone 93: lines with a single output inserter get a second one on the other lane (gilded wires, phenolic, fibreglass,
+    module case, robot brain 4), and the wooden board's two drops use both lanes."""
 import sys,json,math,collections,copy,pathlib
 sys.path.insert(0,'.')
 import bpaudit as A
@@ -64,7 +66,8 @@ def fix(bp,log):
     if nflip: log.append((lab,'%d output inserters now drop on the other lane of their output belt, so every output belt is filled on both lanes'%nflip))
 def main():
     bk=B.decode(open(SRC).read().strip()); fixed=copy.deepcopy(bk); log=[]
-    for b in fixed['blueprint_book']['blueprints']: fix(b['blueprint'],log)
+    import bookfix_ic as IC   # milestone 93: lines grouped per output belt (wooden board) and second output inserters (L4)
+    for b in fixed['blueprint_book']['blueprints']: fix(b['blueprint'],log); IC.lanes(b['blueprint'],log); IC.second_output(b['blueprint'],log)
     fixed['blueprint_book']['description']=bk['blueprint_book']['description']+' (fixed copy: see CHANGELOG-fixed-book.md)'
     s=B.encode(fixed)
     assert B.decode(s)==fixed

@@ -118,6 +118,26 @@ After the fixes the audit finds 0 defects in all 26 blueprints.
 - Advanced processing board drops: the middle machine of each row was re-aimed in milestone 89 (fix A). The one-tile stubs of the third machine were removed on 2026-12-11, and that machine now drops straight onto its output row (milestone 91).
 - One-lane output belts: the world output inserters were re-aimed to both lanes in milestone 87.
 
+## Milestone 93 (2026-12-11): the lines with one output inserter
+
+`bookfix.py` now also runs two steps from `bookfix_ic.py`:
+
+- It groups drops per output belt up to the first splitter, not by the final belt end.
+- It gives every line fed by a single output inserter a second one on the other lane.
+
+`lanecheck.py` on the fixed book: no output belt uses only one lane.
+
+| Blueprint | Change |
+|---|---|
+| tesi bobs gilded copper wires | a second output fast inserter at (180.5,-56.5) dropping on the other lane, and one belt tile at (180.5,-57.5) in front of the line's first tile, so the drop lands on the line |
+| tesi bobs wooden board | the second of the two output inserters drops on the other lane |
+| tesi bobs phenolic board | a second output fast inserter at (167.5,1.5) and one belt tile at (167.5,0.5) |
+| tesi bobs fibreglass | a second output fast inserter at (177.5,1.5) and one belt tile at (177.5,0.5) |
+| tesi bobs module case | a second output fast inserter at (253.5,85.5) and one belt tile at (253.5,84.5) |
+| robot brain 4 0-2s | a second output fast inserter at (344.5,235.5) and one belt tile at (345.5,235.5) |
+
+In factorio-testworld I made the same change for gilded wires, phenolic, fibreglass and module case (`agent/tools/ratio_audit/pL4.py`: 4 inserters and 4 belt tiles). In the world the wooden boards and robot brain 4 already have two machines dropping on both lanes.
+
 ## How to use
 
 Import `components automation blueprint book (fixed).txt` in game the same way as the original. If you accept the changes, you can replace the original with this copy.
