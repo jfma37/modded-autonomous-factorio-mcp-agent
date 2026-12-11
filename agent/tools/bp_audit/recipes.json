@@ -1,0 +1,204 @@
+{
+ "copper-cable": [
+  "copper-cable",
+  [
+   "copper-plate"
+  ]
+ ],
+ "cp-advanced-circuit-board": [
+  "cp-advanced-circuit-board",
+  [
+   "bob-circuit-board",
+   "bob-basic-electronic-components",
+   "bob-electronic-components",
+   "bob-solder"
+  ]
+ ],
+ "bob-basic-circuit-board": [
+  "bob-basic-circuit-board",
+  [
+   "bob-wooden-board",
+   "copper-cable"
+  ]
+ ],
+ "electronic-circuit": [
+  "electronic-circuit",
+  [
+   "cp-electronic-circuit-board",
+   "iron-plate"
+  ]
+ ],
+ "bob-processing-electronics": [
+  "bob-processing-electronics",
+  [
+   "bob-silicon-wafer",
+   "bob-gilded-copper-cable",
+   "bob-silicon-nitride"
+  ]
+ ],
+ "cp-advanced-processing-board": [
+  "cp-advanced-processing-board",
+  [
+   "bob-multi-layer-circuit-board",
+   "bob-basic-electronic-components",
+   "bob-electronic-components",
+   "bob-integrated-electronics",
+   "bob-processing-electronics",
+   "bob-solder"
+  ]
+ ],
+ "bob-circuit-board": [
+  "bob-circuit-board",
+  [
+   "bob-phenolic-board",
+   "copper-plate",
+   "bob-tin-plate"
+  ]
+ ],
+ "bob-tinned-copper-cable": [
+  "bob-tinned-copper-cable",
+  [
+   "copper-cable",
+   "bob-tin-plate"
+  ]
+ ],
+ "bob-superior-circuit-board": [
+  "bob-superior-circuit-board",
+  [
+   "bob-fibreglass-board",
+   "copper-plate",
+   "bob-silver-plate"
+  ]
+ ],
+ "bob-wooden-board": [
+  "bob-wooden-board",
+  [
+   "wood"
+  ]
+ ],
+ "advanced-circuit": [
+  "advanced-circuit",
+  [
+   "electronic-circuit",
+   "cp-advanced-circuit-board",
+   "copper-cable",
+   "bob-aluminium-plate"
+  ]
+ ],
+ "bob-phenolic-board": [
+  "bob-phenolic-board",
+  [
+   "wood",
+   "bob-resin"
+  ]
+ ],
+ "bob-basic-electronic-components": [
+  "bob-basic-electronic-components",
+  [
+   "bob-tinned-copper-cable",
+   "carbon"
+  ]
+ ],
+ "bob-advanced-processing-unit": [
+  "bob-advanced-processing-unit",
+  [
+   "processing-unit",
+   "electronic-circuit",
+   "cp-advanced-processing-board",
+   "bob-gold-plate"
+  ]
+ ],
+ "bob-fibreglass-board": [
+  "bob-fibreglass-board",
+  [
+   "plastic-bar",
+   "bob-glass"
+  ]
+ ],
+ "processing-unit": [
+  "processing-unit",
+  [
+   "advanced-circuit",
+   "cp-processing-board",
+   "bob-titanium-plate"
+  ]
+ ],
+ "bob-multi-layer-circuit-board": [
+  "bob-multi-layer-circuit-board",
+  [
+   "bob-fibreglass-board",
+   "copper-plate",
+   "bob-gold-plate"
+  ]
+ ],
+ "cp-processing-board": [
+  "cp-processing-board",
+  [
+   "bob-superior-circuit-board",
+   "bob-basic-electronic-components",
+   "bob-electronic-components",
+   "bob-integrated-electronics",
+   "bob-solder"
+  ]
+ ],
+ "bob-gilded-copper-cable": [
+  "bob-gilded-copper-cable",
+  [
+   "copper-cable",
+   "bob-gold-plate"
+  ]
+ ],
+ "bob-solder": [
+  "bob-solder",
+  [
+   "bob-solder-alloy",
+   "bob-resin"
+  ]
+ ],
+ "bob-robot-brain-4": [
+  "bob-robot-brain-4",
+  [
+   "processing-unit",
+   "bob-solder",
+   "bob-advanced-processing-unit",
+   "bob-module-case"
+  ]
+ ],
+ "bob-silicon-wafer": [
+  "bob-silicon-wafer",
+  [
+   "bob-silicon-plate"
+  ]
+ ],
+ "bob-module-case": [
+  "bob-module-case",
+  [
+   "plastic-bar",
+   "steel-plate"
+  ]
+ ],
+ "cp-electronic-circuit-board": [
+  "cp-electronic-circuit-board",
+  [
+   "bob-basic-electronic-components",
+   "bob-solder",
+   "bob-basic-circuit-board"
+  ]
+ ],
+ "bob-electronic-components": [
+  "bob-electronic-components",
+  [
+   "plastic-bar",
+   "bob-tinned-copper-cable",
+   "bob-silicon-wafer"
+  ]
+ ],
+ "bob-integrated-electronics": [
+  "bob-integrated-electronics",
+  [
+   "plastic-bar",
+   "bob-tinned-copper-cable",
+   "bob-silicon-wafer"
+  ]
+ ]
+}
