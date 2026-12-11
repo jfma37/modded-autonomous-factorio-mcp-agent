@@ -1,0 +1,27 @@
+window game s 7505.3 samples 951
+copper-cable                   n=25 made  288.50 need  266.88 max   400.0 | working 72%, full_output 24%, item_ingredient_shortage<copper-plate 2%
+bob-basic-electronic-components n=26 made  196.41 need  181.60 max   260.0 | working 75%, full_output 23%, item_ingredient_shortage<tinned-copper-cable 0%, item_ingredient_shortage<tinned-copper-cable+carbon 0%
+bob-tinned-copper-cable        n=13 made  178.50 need  164.48 max   312.0 | working 56%, full_output 38%, item_ingredient_shortage<copper-cable 4%
+bob-electronic-components      n=28 made  135.31 need  124.00 max   160.0 | working 84%, full_output 12%, item_ingredient_shortage<silicon-wafer 3%, item_ingredient_shortage<tinned-copper-cable 0%
+bob-silicon-wafer              n=29 made  129.23 need  120.64 max   162.4 | working 79%, full_output 20%, item_ingredient_shortage<silicon-plate 0%
+bob-integrated-electronics     n=22 made   72.68 need   67.20 max    88.0 | working 82%, full_output 11%, item_ingredient_shortage<silicon-wafer 4%, item_ingredient_shortage<tinned-copper-cable 1%
+bob-solder                     n= 9 made   66.56 need   61.80 max    90.0 | working 73%, full_output 24%, item_ingredient_shortage<solder-alloy 1%, item_ingredient_shortage<resin+solder-alloy 0%
+bob-wooden-board               n= 2 made   22.43 need   20.80 max    32.0 | working 69%, full_output 23%, item_ingredient_shortage<wood 6%
+bob-basic-circuit-board        n= 8 made   22.48 need   20.80 max    32.0 | working 70%, full_output 21%, item_ingredient_shortage<copper-cable 8%
+cp-electronic-circuit-board    n= 8 made   22.55 need   20.80 max    32.0 | working 70%, full_output 21%, item_ingredient_shortage<basic-electronic-components 7%, item_ingredient_shortage<solder 0%
+electronic-circuit             n= 4 made   22.61 need   20.80 max    32.0 | working 70%, full_output 28%, item_ingredient_shortage<iron-plate 0%, item_ingredient_shortage<cp-electronic-circuit-board 0%
+bob-gilded-copper-cable        n= 1 made   14.50 need   14.40 max    24.0 | working 61%, full_output 30%, item_ingredient_shortage<copper-cable 7%
+bob-processing-electronics     n= 7 made   14.49 need   14.40 max    20.0 | working 72%, full_output 27%, item_ingredient_shortage<gilded-copper-cable+silicon-wafer 0%, item_ingredient_shortage<silicon-wafer 0%
+bob-phenolic-board             n= 1 made   13.62 need   12.80 max    16.0 | working 84%, full_output 12%, item_ingredient_shortage<wood+resin 2%, item_ingredient_shortage<wood 0%
+bob-circuit-board              n=24 made   13.61 need   12.80 max    19.2 | working 70%, full_output 28%, item_ingredient_shortage<copper-plate 0%, item_ingredient_shortage<phenolic-board 0%
+cp-advanced-circuit-board      n=20 made   13.83 need   12.80 max    16.0 | working 86%, full_output 8%, item_ingredient_shortage<electronic-components 4%, item_ingredient_shortage<basic-electronic-components+electronic-components 0%
+bob-fibreglass-board           n= 1 made   10.98 need   10.00 max    16.0 | working 68%, full_output 25%, item_ingredient_shortage<glass+plastic-bar 5%, item_ingredient_shortage<plastic-bar 1%
+advanced-circuit               n=12 made    7.03 need    6.40 max     8.0 | working 87%, full_output 11%, item_ingredient_shortage<cp-advanced-circuit-board 0%, item_ingredient_shortage<copper-cable 0%
+bob-superior-circuit-board     n=12 made    7.42 need    6.40 max     9.6 | working 77%, full_output 22%, item_ingredient_shortage<silver-plate 0%, item_ingredient_shortage<fibreglass-board 0%
+cp-processing-board            n=10 made    7.27 need    6.40 max     8.0 | working 90%, full_output 7%, item_ingredient_shortage<electronic-components 1%, item_ingredient_shortage<superior-circuit-board 0%
+bob-multi-layer-circuit-board  n= 6 made    3.56 need    3.60 max     4.8 | working 74%, full_output 24%, item_ingredient_shortage<copper-plate+gold-plate 0%, item_ingredient_shortage<fibreglass-board 0%
+cp-advanced-processing-board   n= 6 made    3.66 need    3.60 max     4.8 | working 76%, item_ingredient_shortage<integrated-electronics 20%, full_output 3%, item_ingredient_shortage<solder+electronic-components+integrated-electronics+processing-electronics 0%
+processing-unit                n= 5 made    1.78 need    1.60 max     2.0 | working 89%, full_output 8%, item_ingredient_shortage<cp-processing-board 2%, item_ingredient_shortage<titanium-plate 0%
+bob-advanced-processing-unit   n= 4 made    0.43 need    0.40 max     1.1 | item_ingredient_shortage<cp-advanced-processing-board 46%, working 40%, item_ingredient_shortage<processing-unit 12%, item_ingredient_shortage<cp-advanced-processing-board+processing-unit 0%
+bob-module-case                n= 1 made    0.21 need    0.20 max     0.4 | working 54%, full_output 45%, item_ingredient_shortage<plastic-bar+steel-plate 0%
+bob-robot-brain-4              n= 2 made    0.22 need    0.20 max     0.4 | working 54%, item_ingredient_shortage<advanced-processing-unit 45%

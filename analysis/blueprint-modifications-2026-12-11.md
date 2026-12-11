@@ -115,14 +115,14 @@ Status: **done in world**, **done in fixed book**, **not started**, **no change 
 |---|---|---|---|---|---|
 | P1 | steam turbines power 810MW | 90 boilers, no fuel inserters, no fuel belt | Fixed copy: widen the gap between the two boiler columns of each pair to 3 tiles (inserter, belt, inserter). Add 90 fast inserters (one per boiler), 3 coal belts of 46 tiles (one per pair), and a coal input with a splitter for each pair. Extend the water pipes across the wider gaps and keep the 12 substations covering the inserters. | 30 boilers per belt x 2.25 coal/s = 67.5/s, 90% of a belt (37.5/s per lane, 15 boilers per lane) | done in fixed book: `blueprints/power/810MW steam turbines (fixed).txt`, script `agent/tools/power/fixpower.py`, audit 0 issues |
 | P2 | power plant in the world | no plant | Place the fixed plant north of the resource arrays. Coal comes from the 3 unused coal collector belts (225/s). Water comes from one painted 10x10 block with 12 offshore pumps (Joseph's water pump block, 14,400/s). Wire it to the factory network and keep the infinity accumulator connected. | 492 MW today = 61% load, 123 coal/s, 3,280 water/s | done in world (milestone 92): 543 MW from the turbines, all 90 boilers and turbines working; the infinity accumulator was switched from primary to tertiary output (same settings) so it is only the backup |
-| C1 | component routing (basic circuit board cable) | one cable trunk feeds both board rows: 64.5/s for 62.4/s, the last machines wait 32% | A splitter on the advanced circuit cable trunk (y 11), which has spare cable, branches 1 belt down x 452. A merge splitter at (452..453, ~16) feeds it into the board trunk x 453, and the second output is left blocked. | The board trunk can then run full at 75/s = 120% of need. The advanced circuit trunk carries 25.6/s of need and stands full. | done in world; so far the branch carries only left-lane cable (the board trunk's left lane was already full), so its effect depends on the lane fix below; not yet measured |
+| C1 | component routing (basic circuit board cable) | one cable trunk feeds both board rows: 64.5/s for 62.4/s, the last machines wait 32% | A splitter on the advanced circuit cable trunk (y 11), which has spare cable, branches 1 belt down x 452. A merge splitter at (452..453, ~16) feeds it into the board trunk x 453, and the second output is left blocked. | The board trunk can then run full at 75/s = 120% of need. The advanced circuit trunk carries 25.6/s of need and stands full. | done in world; measured over 2 game hours (d10): basic circuit boards wait for cable 8% (before 23-60%), 108% of need |
 | C2 | component routing (tinned cable rows A, B) | cable feed belts about 66% full, tinned machines wait for cable 31% | More cable to the rows A and B feed columns (splitter priority in the cable balancer, or a second feed). | 5 tinned machines per row could use 120 cable/s on a belt that carries 75/s | no separate change: the tinned rows A/B are output-full 35-100% after the cable fixes, so their cable is no longer the limit; their output takeaway is (see C3) |
 | C3 | component routing (electronic components rows 24/32) | the tinned trunk x 347 is at its belt limit (need 73.5/s on 75/s) | A second tinned feed from row C's spare tinned cable | row C is output-full 36% | done in world (milestone 93, `pC3.py`): a splitter on row C's tinned line at (318,25..26) branches it north on x 319, east on y 14 (undergrounds under x 325 and x 347) and back into x 348, which runs into the free second input (348,19) of the splitter (347..348,20) that feeds rows 24 and 32. 47 entities. All 28 electronic components machines then ran 100% (before: x 363-369 of rows 24/32 waited 30-100%) |
 | C4 | chemicals: CO2 to sodium bicarbonate | waits for CO2 37% while CO2 is drained as surplus | Find where the CO2 pipe runs short and feed it from the CO2 surplus (a pipe link or a pump) | frees the soda chain, so cobalt oxide is used up and the oxide furnaces run 100% | done in world (milestone 93, `pCO2.py`): the real cause is that the soda loop returns exactly the 25 CO2 a bicarbonate craft uses (12.5 from carbonate, 12.5 from cobaltate), so it has no margin, and it was a separate fluid network from the limestone CO2 surplus. A 194-entity pipe joins the limestone CO2 tank farm (5,443) to the soda CO2 pipe (161,432), so they are one network. All 8 bicarbonate plants then ran 100% (before 50-70%); bicarbonate and carbonate are now partly output-full, all 6 cobaltate plants run 100%. A circuit-controlled overflow (fast inserter + infinity chest at the end of the x 165 oxide line, enabled only when that line is backed up past y 413) takes cobalt oxide the 6 cobaltate plants cannot use (23 furnaces make 11.0/s, the plants use 8.75/s), so the oxide furnaces never stop on a full oxide belt |
 | C5 | chemicals: salt to brine and salt water electrolysis | wait for salt 11% and 5% | Re-aim or add salt output drops, or a second salt feed | the salt block is output-full 58% | no change needed: the salt belts are full on both lanes; the short waits are inserter gaps, and both blocks are output-full about 30% of the time |
 | C6 | components: wood to wooden and phenolic boards | wait for wood 10% | Check the wood belt and its lane use (wood trunk L1 1.4, L2 3.9 items per tile) | no change needed: synthetic wood is output-full at the source, and the wooden board and phenolic belts are full at their ends (wood in surplus). The 5-10% waits are the input inserter filling its 8-item hand from a half-full lane. Wood belt from the source: both lanes are used (left plants on one lane, right plants on the other) |
-| C7 | components: copper plate to cable rows -14/-8 | machines x298/x301 wait 38-54% | Check the plate feed of these two rows | | done in world: a second plate belt from the free output of the plate splitter (272,-22..-21) along y -23 and x 287, merged into the x 288 column by a splitter at (287..288,-16); not yet measured |
-| LC | copper cable rows (world) | each row drops 3 machines on the left lane and 2 on the right: left offered 48/s for 37.5, the x 304 machine stands output-full, the right lane carries 32/s | a second output inserter (bob-express-inserter) at (303.5, row) for the x 304 machine of each of the 5 rows, dropping on the right lane; the 10 fast output inserters of rows -14/-8 become express (fast: 13.8/s, below a machine's 16/s) | 37.5 + 37.5 = 75/s per row instead of 69.5/s | done in world; not yet measured |
+| C7 | components: copper plate to cable rows -14/-8 | machines x298/x301 wait 38-54% | Check the plate feed of these two rows | done in world; measured (d10): copper cable 108% of need, waits for plate 2% |
+| LC | copper cable rows (world) | each row drops 3 machines on the left lane and 2 on the right: left offered 48/s for 37.5, the x 304 machine stands output-full, the right lane carries 32/s | a second output inserter (bob-express-inserter) at (303.5, row) for the x 304 machine of each of the 5 rows, dropping on the right lane; the 10 fast output inserters of rows -14/-8 become express (fast: 13.8/s, below a machine's 16/s) | 37.5 + 37.5 = 75/s per row instead of 69.5/s | done in world; measured (d10): copper cable 288.5/s for 266.9/s need, output-full 24% |
 | L1 | copper plates-oxide | 4 output belts, each filled on one lane | Every second output inserter drops on the other lane (drop vector mirrored across the belt centre). Fixed book and world. | uses both lanes | done in book (fixed smelting book, 22 drops) and world (22 drops, `pLanes.py`) |
 | L2 | sodium bicarbonate and ammonium chloride | 4 output belts, one lane each | same as L1 | uses both lanes | done in book (fixed chemicals book, 8 drops) and world (8 drops, `pLanes.py`) |
 | L3 | silver and glass (world) | glass and silver lines one lane each since milestone 81 | every second furnace drops on the other lane | uses both lanes | reverted in world. I tried every second furnace on the other half of belt x 105, but silver and glass share that belt and are sorted by a filter splitter at (105..106,95). Once glass backed up (glass is in surplus), glass items at the head of both lanes blocked the silver behind them. All 16 furnaces went output-full, superior circuit boards waited for silver 29-100%, and robot brain 4 fell to 0.18/s in the first 2 game hour window. With one item per lane (the milestone 81 design) a backed-up glass lane cannot block silver, so the one-lane use here is the right design and stays. I restored the 8 drops and removed the 7 + 6 + 8 misplaced items from the belt and the splitter. The silver line ran again |
@@ -130,22 +130,71 @@ Status: **done in world**, **done in fixed book**, **not started**, **no change 
 | L5 | world | 3 empty stub belts | remove (5 belts) | tidy | done in world: the disconnected sodium hydroxide stub at (33..37,55) removed (infinity chest, loader, 3 belts). The other two "stubs" are the ends of live lines (copper plate at (20,121), ammonium chloride at (120,436)), so they stay |
 | R1 | copper plates from oxide | 100% of need, no headroom | proposed: 3 more furnaces (23 to 26) for 113%, after C4 frees the cobalt oxide | the only block under 110% | not done: the oxide block has no free row (its sorting splitters sit right below both columns, in the book and in the world), so 3 more furnaces mean rebuilding the block. After the CO2 fix 22 of 23 furnaces run 100% and the 23rd is held because copper plate backs up, so copper is in surplus at today's draw; see the 2 game hour measurement |
 
-## Status at standby (2026-12-11 16:19, milestone 92)
+## Status after milestone 93 (2026-12-11, measured over 2 game hours)
 
-- **Done in world:**
-  - the 810 MW plant on coal;
-  - the accumulator as backup;
-  - C1, C4 and C7;
-  - the cable lane inserters (LC).
-- **Plant reading (5 s):**
-  - turbines 542.6 MW and accumulator 0 MW, against a consumption of 542.6 MW;
-  - from that: coal 135.7/s and water 3,617/s.
-- **Not started:**
-  - the CO2 supply shortfall (C4 is not resolved);
-  - the wood feed (C6);
-  - the second tinned feed (C3);
-  - the lane fixes L1-L5;
-  - the fixed copies of the smelting and chemicals books;
-  - the 2 game hour measurement of robot brain 4.
+Window: 7,505 game seconds (2.08 game hours) at speed 8, from tick 8.60 M. The run is `livewin.py 950 8 d10`, the analysis is `anal.py d10`, and the output is `agent/tools/ratio_audit/meas_d10.txt`.
 
-  None of the changes made since milestone 91 has been measured over time yet.
+An earlier window (d9) does not count. My silver/glass lane change (L3) deadlocked the silver line, which cut robot brain 4 to 0.18/s and let the whole chain back up. I reverted L3 and measured again.
+
+**Robot brain 4: 0.22/s, which is 110% of the 0.2/s the world is built for** (2 machines, max 0.4/s). Before these changes it was 0.21/s (d8).
+
+| Chain link | Machines | Made /s | Need /s | Margin | Main wait |
+|---|---|---|---|---|---|
+| copper cable | 25 | 288.50 | 266.88 | 108% | copper plate 2% |
+| basic electronic components | 26 | 196.41 | 181.60 | 108% | - |
+| tinned copper cable | 13 | 178.50 | 164.48 | 109% | copper cable 4% |
+| electronic components | 28 | 135.31 | 124.00 | 109% | silicon wafer 3% |
+| silicon wafer | 29 | 129.23 | 120.64 | 107% | - |
+| integrated electronics | 22 | 72.68 | 67.20 | 108% | silicon wafer 4% |
+| solder | 9 | 66.56 | 61.80 | 108% | solder alloy 1% |
+| wooden board | 2 | 22.43 | 20.80 | 108% | wood 6% |
+| basic circuit board | 8 | 22.48 | 20.80 | 108% | copper cable 8% (was 23-60% before C1) |
+| electronic circuit board | 8 | 22.55 | 20.80 | 108% | basic electronic components 7% |
+| electronic circuit | 4 | 22.61 | 20.80 | 109% | - |
+| gilded copper cable | 1 | 14.50 | 14.40 | 101% | copper cable 7% |
+| processing electronics | 7 | 14.49 | 14.40 | 101% | - |
+| phenolic board | 1 | 13.62 | 12.80 | 106% | wood and resin 2% |
+| circuit board | 24 | 13.61 | 12.80 | 106% | - |
+| advanced circuit board | 20 | 13.83 | 12.80 | 108% | electronic components 4% |
+| fibreglass board | 1 | 10.98 | 10.00 | 110% | glass and plastic 5% |
+| advanced circuit | 12 | 7.03 | 6.40 | 110% | - |
+| superior circuit board | 12 | 7.42 | 6.40 | 116% | - |
+| processing board | 10 | 7.27 | 6.40 | 114% | electronic components 1% (was 14%) |
+| multi-layer circuit board | 6 | 3.56 | 3.60 | 99% | - (output-full 24%, so demand-limited) |
+| advanced processing board | 6 | 3.66 | 3.60 | 102% | **integrated electronics 20%** |
+| processing unit | 5 | 1.78 | 1.60 | 111% | processing board 2% (was 15%) |
+| advanced processing unit | 4 | 0.43 | 0.40 | 108% | **advanced processing board 46%**, processing unit 12% |
+| module case | 1 | 0.21 | 0.20 | 105% | - |
+| robot brain 4 | 2 | 0.22 | 0.20 | 110% | advanced processing unit 45% |
+
+### Next limit
+
+The advanced processing boards at (459..471, 388/399) wait for integrated electronics 20% of the time, while the integrated electronics rows are output-full 11% and make 108% of need. The IE reaches the 6 boards through the x 455 column and the splitter (455..456,384), and their feed belts y 385/396 run nearly empty. So this is the distribution of the IE belt, not production. That makes it the next routing fix (a second IE feed into the board rows, the same idea as C3).
+
+### Power, 2 game hours
+
+- **Draw:** 523 MW on average (min 503, max 534). That is 65% of the 810 MW plant, all of it from the turbines. The infinity accumulator gave 0 MW.
+- **Brownouts:** none. In every sample, 0 of 6,152 consumers had low or no power. All 90 boilers were working (except during the first minute, while the stall recovered).
+- **Coal and steam:** coal 9,170/min (153/s), steam about 3,500/s.
+- **Largest users:** electrolysers 159 MW, furnaces 101 MW, mining drills 90 MW, electronics machines 75 MW, chemical plants 47 MW, refineries 21 MW.
+
+### By-product tanks (273 tanks)
+
+The tanks were flat over the 2 hours:
+
+| Fluid | Level |
+|---|---|
+| oxygen | 245-247 k |
+| pure water | 1.895 M |
+| hydrogen | 3.299 M |
+| chlorine | 0.999 M |
+| CO2 | 160-164 k |
+
+The CO2 level fell to 19 k during the silver stall, when limestone stopped. It came back within about 6 game minutes once the factory ran again, and it stays level now that the limestone CO2 network and the soda loop are one.
+
+### Rows
+
+- **C1:** basic circuit boards wait for cable 8% (was 23-60%). Their output is 108% of need.
+- **C7 and LC:** copper cable is 108% of need and waits for plate 2% (rows -14/-8 waited 38-54% before).
+- **C3:** electronic components 109%.
+- **C4:** the soda chain runs. The cobalt oxide overflow has not been needed so far: its sensor belt has stayed empty.
