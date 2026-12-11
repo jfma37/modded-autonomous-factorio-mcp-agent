@@ -161,4 +161,4 @@ The three board blueprints were first placed as milestones 53-55 at 13:48, befor
 - 2026-12-10 21:07 | Document product routing, stalls and the one-lane output cap | 4f4c7a3
 - 2026-12-10 21:55 | Add final KPI table, tidy audit and bottleneck list | 9b8ee7e
 - 2026-12-11 12:33 | TIMELINE: commit ids for every entry, the missing milestone 42 line, the superseded 53-55 board placements, the duplicate save of 82, details for 86, 87 and 89, and the other commits | 939d5c2
-- 2026-12-11 | Factory completion assessment at 0.2/s and 1.0/s (analysis/factory-completion-assessment.md, agent/tools/assessment/) and the commit ids of milestones 90 and 91 | this commit
+- 2026-12-11 | Factory completion assessment at 0.2/s and 1.0/s (analysis/factory-completion-assessment.md, agent/tools/assessment/) and the commit ids of milestones 90 and 91 | 05b4543
