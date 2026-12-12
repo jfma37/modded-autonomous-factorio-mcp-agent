@@ -1,6 +1,6 @@
 # Setting up the final assembly in the v2 world (plan for the session on the PC)
 
-Status: **prepared, not run.** It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
+Status: **first run done 2026-12-13** (setup and smoke test passed; whole-chain run 0.696 /s, limited by the resin distributor; results in `v2/measured/final/run.md`). Distributors rebuilt to pass the splitter simulation and the infinity pipe temperature fixed, so the procedure below is now a **rerun** (see "Rerun"). Original status: prepared, not run. It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
 
 Goal: bring the whole factory (`v2/assembly/final.txt`, one blueprint with the factory, the boundary sources and the 810 MW plant) into the v2 world, prove it was built exactly as designed, start the plant, and run a short smoke test. The 2 game hour whole-chain run is step 3 below and needs its own go-ahead (it can follow straight on if Joseph approves both).
 
@@ -11,8 +11,8 @@ Not part of this: optimisation (compaction), export of a thesis version, the old
 | | |
 |---|---|
 | Blueprint | `v2\assembly\final.txt` (0eN string, 240,933 characters); the same content as JSON in `final.json` (positions of every entity, for checks) |
-| Entities | 27,789 (counts per name in `final_report.json`, `counts`) |
-| Factory box | 311 x 388 tiles, blueprint tiles x 0 to 310, y 0 to 387 |
+| Entities | 28,513 after the distributor fix (first build: 27,789; counts per name in `final_report.json`, `counts`) |
+| Factory box | 311 x 441 tiles after the distributor fix (first build 311 x 388), blueprint tiles from (0, 0) |
 | Plant | 67 x 56 tiles west of the factory (x -73 to -7): 90 `bob-boiler-5`, 90 `bob-steam-turbine-3`, 3 coal `ee-infinity-loader`, 2 water `infinity-pipe`, 12 substations |
 | Whole blueprint | 384 x 388 tiles, x -73 to 310 |
 | Boundary | 65 `ee-infinity-loader` (type output, both lane filters set) and 29 `infinity-pipe` (at-least 100%, fluid name set) on the factory edge |
@@ -21,6 +21,15 @@ Not part of this: optimisation (compaction), export of a thesis version, the old
 | Expected numbers | `v2\assembly\final_kpi.json`: machines per recipe, crafts/s need (`recipes[].crafts_need`), entity counts, power estimate |
 
 Expected power at full rate: about **534 MW** (measured slice test 555.7 MW minus 25.2 MW of test sink loaders, plus 159 lane packer inserters). Upper bound with every inserter at full duty: about 600 MW. The plant serves up to 805 MW and collapses to 0 at exactly 810 MW, so there is room.
+
+## Rerun after the distributor fix
+
+The world now holds the first build (saved as `factorio-testworld-v2-final-assembly`). Do steps 1 to 8 and step 3 again with these changes:
+- Step 1: Save as `factorio-testworld-v2-before-rerun` and a zip copy `backup-<date>-before-rerun.zip`.
+- Step 2: the only entities are the first build: remove them all (except characters), count before and after.
+- Step 4: import `v2\assembly\final.txt` as it is: the infinity pipes now carry each fluid's default temperature (25 degrees, water 15), no corrected copy needed. New numbers: factory 311 x 441 tiles, 28,513 entities, 1,239 splitters (counts in `final_report.json`).
+- Step 8 and the run: Save as `factorio-testworld-v2-final-assembly-2`. Run unthrottled as before (game speed as high as UPS allows, windows in ticks).
+- Extra in step 3: for each of the 32 distributors, the delivered rate on each output belt against its demand (`v2\handover\handover.json`, `distributors[item].sim.delivered` is what the simulation expects).
 
 ## Steps
 

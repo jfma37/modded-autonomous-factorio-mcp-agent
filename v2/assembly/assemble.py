@@ -208,11 +208,21 @@ def route_fluids(G, nets, blocks, log):
     return out
 
 
+_FT = {}
+def fluid_temp(fluid):
+    """default_temperature of the fluid prototype: an infinity pipe set to another temperature is dropped on import (2026-12-13 run: 27 of 31 sources lost at 15)."""
+    if not _FT:
+        d = json.load(open(os.path.join(Mo.REPO, 'data', 'all-items.json')))
+        for sec in ('vanilla', 'modified_vanilla', 'added'):
+            for n, p in d.get(sec, {}).get('fluid', {}).items(): _FT[n] = p.get('default_temperature', 15)
+    return _FT[fluid]
+
+
 def fluid_entities(pieces, fluid):
     es = []
     for kind, (x, y), d in pieces:
         pos = dict(x=x + .5, y=y + .5)
-        if kind == 'source': es.append(dict(name=IPIPE, position=pos, infinity_settings=dict(name=fluid, percentage=1, mode='at-least', temperature=15)))
+        if kind == 'source': es.append(dict(name=IPIPE, position=pos, infinity_settings=dict(name=fluid, percentage=1, mode='at-least', temperature=fluid_temp(fluid))))
         elif kind == 'pipe': es.append(dict(name=PIPE, position=pos))
         elif kind == 'entrance': es.append(dict(name=PTG, position=pos, direction=(D4[d] + 8) % 16))   # surface side faces back
         elif kind == 'exit': es.append(dict(name=PTG, position=pos, direction=D4[d]))

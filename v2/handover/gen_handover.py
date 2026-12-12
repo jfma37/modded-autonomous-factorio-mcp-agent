@@ -8,8 +8,9 @@
 3. Distributors: per item, N producer belts in (top) to M belts out (bottom): the item's single-item consumer belts plus one source belt per lane
    packer. Only south belts and splitters: a brick wall of splitters spreads the items over max(N, M) columns; when N > M, the right-most columns
    end in merge splitters, each followed by two more brick rows. A max-flow check over the module's belt and splitter graph proves that the
-   module can carry every output's demand from the producers' rates (belts 75 /s). Placement and the belts to and from the modules belong to the
-   final assembly, which is not designed yet.
+   module can carry every output's demand from the producers' rates (belts 75 /s), and a simulation of the splitters as the game runs them
+   (splitsim.py: even split, no steering, back-pressure) must give every output at least 99.5% of its demand. The max-flow alone passed the resin
+   distributor that held the whole-chain run of 2026-12-13 at 0.696/s. Inputs enter where the outputs' cumulative demand matches their supply.
 Outputs: handover.json, handover-plan.md, modules/dist_<item>.json/.txt, modules/pack_<n>.json/.txt.
 Usage (from v2/handover): gen_handover.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent"""
 import argparse, json, math, os, sys, collections
@@ -21,6 +22,8 @@ from tesi.blueprint import encode
 from tesi.connect import check, load_protos
 from tesi.wires import load_wire_reach, wire_poles, validate_wires
 import flows as F
+import splitsim as SIM
+SIM_TOL = 0.995                                                          # every output gets at least 99.5% of its demand
 BELT, SPLIT, POLE, FAST, EXP = 'bob-ultimate-transport-belt', 'bob-ultimate-splitter', 'bob-medium-electric-pole-4', 'fast-inserter', 'bob-express-inserter'
 S, E, W = 8, 4, 12
 CAP, PER_FAST, PER_EXP = 75.0, 0.8 * 12.4, 0.8 * 26.1
@@ -120,18 +123,44 @@ def maxflow(cap, s, t):
         flow += f
 
 
+def input_columns(ins, outs, Wd):
+    """Each input belt enters above the column where the outputs' cumulative demand reaches the middle of that input's share of the supply,
+    so that, left to right, supply and demand stay matched and the splitters need to carry items only a short way sideways."""
+    M = len(outs); D = sum(outs); S_ = sum(ins); cols = []; acc = 0.0; cum = [0.0]
+    for v in outs: cum.append(cum[-1] + v)
+    for v in ins:
+        target = (acc + v / 2) / S_ * D; acc += v
+        j = next((i for i in range(M) if cum[i + 1] >= target - 1e-9), M - 1)          # output column holding that demand point
+        frac = (target - cum[j]) / outs[j] if outs[j] else 0.5
+        cols.append(min(Wd - 1, max(0, int(round(j + frac - 0.5)))))
+    for i in range(1, len(cols)):                                                     # distinct, increasing
+        cols[i] = max(cols[i], cols[i - 1] + 1)
+    for i in range(len(cols) - 1, -1, -1):
+        cols[i] = min(cols[i], Wd - 1 - (len(cols) - 1 - i))
+        if i < len(cols) - 1: cols[i] = min(cols[i], cols[i + 1] - 1)
+    return cols
+
+
 def distributor(item, ins, outs, label):
-    """The smallest number of brick rows (0, 1, 2, ...) for which the max-flow check passes."""
-    for k in range(0, 2 * max(len(ins), len(outs)) + 1):
-        bp, rep = distributor_k(item, ins, outs, label, k)
-        if rep['feasible']: break
-    rep['brick_rows'] = k
+    """The smallest number of brick rows (0, 1, 2, ...) for which both the max-flow check and the splitter simulation pass.
+    The max-flow alone is not enough (whole-chain run 2026-12-13: the resin distributor passed it and fed the phenolic board at 70%):
+    splitters split evenly and cannot steer items, which splitsim.py models."""
+    Wd = max(len(ins), len(outs)); cols = input_columns(ins, outs, Wd)
+    for k in range(0, 4 * Wd + 1):
+        bp, rep = distributor_k(item, ins, outs, label, k, cols)
+        if not rep['feasible']: continue
+        T = max(240.0, 6 * rep['width'] * rep['height'] * 8 / max(1e-9, sum(outs)))     # long enough to fill every tile several times
+        res = SIM.simulate(bp['blueprint']['entities'], {c: v for c, v in zip(cols, ins)}, {c: v for c, v in zip(rep['output_columns'], outs)}, T=T)
+        ratio = min(res[c] / v for c, v in zip(rep['output_columns'], outs) if v > 0)
+        rep['sim'] = dict(T=T, min_ratio=round(ratio, 4), delivered=[round(res[c], 2) for c in rep['output_columns']])
+        if ratio >= SIM_TOL: break
+    rep['brick_rows'] = k; rep['sim_pass'] = rep['sim']['min_ratio'] >= SIM_TOL
     return bp, rep
 
 
-def distributor_k(item, ins, outs, label, k):
+def distributor_k(item, ins, outs, label, k, col_in=None):
     N, M = len(ins), len(outs); st, Wd = stages(N, M, k); ents = []; cap = {}
-    col_in = [math.floor(i * Wd / N) for i in range(N)]                  # inputs spread over the width
+    col_in = col_in or [math.floor(i * Wd / N) for i in range(N)]       # inputs spread over the width
     t = lambda name, x, y, **k: ents.append(dict(entity_number=0, name=name, position=dict(x=x, y=y), **k))
     node = lambda c, r: ('b', c, r)                                      # belt tile at column c, row r
     for c in range(Wd): t(BELT, c + .5, .5, direction=S)                 # row 0: plain belts (inputs enter at the columns col_in, the others start empty)
@@ -189,10 +218,10 @@ for it, e in plan.items():
     L.append(f"| {nm(it)} | {e['made']:g} | {', '.join(f'{k}: {v}' for k, v in sorted(pc.items()))} | {e['used']:g} | {'; '.join(f'{k}: {v}' for k, v in sorted(cc.items()))} | {mod} |")
 L += ['', 'Made = what the producer belts carry with every producing machine at full speed (the supply side of the distributor check); used = what the consumer belts take at the need rate.', '',
       '## Distributors', '', 'Supply = what the producer belts carry with every producing machine at full speed; demand = what the consumer belts take at the need rate. '
-      'Brick rows = the fewest splitter rows that pass the max-flow check (0 = the belts are joined by merges only, or just passed through).', '',
-      '| Item | Belts in | Belts out | Brick rows | Size (w x h) | Splitters | Supply /s | Demand /s | Max flow /s | Feasible | Errors |', '|---|---|---|---|---|---|---|---|---|---|---|']
+      'Brick rows = the fewest splitter rows that pass both the max-flow check and the splitter simulation (0 = the belts are joined by merges only, or just passed through). Sim = the lowest share of its demand any output gets in the simulation.', '',
+      '| Item | Belts in | Belts out | Brick rows | Size (w x h) | Splitters | Supply /s | Demand /s | Max flow /s | Sim | Feasible | Errors |', '|---|---|---|---|---|---|---|---|---|---|---|---|']
 for it, d in dists.items():
-    L.append(f"| {nm(it)} | {d['inputs']} | {d['outputs']} | {d['brick_rows']} | {d['width']} x {d['height']} | {d['splitters']} | {d['supply']:g} | {d['demand']:g} | {d['maxflow']:g} | {'yes' if d['feasible'] else '**no**'} | {len(d['errors'])} |")
+    L.append(f"| {nm(it)} | {d['inputs']} | {d['outputs']} | {d['brick_rows']} | {d['width']} x {d['height']} | {d['splitters']} | {d['supply']:g} | {d['demand']:g} | {d['maxflow']:g} | {d['sim']['min_ratio']:.1%} | {'yes' if d['feasible'] and d['sim_pass'] else '**no**'} | {len(d['errors'])} |")
 L += ['', f"{len(dists)} distributors, {sum(d['splitters'] for d in dists.values())} splitters, {sum(d['belts'] for d in dists.values())} belt tiles, "
       f"{sum(d['width'] * d['height'] for d in dists.values())} tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; "
       'feasible = it passes all the demand.', '',
@@ -207,7 +236,7 @@ for it, b in bnd.items():
     L.append(f"| {nm(it)} | {b['used']:g} | {'; '.join(f'{k}: {v}' for k, v in sorted(cc.items()))} |")
 L += ['', 'Copper, tin, silver and gold reach some consumers as one lane of a packed belt; the wall delivers single-item belts, so those go through a lane packer too (listed above).', '']
 open('handover-plan.md', 'w').write('\n'.join(L) + '\n')
-print(f"{len(inter)} intermediate items, {len(dists)} distributors ({sum(1 for d in dists.values() if not d['feasible'])} infeasible, errors {sum(len(d['errors']) for d in dists.values())}, warnings {sum(len(d['warnings']) for d in dists.values())}), "
+print(f"{len(inter)} intermediate items, {len(dists)} distributors ({sum(1 for d in dists.values() if not (d['feasible'] and d['sim_pass']))} infeasible, errors {sum(len(d['errors']) for d in dists.values())}, warnings {sum(len(d['warnings']) for d in dists.values())}), "
       f"{npk} packed belts of {len(pack_types)} kinds (errors {sum(len(p['errors']) for p in pack_types.values())}), {len(boundary)} boundary items")
 for it, d in dists.items():
     if d['errors'] or not d['feasible']: print('  ', it, d['maxflow'], d['demand'], d['errors'][:3])

@@ -5427,7 +5427,15 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     32.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_advanced_circuit.txt"
   },
   "bob-advanced-processing-unit": {
@@ -5451,7 +5459,15 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     2.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_advanced_processing_unit.txt"
   },
   "bob-basic-circuit-board": {
@@ -5460,15 +5476,15 @@
    "outputs": 14,
    "input_columns": [
     0,
-    1,
     2,
-    4,
+    3,
     5,
-    7,
+    6,
     8,
     9,
     11,
-    12
+    12,
+    13
    ],
    "output_columns": [
     0,
@@ -5496,7 +5512,28 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     4.0,
+     4.0
+    ]
+   },
    "brick_rows": 3,
+   "sim_pass": true,
    "file": "modules/dist_basic_circuit_board.txt"
   },
   "bob-basic-electronic-components": {
@@ -5507,19 +5544,19 @@
     0,
     1,
     2,
+    3,
     4,
     5,
+    6,
     7,
     8,
+    9,
     10,
-    11,
     12,
-    14,
     15,
-    17,
-    18,
-    20,
-    21
+    19,
+    21,
+    22
    ],
    "output_columns": [
     0,
@@ -5547,16 +5584,46 @@
     22
    ],
    "width": 23,
-   "height": 9,
-   "splitters": 77,
-   "belts": 53,
+   "height": 16,
+   "splitters": 154,
+   "belts": 60,
    "supply": 910.0,
    "demand": 907.99,
    "maxflow": 907.99,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 7,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     32.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     28.17,
+     28.17,
+     28.17,
+     23.48
+    ]
+   },
+   "brick_rows": 14,
+   "sim_pass": true,
    "file": "modules/dist_basic_electronic_components.txt"
   },
   "bob-circuit-board": {
@@ -5589,7 +5656,22 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_circuit_board.txt"
   },
   "bob-electronic-components": {
@@ -5625,16 +5707,35 @@
     11
    ],
    "width": 12,
-   "height": 8,
-   "splitters": 33,
-   "belts": 30,
+   "height": 24,
+   "splitters": 121,
+   "belts": 46,
    "supply": 622.86,
    "demand": 619.99,
    "maxflow": 619.99,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 6,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 0.998,
+    "delivered": [
+     63.87,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     28.17,
+     28.17,
+     28.17,
+     23.48
+    ]
+   },
+   "brick_rows": 22,
+   "sim_pass": true,
    "file": "modules/dist_electronic_components.txt"
   },
   "bob-fibreglass-board": {
@@ -5661,7 +5762,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     16.0,
+     16.0,
+     9.39,
+     8.61
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_fibreglass_board.txt"
   },
   "bob-gilded-copper-cable": {
@@ -5686,7 +5798,16 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     38.77,
+     33.23
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_gilded_copper_cable.txt"
   },
   "bob-glass": {
@@ -5710,7 +5831,15 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     25.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_glass.txt"
   },
   "bob-integrated-electronics": {
@@ -5746,16 +5875,39 @@
     15
    ],
    "width": 16,
-   "height": 4,
-   "splitters": 15,
-   "belts": 34,
+   "height": 17,
+   "splitters": 113,
+   "belts": 46,
    "supply": 336.0,
    "demand": 335.98,
    "maxflow": 335.98,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 2,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     18.78,
+     18.78,
+     18.78,
+     18.78,
+     18.78,
+     18.78,
+     18.78,
+     12.52
+    ]
+   },
+   "brick_rows": 15,
+   "sim_pass": true,
    "file": "modules/dist_integrated_electronics.txt"
   },
   "bob-module-case": {
@@ -5780,7 +5932,16 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     0.6,
+     0.4
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_module_case.txt"
   },
   "bob-multi-layer-circuit-board": {
@@ -5807,7 +5968,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     4.7,
+     4.7,
+     4.7,
+     3.91
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_multi_layer_circuit_board.txt"
   },
   "bob-phenolic-board": {
@@ -5834,7 +6006,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_phenolic_board.txt"
   },
   "bob-processing-electronics": {
@@ -5842,9 +6025,9 @@
    "inputs": 4,
    "outputs": 8,
    "input_columns": [
-    0,
-    2,
-    4,
+    1,
+    3,
+    5,
     6
    ],
    "output_columns": [
@@ -5867,7 +6050,22 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     9.39,
+     9.39,
+     9.39,
+     9.39,
+     9.39,
+     9.39,
+     9.39,
+     6.26
+    ]
+   },
    "brick_rows": 2,
+   "sim_pass": true,
    "file": "modules/dist_processing_electronics.txt"
   },
   "bob-resin": {
@@ -5875,10 +6073,10 @@
    "inputs": 4,
    "outputs": 9,
    "input_columns": [
-    0,
-    2,
+    1,
     4,
-    6
+    7,
+    8
    ],
    "output_columns": [
     0,
@@ -5901,7 +6099,23 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     7.72,
+     7.72,
+     7.72,
+     7.72,
+     7.72,
+     7.72,
+     7.72,
+     7.72,
+     32.0
+    ]
+   },
    "brick_rows": 4,
+   "sim_pass": true,
    "file": "modules/dist_resin.txt"
   },
   "bob-silicon-nitride": {
@@ -5921,8 +6135,8 @@
     3
    ],
    "width": 4,
-   "height": 4,
-   "splitters": 3,
+   "height": 5,
+   "splitters": 5,
    "belts": 10,
    "supply": 14.4,
    "demand": 14.4,
@@ -5930,7 +6144,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 2,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 0.9999,
+    "delivered": [
+     3.88,
+     3.88,
+     3.32,
+     3.32
+    ]
+   },
+   "brick_rows": 3,
+   "sim_pass": true,
    "file": "modules/dist_silicon_nitride.txt"
   },
   "bob-silicon-powder": {
@@ -5938,7 +6163,7 @@
    "inputs": 2,
    "outputs": 4,
    "input_columns": [
-    0,
+    1,
     2
    ],
    "output_columns": [
@@ -5957,7 +6182,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     3.73,
+     3.73,
+     3.73,
+     3.2
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_silicon_powder.txt"
   },
   "bob-silicon-wafer": {
@@ -5966,15 +6202,15 @@
    "outputs": 12,
    "input_columns": [
     0,
-    1,
     2,
     3,
-    4,
+    5,
     6,
     7,
     8,
     9,
-    10
+    10,
+    11
    ],
    "output_columns": [
     0,
@@ -5991,16 +6227,35 @@
     11
    ],
    "width": 12,
-   "height": 6,
-   "splitters": 22,
-   "belts": 28,
+   "height": 9,
+   "splitters": 39,
+   "belts": 30,
    "supply": 616.0,
    "demand": 603.18,
    "maxflow": 603.18,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 4,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     43.23,
+     40.95,
+     40.95,
+     40.95,
+     40.95,
+     40.95,
+     70.4,
+     70.4,
+     64.0,
+     64.0,
+     46.52,
+     39.88
+    ]
+   },
+   "brick_rows": 7,
+   "sim_pass": true,
    "file": "modules/dist_silicon_wafer.txt"
   },
   "bob-solder": {
@@ -6008,14 +6263,14 @@
    "inputs": 8,
    "outputs": 24,
    "input_columns": [
-    0,
+    1,
     3,
     6,
-    9,
-    12,
+    10,
     15,
-    18,
-    21
+    17,
+    20,
+    22
    ],
    "output_columns": [
     0,
@@ -6053,7 +6308,38 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     18.78,
+     18.78,
+     18.78,
+     15.65,
+     5.0
+    ]
+   },
    "brick_rows": 4,
+   "sim_pass": true,
    "file": "modules/dist_solder.txt"
   },
   "bob-superior-circuit-board": {
@@ -6080,7 +6366,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     8.0,
+     8.0,
+     8.0,
+     8.0
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_superior_circuit_board.txt"
   },
   "bob-tinned-copper-cable": {
@@ -6128,16 +6425,41 @@
     17
    ],
    "width": 18,
-   "height": 9,
-   "splitters": 60,
-   "belts": 42,
+   "height": 46,
+   "splitters": 374,
+   "belts": 80,
    "supply": 864.0,
    "demand": 822.41,
    "maxflow": 822.41,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 7,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     23.95,
+     23.95,
+     23.95,
+     23.95,
+     23.95,
+     23.95,
+     23.95,
+     13.97,
+     64.84,
+     61.43,
+     61.43,
+     61.43,
+     61.43,
+     61.43,
+     70.4,
+     70.4,
+     64.0,
+     64.0
+    ]
+   },
+   "brick_rows": 44,
+   "sim_pass": true,
    "file": "modules/dist_tinned_copper_cable.txt"
   },
   "bob-wooden-board": {
@@ -6147,8 +6469,8 @@
    "input_columns": [
     0,
     1,
-    2,
-    3
+    3,
+    4
    ],
    "output_columns": [
     0,
@@ -6167,7 +6489,19 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     8.0
+    ]
+   },
    "brick_rows": 2,
+   "sim_pass": true,
    "file": "modules/dist_wooden_board.txt"
   },
   "carbon": {
@@ -6200,7 +6534,22 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     11.97,
+     11.97,
+     11.97,
+     11.97,
+     11.97,
+     11.97,
+     11.97,
+     6.99
+    ]
+   },
    "brick_rows": 1,
+   "sim_pass": true,
    "file": "modules/dist_carbon.txt"
   },
   "copper-cable": {
@@ -6226,16 +6575,30 @@
     6
    ],
    "width": 7,
-   "height": 6,
-   "splitters": 12,
-   "belts": 18,
+   "height": 10,
+   "splitters": 24,
+   "belts": 22,
    "supply": 448.0,
    "demand": 440.0,
    "maxflow": 440.0,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 4,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     72.0,
+     72.0,
+     72.0,
+     72.0,
+     24.0,
+     64.0,
+     64.0
+    ]
+   },
+   "brick_rows": 8,
+   "sim_pass": true,
    "file": "modules/dist_copper_cable.txt"
   },
   "cp-advanced-circuit-board": {
@@ -6268,7 +6631,18 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_cp_advanced_circuit_board.txt"
   },
   "cp-advanced-processing-board": {
@@ -6298,7 +6672,15 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 490.6666666666667,
+    "min_ratio": 1.0,
+    "delivered": [
+     18.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_cp_advanced_processing_board.txt"
   },
   "cp-electronic-circuit-board": {
@@ -6335,7 +6717,16 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 245.53846153846155,
+    "min_ratio": 1.0,
+    "delivered": [
+     64.0,
+     40.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_cp_electronic_circuit_board.txt"
   },
   "cp-processing-board": {
@@ -6365,7 +6756,15 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 276.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     32.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_cp_processing_board.txt"
   },
   "electronic-circuit": {
@@ -6393,7 +6792,17 @@
    "feasible": true,
    "errors": [],
    "warnings": [],
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     32.0,
+     32.0,
+     40.0
+    ]
+   },
    "brick_rows": 0,
+   "sim_pass": true,
    "file": "modules/dist_electronic_circuit.txt"
   },
   "plastic-bar": {
@@ -6401,10 +6810,10 @@
    "inputs": 4,
    "outputs": 22,
    "input_columns": [
-    0,
-    5,
-    11,
-    16
+    2,
+    7,
+    13,
+    19
    ],
    "output_columns": [
     0,
@@ -6431,16 +6840,45 @@
     21
    ],
    "width": 22,
-   "height": 8,
-   "splitters": 63,
-   "belts": 50,
+   "height": 12,
+   "splitters": 105,
+   "belts": 54,
    "supply": 224.0,
    "demand": 217.22,
    "maxflow": 217.22,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 6,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     11.38,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     10.24,
+     8.8,
+     8.8,
+     8.8,
+     8.8,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     25.0,
+     1.0
+    ]
+   },
+   "brick_rows": 10,
+   "sim_pass": true,
    "file": "modules/dist_plastic_bar.txt"
   },
   "processing-unit": {
@@ -6449,7 +6887,7 @@
    "outputs": 3,
    "input_columns": [
     0,
-    1
+    2
    ],
    "output_columns": [
     0,
@@ -6457,16 +6895,26 @@
     2
    ],
    "width": 3,
-   "height": 4,
-   "splitters": 2,
-   "belts": 8,
+   "height": 5,
+   "splitters": 3,
+   "belts": 9,
    "supply": 8.0,
    "demand": 8.0,
    "maxflow": 8.0,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 2,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     3.0,
+     3.0,
+     2.0
+    ]
+   },
+   "brick_rows": 3,
+   "sim_pass": true,
    "file": "modules/dist_processing_unit.txt"
   },
   "wood": {
@@ -6477,7 +6925,7 @@
     0,
     1,
     2,
-    3
+    4
    ],
    "output_columns": [
     0,
@@ -6487,16 +6935,28 @@
     4
    ],
    "width": 5,
-   "height": 4,
-   "splitters": 4,
-   "belts": 12,
+   "height": 7,
+   "splitters": 10,
+   "belts": 15,
    "supply": 182.0,
    "demand": 177.8,
    "maxflow": 177.8,
    "feasible": true,
    "errors": [],
    "warnings": [],
-   "brick_rows": 2,
+   "sim": {
+    "T": 240.0,
+    "min_ratio": 1.0,
+    "delivered": [
+     48.64,
+     45.16,
+     29.71,
+     22.29,
+     32.0
+    ]
+   },
+   "brick_rows": 5,
+   "sim_pass": true,
    "file": "modules/dist_wood.txt"
   }
  },

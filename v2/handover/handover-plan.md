@@ -45,44 +45,44 @@ Made = what the producer belts carry with every producing machine at full speed 
 
 ## Distributors
 
-Supply = what the producer belts carry with every producing machine at full speed; demand = what the consumer belts take at the need rate. Brick rows = the fewest splitter rows that pass the max-flow check (0 = the belts are joined by merges only, or just passed through).
+Supply = what the producer belts carry with every producing machine at full speed; demand = what the consumer belts take at the need rate. Brick rows = the fewest splitter rows that pass both the max-flow check and the splitter simulation (0 = the belts are joined by merges only, or just passed through). Sim = the lowest share of its demand any output gets in the simulation.
 
-| Item | Belts in | Belts out | Brick rows | Size (w x h) | Splitters | Supply /s | Demand /s | Max flow /s | Feasible | Errors |
-|---|---|---|---|---|---|---|---|---|---|---|
-| advanced-circuit | 4 | 1 | 0 | 4 x 11 | 6 | 32 | 32 | 32 | yes | 0 |
-| advanced-processing-unit | 2 | 1 | 0 | 2 x 5 | 1 | 2.13 | 2 | 2 | yes | 0 |
-| basic-circuit-board | 10 | 14 | 3 | 14 x 5 | 20 | 104 | 104 | 104 | yes | 0 |
-| basic-electronic-components | 16 | 23 | 7 | 23 x 9 | 77 | 910 | 907.99 | 907.99 | yes | 0 |
-| circuit-board | 4 | 8 | 1 | 8 x 3 | 4 | 64 | 64 | 64 | yes | 0 |
-| electronic-components | 12 | 12 | 6 | 12 x 8 | 33 | 622.86 | 619.99 | 619.99 | yes | 0 |
-| fibreglass-board | 2 | 4 | 1 | 4 x 3 | 2 | 64 | 50 | 50 | yes | 0 |
-| gilded-copper-cable | 2 | 2 | 1 | 2 x 3 | 1 | 72 | 72 | 72 | yes | 0 |
-| glass | 2 | 1 | 0 | 2 x 5 | 1 | 25 | 25 | 25 | yes | 0 |
-| integrated-electronics | 8 | 16 | 2 | 16 x 4 | 15 | 336 | 335.98 | 335.98 | yes | 0 |
-| module-case | 2 | 2 | 0 | 2 x 2 | 0 | 1.2 | 1 | 1 | yes | 0 |
-| multi-layer-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 18.4 | 18.01 | 18.01 | yes | 0 |
-| phenolic-board | 2 | 4 | 1 | 4 x 3 | 2 | 64 | 64 | 64 | yes | 0 |
-| processing-electronics | 4 | 8 | 2 | 8 x 4 | 7 | 74.29 | 71.99 | 71.99 | yes | 0 |
-| resin | 4 | 9 | 4 | 9 x 6 | 16 | 94.5 | 93.76 | 93.76 | yes | 0 |
-| silicon-nitride | 4 | 4 | 2 | 4 x 4 | 3 | 14.4 | 14.4 | 14.4 | yes | 0 |
-| silicon-powder | 2 | 4 | 1 | 4 x 3 | 2 | 14.7 | 14.39 | 14.39 | yes | 0 |
-| silicon-wafer | 10 | 12 | 4 | 12 x 6 | 22 | 616 | 603.18 | 603.18 | yes | 0 |
-| solder | 8 | 24 | 4 | 24 x 6 | 46 | 320 | 308.99 | 308.99 | yes | 0 |
-| superior-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 32 | 32 | 32 | yes | 0 |
-| tinned-copper-cable | 18 | 18 | 7 | 18 x 9 | 60 | 864 | 822.41 | 822.41 | yes | 0 |
-| wooden-board | 4 | 5 | 2 | 5 x 4 | 4 | 112 | 104 | 104 | yes | 0 |
-| carbon | 4 | 8 | 1 | 8 x 3 | 4 | 92 | 90.78 | 90.78 | yes | 0 |
-| copper-cable | 7 | 7 | 4 | 7 x 6 | 12 | 448 | 440 | 440 | yes | 0 |
-| cp-advanced-circuit-board | 8 | 4 | 0 | 8 x 14 | 22 | 64 | 64 | 64 | yes | 0 |
-| cp-advanced-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 18.4 | 18 | 18 | yes | 0 |
-| cp-electronic-circuit-board | 14 | 2 | 0 | 14 x 38 | 90 | 104 | 104 | 104 | yes | 0 |
-| cp-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 32 | 32 | 32 | yes | 0 |
-| electronic-circuit | 4 | 3 | 0 | 4 x 5 | 3 | 104 | 104 | 104 | yes | 0 |
-| plastic-bar | 4 | 22 | 6 | 22 x 8 | 63 | 224 | 217.22 | 217.22 | yes | 0 |
-| processing-unit | 2 | 3 | 2 | 3 x 4 | 2 | 8 | 8 | 8 | yes | 0 |
-| wood | 4 | 5 | 2 | 5 x 4 | 4 | 182 | 177.8 | 177.8 | yes | 0 |
+| Item | Belts in | Belts out | Brick rows | Size (w x h) | Splitters | Supply /s | Demand /s | Max flow /s | Sim | Feasible | Errors |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| advanced-circuit | 4 | 1 | 0 | 4 x 11 | 6 | 32 | 32 | 32 | 100.0% | yes | 0 |
+| advanced-processing-unit | 2 | 1 | 0 | 2 x 5 | 1 | 2.13 | 2 | 2 | 100.0% | yes | 0 |
+| basic-circuit-board | 10 | 14 | 3 | 14 x 5 | 20 | 104 | 104 | 104 | 100.0% | yes | 0 |
+| basic-electronic-components | 16 | 23 | 14 | 23 x 16 | 154 | 910 | 907.99 | 907.99 | 100.0% | yes | 0 |
+| circuit-board | 4 | 8 | 1 | 8 x 3 | 4 | 64 | 64 | 64 | 100.0% | yes | 0 |
+| electronic-components | 12 | 12 | 22 | 12 x 24 | 121 | 622.86 | 619.99 | 619.99 | 99.8% | yes | 0 |
+| fibreglass-board | 2 | 4 | 1 | 4 x 3 | 2 | 64 | 50 | 50 | 100.0% | yes | 0 |
+| gilded-copper-cable | 2 | 2 | 1 | 2 x 3 | 1 | 72 | 72 | 72 | 100.0% | yes | 0 |
+| glass | 2 | 1 | 0 | 2 x 5 | 1 | 25 | 25 | 25 | 100.0% | yes | 0 |
+| integrated-electronics | 8 | 16 | 15 | 16 x 17 | 113 | 336 | 335.98 | 335.98 | 100.0% | yes | 0 |
+| module-case | 2 | 2 | 0 | 2 x 2 | 0 | 1.2 | 1 | 1 | 100.0% | yes | 0 |
+| multi-layer-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 18.4 | 18.01 | 18.01 | 100.0% | yes | 0 |
+| phenolic-board | 2 | 4 | 1 | 4 x 3 | 2 | 64 | 64 | 64 | 100.0% | yes | 0 |
+| processing-electronics | 4 | 8 | 2 | 8 x 4 | 7 | 74.29 | 71.99 | 71.99 | 100.0% | yes | 0 |
+| resin | 4 | 9 | 4 | 9 x 6 | 16 | 94.5 | 93.76 | 93.76 | 100.0% | yes | 0 |
+| silicon-nitride | 4 | 4 | 3 | 4 x 5 | 5 | 14.4 | 14.4 | 14.4 | 100.0% | yes | 0 |
+| silicon-powder | 2 | 4 | 1 | 4 x 3 | 2 | 14.7 | 14.39 | 14.39 | 100.0% | yes | 0 |
+| silicon-wafer | 10 | 12 | 7 | 12 x 9 | 39 | 616 | 603.18 | 603.18 | 100.0% | yes | 0 |
+| solder | 8 | 24 | 4 | 24 x 6 | 46 | 320 | 308.99 | 308.99 | 100.0% | yes | 0 |
+| superior-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 32 | 32 | 32 | 100.0% | yes | 0 |
+| tinned-copper-cable | 18 | 18 | 44 | 18 x 46 | 374 | 864 | 822.41 | 822.41 | 100.0% | yes | 0 |
+| wooden-board | 4 | 5 | 2 | 5 x 4 | 4 | 112 | 104 | 104 | 100.0% | yes | 0 |
+| carbon | 4 | 8 | 1 | 8 x 3 | 4 | 92 | 90.78 | 90.78 | 100.0% | yes | 0 |
+| copper-cable | 7 | 7 | 8 | 7 x 10 | 24 | 448 | 440 | 440 | 100.0% | yes | 0 |
+| cp-advanced-circuit-board | 8 | 4 | 0 | 8 x 14 | 22 | 64 | 64 | 64 | 100.0% | yes | 0 |
+| cp-advanced-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 18.4 | 18 | 18 | 100.0% | yes | 0 |
+| cp-electronic-circuit-board | 14 | 2 | 0 | 14 x 38 | 90 | 104 | 104 | 104 | 100.0% | yes | 0 |
+| cp-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 32 | 32 | 32 | 100.0% | yes | 0 |
+| electronic-circuit | 4 | 3 | 0 | 4 x 5 | 3 | 104 | 104 | 104 | 100.0% | yes | 0 |
+| plastic-bar | 4 | 22 | 10 | 22 x 12 | 105 | 224 | 217.22 | 217.22 | 100.0% | yes | 0 |
+| processing-unit | 2 | 3 | 3 | 3 x 5 | 3 | 8 | 8 | 8 | 100.0% | yes | 0 |
+| wood | 4 | 5 | 5 | 5 x 7 | 10 | 182 | 177.8 | 177.8 | 100.0% | yes | 0 |
 
-32 distributors, 582 splitters, 778 belt tiles, 2401 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
+32 distributors, 1239 splitters, 865 belt tiles, 3802 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
 
 ## Lane packers
 
