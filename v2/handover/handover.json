@@ -1,0 +1,6897 @@
+{
+ "params": {
+  "linesheet": "../data/linesheet-v2.json",
+  "belt_cap": 75.0,
+  "fast_per_lane_inserter": 9.920000000000002,
+  "express": 20.880000000000003
+ },
+ "utilization": {
+  "copper-cable": 0.9586,
+  "bob-tinned-copper-cable": 0.9519,
+  "bob-gilded-copper-cable": 1.0,
+  "bob-solder-alloy": 0.9832,
+  "bob-solder": 0.9656,
+  "bob-silicon-wafer": 0.9792,
+  "bob-silicon-powder": 0.9796,
+  "bob-resin-wood": 0.9926,
+  "bob-synthetic-wood": 0.9769,
+  "plastic-bar": 0.9696,
+  "bob-glass": 1.0,
+  "bob-silicon-nitride": 1.0,
+  "carbon": 0.987,
+  "bob-basic-electronic-components": 0.9978,
+  "bob-electronic-components": 0.9954,
+  "bob-integrated-electronics": 1.0,
+  "bob-processing-electronics": 0.9692,
+  "bob-wooden-board": 0.9286,
+  "bob-phenolic-board": 1.0,
+  "bob-fibreglass-board": 0.7812,
+  "bob-basic-circuit-board": 1.0,
+  "bob-circuit-board": 1.0,
+  "bob-superior-circuit-board": 1.0,
+  "bob-multi-layer-circuit-board": 0.9783,
+  "cp-electronic-circuit-board": 1.0,
+  "cp-advanced-circuit-board": 1.0,
+  "cp-processing-board": 1.0,
+  "cp-advanced-processing-board": 0.9783,
+  "electronic-circuit": 1.0,
+  "advanced-circuit": 1.0,
+  "processing-unit": 1.0,
+  "bob-advanced-processing-unit": 0.9375,
+  "bob-robot-brain-4": 1.0,
+  "bob-module-case": 0.8333
+ },
+ "intermediate": {
+  "advanced-circuit": {
+   "item": "advanced-circuit",
+   "producers": [
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 1,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "advanced-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 12,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "advanced-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 15,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "advanced-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 26,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "advanced-circuit"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "processing_unit",
+     "x": 8,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "advanced-circuit"
+     ]
+    }
+   ],
+   "made": 32.0,
+   "used": 32.0,
+   "module": "modules/dist_advanced_circuit.txt"
+  },
+  "bob-advanced-processing-unit": {
+   "item": "bob-advanced-processing-unit",
+   "producers": [
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 3,
+     "rate": 1.0,
+     "split": false,
+     "items": [
+      "bob-advanced-processing-unit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 14,
+     "rate": 1.0,
+     "split": false,
+     "items": [
+      "bob-advanced-processing-unit"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "8",
+     "block": "robot_brain_4",
+     "x": 7,
+     "rate": 2.0,
+     "split": true,
+     "items": [
+      "processing-unit",
+      "bob-advanced-processing-unit"
+     ]
+    }
+   ],
+   "made": 2.13,
+   "used": 2.0,
+   "module": "modules/dist_advanced_processing_unit.txt"
+  },
+  "bob-basic-circuit-board": {
+   "item": "bob-basic-circuit-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 0,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 11,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 12,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 23,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 24,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 35,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 36,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 47,
+     "rate": 12.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 48,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 59,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 0,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 13,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 14,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 27,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 28,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 41,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 42,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 55,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 56,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 69,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 70,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 83,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 84,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 97,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "bob-basic-circuit-board"
+     ]
+    }
+   ],
+   "made": 104.0,
+   "used": 104.0,
+   "module": "modules/dist_basic_circuit_board.txt"
+  },
+  "bob-basic-electronic-components": {
+   "item": "bob-basic-electronic-components",
+   "producers": [
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 0,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 11,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 12,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 23,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 24,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 35,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 36,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 47,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 48,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 59,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 60,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 71,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 72,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 83,
+     "rate": 59.87,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 84,
+     "rate": 39.91,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 95,
+     "rate": 29.93,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 6,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 20,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 34,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 48,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 62,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 76,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 90,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 6,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 20,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 34,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 48,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 0,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 13,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 14,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 27,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 28,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 41,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 42,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 55,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 6,
+     "rate": 28.17,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 20,
+     "rate": 28.17,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 34,
+     "rate": 28.17,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 48,
+     "rate": 23.48,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    }
+   ],
+   "made": 910.0,
+   "used": 907.99,
+   "module": "modules/dist_basic_electronic_components.txt"
+  },
+  "bob-circuit-board": {
+   "item": "bob-circuit-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 3,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 14,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 21,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 32,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-circuit-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 0,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 13,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 14,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 27,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 28,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 41,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 42,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 55,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    }
+   ],
+   "made": 64.0,
+   "used": 64.0,
+   "module": "modules/dist_circuit_board.txt"
+  },
+  "bob-electronic-components": {
+   "item": "bob-electronic-components",
+   "producers": [
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 1,
+     "rate": 56.88,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 12,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 15,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 26,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 29,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 40,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 43,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 54,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 57,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 68,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 71,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 82,
+     "rate": 51.19,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 7,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 21,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 35,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 49,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 6,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 20,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 34,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 48,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 6,
+     "rate": 28.17,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 20,
+     "rate": 28.17,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 34,
+     "rate": 28.17,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 48,
+     "rate": 23.48,
+     "split": true,
+     "items": [
+      "bob-basic-electronic-components",
+      "bob-electronic-components"
+     ]
+    }
+   ],
+   "made": 622.86,
+   "used": 619.99,
+   "module": "modules/dist_electronic_components.txt"
+  },
+  "bob-fibreglass-board": {
+   "item": "bob-fibreglass-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "fibreglass_board",
+     "x": 0,
+     "rate": 25.0,
+     "split": false,
+     "items": [
+      "bob-fibreglass-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "fibreglass_board",
+     "x": 11,
+     "rate": 25.0,
+     "split": false,
+     "items": [
+      "bob-fibreglass-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "superior_board",
+     "x": 2,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-fibreglass-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "superior_board",
+     "x": 15,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-fibreglass-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "multi_layer_board",
+     "x": 2,
+     "rate": 9.39,
+     "split": false,
+     "items": [
+      "bob-fibreglass-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "multi_layer_board",
+     "x": 15,
+     "rate": 8.61,
+     "split": false,
+     "items": [
+      "bob-fibreglass-board"
+     ]
+    }
+   ],
+   "made": 64.0,
+   "used": 50.0,
+   "module": "modules/dist_fibreglass_board.txt"
+  },
+  "bob-gilded-copper-cable": {
+   "item": "bob-gilded-copper-cable",
+   "producers": [
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": -3,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "bob-gilded-copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": -2,
+     "rate": 48.0,
+     "split": false,
+     "items": [
+      "bob-gilded-copper-cable"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 9,
+     "rate": 38.77,
+     "split": false,
+     "items": [
+      "bob-gilded-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 27,
+     "rate": 33.23,
+     "split": false,
+     "items": [
+      "bob-gilded-copper-cable"
+     ]
+    }
+   ],
+   "made": 72.0,
+   "used": 72.0,
+   "module": "modules/dist_gilded_copper_cable.txt"
+  },
+  "bob-glass": {
+   "item": "bob-glass",
+   "producers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 86,
+     "rate": 12.5,
+     "split": false,
+     "items": [
+      "bob-glass"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 98,
+     "rate": 12.5,
+     "split": false,
+     "items": [
+      "bob-glass"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "fibreglass_board",
+     "x": 6,
+     "rate": 25.0,
+     "split": false,
+     "items": [
+      "bob-glass"
+     ]
+    }
+   ],
+   "made": 25.0,
+   "used": 25.0,
+   "module": "modules/dist_glass.txt"
+  },
+  "bob-integrated-electronics": {
+   "item": "bob-integrated-electronics",
+   "producers": [
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 3,
+     "rate": 44.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 14,
+     "rate": 44.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 21,
+     "rate": 44.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 32,
+     "rate": 44.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 39,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 50,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 57,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 68,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "bob-integrated-electronics"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 0,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 13,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 14,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 27,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 28,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 41,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 42,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 55,
+     "rate": 24.0,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-basic-electronic-components"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 0,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 13,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 14,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 27,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 28,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 41,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 42,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 55,
+     "rate": 12.52,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    }
+   ],
+   "made": 336.0,
+   "used": 335.98,
+   "module": "modules/dist_integrated_electronics.txt"
+  },
+  "bob-module-case": {
+   "item": "bob-module-case",
+   "producers": [
+    {
+     "slice": "8",
+     "block": "module_case",
+     "x": 0,
+     "rate": 0.67,
+     "split": false,
+     "items": [
+      "bob-module-case"
+     ]
+    },
+    {
+     "slice": "8",
+     "block": "module_case",
+     "x": 11,
+     "rate": 0.33,
+     "split": false,
+     "items": [
+      "bob-module-case"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "8",
+     "block": "robot_brain_4",
+     "x": 0,
+     "rate": 0.6,
+     "split": false,
+     "items": [
+      "bob-module-case"
+     ]
+    },
+    {
+     "slice": "8",
+     "block": "robot_brain_4",
+     "x": 13,
+     "rate": 0.4,
+     "split": false,
+     "items": [
+      "bob-module-case"
+     ]
+    }
+   ],
+   "made": 1.2,
+   "used": 1.0,
+   "module": "modules/dist_module_case.txt"
+  },
+  "bob-multi-layer-circuit-board": {
+   "item": "bob-multi-layer-circuit-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "multi_layer_board",
+     "x": 3,
+     "rate": 9.39,
+     "split": false,
+     "items": [
+      "bob-multi-layer-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "multi_layer_board",
+     "x": 14,
+     "rate": 8.61,
+     "split": false,
+     "items": [
+      "bob-multi-layer-circuit-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 7,
+     "rate": 4.7,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 21,
+     "rate": 4.7,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 35,
+     "rate": 4.7,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 49,
+     "rate": 3.91,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    }
+   ],
+   "made": 18.4,
+   "used": 18.01,
+   "module": "modules/dist_multi_layer_circuit_board.txt"
+  },
+  "bob-phenolic-board": {
+   "item": "bob-phenolic-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "phenolic_board",
+     "x": 0,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-phenolic-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "phenolic_board",
+     "x": 11,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-phenolic-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 2,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-phenolic-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 15,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-phenolic-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 20,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-phenolic-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 33,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-phenolic-board"
+     ]
+    }
+   ],
+   "made": 64.0,
+   "used": 64.0,
+   "module": "modules/dist_phenolic_board.txt"
+  },
+  "bob-processing-electronics": {
+   "item": "bob-processing-electronics",
+   "producers": [
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 3,
+     "rate": 19.39,
+     "split": false,
+     "items": [
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 14,
+     "rate": 19.39,
+     "split": false,
+     "items": [
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 21,
+     "rate": 16.61,
+     "split": false,
+     "items": [
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 32,
+     "rate": 16.61,
+     "split": false,
+     "items": [
+      "bob-processing-electronics"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 0,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 13,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 14,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 27,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 28,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 41,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 42,
+     "rate": 9.39,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 55,
+     "rate": 6.26,
+     "split": true,
+     "items": [
+      "bob-integrated-electronics",
+      "bob-processing-electronics"
+     ]
+    }
+   ],
+   "made": 74.29,
+   "used": 71.99,
+   "module": "modules/dist_processing_electronics.txt"
+  },
+  "bob-resin": {
+   "item": "bob-resin",
+   "producers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 0,
+     "rate": 24.32,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 12,
+     "rate": 24.32,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 13,
+     "rate": 24.32,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 25,
+     "rate": 20.84,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 1,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 14,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 17,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 30,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 33,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 46,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 49,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 62,
+     "rate": 7.72,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "phenolic_board",
+     "x": 6,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-resin"
+     ]
+    }
+   ],
+   "made": 94.5,
+   "used": 93.76,
+   "module": "modules/dist_resin.txt"
+  },
+  "bob-silicon-nitride": {
+   "item": "bob-silicon-nitride",
+   "producers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 101,
+     "rate": 3.73,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 113,
+     "rate": 3.73,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 114,
+     "rate": 3.73,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 126,
+     "rate": 3.2,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 2,
+     "rate": 3.88,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 15,
+     "rate": 3.88,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 20,
+     "rate": 3.32,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 33,
+     "rate": 3.32,
+     "split": false,
+     "items": [
+      "bob-silicon-nitride"
+     ]
+    }
+   ],
+   "made": 14.4,
+   "used": 14.4,
+   "module": "modules/dist_silicon_nitride.txt"
+  },
+  "bob-silicon-powder": {
+   "item": "bob-silicon-powder",
+   "producers": [
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 65,
+     "rate": 7.54,
+     "split": false,
+     "items": [
+      "bob-silicon-powder"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 77,
+     "rate": 6.86,
+     "split": false,
+     "items": [
+      "bob-silicon-powder"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 102,
+     "rate": 3.73,
+     "split": false,
+     "items": [
+      "bob-silicon-powder"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 112,
+     "rate": 3.73,
+     "split": false,
+     "items": [
+      "bob-silicon-powder"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 115,
+     "rate": 3.73,
+     "split": false,
+     "items": [
+      "bob-silicon-powder"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 125,
+     "rate": 3.2,
+     "split": false,
+     "items": [
+      "bob-silicon-powder"
+     ]
+    }
+   ],
+   "made": 14.7,
+   "used": 14.39,
+   "module": "modules/dist_silicon_powder.txt"
+  },
+  "bob-silicon-wafer": {
+   "item": "bob-silicon-wafer",
+   "producers": [
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 0,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 12,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 13,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 25,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 26,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 38,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 39,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 51,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 52,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 64,
+     "rate": 60.32,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 7,
+     "rate": 43.23,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 21,
+     "rate": 40.95,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 35,
+     "rate": 40.95,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 49,
+     "rate": 40.95,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 63,
+     "rate": 40.95,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 77,
+     "rate": 40.95,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 9,
+     "rate": 70.4,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 27,
+     "rate": 70.4,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 45,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 63,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 8,
+     "rate": 46.52,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "processing_electronics",
+     "x": 26,
+     "rate": 39.88,
+     "split": false,
+     "items": [
+      "bob-silicon-wafer"
+     ]
+    }
+   ],
+   "made": 616.0,
+   "used": 603.18,
+   "module": "modules/dist_silicon_wafer.txt"
+  },
+  "bob-solder": {
+   "item": "bob-solder",
+   "producers": [
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 0,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 15,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 16,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 31,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 32,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 47,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 48,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 63,
+     "rate": 38.62,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 7,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 21,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 35,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 49,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 63,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 77,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 91,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 0,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 13,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 14,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 27,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 28,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 41,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 42,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 55,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 7,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 21,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 35,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 49,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 7,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 21,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 35,
+     "rate": 18.78,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 49,
+     "rate": 15.65,
+     "split": true,
+     "items": [
+      "bob-multi-layer-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "8",
+     "block": "robot_brain_4",
+     "x": 6,
+     "rate": 5.0,
+     "split": false,
+     "items": [
+      "bob-solder"
+     ]
+    }
+   ],
+   "made": 320.0,
+   "used": 308.99,
+   "module": "modules/dist_solder.txt"
+  },
+  "bob-superior-circuit-board": {
+   "item": "bob-superior-circuit-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "superior_board",
+     "x": 3,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-superior-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "superior_board",
+     "x": 14,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-superior-circuit-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 7,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 21,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 35,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 49,
+     "rate": 8.0,
+     "split": true,
+     "items": [
+      "bob-superior-circuit-board",
+      "bob-solder"
+     ]
+    }
+   ],
+   "made": 32.0,
+   "used": 32.0,
+   "module": "modules/dist_superior_circuit_board.txt"
+  },
+  "bob-tinned-copper-cable": {
+   "item": "bob-tinned-copper-cable",
+   "producers": [
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": -3,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": -2,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 6,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 7,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 15,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 16,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 24,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 25,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 33,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 34,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 42,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 43,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 51,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 52,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 60,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 61,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 69,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 70,
+     "rate": 45.69,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 5,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 17,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 29,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 41,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 53,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 65,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 77,
+     "rate": 23.95,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 89,
+     "rate": 13.97,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 6,
+     "rate": 64.84,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 20,
+     "rate": 61.43,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 34,
+     "rate": 61.43,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 48,
+     "rate": 61.43,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 62,
+     "rate": 61.43,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 76,
+     "rate": 61.43,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 8,
+     "rate": 70.4,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 26,
+     "rate": 70.4,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 44,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 62,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "bob-tinned-copper-cable"
+     ]
+    }
+   ],
+   "made": 864.0,
+   "used": 822.41,
+   "module": "modules/dist_tinned_copper_cable.txt"
+  },
+  "bob-wooden-board": {
+   "item": "bob-wooden-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "wooden_board",
+     "x": 0,
+     "rate": 29.71,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "wooden_board",
+     "x": 10,
+     "rate": 29.71,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "wooden_board",
+     "x": 11,
+     "rate": 29.71,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "wooden_board",
+     "x": 21,
+     "rate": 14.86,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 6,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 18,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 30,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 42,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 54,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "bob-wooden-board"
+     ]
+    }
+   ],
+   "made": 112.0,
+   "used": 104.0,
+   "module": "modules/dist_wooden_board.txt"
+  },
+  "carbon": {
+   "item": "carbon",
+   "producers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 129,
+     "rate": 23.69,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 141,
+     "rate": 23.69,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 142,
+     "rate": 23.69,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 154,
+     "rate": 19.74,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 6,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 18,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 30,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 42,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 54,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 66,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 78,
+     "rate": 11.97,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "basic_components",
+     "x": 90,
+     "rate": 6.99,
+     "split": false,
+     "items": [
+      "carbon"
+     ]
+    }
+   ],
+   "made": 92.0,
+   "used": 90.78,
+   "module": "modules/dist_carbon.txt"
+  },
+  "copper-cable": {
+   "item": "copper-cable",
+   "producers": [
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 10,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 20,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 21,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 31,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 32,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 42,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 43,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 5,
+     "rate": 72.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 17,
+     "rate": 72.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 29,
+     "rate": 72.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 41,
+     "rate": 72.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "basic_circuit_board",
+     "x": 53,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 6,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 20,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "copper-cable"
+     ]
+    }
+   ],
+   "made": 448.0,
+   "used": 440.0,
+   "module": "modules/dist_copper_cable.txt"
+  },
+  "cp-advanced-circuit-board": {
+   "item": "cp-advanced-circuit-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 1,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 12,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 15,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 26,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 29,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 40,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 43,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_board",
+     "x": 54,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-advanced-circuit-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 0,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 13,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 14,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 27,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    }
+   ],
+   "made": 64.0,
+   "used": 64.0,
+   "module": "modules/dist_cp_advanced_circuit_board.txt"
+  },
+  "cp-advanced-processing-board": {
+   "item": "cp-advanced-processing-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 1,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 12,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 15,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 26,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 29,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 40,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 43,
+     "rate": 2.35,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_advanced_processing_board",
+     "x": 54,
+     "rate": 1.56,
+     "split": false,
+     "items": [
+      "cp-advanced-processing-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 9,
+     "rate": 18.0,
+     "split": true,
+     "items": [
+      "cp-advanced-processing-board",
+      "bob-gold-plate"
+     ]
+    }
+   ],
+   "made": 18.4,
+   "used": 18.0,
+   "module": "modules/dist_cp_advanced_processing_board.txt"
+  },
+  "cp-electronic-circuit-board": {
+   "item": "cp-electronic-circuit-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 1,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 12,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 15,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 26,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 29,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 40,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 43,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 54,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 57,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 68,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 71,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 82,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 85,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_electronic_board",
+     "x": 96,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 5,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 17,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "cp-electronic-circuit-board"
+     ]
+    }
+   ],
+   "made": 104.0,
+   "used": 104.0,
+   "module": "modules/dist_cp_electronic_circuit_board.txt"
+  },
+  "cp-processing-board": {
+   "item": "cp-processing-board",
+   "producers": [
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 1,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 12,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 15,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 26,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 29,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 40,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 43,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "cp_processing_board",
+     "x": 54,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "processing_unit",
+     "x": 9,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "cp-processing-board"
+     ]
+    }
+   ],
+   "made": 32.0,
+   "used": 32.0,
+   "module": "modules/dist_cp_processing_board.txt"
+  },
+  "electronic-circuit": {
+   "item": "electronic-circuit",
+   "producers": [
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 0,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 11,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 12,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 23,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 7,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 21,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 8,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "electronic-circuit"
+     ]
+    }
+   ],
+   "made": 104.0,
+   "used": 104.0,
+   "module": "modules/dist_electronic_circuit.txt"
+  },
+  "plastic-bar": {
+   "item": "plastic-bar",
+   "producers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 52,
+     "rate": 54.3,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 67,
+     "rate": 54.3,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 68,
+     "rate": 54.3,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 83,
+     "rate": 54.3,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 0,
+     "rate": 11.38,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 13,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 14,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 27,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 28,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 41,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 42,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 55,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 56,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 69,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 70,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "electronic_components",
+     "x": 83,
+     "rate": 10.24,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 2,
+     "rate": 8.8,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 15,
+     "rate": 8.8,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 20,
+     "rate": 8.8,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 33,
+     "rate": 8.8,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 38,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 51,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 56,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "5",
+     "block": "integrated_electronics",
+     "x": 69,
+     "rate": 8.0,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "fibreglass_board",
+     "x": 5,
+     "rate": 25.0,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    },
+    {
+     "slice": "8",
+     "block": "module_case",
+     "x": 5,
+     "rate": 1.0,
+     "split": false,
+     "items": [
+      "plastic-bar"
+     ]
+    }
+   ],
+   "made": 224.0,
+   "used": 217.22,
+   "module": "modules/dist_plastic_bar.txt"
+  },
+  "processing-unit": {
+   "item": "processing-unit",
+   "producers": [
+    {
+     "slice": "7",
+     "block": "processing_unit",
+     "x": 3,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "processing-unit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "processing_unit",
+     "x": 14,
+     "rate": 4.0,
+     "split": false,
+     "items": [
+      "processing-unit"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 2,
+     "rate": 3.0,
+     "split": false,
+     "items": [
+      "processing-unit"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 15,
+     "rate": 3.0,
+     "split": false,
+     "items": [
+      "processing-unit"
+     ]
+    },
+    {
+     "slice": "8",
+     "block": "robot_brain_4",
+     "x": 7,
+     "rate": 2.0,
+     "split": true,
+     "items": [
+      "processing-unit",
+      "bob-advanced-processing-unit"
+     ]
+    }
+   ],
+   "made": 8.0,
+   "used": 8.0,
+   "module": "modules/dist_processing_unit.txt"
+  },
+  "wood": {
+   "item": "wood",
+   "producers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 28,
+     "rate": 47.87,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 38,
+     "rate": 41.03,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 39,
+     "rate": 47.87,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 49,
+     "rate": 41.03,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    }
+   ],
+   "consumers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 6,
+     "rate": 48.64,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 19,
+     "rate": 45.16,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "wooden_board",
+     "x": 5,
+     "rate": 29.71,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "wooden_board",
+     "x": 16,
+     "rate": 22.29,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "phenolic_board",
+     "x": 5,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "wood"
+     ]
+    }
+   ],
+   "made": 182.0,
+   "used": 177.8,
+   "module": "modules/dist_wood.txt"
+  }
+ },
+ "boundary": {
+  "bob-aluminium-plate": {
+   "item": "bob-aluminium-plate",
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 0,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 13,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 14,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_circuit",
+     "x": 27,
+     "rate": 16.0,
+     "split": true,
+     "items": [
+      "cp-advanced-circuit-board",
+      "bob-aluminium-plate"
+     ]
+    }
+   ],
+   "used": 64.0
+  },
+  "bob-gold-plate": {
+   "item": "bob-gold-plate",
+   "consumers": [
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 4,
+     "rate": 24.0,
+     "split": false,
+     "items": [
+      "bob-gold-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "multi_layer_board",
+     "x": 9,
+     "rate": 36.0,
+     "split": false,
+     "items": [
+      "bob-gold-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "advanced_processing_unit",
+     "x": 9,
+     "rate": 20.0,
+     "split": true,
+     "items": [
+      "cp-advanced-processing-board",
+      "bob-gold-plate"
+     ]
+    }
+   ],
+   "used": 80.0
+  },
+  "bob-quartz": {
+   "item": "bob-quartz",
+   "consumers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 92,
+     "rate": 25.0,
+     "split": false,
+     "items": [
+      "bob-quartz"
+     ]
+    }
+   ],
+   "used": 25.0
+  },
+  "bob-silicon-plate": {
+   "item": "bob-silicon-plate",
+   "consumers": [
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 6,
+     "rate": 15.08,
+     "split": false,
+     "items": [
+      "bob-silicon-plate"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 19,
+     "rate": 15.08,
+     "split": false,
+     "items": [
+      "bob-silicon-plate"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 32,
+     "rate": 15.08,
+     "split": false,
+     "items": [
+      "bob-silicon-plate"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 45,
+     "rate": 15.08,
+     "split": false,
+     "items": [
+      "bob-silicon-plate"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 58,
+     "rate": 15.08,
+     "split": false,
+     "items": [
+      "bob-silicon-plate"
+     ]
+    },
+    {
+     "slice": "3",
+     "block": "wafer_slice",
+     "x": 71,
+     "rate": 14.4,
+     "split": false,
+     "items": [
+      "bob-silicon-plate"
+     ]
+    }
+   ],
+   "used": 89.8
+  },
+  "bob-silver-plate": {
+   "item": "bob-silver-plate",
+   "consumers": [
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 8,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 24,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 40,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 56,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "superior_board",
+     "x": 9,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-silver-plate"
+     ]
+    }
+   ],
+   "used": 54.48
+  },
+  "bob-tin-plate": {
+   "item": "bob-tin-plate",
+   "consumers": [
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 4,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 13,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 22,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 31,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 40,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 49,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 58,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 67,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 76,
+     "rate": 30.46,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 7,
+     "rate": 50.56,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 23,
+     "rate": 50.56,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 39,
+     "rate": 50.56,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 55,
+     "rate": 50.56,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 9,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 27,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "bob-tin-plate"
+     ]
+    }
+   ],
+   "used": 540.38
+  },
+  "bob-titanium-plate": {
+   "item": "bob-titanium-plate",
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "processing_unit",
+     "x": 2,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-titanium-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "processing_unit",
+     "x": 15,
+     "rate": 16.0,
+     "split": false,
+     "items": [
+      "bob-titanium-plate"
+     ]
+    }
+   ],
+   "used": 32.0
+  },
+  "coal": {
+   "item": "coal",
+   "consumers": [
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 130,
+     "rate": 11.84,
+     "split": false,
+     "items": [
+      "coal"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 140,
+     "rate": 11.84,
+     "split": false,
+     "items": [
+      "coal"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 143,
+     "rate": 11.84,
+     "split": false,
+     "items": [
+      "coal"
+     ]
+    },
+    {
+     "slice": "4",
+     "block": "slice4",
+     "x": 153,
+     "rate": 9.87,
+     "split": false,
+     "items": [
+      "coal"
+     ]
+    }
+   ],
+   "used": 45.39
+  },
+  "copper-plate": {
+   "item": "copper-plate",
+   "consumers": [
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 3,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 12,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 21,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 30,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 39,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 48,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 57,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 66,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1a",
+     "block": "cable_slice_slice",
+     "x": 75,
+     "rate": 46.01,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 3,
+     "rate": 38.34,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 15,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 26,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 37,
+     "rate": 61.35,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "1b",
+     "block": "cable_slice_1b",
+     "x": 48,
+     "rate": 30.68,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 8,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 24,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 40,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "2",
+     "block": "solder_slice",
+     "x": 56,
+     "rate": 5.62,
+     "split": true,
+     "items": [
+      "copper-plate",
+      "bob-silver-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 8,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "circuit_board",
+     "x": 26,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "superior_board",
+     "x": 8,
+     "rate": 32.0,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    },
+    {
+     "slice": "6",
+     "block": "multi_layer_board",
+     "x": 8,
+     "rate": 36.0,
+     "split": false,
+     "items": [
+      "copper-plate"
+     ]
+    }
+   ],
+   "used": 821.64
+  },
+  "iron-plate": {
+   "item": "iron-plate",
+   "consumers": [
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 6,
+     "rate": 64.0,
+     "split": false,
+     "items": [
+      "iron-plate"
+     ]
+    },
+    {
+     "slice": "7",
+     "block": "electronic_circuit",
+     "x": 18,
+     "rate": 40.0,
+     "split": false,
+     "items": [
+      "iron-plate"
+     ]
+    }
+   ],
+   "used": 104.0
+  },
+  "steel-plate": {
+   "item": "steel-plate",
+   "consumers": [
+    {
+     "slice": "8",
+     "block": "module_case",
+     "x": 6,
+     "rate": 1.0,
+     "split": false,
+     "items": [
+      "steel-plate"
+     ]
+    }
+   ],
+   "used": 1.0
+  }
+ },
+ "distributors": {
+  "advanced-circuit": {
+   "item": "advanced-circuit",
+   "inputs": 4,
+   "outputs": 1,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "output_columns": [
+    0
+   ],
+   "width": 4,
+   "height": 11,
+   "splitters": 6,
+   "belts": 14,
+   "supply": 32.0,
+   "demand": 32.0,
+   "maxflow": 32.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_advanced_circuit.txt"
+  },
+  "bob-advanced-processing-unit": {
+   "item": "bob-advanced-processing-unit",
+   "inputs": 2,
+   "outputs": 1,
+   "input_columns": [
+    0,
+    1
+   ],
+   "output_columns": [
+    0
+   ],
+   "width": 2,
+   "height": 5,
+   "splitters": 1,
+   "belts": 5,
+   "supply": 2.13,
+   "demand": 2.0,
+   "maxflow": 2.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_advanced_processing_unit.txt"
+  },
+  "bob-basic-circuit-board": {
+   "item": "bob-basic-circuit-board",
+   "inputs": 10,
+   "outputs": 14,
+   "input_columns": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "width": 14,
+   "height": 5,
+   "splitters": 20,
+   "belts": 30,
+   "supply": 104.0,
+   "demand": 104.0,
+   "maxflow": 104.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 3,
+   "file": "modules/dist_basic_circuit_board.txt"
+  },
+  "bob-basic-electronic-components": {
+   "item": "bob-basic-electronic-components",
+   "inputs": 16,
+   "outputs": 23,
+   "input_columns": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    21
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "width": 23,
+   "height": 9,
+   "splitters": 77,
+   "belts": 53,
+   "supply": 910.0,
+   "demand": 907.99,
+   "maxflow": 907.99,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 7,
+   "file": "modules/dist_basic_electronic_components.txt"
+  },
+  "bob-circuit-board": {
+   "item": "bob-circuit-board",
+   "inputs": 4,
+   "outputs": 8,
+   "input_columns": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "width": 8,
+   "height": 3,
+   "splitters": 4,
+   "belts": 16,
+   "supply": 64.0,
+   "demand": 64.0,
+   "maxflow": 64.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_circuit_board.txt"
+  },
+  "bob-electronic-components": {
+   "item": "bob-electronic-components",
+   "inputs": 12,
+   "outputs": 12,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "width": 12,
+   "height": 8,
+   "splitters": 33,
+   "belts": 30,
+   "supply": 622.86,
+   "demand": 619.99,
+   "maxflow": 619.99,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 6,
+   "file": "modules/dist_electronic_components.txt"
+  },
+  "bob-fibreglass-board": {
+   "item": "bob-fibreglass-board",
+   "inputs": 2,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    2
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 4,
+   "height": 3,
+   "splitters": 2,
+   "belts": 8,
+   "supply": 64.0,
+   "demand": 50.0,
+   "maxflow": 50.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_fibreglass_board.txt"
+  },
+  "bob-gilded-copper-cable": {
+   "item": "bob-gilded-copper-cable",
+   "inputs": 2,
+   "outputs": 2,
+   "input_columns": [
+    0,
+    1
+   ],
+   "output_columns": [
+    0,
+    1
+   ],
+   "width": 2,
+   "height": 3,
+   "splitters": 1,
+   "belts": 4,
+   "supply": 72.0,
+   "demand": 72.0,
+   "maxflow": 72.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_gilded_copper_cable.txt"
+  },
+  "bob-glass": {
+   "item": "bob-glass",
+   "inputs": 2,
+   "outputs": 1,
+   "input_columns": [
+    0,
+    1
+   ],
+   "output_columns": [
+    0
+   ],
+   "width": 2,
+   "height": 5,
+   "splitters": 1,
+   "belts": 5,
+   "supply": 25.0,
+   "demand": 25.0,
+   "maxflow": 25.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_glass.txt"
+  },
+  "bob-integrated-electronics": {
+   "item": "bob-integrated-electronics",
+   "inputs": 8,
+   "outputs": 16,
+   "input_columns": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "width": 16,
+   "height": 4,
+   "splitters": 15,
+   "belts": 34,
+   "supply": 336.0,
+   "demand": 335.98,
+   "maxflow": 335.98,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 2,
+   "file": "modules/dist_integrated_electronics.txt"
+  },
+  "bob-module-case": {
+   "item": "bob-module-case",
+   "inputs": 2,
+   "outputs": 2,
+   "input_columns": [
+    0,
+    1
+   ],
+   "output_columns": [
+    0,
+    1
+   ],
+   "width": 2,
+   "height": 2,
+   "splitters": 0,
+   "belts": 4,
+   "supply": 1.2,
+   "demand": 1.0,
+   "maxflow": 1.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_module_case.txt"
+  },
+  "bob-multi-layer-circuit-board": {
+   "item": "bob-multi-layer-circuit-board",
+   "inputs": 2,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    2
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 4,
+   "height": 3,
+   "splitters": 2,
+   "belts": 8,
+   "supply": 18.4,
+   "demand": 18.01,
+   "maxflow": 18.01,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_multi_layer_circuit_board.txt"
+  },
+  "bob-phenolic-board": {
+   "item": "bob-phenolic-board",
+   "inputs": 2,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    2
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 4,
+   "height": 3,
+   "splitters": 2,
+   "belts": 8,
+   "supply": 64.0,
+   "demand": 64.0,
+   "maxflow": 64.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_phenolic_board.txt"
+  },
+  "bob-processing-electronics": {
+   "item": "bob-processing-electronics",
+   "inputs": 4,
+   "outputs": 8,
+   "input_columns": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "width": 8,
+   "height": 4,
+   "splitters": 7,
+   "belts": 18,
+   "supply": 74.29,
+   "demand": 71.99,
+   "maxflow": 71.99,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 2,
+   "file": "modules/dist_processing_electronics.txt"
+  },
+  "bob-resin": {
+   "item": "bob-resin",
+   "inputs": 4,
+   "outputs": 9,
+   "input_columns": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "width": 9,
+   "height": 6,
+   "splitters": 16,
+   "belts": 22,
+   "supply": 94.5,
+   "demand": 93.76,
+   "maxflow": 93.76,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 4,
+   "file": "modules/dist_resin.txt"
+  },
+  "bob-silicon-nitride": {
+   "item": "bob-silicon-nitride",
+   "inputs": 4,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 4,
+   "height": 4,
+   "splitters": 3,
+   "belts": 10,
+   "supply": 14.4,
+   "demand": 14.4,
+   "maxflow": 14.4,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 2,
+   "file": "modules/dist_silicon_nitride.txt"
+  },
+  "bob-silicon-powder": {
+   "item": "bob-silicon-powder",
+   "inputs": 2,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    2
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 4,
+   "height": 3,
+   "splitters": 2,
+   "belts": 8,
+   "supply": 14.7,
+   "demand": 14.39,
+   "maxflow": 14.39,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_silicon_powder.txt"
+  },
+  "bob-silicon-wafer": {
+   "item": "bob-silicon-wafer",
+   "inputs": 10,
+   "outputs": 12,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "width": 12,
+   "height": 6,
+   "splitters": 22,
+   "belts": 28,
+   "supply": 616.0,
+   "demand": 603.18,
+   "maxflow": 603.18,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 4,
+   "file": "modules/dist_silicon_wafer.txt"
+  },
+  "bob-solder": {
+   "item": "bob-solder",
+   "inputs": 8,
+   "outputs": 24,
+   "input_columns": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "width": 24,
+   "height": 6,
+   "splitters": 46,
+   "belts": 52,
+   "supply": 320.0,
+   "demand": 308.99,
+   "maxflow": 308.99,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 4,
+   "file": "modules/dist_solder.txt"
+  },
+  "bob-superior-circuit-board": {
+   "item": "bob-superior-circuit-board",
+   "inputs": 2,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    2
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 4,
+   "height": 3,
+   "splitters": 2,
+   "belts": 8,
+   "supply": 32.0,
+   "demand": 32.0,
+   "maxflow": 32.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_superior_circuit_board.txt"
+  },
+  "bob-tinned-copper-cable": {
+   "item": "bob-tinned-copper-cable",
+   "inputs": 18,
+   "outputs": 18,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "width": 18,
+   "height": 9,
+   "splitters": 60,
+   "belts": 42,
+   "supply": 864.0,
+   "demand": 822.41,
+   "maxflow": 822.41,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 7,
+   "file": "modules/dist_tinned_copper_cable.txt"
+  },
+  "bob-wooden-board": {
+   "item": "bob-wooden-board",
+   "inputs": 4,
+   "outputs": 5,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "width": 5,
+   "height": 4,
+   "splitters": 4,
+   "belts": 12,
+   "supply": 112.0,
+   "demand": 104.0,
+   "maxflow": 104.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 2,
+   "file": "modules/dist_wooden_board.txt"
+  },
+  "carbon": {
+   "item": "carbon",
+   "inputs": 4,
+   "outputs": 8,
+   "input_columns": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "width": 8,
+   "height": 3,
+   "splitters": 4,
+   "belts": 16,
+   "supply": 92.0,
+   "demand": 90.78,
+   "maxflow": 90.78,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 1,
+   "file": "modules/dist_carbon.txt"
+  },
+  "copper-cable": {
+   "item": "copper-cable",
+   "inputs": 7,
+   "outputs": 7,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "width": 7,
+   "height": 6,
+   "splitters": 12,
+   "belts": 18,
+   "supply": 448.0,
+   "demand": 440.0,
+   "maxflow": 440.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 4,
+   "file": "modules/dist_copper_cable.txt"
+  },
+  "cp-advanced-circuit-board": {
+   "item": "cp-advanced-circuit-board",
+   "inputs": 8,
+   "outputs": 4,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "width": 8,
+   "height": 14,
+   "splitters": 22,
+   "belts": 38,
+   "supply": 64.0,
+   "demand": 64.0,
+   "maxflow": 64.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_cp_advanced_circuit_board.txt"
+  },
+  "cp-advanced-processing-board": {
+   "item": "cp-advanced-processing-board",
+   "inputs": 8,
+   "outputs": 1,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "output_columns": [
+    0
+   ],
+   "width": 8,
+   "height": 23,
+   "splitters": 28,
+   "belts": 44,
+   "supply": 18.4,
+   "demand": 18.0,
+   "maxflow": 18.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_cp_advanced_processing_board.txt"
+  },
+  "cp-electronic-circuit-board": {
+   "item": "cp-electronic-circuit-board",
+   "inputs": 14,
+   "outputs": 2,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "output_columns": [
+    0,
+    1
+   ],
+   "width": 14,
+   "height": 38,
+   "splitters": 90,
+   "belts": 118,
+   "supply": 104.0,
+   "demand": 104.0,
+   "maxflow": 104.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_cp_electronic_circuit_board.txt"
+  },
+  "cp-processing-board": {
+   "item": "cp-processing-board",
+   "inputs": 8,
+   "outputs": 1,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "output_columns": [
+    0
+   ],
+   "width": 8,
+   "height": 23,
+   "splitters": 28,
+   "belts": 44,
+   "supply": 32.0,
+   "demand": 32.0,
+   "maxflow": 32.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_cp_processing_board.txt"
+  },
+  "electronic-circuit": {
+   "item": "electronic-circuit",
+   "inputs": 4,
+   "outputs": 3,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "output_columns": [
+    0,
+    1,
+    2
+   ],
+   "width": 4,
+   "height": 5,
+   "splitters": 3,
+   "belts": 11,
+   "supply": 104.0,
+   "demand": 104.0,
+   "maxflow": 104.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 0,
+   "file": "modules/dist_electronic_circuit.txt"
+  },
+  "plastic-bar": {
+   "item": "plastic-bar",
+   "inputs": 4,
+   "outputs": 22,
+   "input_columns": [
+    0,
+    5,
+    11,
+    16
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "width": 22,
+   "height": 8,
+   "splitters": 63,
+   "belts": 50,
+   "supply": 224.0,
+   "demand": 217.22,
+   "maxflow": 217.22,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 6,
+   "file": "modules/dist_plastic_bar.txt"
+  },
+  "processing-unit": {
+   "item": "processing-unit",
+   "inputs": 2,
+   "outputs": 3,
+   "input_columns": [
+    0,
+    1
+   ],
+   "output_columns": [
+    0,
+    1,
+    2
+   ],
+   "width": 3,
+   "height": 4,
+   "splitters": 2,
+   "belts": 8,
+   "supply": 8.0,
+   "demand": 8.0,
+   "maxflow": 8.0,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 2,
+   "file": "modules/dist_processing_unit.txt"
+  },
+  "wood": {
+   "item": "wood",
+   "inputs": 4,
+   "outputs": 5,
+   "input_columns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "output_columns": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "width": 5,
+   "height": 4,
+   "splitters": 4,
+   "belts": 12,
+   "supply": 182.0,
+   "demand": 177.8,
+   "maxflow": 177.8,
+   "feasible": true,
+   "errors": [],
+   "warnings": [],
+   "brick_rows": 2,
+   "file": "modules/dist_wood.txt"
+  }
+ },
+ "packers": [
+  {
+   "P": "copper-plate",
+   "Q": "bob-silver-plate",
+   "rate_P": 5.618,
+   "rate_Q": 5.618,
+   "inserters_P": [
+    "fast-inserter",
+    1
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    1
+   ],
+   "height": 2,
+   "entities": 9,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#7 moves belt to belt",
+    "inserter fast-inserter#8 moves belt to belt"
+   ],
+   "id": 1,
+   "file": "modules/pack_1.txt",
+   "used_by": [
+    "slice 2 solder_slice x=8",
+    "slice 2 solder_slice x=24",
+    "slice 2 solder_slice x=40",
+    "slice 2 solder_slice x=56"
+   ]
+  },
+  {
+   "P": "bob-circuit-board",
+   "Q": "bob-solder",
+   "rate_P": 8.0,
+   "rate_Q": 8.0,
+   "inserters_P": [
+    "fast-inserter",
+    1
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    1
+   ],
+   "height": 2,
+   "entities": 9,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#7 moves belt to belt",
+    "inserter fast-inserter#8 moves belt to belt"
+   ],
+   "id": 2,
+   "file": "modules/pack_2.txt",
+   "used_by": [
+    "slice 6 cp_advanced_board x=0",
+    "slice 6 cp_advanced_board x=13",
+    "slice 6 cp_advanced_board x=14",
+    "slice 6 cp_advanced_board x=27",
+    "slice 6 cp_advanced_board x=28",
+    "slice 6 cp_advanced_board x=41",
+    "slice 6 cp_advanced_board x=42",
+    "slice 6 cp_advanced_board x=55"
+   ]
+  },
+  {
+   "P": "bob-superior-circuit-board",
+   "Q": "bob-solder",
+   "rate_P": 8.0,
+   "rate_Q": 16.0,
+   "inserters_P": [
+    "fast-inserter",
+    1
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    2
+   ],
+   "height": 3,
+   "entities": 13,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt"
+   ],
+   "id": 3,
+   "file": "modules/pack_3.txt",
+   "used_by": [
+    "slice 6 cp_processing_board x=7",
+    "slice 6 cp_processing_board x=21",
+    "slice 6 cp_processing_board x=35",
+    "slice 6 cp_processing_board x=49"
+   ]
+  },
+  {
+   "P": "bob-integrated-electronics",
+   "Q": "bob-basic-electronic-components",
+   "rate_P": 24.0,
+   "rate_Q": 16.0,
+   "inserters_P": [
+    "fast-inserter",
+    3
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    2
+   ],
+   "height": 4,
+   "entities": 18,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt"
+   ],
+   "id": 4,
+   "file": "modules/pack_4.txt",
+   "used_by": [
+    "slice 6 cp_processing_board x=0",
+    "slice 6 cp_processing_board x=13",
+    "slice 6 cp_processing_board x=14",
+    "slice 6 cp_processing_board x=27",
+    "slice 6 cp_processing_board x=28",
+    "slice 6 cp_processing_board x=41",
+    "slice 6 cp_processing_board x=42",
+    "slice 6 cp_processing_board x=55"
+   ]
+  },
+  {
+   "P": "bob-basic-electronic-components",
+   "Q": "bob-electronic-components",
+   "rate_P": 28.174,
+   "rate_Q": 28.174,
+   "inserters_P": [
+    "fast-inserter",
+    3
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    3
+   ],
+   "height": 4,
+   "entities": 19,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt",
+    "inserter fast-inserter#18 moves belt to belt"
+   ],
+   "id": 5,
+   "file": "modules/pack_5.txt",
+   "used_by": [
+    "slice 6 cp_advanced_processing_board x=6",
+    "slice 6 cp_advanced_processing_board x=20",
+    "slice 6 cp_advanced_processing_board x=34"
+   ]
+  },
+  {
+   "P": "bob-multi-layer-circuit-board",
+   "Q": "bob-solder",
+   "rate_P": 4.696,
+   "rate_Q": 18.783,
+   "inserters_P": [
+    "fast-inserter",
+    1
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    2
+   ],
+   "height": 3,
+   "entities": 13,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt"
+   ],
+   "id": 6,
+   "file": "modules/pack_6.txt",
+   "used_by": [
+    "slice 6 cp_advanced_processing_board x=7",
+    "slice 6 cp_advanced_processing_board x=21",
+    "slice 6 cp_advanced_processing_board x=35"
+   ]
+  },
+  {
+   "P": "bob-integrated-electronics",
+   "Q": "bob-processing-electronics",
+   "rate_P": 18.783,
+   "rate_Q": 9.391,
+   "inserters_P": [
+    "fast-inserter",
+    2
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    1
+   ],
+   "height": 3,
+   "entities": 13,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt"
+   ],
+   "id": 7,
+   "file": "modules/pack_7.txt",
+   "used_by": [
+    "slice 6 cp_advanced_processing_board x=0",
+    "slice 6 cp_advanced_processing_board x=13",
+    "slice 6 cp_advanced_processing_board x=14",
+    "slice 6 cp_advanced_processing_board x=27",
+    "slice 6 cp_advanced_processing_board x=28",
+    "slice 6 cp_advanced_processing_board x=41",
+    "slice 6 cp_advanced_processing_board x=42"
+   ]
+  },
+  {
+   "P": "bob-basic-electronic-components",
+   "Q": "bob-electronic-components",
+   "rate_P": 23.478,
+   "rate_Q": 23.478,
+   "inserters_P": [
+    "fast-inserter",
+    3
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    3
+   ],
+   "height": 4,
+   "entities": 19,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt",
+    "inserter fast-inserter#18 moves belt to belt"
+   ],
+   "id": 8,
+   "file": "modules/pack_8.txt",
+   "used_by": [
+    "slice 6 cp_advanced_processing_board x=48"
+   ]
+  },
+  {
+   "P": "bob-multi-layer-circuit-board",
+   "Q": "bob-solder",
+   "rate_P": 3.913,
+   "rate_Q": 15.652,
+   "inserters_P": [
+    "fast-inserter",
+    1
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    2
+   ],
+   "height": 3,
+   "entities": 13,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt"
+   ],
+   "id": 9,
+   "file": "modules/pack_9.txt",
+   "used_by": [
+    "slice 6 cp_advanced_processing_board x=49"
+   ]
+  },
+  {
+   "P": "bob-integrated-electronics",
+   "Q": "bob-processing-electronics",
+   "rate_P": 12.522,
+   "rate_Q": 6.261,
+   "inserters_P": [
+    "fast-inserter",
+    2
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    1
+   ],
+   "height": 3,
+   "entities": 13,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt"
+   ],
+   "id": 10,
+   "file": "modules/pack_10.txt",
+   "used_by": [
+    "slice 6 cp_advanced_processing_board x=55"
+   ]
+  },
+  {
+   "P": "cp-advanced-circuit-board",
+   "Q": "bob-aluminium-plate",
+   "rate_P": 16.0,
+   "rate_Q": 16.0,
+   "inserters_P": [
+    "fast-inserter",
+    2
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    2
+   ],
+   "height": 3,
+   "entities": 14,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt",
+    "inserter fast-inserter#13 moves belt to belt"
+   ],
+   "id": 11,
+   "file": "modules/pack_11.txt",
+   "used_by": [
+    "slice 7 advanced_circuit x=0",
+    "slice 7 advanced_circuit x=13",
+    "slice 7 advanced_circuit x=14",
+    "slice 7 advanced_circuit x=27"
+   ]
+  },
+  {
+   "P": "cp-advanced-processing-board",
+   "Q": "bob-gold-plate",
+   "rate_P": 18.0,
+   "rate_Q": 20.0,
+   "inserters_P": [
+    "fast-inserter",
+    2
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    3
+   ],
+   "height": 4,
+   "entities": 18,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt"
+   ],
+   "id": 12,
+   "file": "modules/pack_12.txt",
+   "used_by": [
+    "slice 7 advanced_processing_unit x=9"
+   ]
+  },
+  {
+   "P": "processing-unit",
+   "Q": "bob-advanced-processing-unit",
+   "rate_P": 2.0,
+   "rate_Q": 2.0,
+   "inserters_P": [
+    "fast-inserter",
+    1
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    1
+   ],
+   "height": 2,
+   "entities": 9,
+   "errors": [],
+   "warnings": [
+    "inserter fast-inserter#7 moves belt to belt",
+    "inserter fast-inserter#8 moves belt to belt"
+   ],
+   "id": 13,
+   "file": "modules/pack_13.txt",
+   "used_by": [
+    "slice 8 robot_brain_4 x=7"
+   ]
+  }
+ ]
+}

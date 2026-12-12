@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Layout generator, slice 1b: plain copper cable (for belts) and gilded copper cable at 1.0/s.
-Gilded column: cell A = C G C G C (2 gilded), cell B = C G C (1 gilded); direct insertion cable->gilded, gold plate over the copper belt by a long inserter.
+Gilded column: cell A = C G C G C (2 gilded), cell B = C G C (1 gilded); direct insertion cable->gilded, gold plate over the copper belt by a long inserter.\nCell A outputs onto OUT-a (x -1.5), cell B by long inserters onto OUT-b (x -2.5): lanes 24 and 12 /s (one belt for all 3 had 36/s = 96% per lane).
 Plain cable pair block: 2 columns of 4 copper-cable machines around one shared copper-plate belt; each side has its own output belt, both lanes filled by a default and a custom (near lane) drop vector.
 Usage: gen_cable_slice_1b.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out cable_slice_1b"""
 import argparse, json, os, sys
@@ -11,6 +11,8 @@ sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
 from tesi.connect import check, load_protos
+from tesi.wires import load_wire_reach, wire_poles, validate_wires          # copper wires in the blueprint (slice 3 game test: a script import leaves poles unwired)
+reach = load_wire_reach(a.all_items)
 MACH, BELT, POLE = 'bob-electronics-machine-3', 'bob-ultimate-transport-belt', 'bob-medium-electric-pole-4'
 FAST, EXP, LEXP = 'fast-inserter', 'bob-express-inserter', 'long-bob-express-inserter'
 E, W = 4, 12
@@ -22,15 +24,20 @@ def build(pair_blocks, half_blocks):
     H = 23
     for bx in (-1.5, 3.5, 4.5):
         for y in range(H + 1): add(BELT, bx, y + .5, direction=8)
+    for y in range(15, H + 1): add(BELT, -2.5, y + .5, direction=8)          # OUT-b for cell B: one belt with 3 gilded machines had lanes at 96% (rule: <= 80%)
     seq = [('copper-cable', 0), ('bob-gilded-copper-cable', 3), ('copper-cable', 6), ('bob-gilded-copper-cable', 9), ('copper-cable', 12),
            ('copper-cable', 15), ('bob-gilded-copper-cable', 18), ('copper-cable', 21)]
     for rec, top in seq:
         add(MACH, 1, top + 1, recipe=rec)
         if rec == 'copper-cable': add(FAST, 2.5, top + .5, direction=E)
-        else:
+        elif top < 15:
             add(LEXP, 2.5, top + .5, direction=E)                                   # gold plate over the copper belt
             add(EXP, -.5, top + .5, direction=E)                                    # far lane
             add(EXP, -.5, top + 1.5, direction=E, pickup_position=[1, 0], drop_position=[-.8, 0])  # near lane
+        else:                                                                       # cell B: long inserters over OUT-a onto OUT-b (x -2.5)
+            add(LEXP, 2.5, top + .5, direction=E)
+            add(LEXP, -.5, top + .5, direction=E, pickup_position=[2, 0], drop_position=[-2.2, 0])  # far lane
+            add(LEXP, -.5, top + 1.5, direction=E, pickup_position=[2, 0], drop_position=[-1.8, 0])  # near lane
     for gy, up in ((2.5, 0), (5.5, 8), (8.5, 0), (11.5, 8), (17.5, 0), (20.5, 8)): add(EXP, .5, gy, direction=up)
     for py in (5.5, 11.5, 17.5): add(POLE, 1.5, py)
     # ---- plain cable blocks to the east of the gilded column
@@ -60,7 +67,7 @@ def build(pair_blocks, half_blocks):
 sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items)
 rates = {r: protos[MACH]['crafting_speed'] / recipes[r].get('energy_required', .5) for r in ('copper-cable', 'bob-gilded-copper-cable')}
 bp = build(a.pair_blocks, a.half_blocks)
-e1 = validate(bp, sizes); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE); r = check(bp, protos, sizes, recipes, rates)
+e1 = validate(bp, sizes); bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach); r = check(bp, protos, sizes, recipes, rates)
 ents = bp['blueprint']['entities']; cnt = {}
 for e in ents: cnt[e['name']] = cnt.get(e['name'], 0) + 1
 xs = [x for e in ents for x in (e['position']['x'] - sizes[e['name']][0] / 2, e['position']['x'] + sizes[e['name']][0] / 2)]

@@ -70,14 +70,16 @@ Milestones follow your rule: each completed slice gets one Save as and one commi
 
 | Slice | Content | Machines | Status |
 |---|---|---|---|
-| 1a | tinned copper cable + the copper cable that feeds it | 90 built (36 tinned, 54 cable) | done, validated, not imported |
-| 1b | remaining plain copper cable (28) + gilded cable (3, with 5 cable machines) | 36 | done, validated, not imported |
-| 2 | solder (31) and solder alloy furnaces (40) | 72 built (40 furnaces, 32 solder) | done, validated, not imported |
+| 1a | tinned copper cable + the copper cable that feeds it | 90 built (36 tinned, 54 cable), 9 runs x 2 cells, 2,400 tiles | done, validated; re-laid 2026-12-12 from 6 x 3 cells (output lanes 96% to 64%); game test planned ([plan](slices-game-test.md)) |
+| 1b | remaining plain copper cable (28) + gilded cable (3, with 5 cable machines) | 36, 1,248 tiles | done, validated; gilded output split over 2 belts 2026-12-12; plain cable lanes at 85% kept as a test point; game test planned |
+| 2 | solder (31) and solder alloy furnaces (40) | 72 built (40 furnaces, 32 solder) | done, validated; game test planned |
 | 3 | silicon powder (21) and silicon wafers (108) | 131 built (110 wafer, 21 powder) | done, validated, **game test passed 2026-12-12**: wafers 615 /s (need 603.2), powder 14.70 /s, 1,041 of 1,041 entities imported; [results](../measured/slice3/results.md) |
-| 4 | resin-wood (27), synthetic wood (26), plastic (32), glass (20), silicon nitride (27), carbon (23) | 155 built (6 blocks, 3,212 tiles) | done, validated (0 errors, fluid feed check + 8 seeded pipe defects caught), not imported; `gen/gen_slice4.py`, KPI `gen/slice4_kpi.md` |
-| 5 | basic electronic components (91), electronic components (109), integrated electronics (84), processing electronics (26) | 310 | |
-| 6 | boards: wooden 7, phenolic 4, fibreglass 4, basic 26, circuit 80, superior 40, multi-layer 23, cp-electronic 26, cp-advanced 80, cp-processing 40, cp-advanced-processing 23 | 353 | |
-| 7 | electronic circuit (13), advanced circuit (48), processing unit (20), advanced processing unit (8) | 89 | |
-| 8 | robot brain 4 (5) and module case (3) | 8 | |
+| 4 | resin-wood (27), synthetic wood (26), plastic (32), glass (20), silicon nitride (27), carbon (23) | 155 built (6 blocks, 3,212 tiles) | done, validated (0 errors, fluid feed check + 8 seeded pipe defects caught); `gen/gen_slice4.py`, KPI `gen/slice4_kpi.md`; game test planned |
+| 5 | basic electronic components (91), electronic components (109), integrated electronics (84), processing electronics (26) | 310 built, 4 blocks, 6,132 tiles | done 2026-12-12, validated (0 errors, 0 warnings); `gen/gen_slices.py`, KPI `gen/slice5_kpi.md`; game test planned |
+| 6 | boards: wooden 7, phenolic 4, fibreglass 4, basic 26, circuit 80, superior 40, multi-layer 23, cp-electronic 26, cp-advanced 80, cp-processing 40, cp-advanced-processing 23 | 353 built, 11 blocks, 7,162 tiles | done 2026-12-12, validated (0 errors, 0 warnings); KPI `gen/slice6_kpi.md`; game test planned |
+| 7 | electronic circuit (13), advanced circuit (48), processing unit (20), advanced processing unit (8) | 89 built, 4 blocks, 1,676 tiles | done 2026-12-12, validated (0 errors, 0 warnings); KPI `gen/slice7_kpi.md`; game test planned |
+| 8 | robot brain 4 (5) and module case (3) | 8 built, 2 blocks, 146 tiles | done 2026-12-12, validated (0 errors, 0 warnings); KPI `gen/slice8_kpi.md`; game test planned; final assembly (placing the blocks together) not started |
 
-Slice 1a number check: 36 tinned x 23.5/s peak = 864/s against 822.4/s need.
+Slice 1a number check: 36 tinned x 24/s peak = 864/s against 822.4/s need.
+
+Hand-overs between slices (2026-12-12, `v2/handover/`, table `handover-plan.md`): 32 intermediate items, each with a splitter distributor module from its producer belts to its consumer belts (max-flow checked, all feasible, 582 splitters, 2,401 tiles), and 46 two-item input belts (one item per lane, as Joseph's milestone 90 rule asks: no side-loads) built by 13 kinds of inserter lane packers (159 fast inserters). Where they sit in the factory is final assembly. Game tests of all slices: [slices-game-test.md](slices-game-test.md).

@@ -2,17 +2,20 @@
 """Layout generator, slice 1: copper cable + tinned copper cable at 1.0/s (boundary: copper plate, tin plate).
 Cell = column of 5 machines C1 T1 C2 T2 C3 (3 copper-cable, 2 tinned) with direct insertion C->T (no belt for cable).
 Run = RUN_CELLS cells stacked along 2 input belts (east: copper, tin) and 2 output belts (west: one per T row).
+Default 9 runs x 2 cells: 2 tinned machines per output belt = 48/s, 24/s per lane (6 runs x 3 cells put 72/s on a belt, 96% per lane; rule <= 80%).
 Output tinned cable lands on both lanes of each output belt via a custom near-lane drop vector (adjustable inserter).
 Usage: gen_cable_slice.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out cable_slice
 """
 import argparse, json, math, os, sys
 ap = argparse.ArgumentParser(); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
-ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='cable_slice'); ap.add_argument('--runs', type=int, default=6)
-ap.add_argument('--run-cells', type=int, default=3); a = ap.parse_args()
+ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='cable_slice'); ap.add_argument('--runs', type=int, default=9)
+ap.add_argument('--run-cells', type=int, default=2); a = ap.parse_args()
 sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
 from tesi.connect import check, load_protos
+from tesi.wires import load_wire_reach, wire_poles, validate_wires          # copper wires in the blueprint (slice 3 game test: a script import leaves poles unwired)
+reach = load_wire_reach(a.all_items)
 MACH, BELT, POLE = 'bob-electronics-machine-3', 'bob-ultimate-transport-belt', 'bob-medium-electric-pole-4'
 FAST, EXP, LEXP = 'fast-inserter', 'bob-express-inserter', 'long-bob-express-inserter'
 PITCH, CELL_H, RUN_W = 15, 14, 9
@@ -52,7 +55,7 @@ for rec in ('copper-cable', 'bob-tinned-copper-cable'):
 report = {}
 for tag, runs in (('run', 1), ('slice', a.runs)):
     bp = build(runs, a.run_cells)
-    e1 = validate(bp, sizes); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE)
+    e1 = validate(bp, sizes); bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach)
     r = check(bp, protos, sizes, recipes, rates)
     ents = bp['blueprint']['entities']; xs = [x for e in ents for x in (e['position']['x'] - sizes[e['name']][0] / 2, e['position']['x'] + sizes[e['name']][0] / 2)]
     ys = [y for e in ents for y in (e['position']['y'] - sizes[e['name']][1] / 2, e['position']['y'] + sizes[e['name']][1] / 2)]

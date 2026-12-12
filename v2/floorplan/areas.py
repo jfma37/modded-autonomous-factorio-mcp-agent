@@ -5,7 +5,7 @@ strip area : PC session's strip construction (strips.py), the optimistic floor (
 kappa      : real built bounding box / strip area on the blocks that really exist
              slice 1a (CAB-T): 2,385 / 1,420 = 1.68;  slice 1b (CAB-P): 1,224 / 524 = 2.34;  slice 2 (SOL): 1,984 / 1,380 = 1.44;  slice 3 (WAF): 2,574 / 2,859 = 0.90;
              slice 4 (PLA, WOOD, GLS glass only, NIT, CRB): see areas-v3-calibration.json; all slices together: see the line below the table
-Built blocks use their real bounding boxes (REAL below); all others strip area x kappa.
+Built blocks use their real bounding boxes (REAL below); all others strip area x kappa. Since slices 5-8 every block is built, so kappa only shows how far the strips were off.
 Writes areas-v3.json (+ areas-v3.md, areas-v3-calibration.json). Usage: areas.py [--kappa K] [--out name]
 """
 import argparse, json, pathlib, sys
@@ -27,9 +27,17 @@ BLOCKS = {
     'BRD-X': ['bob-multi-layer-circuit-board', 'cp-advanced-processing-board', 'bob-advanced-processing-unit'],
     'FIN': ['bob-robot-brain-4', 'bob-module-case']}
 B_OF = {r: b for b, rs in BLOCKS.items() for r in rs}
-REAL = {'CAB-T': 2385, 'CAB-P': 1224, 'SOL': 1984, 'WAF': 2574,   # generated slices 1a / 1b / 2 / 3: bounding boxes, 0 validator errors
-        'PLA': 800, 'WOOD': 546 + 462, 'NIT': 546, 'CRB': 468}    # slice 4 (gen/gen_slice4.py): plastic 32x25, WOOD = resin 26x21 + synthetic wood 22x21 side by side, nitride 26x21, carbon 26x18
-PART = {'GLS': (390, ['bob-glass'])}                              # slice 4 glass 13x30; the 4 fibreglass board machines (slice 6) are still estimated: strip area x kappa
+REAL = {'CAB-T': 2400, 'CAB-P': 1248, 'SOL': 1984, 'WAF': 2574,   # generated slices 1a (9 runs x 2 cells) / 1b / 2 / 3: bounding boxes, 0 validator errors
+        'PLA': 800, 'WOOD': 546 + 462, 'NIT': 546, 'CRB': 468,    # slice 4 (gen/gen_slice4.py): plastic 32x25, WOOD = resin 26x21 + synthetic wood 22x21 side by side, nitride 26x21, carbon 26x18
+        'GLS': 390 + 48,                                          # slice 4 glass 13x30 + slice 6 fibreglass board 12x4
+        # slices 5-8 (gen/gen_slices.py, <slice>_report.json bbox_tiles): one block = its sub-blocks side by side
+        'BEC': 1152, 'EC': 1848, 'IE': 2376, 'PE': 756,
+        'BRD-E': 88 + 360 + 490 + 192,                            # wooden board, basic circuit board, cp electronic board, electronic circuit
+        'BRD-A': 48 + 2160 + 1232 + 728,                          # phenolic board, circuit board, cp advanced board, advanced circuit
+        'BRD-P': 1080 + 616 + 540,                                # superior board, cp processing board, processing unit
+        'BRD-X': 648 + 392 + 216,                                 # multi-layer board, cp advanced processing board, advanced processing unit
+        'FIN': 98 + 48}                                           # robot brain 4, module case
+PART = {}                                                         # every block is built now (was: GLS glass only)
 st = S.build(S.split_cable(ls['recipes']), reg)
 agg = {}
 for s in st:

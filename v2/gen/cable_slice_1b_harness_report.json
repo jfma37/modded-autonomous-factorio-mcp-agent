@@ -1,0 +1,191 @@
+{
+ "entities": 356,
+ "sources": 6,
+ "sinks": 9,
+ "counts": {
+  "bob-ultimate-transport-belt": 180,
+  "bob-electronics-machine-3": 36,
+  "fast-inserter": 33,
+  "long-bob-express-inserter": 5,
+  "bob-express-inserter": 66,
+  "bob-medium-electric-pole-4": 12,
+  "mdrn-ultimate-loader": 9,
+  "void-chest": 9,
+  "ee-infinity-loader": 6
+ },
+ "notes": [],
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings_count": 20,
+ "connect_warnings_first": [
+  "belt group of bob-ultimate-transport-belt#113: lane R gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#113: lane L gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#131: lane L gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#131: lane R gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#173: lane R gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#173: lane L gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#191: lane L gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#191: lane R gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#233: lane R gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#233: lane L gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)"
+ ],
+ "ports": [
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": -3,
+   "y": 23,
+   "items": [
+    "bob-gilded-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": -2,
+   "y": 23,
+   "items": [
+    "bob-gilded-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 3,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 4,
+   "y": 0,
+   "items": [
+    "bob-gold-plate"
+   ],
+   "candidates": [
+    "bob-gold-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 10,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 15,
+   "y": 15,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 20,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 21,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 26,
+   "y": 15,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 31,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 32,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 37,
+   "y": 15,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 42,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 43,
+   "y": 23,
+   "items": [
+    "copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 48,
+   "y": 15,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  }
+ ],
+ "infer_notes": [],
+ "unresolved": [],
+ "slot_errors": []
+}

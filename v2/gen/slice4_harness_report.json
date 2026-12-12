@@ -1,0 +1,462 @@
+{
+ "entities": 1573,
+ "sources": 21,
+ "sinks": 22,
+ "counts": {
+  "bob-ultimate-transport-belt": 712,
+  "bob-assembling-machine-6": 27,
+  "fast-inserter": 202,
+  "bob-medium-electric-pole-4": 57,
+  "pipe": 268,
+  "bob-chemical-plant-4": 58,
+  "pipe-to-ground": 64,
+  "bob-electric-chemical-mixing-furnace-2": 70,
+  "long-fast-inserter": 50,
+  "mdrn-ultimate-loader": 22,
+  "void-chest": 22,
+  "ee-infinity-loader": 11,
+  "infinity-pipe": 10
+ },
+ "notes": [],
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings_count": 11,
+ "connect_warnings_first": [
+  "belt bob-ultimate-transport-belt#42 dead end at (6, 30) without pickup",
+  "belt bob-ultimate-transport-belt#149 dead end at (19, 30) without pickup",
+  "belt bob-ultimate-transport-belt#845 dead end at (92, 30) without pickup",
+  "belt bob-ultimate-transport-belt#980 dead end at (102, 30) without pickup",
+  "belt bob-ultimate-transport-belt#1001 dead end at (112, 30) without pickup",
+  "belt bob-ultimate-transport-belt#1131 dead end at (115, 30) without pickup",
+  "belt bob-ultimate-transport-belt#1152 dead end at (125, 30) without pickup",
+  "belt bob-ultimate-transport-belt#1273 dead end at (130, 30) without pickup",
+  "belt bob-ultimate-transport-belt#1291 dead end at (140, 30) without pickup",
+  "belt bob-ultimate-transport-belt#1403 dead end at (143, 30) without pickup"
+ ],
+ "ports": [
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 0,
+   "y": 29,
+   "items": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 6,
+   "y": 9,
+   "items": [
+    "wood"
+   ],
+   "candidates": [
+    "wood"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 12,
+   "y": 29,
+   "items": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 13,
+   "y": 29,
+   "items": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 19,
+   "y": 9,
+   "items": [
+    "wood"
+   ],
+   "candidates": [
+    "wood"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 25,
+   "y": 29,
+   "items": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 28,
+   "y": 29,
+   "items": [
+    "wood"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 38,
+   "y": 29,
+   "items": [
+    "wood"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 39,
+   "y": 29,
+   "items": [
+    "wood"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 49,
+   "y": 29,
+   "items": [
+    "wood"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 52,
+   "y": 29,
+   "items": [
+    "plastic-bar"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 67,
+   "y": 29,
+   "items": [
+    "plastic-bar"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 68,
+   "y": 29,
+   "items": [
+    "plastic-bar"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 83,
+   "y": 29,
+   "items": [
+    "plastic-bar"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 86,
+   "y": 29,
+   "items": [
+    "bob-glass"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 92,
+   "y": 0,
+   "items": [
+    "bob-quartz"
+   ],
+   "candidates": [
+    "bob-quartz"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 98,
+   "y": 29,
+   "items": [
+    "bob-glass"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 101,
+   "y": 29,
+   "items": [
+    "bob-silicon-nitride"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 102,
+   "y": 9,
+   "items": [
+    "bob-silicon-powder"
+   ],
+   "candidates": [
+    "bob-silicon-powder"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 112,
+   "y": 9,
+   "items": [
+    "bob-silicon-powder"
+   ],
+   "candidates": [
+    "bob-silicon-powder"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 113,
+   "y": 29,
+   "items": [
+    "bob-silicon-nitride"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 114,
+   "y": 29,
+   "items": [
+    "bob-silicon-nitride"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 115,
+   "y": 9,
+   "items": [
+    "bob-silicon-powder"
+   ],
+   "candidates": [
+    "bob-silicon-powder"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 125,
+   "y": 9,
+   "items": [
+    "bob-silicon-powder"
+   ],
+   "candidates": [
+    "bob-silicon-powder"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 126,
+   "y": 29,
+   "items": [
+    "bob-silicon-nitride"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 129,
+   "y": 29,
+   "items": [
+    "carbon"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 130,
+   "y": 12,
+   "items": [
+    "coal"
+   ],
+   "candidates": [
+    "coal"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 140,
+   "y": 12,
+   "items": [
+    "coal"
+   ],
+   "candidates": [
+    "coal"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 141,
+   "y": 29,
+   "items": [
+    "carbon"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 142,
+   "y": 29,
+   "items": [
+    "carbon"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 143,
+   "y": 12,
+   "items": [
+    "coal"
+   ],
+   "candidates": [
+    "coal"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 153,
+   "y": 12,
+   "items": [
+    "coal"
+   ],
+   "candidates": [
+    "coal"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 154,
+   "y": 29,
+   "items": [
+    "carbon"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 33,
+   "y": 9,
+   "items": [
+    "heavy-oil"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 44,
+   "y": 9,
+   "items": [
+    "heavy-oil"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 57,
+   "y": 5,
+   "items": [
+    "petroleum-gas"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 61,
+   "y": 5,
+   "items": [
+    "bob-chlorine"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 73,
+   "y": 5,
+   "items": [
+    "petroleum-gas"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 77,
+   "y": 5,
+   "items": [
+    "bob-chlorine"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 107,
+   "y": 9,
+   "items": [
+    "bob-nitrogen"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 120,
+   "y": 9,
+   "items": [
+    "bob-nitrogen"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 135,
+   "y": 12,
+   "items": [
+    "water"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "pipe",
+   "x": 148,
+   "y": 12,
+   "items": [
+    "water"
+   ]
+  }
+ ],
+ "infer_notes": [],
+ "unresolved": [],
+ "slot_errors": []
+}

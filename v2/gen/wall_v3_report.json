@@ -29,8 +29,8 @@
  "fluid_lines": 12,
  "feed": "eeloader",
  "rows": {
-  "east": 24,
-  "west": 11
+  "east": 11,
+  "west": 24
  },
  "pipecap": 2172.0
 }

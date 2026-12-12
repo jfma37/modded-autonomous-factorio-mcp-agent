@@ -12,6 +12,8 @@ sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
 from tesi.connect import check, load_protos
+from tesi.wires import load_wire_reach, wire_poles, validate_wires          # copper wires in the blueprint (slice 3 game test: a script import leaves poles unwired)
+reach = load_wire_reach(a.all_items)
 BELT, POLE, EELOADER, LOADER, VOID, S = 'bob-ultimate-transport-belt', 'bob-medium-electric-pole-4', 'ee-infinity-loader', 'mdrn-ultimate-loader', 'void-chest', 8
 bp = json.load(open(a.slice)); ents = bp['blueprint']['entities']
 belts = [e for e in ents if e['name'] == BELT]
@@ -35,7 +37,7 @@ sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply
 e1 = validate(bp, sizes)
 ee = {e['entity_number'] for e in ents if e['name'] == EELOADER}
 e1 = [m for m in e1 if not any(m.startswith(f'loader#{n} has nothing') for n in ee)]
-e2 = validate_power(bp, sizes, supply, consumers, substation=POLE); r = check(bp, protos, sizes, recipes, {})
+bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach); r = check(bp, protos, sizes, recipes, {})
 json.dump(bp, open(a.out + '.json', 'w')); open(a.out + '.txt', 'w').write(encode(bp))
 rep = dict(validate_errors=e1, power_errors=e2, connect_errors=r['errors'], connect_warnings=r['warnings'], info=r['info'], entities=len(ents),
            sources=len(sources), sinks=len(sinks), source_x=[x for x, _ in sources], sink_x=[x for x, _ in sinks])

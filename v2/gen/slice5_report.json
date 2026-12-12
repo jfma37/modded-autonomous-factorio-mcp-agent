@@ -1,0 +1,2915 @@
+{
+ "basic_components": {
+  "recipe": "bob-basic-electronic-components",
+  "machines": 91,
+  "pairs": [
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  "belts_in": {
+   "A": "bob-tinned-copper-cable",
+   "B": "carbon",
+   "C": null
+  },
+  "fluid": null,
+  "crafts_per_machine": 1.0,
+  "crafts_per_s": 91.0,
+  "crafts_needed": 90.8,
+  "margin": 0.0022,
+  "product": "bob-basic-electronic-components",
+  "product_per_s_full": 910.0,
+  "product_per_s_need": 908.0,
+  "inputs_per_s_full": {
+   "bob-tinned-copper-cable": 182.0,
+   "carbon": 91.0
+  },
+  "bbox": [
+   96,
+   12
+  ],
+  "bbox_tiles": 1152,
+  "machine_tiles": 364,
+  "tiles_per_machine": 12.66,
+  "belts": 384,
+  "fast": 182,
+  "long_fast": 91,
+  "express": 0,
+  "long_express": 0,
+  "poles": 16,
+  "wires": 15,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 32.76,
+  "inserter_mw_full_duty": 6.63,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 6,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-tinned-copper-cable": 24.0
+    }
+   },
+   {
+    "pair": 6,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "load": {
+     "carbon": 12.0
+    }
+   },
+   {
+    "pair": 6,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 6,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 30.0,
+     "near lane": 30.0
+    }
+   },
+   {
+    "pair": 7,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 7,
+    "load": {
+     "bob-tinned-copper-cable": 14.0
+    }
+   },
+   {
+    "pair": 7,
+    "belt": "B",
+    "items": [
+     "carbon"
+    ],
+    "machines": 7,
+    "load": {
+     "carbon": 7.0
+    }
+   },
+   {
+    "pair": 7,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 4,
+    "load": {
+     "far lane": 20.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 7,
+    "belt": "O",
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "machines": 3,
+    "load": {
+     "far lane": 20.0,
+     "near lane": 10.0
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 384,
+   "belt_groups": 32,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 32,
+   "pipe_networks_with_machines": 0,
+   "inserters": 273
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 5,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 11,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 17,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 18,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 23,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 29,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 30,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 24,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 35,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 41,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 42,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 36,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 47,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 53,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 54,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 48,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 59,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 65,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 66,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 60,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 71,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 77,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 78,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 72,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 83,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 89,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 90,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 84,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 95,
+    "y": 11,
+    "items": [
+     "bob-basic-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   }
+  ]
+ },
+ "electronic_components": {
+  "recipe": "bob-electronic-components",
+  "machines": 109,
+  "pairs": [
+   [
+    10,
+    9
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    9
+   ]
+  ],
+  "belts_in": {
+   "A": "bob-tinned-copper-cable",
+   "B": "bob-silicon-wafer",
+   "C": "plastic-bar"
+  },
+  "fluid": null,
+  "crafts_per_machine": 1.1429,
+  "crafts_per_s": 124.571,
+  "crafts_needed": 124.0,
+  "margin": 0.0046,
+  "product": "bob-electronic-components",
+  "product_per_s_full": 622.86,
+  "product_per_s_need": 620.0,
+  "inputs_per_s_full": {
+   "plastic-bar": 124.57,
+   "bob-tinned-copper-cable": 373.71,
+   "bob-silicon-wafer": 249.14
+  },
+  "bbox": [
+   84,
+   22
+  ],
+  "bbox_tiles": 1848,
+  "machine_tiles": 436,
+  "tiles_per_machine": 16.95,
+  "belts": 792,
+  "fast": 218,
+  "long_fast": 218,
+  "express": 0,
+  "long_express": 0,
+  "poles": 12,
+  "wires": 11,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 39.24,
+  "inserter_mw_full_duty": 10.59,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 19,
+    "load": {
+     "bob-tinned-copper-cable": 65.14
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 19,
+    "load": {
+     "bob-silicon-wafer": 43.43
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 10,
+    "load": {
+     "plastic-bar": 11.43
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 28.57
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-tinned-copper-cable": 61.71
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-silicon-wafer": 41.14
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-tinned-copper-cable": 61.71
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-silicon-wafer": 41.14
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-tinned-copper-cable": 61.71
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-silicon-wafer": 41.14
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-tinned-copper-cable": 61.71
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-silicon-wafer": 41.14
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 4,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-tinned-copper-cable": 61.71
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 18,
+    "load": {
+     "bob-silicon-wafer": 41.14
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 9,
+    "load": {
+     "plastic-bar": 10.29
+    }
+   },
+   {
+    "pair": 5,
+    "belt": "O",
+    "items": [
+     "bob-electronic-components"
+    ],
+    "machines": 9,
+    "load": {
+     "far lane": 28.57,
+     "near lane": 22.86
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 792,
+   "belt_groups": 36,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 36,
+   "pipe_networks_with_machines": 0,
+   "inserters": 436
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 13,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 1,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 20,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 21,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 14,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 27,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 15,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 34,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 35,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 28,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 41,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 29,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 40,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 48,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 49,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 42,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 55,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 43,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 54,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 62,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 63,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 56,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 69,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 57,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 68,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 76,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 77,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 70,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 83,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 71,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 82,
+    "y": 21,
+    "items": [
+     "bob-electronic-components"
+    ],
+    "belt": "O",
+    "column_machines": null
+   }
+  ]
+ },
+ "integrated_electronics": {
+  "recipe": "bob-integrated-electronics",
+  "machines": 84,
+  "pairs": [
+   [
+    11,
+    11
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    10,
+    10
+   ]
+  ],
+  "belts_in": {
+   "A": "bob-tinned-copper-cable",
+   "B": "bob-silicon-wafer",
+   "C": "plastic-bar"
+  },
+  "fluid": "sulfuric-acid",
+  "crafts_per_machine": 0.8,
+  "crafts_per_s": 67.2,
+  "crafts_needed": 67.2,
+  "margin": 0.0,
+  "product": "bob-integrated-electronics",
+  "product_per_s_full": 336.0,
+  "product_per_s_need": 336.0,
+  "inputs_per_s_full": {
+   "plastic-bar": 67.2,
+   "sulfuric-acid": 336.0,
+   "bob-tinned-copper-cable": 268.8,
+   "bob-silicon-wafer": 268.8
+  },
+  "bbox": [
+   72,
+   33
+  ],
+  "bbox_tiles": 2376,
+  "machine_tiles": 336,
+  "tiles_per_machine": 28.29,
+  "belts": 792,
+  "fast": 168,
+  "long_fast": 168,
+  "express": 0,
+  "long_express": 0,
+  "poles": 24,
+  "wires": 23,
+  "pipes": 348,
+  "pipe_to_ground": 168,
+  "machine_mw": 30.24,
+  "inserter_mw_full_duty": 8.16,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 22,
+    "load": {
+     "bob-tinned-copper-cable": 70.4
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 22,
+    "load": {
+     "bob-silicon-wafer": 70.4
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 11,
+    "load": {
+     "plastic-bar": 8.8
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 11,
+    "load": {
+     "far lane": 24.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 11,
+    "load": {
+     "plastic-bar": 8.8
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 11,
+    "load": {
+     "far lane": 24.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 22,
+    "load": {
+     "bob-tinned-copper-cable": 70.4
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 22,
+    "load": {
+     "bob-silicon-wafer": 70.4
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 11,
+    "load": {
+     "plastic-bar": 8.8
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 11,
+    "load": {
+     "far lane": 24.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 11,
+    "load": {
+     "plastic-bar": 8.8
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 11,
+    "load": {
+     "far lane": 24.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 20,
+    "load": {
+     "bob-tinned-copper-cable": 64.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 20,
+    "load": {
+     "bob-silicon-wafer": 64.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 10,
+    "load": {
+     "plastic-bar": 8.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 20.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 10,
+    "load": {
+     "plastic-bar": 8.0
+    }
+   },
+   {
+    "pair": 2,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 20.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "A",
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "machines": 20,
+    "load": {
+     "bob-tinned-copper-cable": 64.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "B",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 20,
+    "load": {
+     "bob-silicon-wafer": 64.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 10,
+    "load": {
+     "plastic-bar": 8.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 20.0,
+     "near lane": 20.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "C",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 10,
+    "load": {
+     "plastic-bar": 8.0
+    }
+   },
+   {
+    "pair": 3,
+    "belt": "O",
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 20.0,
+     "near lane": 20.0
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 84,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 792,
+   "belt_groups": 24,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 24,
+   "pipe_networks_with_machines": 5,
+   "inserters": 336
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 9,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 2,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 15,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 3,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 14,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 17,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 26,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 27,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 20,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 33,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 21,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 32,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 35,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 44,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 45,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 38,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 51,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 39,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 50,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 36,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 53,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 62,
+    "y": 0,
+    "items": [
+     "bob-tinned-copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 63,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 56,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 69,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 57,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 68,
+    "y": 32,
+    "items": [
+     "bob-integrated-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 54,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 71,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   }
+  ]
+ },
+ "processing_electronics": {
+  "recipe": "bob-processing-electronics",
+  "machines": 26,
+  "pairs": [
+   [
+    7,
+    7
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "belts_in": {
+   "A": "bob-silicon-wafer",
+   "B": "bob-gilded-copper-cable",
+   "C": "bob-silicon-nitride"
+  },
+  "fluid": "sulfuric-acid",
+  "crafts_per_machine": 0.5714,
+  "crafts_per_s": 14.857,
+  "crafts_needed": 14.4,
+  "margin": 0.0317,
+  "product": "bob-processing-electronics",
+  "product_per_s_full": 74.29,
+  "product_per_s_need": 72.0,
+  "inputs_per_s_full": {
+   "sulfuric-acid": 148.57,
+   "bob-silicon-wafer": 89.14,
+   "bob-gilded-copper-cable": 74.29,
+   "bob-silicon-nitride": 14.86
+  },
+  "bbox": [
+   36,
+   21
+  ],
+  "bbox_tiles": 756,
+  "machine_tiles": 104,
+  "tiles_per_machine": 29.08,
+  "belts": 252,
+  "fast": 52,
+  "long_fast": 52,
+  "express": 0,
+  "long_express": 0,
+  "poles": 8,
+  "wires": 7,
+  "pipes": 110,
+  "pipe_to_ground": 52,
+  "machine_mw": 9.36,
+  "inserter_mw_full_duty": 2.53,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 14,
+    "load": {
+     "bob-silicon-wafer": 48.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "bob-gilded-copper-cable"
+    ],
+    "machines": 14,
+    "load": {
+     "bob-gilded-copper-cable": 40.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "machines": 7,
+    "load": {
+     "bob-silicon-nitride": 4.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "machines": 7,
+    "load": {
+     "far lane": 11.43,
+     "near lane": 8.57
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "machines": 7,
+    "load": {
+     "bob-silicon-nitride": 4.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "machines": 7,
+    "load": {
+     "far lane": 11.43,
+     "near lane": 8.57
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "A",
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-silicon-wafer": 41.14
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "B",
+    "items": [
+     "bob-gilded-copper-cable"
+    ],
+    "machines": 12,
+    "load": {
+     "bob-gilded-copper-cable": 34.29
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "machines": 6,
+    "load": {
+     "bob-silicon-nitride": 3.43
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 8.57,
+     "near lane": 8.57
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "machines": 6,
+    "load": {
+     "bob-silicon-nitride": 3.43
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "machines": 6,
+    "load": {
+     "far lane": 8.57,
+     "near lane": 8.57
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 26,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 252,
+   "belt_groups": 12,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 12,
+   "pipe_networks_with_machines": 3,
+   "inserters": 104
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 9,
+    "y": 0,
+    "items": [
+     "bob-gilded-copper-cable"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 2,
+    "y": 0,
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 15,
+    "y": 0,
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 3,
+    "y": 20,
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 14,
+    "y": 20,
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 17,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 26,
+    "y": 0,
+    "items": [
+     "bob-silicon-wafer"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 27,
+    "y": 0,
+    "items": [
+     "bob-gilded-copper-cable"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 20,
+    "y": 0,
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 33,
+    "y": 0,
+    "items": [
+     "bob-silicon-nitride"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 21,
+    "y": 20,
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 32,
+    "y": 20,
+    "items": [
+     "bob-processing-electronics"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 35,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   }
+  ]
+ },
+ "_total": {
+  "machines": 310,
+  "bbox_tiles_sum": 6132,
+  "machine_tiles": 1240,
+  "machine_mw": 111.6,
+  "inserter_mw_full_duty": 27.91,
+  "belts": 2220,
+  "inserters": 1149,
+  "poles": 60,
+  "pipes": 678,
+  "wires": 58,
+  "whole_bbox": [
+   294,
+   33
+  ],
+  "whole_pole_networks": "60 poles form 2 separate networks (no wires between them)",
+  "whole_errors": {
+   "validate": [],
+   "power": [],
+   "connect": [],
+   "fluid": []
+  },
+  "whole_warnings": []
+ },
+ "_harness": {
+  "entities": 4598,
+  "sources": 76,
+  "sinks": 40,
+  "counts": {
+   "bob-ultimate-transport-belt": 2220,
+   "bob-electronics-machine-3": 310,
+   "fast-inserter": 620,
+   "long-fast-inserter": 529,
+   "bob-medium-electric-pole-4": 85,
+   "pipe": 458,
+   "pipe-to-ground": 220,
+   "ee-infinity-loader": 64,
+   "mdrn-ultimate-loader": 40,
+   "void-chest": 40,
+   "infinity-pipe": 12
+  },
+  "notes": [],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings_count": 35,
+  "connect_warnings_first": [
+   "belt bob-ultimate-transport-belt#698 dead end at (89, 33) without pickup",
+   "belt bob-ultimate-transport-belt#710 dead end at (90, 33) without pickup",
+   "belt bob-ultimate-transport-belt#852 dead end at (111, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1015 dead end at (118, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1037 dead end at (119, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1059 dead end at (112, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1081 dead end at (125, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1239 dead end at (132, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1261 dead end at (133, 33) without pickup",
+   "belt bob-ultimate-transport-belt#1283 dead end at (126, 33) without pickup"
+  ],
+  "ports_recorded": 104,
+  "ports_inferred": 104,
+  "port_mismatch": [],
+  "infer_notes": [
+   "input belt at x=5: items not resolved",
+   "input belt at x=6: items not resolved",
+   "input belt at x=17: items not resolved",
+   "input belt at x=18: items not resolved",
+   "input belt at x=29: items not resolved",
+   "input belt at x=30: items not resolved",
+   "input belt at x=41: items not resolved",
+   "input belt at x=42: items not resolved",
+   "input belt at x=53: items not resolved",
+   "input belt at x=54: items not resolved",
+   "input belt at x=65: items not resolved",
+   "input belt at x=66: items not resolved",
+   "input belt at x=77: items not resolved",
+   "input belt at x=78: items not resolved",
+   "input belt at x=89: items not resolved",
+   "input belt at x=90: items not resolved",
+   "input belt at x=98: items not resolved",
+   "input belt at x=104: items not resolved",
+   "input belt at x=105: items not resolved",
+   "input belt at x=111: items not resolved",
+   "input belt at x=112: items not resolved",
+   "input belt at x=118: items not resolved",
+   "input belt at x=119: items not resolved",
+   "input belt at x=125: items not resolved",
+   "input belt at x=126: items not resolved",
+   "input belt at x=132: items not resolved",
+   "input belt at x=133: items not resolved",
+   "input belt at x=139: items not resolved",
+   "input belt at x=140: items not resolved",
+   "input belt at x=146: items not resolved",
+   "input belt at x=147: items not resolved",
+   "input belt at x=153: items not resolved",
+   "input belt at x=154: items not resolved",
+   "input belt at x=160: items not resolved",
+   "input belt at x=161: items not resolved",
+   "input belt at x=167: items not resolved",
+   "input belt at x=168: items not resolved",
+   "input belt at x=174: items not resolved",
+   "input belt at x=175: items not resolved",
+   "input belt at x=181: items not resolved",
+   "input belt at x=186: items not resolved",
+   "input belt at x=192: items not resolved",
+   "input belt at x=193: items not resolved",
+   "input belt at x=199: items not resolved",
+   "input belt at x=204: items not resolved",
+   "input belt at x=210: items not resolved",
+   "input belt at x=211: items not resolved",
+   "input belt at x=217: items not resolved",
+   "input belt at x=222: items not resolved",
+   "input belt at x=228: items not resolved",
+   "input belt at x=229: items not resolved",
+   "input belt at x=235: items not resolved",
+   "input belt at x=240: items not resolved",
+   "input belt at x=246: items not resolved",
+   "input belt at x=247: items not resolved",
+   "input belt at x=253: items not resolved",
+   "input belt at x=260: items not resolved",
+   "input belt at x=266: items not resolved",
+   "input belt at x=267: items not resolved",
+   "input belt at x=273: items not resolved",
+   "input belt at x=278: items not resolved",
+   "input belt at x=284: items not resolved",
+   "input belt at x=285: items not resolved",
+   "input belt at x=291: items not resolved"
+  ]
+ }
+}

@@ -23,6 +23,8 @@ sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
 from tesi.connect import check, load_protos
+from tesi.wires import load_wire_reach, wire_poles, validate_wires          # copper wires in the blueprint (slice 3 game test: a script import leaves poles unwired)
+reach = load_wire_reach(a.all_items)
 
 CHEST, LOADER, BELT, IPIPE, PIPE = 'infinity-chest', 'mdrn-ultimate-loader', 'bob-ultimate-transport-belt', 'infinity-pipe', 'pipe'
 EELOADER, POLE = 'ee-infinity-loader', 'bob-medium-electric-pole-4'
@@ -90,7 +92,7 @@ e1 = validate(bp, sizes)
 ee_nums = {e['entity_number'] for e in ents if e['name'] == EELOADER}
 e1 = [m for m in e1 if not any(m.startswith(f'loader#{n} has nothing') for n in ee_nums)]     # the EE loader has its container built in (container_distance 0)
 if a.feed == 'mdrn':
-    supply, consumers = load_power(a.all_items); e1 += validate_power(bp, sizes, supply, consumers, substation=POLE)
+    supply, consumers = load_power(a.all_items); bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e1 += validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach)
 r = check(bp, protos, sizes, recipes, {})
 xs = [x for e in ents for x in (e['position']['x'] - sizes[e['name']][0] / 2, e['position']['x'] + sizes[e['name']][0] / 2)]
 ys = [y for e in ents for y in (e['position']['y'] - sizes[e['name']][1] / 2, e['position']['y'] + sizes[e['name']][1] / 2)]

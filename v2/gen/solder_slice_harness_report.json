@@ -1,0 +1,320 @@
+{
+ "entities": 1086,
+ "sources": 16,
+ "sinks": 8,
+ "counts": {
+  "bob-ultimate-transport-belt": 744,
+  "bob-electric-chemical-mixing-furnace-2": 40,
+  "fast-inserter": 136,
+  "long-fast-inserter": 72,
+  "bob-electronics-machine-3": 32,
+  "bob-medium-electric-pole-4": 30,
+  "mdrn-ultimate-loader": 8,
+  "void-chest": 8,
+  "ee-infinity-loader": 16
+ },
+ "notes": [],
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings_count": 8,
+ "connect_warnings_first": [
+  "belt bob-ultimate-transport-belt#62 dead end at (1, 31) without pickup",
+  "belt bob-ultimate-transport-belt#155 dead end at (14, 31) without pickup",
+  "belt bob-ultimate-transport-belt#324 dead end at (17, 31) without pickup",
+  "belt bob-ultimate-transport-belt#417 dead end at (30, 31) without pickup",
+  "belt bob-ultimate-transport-belt#586 dead end at (33, 31) without pickup",
+  "belt bob-ultimate-transport-belt#679 dead end at (46, 31) without pickup",
+  "belt bob-ultimate-transport-belt#848 dead end at (49, 31) without pickup",
+  "belt bob-ultimate-transport-belt#941 dead end at (62, 31) without pickup"
+ ],
+ "ports": [
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 0,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 1,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 7,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 8,
+   "y": 0,
+   "items": [
+    "copper-plate",
+    "bob-silver-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 14,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 15,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 16,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 17,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 23,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 24,
+   "y": 0,
+   "items": [
+    "copper-plate",
+    "bob-silver-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 30,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 31,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 32,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 33,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 39,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 40,
+   "y": 0,
+   "items": [
+    "copper-plate",
+    "bob-silver-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 46,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 47,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 48,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 49,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 55,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 56,
+   "y": 0,
+   "items": [
+    "copper-plate",
+    "bob-silver-plate"
+   ],
+   "candidates": [
+    "bob-silver-plate",
+    "bob-tin-plate",
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 62,
+   "y": 0,
+   "items": [
+    "bob-resin"
+   ],
+   "candidates": [
+    "bob-resin"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 63,
+   "y": 30,
+   "items": [
+    "bob-solder"
+   ]
+  }
+ ],
+ "infer_notes": [],
+ "unresolved": [],
+ "slot_errors": []
+}

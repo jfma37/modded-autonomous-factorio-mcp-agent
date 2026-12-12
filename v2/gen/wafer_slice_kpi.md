@@ -18,3 +18,5 @@ Layout (`gen_wafer_slice.py`): all machines are bob-assembling-machine-6 (3x3). 
 Lane load on a wafer out belt: far lane 6 x 5.6 = 33.6 /s, near lane 5 x 5.6 = 28.0 /s, both under the 37.5 /s lane limit of an Ultimate belt (75 /s).
 Bounding box over strip area: 0.90 (slice 1a 1.68, 1b 2.34, slice 2 1.44). Over the four built slices the factor is 1.32; this is what the floorplan now uses for the unbuilt blocks.
 Open: plate distribution from the two wall belts to the six internal plate belts; the 10 wafer belts must be merged or split to the consumers (EC 4, IE 4, PE 2 belts in the floorplan); the validator reports a one-lane belt only as info, so lane loads were checked by hand; game import untested.
+
+Validator note (2026-12-12): `connect.check` now warns when output inserters put more than 80% of a lane on a belt. Here the far lanes of the 10 wafer belts get 33.6 /s (90%), which is the 10 warnings in `wafer_slice_report.json`. The game test measured 615.0 /s of 616 (one machine at 87.5%), above the gate, so the slice stays as built; new slices keep lanes at or below 80%.

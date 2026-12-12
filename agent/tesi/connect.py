@@ -1,6 +1,7 @@
 """Connectivity validator (offline). Complements tesi/validate.py (sizes, collisions, inserter endpoints).
 Checks: inserter endpoints (default + custom vectors) and what they connect, belts (head-on, sideloads,
-underground pairing, dead ends, unfed or never-emptied belt groups, one-lane fills), pipes (machine fluid
+underground pairing, dead ends, unfed or never-emptied belt groups, one-lane fills, lanes filled over 80% by inserters when machine
+rates are given; loaders count as sources and sinks at belt ends; a splitter with one open output side is a merge), pipes (machine fluid
 ports connected, mixed fluids in one network), aggregate inserter throughput per machine vs recipe need.
 Directions use the 16-way scale: 0 N, 4 E, 8 S, 12 W. Sizes: tesi.validate.load_sizes(all-items.json).
 Inserter pickup/drop vectors are relative to the inserter centre (project convention).
@@ -157,16 +158,30 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
     grp = {}
     for e in ents:
         if ty(e) in BELTS: grp.setdefault(find(id(e)), []).append(e)
-    pick = {}; drop = {}
+    pick = {}; drop = {}; n_out_of = {}
+    for r in ins:
+        if r['src'] is not None and r['dst'] is not None and ty(r['dst']) in BELTS: n_out_of[id(r['src'])] = n_out_of.get(id(r['src']), 0) + 1
     for r in ins:
         if r['src'] is not None and ty(r['src']) in BELTS: pick.setdefault(find(id(r['src'])), []).append(r)
         if r['dst'] is not None and ty(r['dst']) in BELTS: drop.setdefault(find(id(r['dst'])), []).append(r)
     fed_ids = {id(b) for _, b in edges}
+    loader_at = {}
+    for e in ents:
+        if ty(e) in ('loader', 'loader-1x1'):
+            for t in _tiles(boxes[id(e)]): loader_at[t] = e
+    def into_loader(a, tl):   # belt end that runs into an input loader (items leave the belts there)
+        l = loader_at.get(tl); return l is not None and l.get('type', 'input') == 'input' and l.get('direction', 0) == a.get('direction', 0)
+    loader_src = set()
+    for e in ents:            # belt start fed by an output loader behind it
+        if ty(e) != 'transport-belt': continue
+        vx, vy = DIRV[e.get('direction', 0)]; l = loader_at.get((math.floor(e['position']['x']) - vx, math.floor(e['position']['y']) - vy))
+        if l is not None and l.get('type', 'input') == 'output' and l.get('direction', 0) == e.get('direction', 0): loader_src.add(find(id(e)))
     def behind_outside(e):
         vx, vy = DIRV[e.get('direction', 0)]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
         return not (bb[0] <= x - vx + .5 <= bb[2] and bb[1] <= y - vy + .5 <= bb[3])
     bnd_in = {find(id(e)) for e in ents if ty(e) == 'transport-belt' and id(e) not in fed_ids and behind_outside(e)}
-    bnd_out_g = {find(id(a)) for a, _ in bnd_out}
+    bnd_out_g = {find(id(a)) for a, _ in bnd_out} | {find(id(a)) for a, tl in ends if into_loader(a, tl)}
+    bnd_in |= loader_src
     onelane = 0
     for g, es in grp.items():
         src = bool(drop.get(g)) or g in bnd_in
@@ -175,10 +190,25 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
             if strict: warns.append(f"belt group of {nid(es[0])} ({len(es)} pieces) is picked from but never fed")
             else: info['input_groups_from_outside'] = info.get('input_groups_from_outside', 0) + 1
         if drop.get(g) and not snk: warns.append(f"belt group of {nid(es[0])} ({len(es)} pieces) is filled but never emptied")
+        if rates and recipes and drop.get(g):
+            lane_load = {}
+            for r in drop[g]:
+                m = r['src']
+                if m is None or 'crafting_speed' not in protos.get(m['name'], {}) or m.get('recipe') not in rates or r['lane'] not in ('L', 'R'): continue
+                rc = recipes.get(m['recipe']) or {}; res = [x for x in rc.get('results', []) if x.get('type', 'item') == 'item']
+                n_out = n_out_of.get(id(m), 1)
+                if res: lane_load[r['lane']] = lane_load.get(r['lane'], 0) + _amt(res[0])[1] * rates[m['recipe']] / n_out
+            cap = protos[es[0]['name']].get('speed', 0.15625) * 240                  # items/s per lane (ultimate belt 37.5)
+            for ln, v in lane_load.items():
+                if v > 0.8 * cap + 1e-6: warns.append(f"belt group of {nid(es[0])}: lane {ln} gets {v:.1f}/s from inserters = {v / cap:.0%} of {cap:g} (over 80%: the last inserters wait for gaps, slice 3 test)")
         lanes = {r['lane'] for r in drop.get(g, []) if r['lane'] in ('L', 'R')}
         if drop.get(g) and len(lanes) == 1:
             onelane += 1; info.setdefault('one_lane_groups', []).append(nid(es[0]))
+    out_of = {}
+    for a, b in edges: out_of.setdefault(id(a), []).append(b)
     for a, tl in ends:
+        if into_loader(a, tl): continue
+        if ty(a) == 'splitter' and out_of.get(id(a)): continue                 # merge: one output side open on purpose, the splitter sends everything to the other
         pk = {id(r['src']) for r in ins if r['src'] is not None}
         prev = [f for f in feeders.get(id(a), [])]
         if id(a) not in pk and not any(id(f) in pk for f in prev): warns.append(f"belt {nid(a)} dead end at {tl} without pickup")
@@ -222,8 +252,8 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
     for e in ents:
         if ty(e) == 'pipe-to-ground':
             ud = (e.get('direction', 0) + 8) % 16; vx, vy = DIRV[ud]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
-            md = 11
-            for k in range(1, md + 2):
+            md = next((c.get('max_underground_distance', 11) for c in protos[e['name']].get('fluid_box', {}).get('pipe_connections', []) if c.get('connection_type') == 'underground'), 11)
+            for k in range(1, md + 1):                                     # prototype reach: 11 plain (10 tiles between), 27 copper-tungsten
                 o = tile_pipe.get((x + vx * k, y + vy * k))
                 if o is not None and ty(o) == 'pipe-to-ground' and (o.get('direction', 0) + 8) % 16 == OPP[ud]: pjoin(e, o); break
     net = {}

@@ -2,7 +2,18 @@
  "validate_errors": [],
  "power_errors": [],
  "connect_errors": [],
- "connect_warnings": [],
+ "connect_warnings": [
+  "belt group of bob-ultimate-transport-belt#1: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#67: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#169: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#235: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#337: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#403: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#505: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#571: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#673: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#739: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)"
+ ],
  "info": {
   "belt_pieces": 594,
   "belt_groups": 18,

@@ -1,7 +1,7 @@
 # v2: a new test world designed from scratch for 1.0 robot brain 4/s
 <!-- The v2 section of the main README.md is generated from this file: after editing it run `python v2/tools/sync_readme.py` from the repo root. -->
 
-The first world (milestones 1 to 93) copies the project owner's blueprints and reaches 0.22/s for one module. v2 asks a different question: what is the best layout for 1.0/s when the factory is designed from the recipe table, with plates, wafer inputs and fluids supplied at a boundary wall, and judged on footprint, belt and pipe length, power and idle machines? It runs in its own world, `factorio-testworld-v2`, which never touches the first one. Everything is designed and validated offline first; nothing has been imported into the game yet.
+The first world (milestones 1 to 93) copies the project owner's blueprints and reaches 0.22/s for one module. v2 asks a different question: what is the best layout for 1.0/s when the factory is designed from the recipe table, with plates, wafer inputs and fluids supplied at a boundary wall, and judged on footprint, belt and pipe length, power and idle machines? It runs in its own world, `factorio-testworld-v2`, which never touches the first one. Everything is designed and validated offline first, then tested in the game slice by slice with test harnesses (infinite sources and sinks).
 
 Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-foundation.md). Current layout and numbers: [plan/floorplan-reconciled-v3.md](plan/floorplan-reconciled-v3.md).
 
@@ -13,10 +13,11 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | Line sheet and port budget | Done: machines per recipe, belts and inserters per port. [data/linesheet-v2.md](data/linesheet-v2.md), [data/budget-v2.md](data/budget-v2.md) |
 | Connectivity validator | Done: [agent/tesi/connect.py](../agent/tesi/connect.py), [docs](../agent/docs/connect-validator.md) |
 | In-game measurements (inserters, loaders, power plant, pipes) | Done on the PC, factual results in [measured/](measured/) |
-| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, about 61,000 tiles (range 57,800 to 82,100 depending on how much space the unbuilt blocks need). Wall: 35 item belts and 12 fluid lines. [floorplan/](floorplan/), [gen/wall_v3.txt](gen/wall_v3.txt) |
-| Build slices, generated and validated (0 errors) | 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers (**tested in the game: 615 wafers /s, [results](measured/slice3/results.md)**), 4 resin, synthetic wood, plastic, glass, silicon nitride, carbon (155 machines with pipes). [gen/](gen/) |
-| Build slices still to do | 5 components (310); 6 boards (353); 7 circuits and units (89); 8 robot brain and module case (8) |
-| New world, import, 2 game hour run, optimisation, export | Started: the v2 world exists and slice 3 was imported and measured next to the real power plant; the full import, 2 game hour run, optimisation and export are not started |
+| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, 270 x 233 = 62,910 tiles with every block at its real generated size. Wall: 35 item belts and 12 fluid lines. [floorplan/](floorplan/), [gen/wall_v3.txt](gen/wall_v3.txt) |
+| Build slices, generated and validated (0 errors) | All 8: 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers (**tested in the game: 615 wafers /s, [results](measured/slice3/results.md)**), 4 resin, synthetic wood, plastic, glass, silicon nitride, carbon, 5 components (310 machines), 6 boards (353), 7 circuits and processing units (89), 8 robot brain and module case (8). 1,244 machines (exact need 1,237; the rest are whole cells and pairs). [gen/](gen/) |
+| Hand-overs between slices | Designed offline: 32 splitter distributors (max-flow checked) and 13 kinds of lane packers for the 46 two-item belts. [handover/handover-plan.md](handover/handover-plan.md) |
+| Game tests of every slice | Harnesses for all slices and the lane packers are ready; plan: [plan/slices-game-test.md](plan/slices-game-test.md) |
+| Final assembly, setup in the v2 world, 2 game hour run, optimisation, export | Not started (the v2 world exists; slice 3 was imported and measured next to the real power plant) |
 
 ## Folders
 
@@ -26,7 +27,8 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | `tools/` | `build_merged.py` (item export to the prototype table the generators read), `linesheet.py`, `budget.py`, `add_wires.py` (adds the copper pole wires to a finished blueprint; a script import does not connect poles) |
 | `plan/` | Step table, floorplan write-ups (v3 is current, `floorplan-blocks-v2.md` is the first estimate, `floorplan-and-wall-v2.md` is the strip floorplan from the measuring session), token plan |
 | `floorplan/` | Block floorplan search (`floorplan.py`), strip construction (`strips.py`), block areas (`areas.py`), pictures and tables |
-| `gen/` | Blueprint generators and their outputs: build slices (`gen_*_slice*.py`), boundary wall (`gen_wall.py`), power plant feed (`gen_plant.py`), each with a `.txt` importable string, `.json`, validation report and KPI file |
+| `gen/` | Blueprint generators and their outputs: build slices (`gen_*_slice*.py` for 1 to 4, `gen_slices.py` + `celllib.py` for 5 to 8), test harnesses (`harness.py` + `harnesslib.py`, `*_harness.txt`), boundary wall (`gen_wall.py`), power plant feed (`gen_plant.py`), each with a `.txt` importable string, `.json`, validation report and KPI file; `test_expect.py` writes the expected game test numbers |
+| `handover/` | Item flows between slices (`flows.py`), splitter distributors and lane packers (`gen_handover.py`, modules in `modules/`), lane packer test harness (`pack_harness.py`) |
 | `measured/` | Measurements taken in the game (inserter and loader rates, power plant, pipe tests), the scripts that took them, and the strip floorplan of the measuring session |
 | `token-tools/` | Small tools and rules to keep the cost of long sessions down |
 
@@ -41,6 +43,9 @@ python linesheet.py ../data/registry-v2.json ../merged.json --out ../data/linesh
 python budget.py ../data/linesheet-v2.json ../data/registry-v2.json ../merged.json --out ../data/budget-v2
 cd ../gen
 python gen_wafer_slice.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out wafer_slice
+python gen_slices.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent             # slices 5 to 8 + harnesses (--selftest: 9 seeded defects)
+cd ../handover
+python gen_handover.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent
 ```
 
 The other generators take the same arguments (their usage line is at the top of each file). The floorplan rebuild commands are in [plan/floorplan-reconciled-v3.md](plan/floorplan-reconciled-v3.md). All generated files in `data/`, `floorplan/` and `gen/` were rebuilt from this layout and came out identical (the `params` field of the data files records the command line; `flows.py` now sorts its items so repeated runs agree).

@@ -1,0 +1,416 @@
+{
+ "entities": 1501,
+ "sources": 18,
+ "sinks": 18,
+ "counts": {
+  "bob-ultimate-transport-belt": 1080,
+  "bob-electronics-machine-3": 90,
+  "fast-inserter": 54,
+  "long-bob-express-inserter": 72,
+  "bob-express-inserter": 108,
+  "bob-medium-electric-pole-4": 43,
+  "mdrn-ultimate-loader": 18,
+  "void-chest": 18,
+  "ee-infinity-loader": 18
+ },
+ "notes": [],
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings_count": 18,
+ "connect_warnings_first": [
+  "belt bob-ultimate-transport-belt#90 dead end at (3, 30) without pickup",
+  "belt bob-ultimate-transport-belt#120 dead end at (4, 30) without pickup",
+  "belt bob-ultimate-transport-belt#250 dead end at (12, 30) without pickup",
+  "belt bob-ultimate-transport-belt#280 dead end at (13, 30) without pickup",
+  "belt bob-ultimate-transport-belt#410 dead end at (21, 30) without pickup",
+  "belt bob-ultimate-transport-belt#440 dead end at (22, 30) without pickup",
+  "belt bob-ultimate-transport-belt#570 dead end at (30, 30) without pickup",
+  "belt bob-ultimate-transport-belt#600 dead end at (31, 30) without pickup",
+  "belt bob-ultimate-transport-belt#730 dead end at (39, 30) without pickup",
+  "belt bob-ultimate-transport-belt#760 dead end at (40, 30) without pickup"
+ ],
+ "ports": [
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": -3,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": -2,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 3,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 4,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 6,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 7,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 12,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 13,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 15,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 16,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 21,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 22,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 24,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 25,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 30,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 31,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 33,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 34,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 39,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 40,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 42,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 43,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 48,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 49,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 51,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 52,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 57,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 58,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 60,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 61,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 66,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 67,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 69,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "out",
+   "kind": "belt",
+   "x": 70,
+   "y": 29,
+   "items": [
+    "bob-tinned-copper-cable"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 75,
+   "y": 0,
+   "items": [
+    "copper-plate"
+   ],
+   "candidates": [
+    "copper-plate"
+   ]
+  },
+  {
+   "dir": "in",
+   "kind": "belt",
+   "x": 76,
+   "y": 0,
+   "items": [
+    "bob-tin-plate"
+   ],
+   "candidates": [
+    "bob-tin-plate"
+   ]
+  }
+ ],
+ "infer_notes": [],
+ "unresolved": [],
+ "slot_errors": []
+}

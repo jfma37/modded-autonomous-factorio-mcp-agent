@@ -1,0 +1,1130 @@
+{
+ "electronic_circuit": {
+  "recipe": "electronic-circuit",
+  "machines": 13,
+  "pairs": [
+   [
+    4,
+    4
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "belts_in": {
+   "A": "cp-electronic-circuit-board",
+   "B": "iron-plate",
+   "C": null
+  },
+  "fluid": null,
+  "crafts_per_machine": 8.0,
+  "crafts_per_s": 104.0,
+  "crafts_needed": 104.0,
+  "margin": 0.0,
+  "product": "electronic-circuit",
+  "product_per_s_full": 104.0,
+  "product_per_s_need": 104.0,
+  "inputs_per_s_full": {
+   "cp-electronic-circuit-board": 104.0,
+   "iron-plate": 104.0
+  },
+  "bbox": [
+   24,
+   8
+  ],
+  "bbox_tiles": 192,
+  "machine_tiles": 52,
+  "tiles_per_machine": 14.77,
+  "belts": 64,
+  "fast": 26,
+  "long_fast": 13,
+  "express": 0,
+  "long_express": 0,
+  "poles": 4,
+  "wires": 3,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 4.68,
+  "inserter_mw_full_duty": 0.95,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "cp-electronic-circuit-board"
+    ],
+    "machines": 8,
+    "load": {
+     "cp-electronic-circuit-board": 64.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 8,
+    "load": {
+     "iron-plate": 64.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 4,
+    "load": {
+     "far lane": 16.0,
+     "near lane": 16.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 4,
+    "load": {
+     "far lane": 16.0,
+     "near lane": 16.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "A",
+    "items": [
+     "cp-electronic-circuit-board"
+    ],
+    "machines": 5,
+    "load": {
+     "cp-electronic-circuit-board": 40.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "B",
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 5,
+    "load": {
+     "iron-plate": 40.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 3,
+    "load": {
+     "far lane": 16.0,
+     "near lane": 8.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 2,
+    "load": {
+     "far lane": 8.0,
+     "near lane": 8.0
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 64,
+   "belt_groups": 8,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 8,
+   "pipe_networks_with_machines": 0,
+   "inserters": 39
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 5,
+    "y": 0,
+    "items": [
+     "cp-electronic-circuit-board"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "iron-plate"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 7,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 11,
+    "y": 7,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 17,
+    "y": 0,
+    "items": [
+     "cp-electronic-circuit-board"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 18,
+    "y": 0,
+    "items": [
+     "iron-plate"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 7,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 23,
+    "y": 7,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   }
+  ]
+ },
+ "advanced_circuit": {
+  "recipe": "advanced-circuit",
+  "machines": 48,
+  "pairs": [
+   [
+    12,
+    12
+   ],
+   [
+    12,
+    12
+   ]
+  ],
+  "belts_in": {
+   "A": "copper-cable",
+   "B": "electronic-circuit",
+   "C": [
+    "cp-advanced-circuit-board",
+    "bob-aluminium-plate"
+   ]
+  },
+  "fluid": null,
+  "crafts_per_machine": 0.6667,
+  "crafts_per_s": 32.0,
+  "crafts_needed": 32.0,
+  "margin": 0.0,
+  "product": "advanced-circuit",
+  "product_per_s_full": 32.0,
+  "product_per_s_need": 32.0,
+  "inputs_per_s_full": {
+   "electronic-circuit": 64.0,
+   "cp-advanced-circuit-board": 64.0,
+   "copper-cable": 128.0,
+   "bob-aluminium-plate": 64.0
+  },
+  "bbox": [
+   28,
+   26
+  ],
+  "bbox_tiles": 728,
+  "machine_tiles": 192,
+  "tiles_per_machine": 15.17,
+  "belts": 312,
+  "fast": 96,
+  "long_fast": 96,
+  "express": 0,
+  "long_express": 0,
+  "poles": 4,
+  "wires": 3,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 17.28,
+  "inserter_mw_full_duty": 4.67,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "copper-cable"
+    ],
+    "machines": 24,
+    "load": {
+     "copper-cable": 64.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 24,
+    "load": {
+     "electronic-circuit": 32.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "machines": 12,
+    "load": {
+     "cp-advanced-circuit-board": 16.0,
+     "bob-aluminium-plate": 16.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "advanced-circuit"
+    ],
+    "machines": 12,
+    "load": {
+     "far lane": 4.0,
+     "near lane": 4.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "machines": 12,
+    "load": {
+     "cp-advanced-circuit-board": 16.0,
+     "bob-aluminium-plate": 16.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "advanced-circuit"
+    ],
+    "machines": 12,
+    "load": {
+     "far lane": 4.0,
+     "near lane": 4.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "A",
+    "items": [
+     "copper-cable"
+    ],
+    "machines": 24,
+    "load": {
+     "copper-cable": 64.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "B",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 24,
+    "load": {
+     "electronic-circuit": 32.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "machines": 12,
+    "load": {
+     "cp-advanced-circuit-board": 16.0,
+     "bob-aluminium-plate": 16.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "advanced-circuit"
+    ],
+    "machines": 12,
+    "load": {
+     "far lane": 4.0,
+     "near lane": 4.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "C",
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "machines": 12,
+    "load": {
+     "cp-advanced-circuit-board": 16.0,
+     "bob-aluminium-plate": 16.0
+    }
+   },
+   {
+    "pair": 1,
+    "belt": "O",
+    "items": [
+     "advanced-circuit"
+    ],
+    "machines": 12,
+    "load": {
+     "far lane": 4.0,
+     "near lane": 4.0
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 312,
+   "belt_groups": 12,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 12,
+   "pipe_networks_with_machines": 0,
+   "inserters": 192
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 13,
+    "y": 0,
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 1,
+    "y": 25,
+    "items": [
+     "advanced-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 25,
+    "items": [
+     "advanced-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 20,
+    "y": 0,
+    "items": [
+     "copper-cable"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 21,
+    "y": 0,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 14,
+    "y": 0,
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 27,
+    "y": 0,
+    "items": [
+     "cp-advanced-circuit-board",
+     "bob-aluminium-plate"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 15,
+    "y": 25,
+    "items": [
+     "advanced-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 25,
+    "items": [
+     "advanced-circuit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   }
+  ]
+ },
+ "processing_unit": {
+  "recipe": "processing-unit",
+  "machines": 20,
+  "pairs": [
+   [
+    10,
+    10
+   ]
+  ],
+  "belts_in": {
+   "A": "advanced-circuit",
+   "B": "cp-processing-board",
+   "C": "bob-titanium-plate"
+  },
+  "fluid": "sulfuric-acid",
+  "crafts_per_machine": 0.4,
+  "crafts_per_s": 8.0,
+  "crafts_needed": 8.0,
+  "margin": 0.0,
+  "product": "processing-unit",
+  "product_per_s_full": 8.0,
+  "product_per_s_need": 8.0,
+  "inputs_per_s_full": {
+   "advanced-circuit": 32.0,
+   "cp-processing-board": 32.0,
+   "sulfuric-acid": 40.0,
+   "bob-titanium-plate": 32.0
+  },
+  "bbox": [
+   18,
+   30
+  ],
+  "bbox_tiles": 540,
+  "machine_tiles": 80,
+  "tiles_per_machine": 27.0,
+  "belts": 180,
+  "fast": 40,
+  "long_fast": 40,
+  "express": 0,
+  "long_express": 0,
+  "poles": 6,
+  "wires": 5,
+  "pipes": 80,
+  "pipe_to_ground": 40,
+  "machine_mw": 7.2,
+  "inserter_mw_full_duty": 1.94,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "advanced-circuit"
+    ],
+    "machines": 20,
+    "load": {
+     "advanced-circuit": 32.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "cp-processing-board"
+    ],
+    "machines": 20,
+    "load": {
+     "cp-processing-board": 32.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "bob-titanium-plate"
+    ],
+    "machines": 10,
+    "load": {
+     "bob-titanium-plate": 16.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "processing-unit"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 2.0,
+     "near lane": 2.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "bob-titanium-plate"
+    ],
+    "machines": 10,
+    "load": {
+     "bob-titanium-plate": 16.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "processing-unit"
+    ],
+    "machines": 10,
+    "load": {
+     "far lane": 2.0,
+     "near lane": 2.0
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 20,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 180,
+   "belt_groups": 6,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 6,
+   "pipe_networks_with_machines": 2,
+   "inserters": 80
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "advanced-circuit"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 9,
+    "y": 0,
+    "items": [
+     "cp-processing-board"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 2,
+    "y": 0,
+    "items": [
+     "bob-titanium-plate"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 15,
+    "y": 0,
+    "items": [
+     "bob-titanium-plate"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 3,
+    "y": 29,
+    "items": [
+     "processing-unit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 14,
+    "y": 29,
+    "items": [
+     "processing-unit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 17,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   }
+  ]
+ },
+ "advanced_processing_unit": {
+  "recipe": "bob-advanced-processing-unit",
+  "machines": 8,
+  "pairs": [
+   [
+    4,
+    4
+   ]
+  ],
+  "belts_in": {
+   "A": "electronic-circuit",
+   "B": [
+    "cp-advanced-processing-board",
+    "bob-gold-plate"
+   ],
+   "C": "processing-unit"
+  },
+  "fluid": "bob-nitric-acid",
+  "crafts_per_machine": 0.2667,
+  "crafts_per_s": 2.133,
+  "crafts_needed": 2.0,
+  "margin": 0.0667,
+  "product": "bob-advanced-processing-unit",
+  "product_per_s_full": 2.13,
+  "product_per_s_need": 2.0,
+  "inputs_per_s_full": {
+   "processing-unit": 6.4,
+   "electronic-circuit": 42.67,
+   "cp-advanced-processing-board": 19.2,
+   "bob-nitric-acid": 10.67,
+   "bob-gold-plate": 21.33
+  },
+  "bbox": [
+   18,
+   12
+  ],
+  "bbox_tiles": 216,
+  "machine_tiles": 32,
+  "tiles_per_machine": 27.0,
+  "belts": 72,
+  "fast": 16,
+  "long_fast": 16,
+  "express": 0,
+  "long_express": 0,
+  "poles": 2,
+  "wires": 1,
+  "pipes": 32,
+  "pipe_to_ground": 16,
+  "machine_mw": 2.88,
+  "inserter_mw_full_duty": 0.78,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "electronic-circuit"
+    ],
+    "machines": 8,
+    "load": {
+     "electronic-circuit": 42.67
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "cp-advanced-processing-board",
+     "bob-gold-plate"
+    ],
+    "machines": 8,
+    "load": {
+     "cp-advanced-processing-board": 19.2,
+     "bob-gold-plate": 21.33
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "processing-unit"
+    ],
+    "machines": 4,
+    "load": {
+     "processing-unit": 3.2
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-advanced-processing-unit"
+    ],
+    "machines": 4,
+    "load": {
+     "far lane": 0.53,
+     "near lane": 0.53
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "processing-unit"
+    ],
+    "machines": 4,
+    "load": {
+     "processing-unit": 3.2
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-advanced-processing-unit"
+    ],
+    "machines": 4,
+    "load": {
+     "far lane": 0.53,
+     "near lane": 0.53
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 8,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 72,
+   "belt_groups": 6,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 6,
+   "pipe_networks_with_machines": 2,
+   "inserters": 32
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "electronic-circuit"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 9,
+    "y": 0,
+    "items": [
+     "cp-advanced-processing-board",
+     "bob-gold-plate"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 2,
+    "y": 0,
+    "items": [
+     "processing-unit"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 15,
+    "y": 0,
+    "items": [
+     "processing-unit"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 3,
+    "y": 11,
+    "items": [
+     "bob-advanced-processing-unit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 14,
+    "y": 11,
+    "items": [
+     "bob-advanced-processing-unit"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "bob-nitric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 17,
+    "y": 0,
+    "items": [
+     "bob-nitric-acid"
+    ],
+    "belt": "trunk",
+    "column_machines": null
+   }
+  ]
+ },
+ "_total": {
+  "machines": 89,
+  "bbox_tiles_sum": 1676,
+  "machine_tiles": 356,
+  "machine_mw": 32.04,
+  "inserter_mw_full_duty": 8.34,
+  "belts": 628,
+  "inserters": 343,
+  "poles": 16,
+  "pipes": 168,
+  "wires": 14,
+  "whole_bbox": [
+   94,
+   30
+  ],
+  "whole_pole_networks": "16 poles form 2 separate networks (no wires between them)",
+  "whole_errors": {
+   "validate": [],
+   "power": [],
+   "connect": [],
+   "fluid": []
+  },
+  "whole_warnings": []
+ },
+ "_harness": {
+  "entities": 1301,
+  "sources": 24,
+  "sinks": 12,
+  "counts": {
+   "bob-ultimate-transport-belt": 628,
+   "bob-electronics-machine-3": 89,
+   "fast-inserter": 178,
+   "long-fast-inserter": 165,
+   "bob-medium-electric-pole-4": 25,
+   "pipe": 112,
+   "pipe-to-ground": 56,
+   "ee-infinity-loader": 20,
+   "mdrn-ultimate-loader": 12,
+   "void-chest": 12,
+   "infinity-pipe": 4
+  },
+  "notes": [],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings_count": 2,
+  "connect_warnings_first": [
+   "belt bob-ultimate-transport-belt#74 dead end at (17, 30) without pickup",
+   "belt bob-ultimate-transport-belt#82 dead end at (18, 30) without pickup"
+  ],
+  "ports_recorded": 32,
+  "ports_inferred": 32,
+  "port_mismatch": [],
+  "infer_notes": [
+   "input belt at x=5: items not resolved",
+   "input belt at x=6: items not resolved",
+   "input belt at x=17: items not resolved",
+   "input belt at x=18: items not resolved",
+   "input belt at x=26: items not resolved",
+   "input belt at x=32: items not resolved",
+   "input belt at x=33: items not resolved",
+   "input belt at x=39: items not resolved",
+   "input belt at x=40: items not resolved",
+   "input belt at x=46: items not resolved",
+   "input belt at x=47: items not resolved",
+   "input belt at x=53: items not resolved",
+   "input belt at x=58: items not resolved",
+   "input belt at x=64: items not resolved",
+   "input belt at x=65: items not resolved",
+   "input belt at x=71: items not resolved",
+   "input belt at x=78: items not resolved",
+   "input belt at x=84: items not resolved",
+   "input belt at x=85: items not resolved",
+   "input belt at x=91: items not resolved"
+  ]
+ }
+}

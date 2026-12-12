@@ -2,79 +2,79 @@
 
 Block areas from areas-v3.json (strip area x built/strip factor).
 
-Layout 269.0 x 227 = 61,063.0 tiles, 3 columns, wall in gap 1 at x = 96 (0 = west edge); machine tiles 6,584 (11% of the bounding box). Power plant 67 x 54 extra.
-Item belts between blocks: 87; estimated belt tiles between blocks 8,990; from the wall to blocks 4,689.
-Cost function: annealed 32,926 vs naive 3-per-column slice order 115,085 (71% lower).
+Layout 270.0 x 233 = 62,910.0 tiles, 3 columns, wall in gap 2 at x = 178 (0 = west edge); machine tiles 6,584 (10% of the bounding box). Power plant 67 x 54 extra.
+Item belts between blocks: 87; estimated belt tiles between blocks 9,232; from the wall to blocks 4,893.
+Cost function: annealed 33,951 vs naive 3-per-column slice order 118,904 (71% lower).
 
 ## Blocks
 
 | Block | Machines | Machine tiles | MW | Est. area | w x h | x, y (top left) |
 |---|---|---|---|---|---|---|
-| WOOD (col 1) | 53 | 477 | 25.4 | 1008 | 45 x 23 | 6, 2 |
-| CAB-P (col 1) | 36 | 144 | 13.0 | 1224 | 50 x 25 | 4, 33 |
-| BRD-E (col 1) | 72 | 288 | 25.9 | 1145 | 48 x 24 | 4, 66 |
-| BRD-A (col 1) | 212 | 848 | 76.3 | 3243 | 57 x 57 | 0, 98 |
-| BEC (col 1) | 91 | 364 | 32.8 | 2063 | 56 x 38 | 0, 163 |
-| CRB (col 1) | 23 | 207 | 6.9 | 468 | 31 x 16 | 13, 209 |
-| SOL (col 2) | 71 | 484 | 23.2 | 1984 | 63 x 32 | 136, 0 |
-| PE (col 2) | 26 | 104 | 9.4 | 430 | 30 x 15 | 152, 40 |
-| FIN (col 2) | 8 | 32 | 2.9 | 137 | 17 x 9 | 159, 63 |
-| BRD-X (col 2) | 54 | 216 | 19.4 | 890 | 43 x 22 | 146, 80 |
-| EC (col 2) | 109 | 436 | 39.2 | 1982 | 63 x 32 | 136, 110 |
-| BRD-P (col 2) | 100 | 400 | 36.0 | 1595 | 57 x 29 | 139, 150 |
-| CAB-T (col 2) | 90 | 360 | 32.4 | 2385 | 60 x 40 | 138, 187 |
-| NIT (col 3) | 27 | 243 | 8.1 | 546 | 24 x 24 | 239, 2 |
-| WAF (col 3) | 129 | 1161 | 61.9 | 2574 | 36 x 72 | 233, 34 |
-| PLA (col 3) | 32 | 288 | 15.4 | 800 | 35 x 24 | 234, 114 |
-| IE (col 3) | 84 | 336 | 30.2 | 1350 | 31 x 45 | 236, 146 |
-| GLS (col 3) | 24 | 196 | 7.4 | 442 | 18 x 26 | 242, 199 |
+| NIT (col 1) | 27 | 243 | 8.1 | 546 | 29 x 20 | 4, 6 |
+| PE (col 1) | 26 | 104 | 9.4 | 756 | 34 x 23 | 1, 34 |
+| WAF (col 1) | 129 | 1161 | 61.9 | 2574 | 36 x 72 | 0, 66 |
+| GLS (col 1) | 24 | 196 | 7.4 | 438 | 30 x 15 | 3, 146 |
+| PLA (col 1) | 32 | 288 | 15.4 | 800 | 24 x 35 | 6, 168 |
+| FIN (col 1) | 8 | 32 | 2.9 | 146 | 10 x 15 | 13, 212 |
+| CAB-T (col 2) | 90 | 360 | 32.4 | 2400 | 70 x 35 | 68, 0 |
+| IE (col 2) | 84 | 336 | 30.2 | 2376 | 69 x 35 | 68, 43 |
+| EC (col 2) | 109 | 436 | 39.2 | 1848 | 61 x 31 | 72, 86 |
+| BRD-X (col 2) | 54 | 216 | 19.4 | 1256 | 51 x 26 | 78, 125 |
+| BRD-P (col 2) | 100 | 400 | 36.0 | 2236 | 67 x 34 | 70, 159 |
+| SOL (col 2) | 71 | 484 | 23.2 | 1984 | 63 x 32 | 72, 201 |
+| CRB (col 3) | 23 | 207 | 6.9 | 468 | 27 x 18 | 230, 0 |
+| CAB-P (col 3) | 36 | 144 | 13.0 | 1248 | 50 x 25 | 218, 26 |
+| BRD-E (col 3) | 72 | 288 | 25.9 | 1130 | 48 x 24 | 220, 59 |
+| BEC (col 3) | 91 | 364 | 32.8 | 1152 | 48 x 24 | 220, 91 |
+| BRD-A (col 3) | 212 | 848 | 76.3 | 4168 | 53 x 79 | 217, 123 |
+| WOOD (col 3) | 53 | 477 | 25.4 | 1008 | 45 x 23 | 221, 210 |
 
 ## Belts between blocks
 
 | From | To | Item belts | Centre distance (tiles) | Items /s |
 |---|---|---|---|---|
-| BEC | BRD-A | 4 | 56 | basic-electronic-components 256 |
-| BEC | BRD-E | 6 | 104 | basic-electronic-components 416 |
-| BEC | BRD-P | 2 | 156 | basic-electronic-components 128 |
-| BEC | BRD-X | 2 | 230 | basic-electronic-components 108 |
-| BRD-A | BRD-P | 1 | 177 | advanced-circuit 32 |
-| BRD-E | BRD-A | 1 | 48 | electronic-circuit 64 |
-| BRD-E | BRD-X | 1 | 152 | electronic-circuit 40 |
-| BRD-P | BRD-X | 1 | 74 | processing-unit 6 |
-| BRD-P | FIN | 1 | 97 | processing-unit 2 |
-| BRD-X | FIN | 1 | 24 | advanced-processing-unit 2 |
-| CAB-P | BRD-A | 2 | 81 | copper-cable 128 |
+| BEC | BRD-A | 4 | 60 | basic-electronic-components 256 |
+| BEC | BRD-E | 6 | 32 | basic-electronic-components 416 |
+| BEC | BRD-P | 2 | 214 | basic-electronic-components 128 |
+| BEC | BRD-X | 2 | 176 | basic-electronic-components 108 |
+| BRD-A | BRD-P | 1 | 154 | advanced-circuit 32 |
+| BRD-E | BRD-A | 1 | 92 | electronic-circuit 64 |
+| BRD-E | BRD-X | 1 | 208 | electronic-circuit 40 |
+| BRD-P | BRD-X | 1 | 38 | processing-unit 6 |
+| BRD-P | FIN | 1 | 128 | processing-unit 2 |
+| BRD-X | FIN | 1 | 166 | advanced-processing-unit 2 |
+| CAB-P | BRD-A | 2 | 124 | copper-cable 128 |
 | CAB-P | BRD-E | 5 | 32 | copper-cable 312 |
-| CAB-P | PE | 1 | 141 | gilded-copper-cable 72 |
-| CAB-T | BEC | 3 | 164 | tinned-copper-cable 182 |
-| CAB-T | EC | 5 | 81 | tinned-copper-cable 372 |
-| CAB-T | IE | 4 | 122 | tinned-copper-cable 269 |
-| CRB | BEC | 2 | 35 | carbon 91 |
-| EC | BRD-A | 4 | 140 | electronic-components 256 |
-| EC | BRD-P | 4 | 38 | electronic-components 256 |
-| EC | BRD-X | 2 | 35 | electronic-components 108 |
-| GLS | BRD-P | 1 | 131 | fibreglass-board 32 |
-| GLS | BRD-X | 1 | 204 | fibreglass-board 18 |
-| IE | BRD-P | 3 | 88 | integrated-electronics 192 |
-| IE | BRD-X | 2 | 161 | integrated-electronics 144 |
-| NIT | PE | 1 | 117 | silicon-nitride 14 |
-| PE | BRD-X | 1 | 44 | processing-electronics 72 |
-| PLA | EC | 2 | 84 | plastic-bar 124 |
-| PLA | FIN | 1 | 142 | plastic-bar 1 |
-| PLA | GLS | 1 | 86 | plastic-bar 25 |
-| PLA | IE | 1 | 42 | plastic-bar 67 |
-| SOL | BRD-A | 1 | 250 | solder 64 |
-| SOL | BRD-E | 2 | 201 | solder 104 |
-| SOL | BRD-P | 1 | 148 | solder 64 |
-| SOL | BRD-X | 1 | 75 | solder 72 |
-| SOL | FIN | 1 | 52 | solder 5 |
-| WAF | EC | 4 | 140 | silicon-wafer 248 |
-| WAF | IE | 4 | 98 | silicon-wafer 269 |
-| WAF | NIT | 1 | 56 | silicon-powder 14 |
-| WAF | PE | 2 | 106 | silicon-wafer 86 |
-| WOOD | BRD-A | 2 | 113 | resin 32; wood 32 |
-| WOOD | BRD-E | 1 | 64 | wood 52 |
-| WOOD | SOL | 1 | 142 | resin 62 |
+| CAB-P | PE | 1 | 233 | gilded-copper-cable 72 |
+| CAB-T | BEC | 3 | 226 | tinned-copper-cable 182 |
+| CAB-T | EC | 5 | 84 | tinned-copper-cable 372 |
+| CAB-T | IE | 4 | 43 | tinned-copper-cable 269 |
+| CRB | BEC | 2 | 94 | carbon 91 |
+| EC | BRD-A | 4 | 202 | electronic-components 256 |
+| EC | BRD-P | 4 | 74 | electronic-components 256 |
+| EC | BRD-X | 2 | 36 | electronic-components 108 |
+| GLS | BRD-P | 1 | 108 | fibreglass-board 32 |
+| GLS | BRD-X | 1 | 100 | fibreglass-board 18 |
+| IE | BRD-P | 3 | 116 | integrated-electronics 192 |
+| IE | BRD-X | 2 | 78 | integrated-electronics 144 |
+| NIT | PE | 1 | 30 | silicon-nitride 14 |
+| PE | BRD-X | 1 | 177 | processing-electronics 72 |
+| PLA | EC | 2 | 170 | plastic-bar 124 |
+| PLA | FIN | 1 | 33 | plastic-bar 1 |
+| PLA | GLS | 1 | 33 | plastic-bar 25 |
+| PLA | IE | 1 | 210 | plastic-bar 67 |
+| SOL | BRD-A | 1 | 195 | solder 64 |
+| SOL | BRD-E | 2 | 286 | solder 104 |
+| SOL | BRD-P | 1 | 41 | solder 64 |
+| SOL | BRD-X | 1 | 79 | solder 72 |
+| SOL | FIN | 1 | 87 | solder 5 |
+| WAF | EC | 4 | 85 | silicon-wafer 248 |
+| WAF | IE | 4 | 126 | silicon-wafer 269 |
+| WAF | NIT | 1 | 85 | silicon-powder 14 |
+| WAF | PE | 2 | 56 | silicon-wafer 86 |
+| WOOD | BRD-A | 2 | 59 | resin 32; wood 32 |
+| WOOD | BRD-E | 1 | 150 | wood 52 |
+| WOOD | SOL | 1 | 145 | resin 62 |
 
 ## Boundary supply per block
 
@@ -101,15 +101,15 @@ Cost function: annealed 32,926 vs naive 3-per-column slice order 115,085 (71% lo
 
 | Fluid | Block | Rate /s | Tiles | Plain pipe | Pipe-to-ground chain (fluid boxes) |
 |---|---|---|---|---|---|
-| bob-ferric-chloride-solution | BRD-A | 320.0 | 125 | ok | 10 (ok) |
-| sulfuric-acid | BRD-P | 40.0 | 128 | ok | 10 (ok) |
-| bob-ferric-chloride-solution | BRD-P | 160.0 | 128 | ok | 10 (ok) |
-| bob-ferric-chloride-solution | BRD-X | 180.0 | 128 | ok | 10 (ok) |
-| bob-nitric-acid | BRD-X | 10.0 | 128 | ok | 10 (ok) |
-| water | CRB | 227.0 | 125 | ok | 10 (ok) |
-| sulfuric-acid | IE | 336.0 | 211 | too long | 16 (ok) |
-| bob-nitrogen | NIT | 180.0 | 211 | too long | 16 (ok) |
-| sulfuric-acid | PE | 144.0 | 128 | ok | 10 (ok) |
-| petroleum-gas | PLA | 2172.0 | 211 | too long | 16 (ok) |
-| bob-chlorine | PLA | 1086.0 | 211 | too long | 16 (ok) |
-| heavy-oil | WOOD | 889.0 | 125 | ok | 10 (ok) |
+| bob-ferric-chloride-solution | BRD-A | 320.0 | 124 | ok | 10 (ok) |
+| sulfuric-acid | BRD-P | 40.0 | 133 | ok | 10 (ok) |
+| bob-ferric-chloride-solution | BRD-P | 160.0 | 133 | ok | 10 (ok) |
+| bob-ferric-chloride-solution | BRD-X | 180.0 | 133 | ok | 10 (ok) |
+| bob-nitric-acid | BRD-X | 10.0 | 133 | ok | 10 (ok) |
+| water | CRB | 227.0 | 124 | ok | 10 (ok) |
+| sulfuric-acid | IE | 336.0 | 133 | ok | 10 (ok) |
+| bob-nitrogen | NIT | 180.0 | 218 | too long | 18 (ok) |
+| sulfuric-acid | PE | 144.0 | 218 | too long | 18 (ok) |
+| petroleum-gas | PLA | 2172.0 | 218 | too long | 18 (ok) |
+| bob-chlorine | PLA | 1086.0 | 218 | too long | 18 (ok) |
+| heavy-oil | WOOD | 889.0 | 124 | ok | 10 (ok) |

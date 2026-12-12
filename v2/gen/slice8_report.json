@@ -1,0 +1,424 @@
+{
+ "robot_brain_4": {
+  "recipe": "bob-robot-brain-4",
+  "machines": 5,
+  "pairs": [
+   [
+    3,
+    2
+   ]
+  ],
+  "belts_in": {
+   "A": "bob-solder",
+   "B": [
+    "processing-unit",
+    "bob-advanced-processing-unit"
+   ],
+   "C": "bob-module-case"
+  },
+  "fluid": null,
+  "crafts_per_machine": 0.2,
+  "crafts_per_s": 1.0,
+  "crafts_needed": 1.0,
+  "margin": 0.0,
+  "product": "bob-robot-brain-4",
+  "product_per_s_full": 1.0,
+  "product_per_s_need": 1.0,
+  "inputs_per_s_full": {
+   "processing-unit": 2.0,
+   "bob-solder": 5.0,
+   "bob-advanced-processing-unit": 2.0,
+   "bob-module-case": 1.0
+  },
+  "bbox": [
+   14,
+   7
+  ],
+  "bbox_tiles": 98,
+  "machine_tiles": 20,
+  "tiles_per_machine": 19.6,
+  "belts": 42,
+  "fast": 10,
+  "long_fast": 10,
+  "express": 0,
+  "long_express": 0,
+  "poles": 1,
+  "wires": 0,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 1.8,
+  "inserter_mw_full_duty": 0.49,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "bob-solder"
+    ],
+    "machines": 5,
+    "load": {
+     "bob-solder": 5.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "processing-unit",
+     "bob-advanced-processing-unit"
+    ],
+    "machines": 5,
+    "load": {
+     "processing-unit": 2.0,
+     "bob-advanced-processing-unit": 2.0
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "bob-module-case"
+    ],
+    "machines": 3,
+    "load": {
+     "bob-module-case": 0.6
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-robot-brain-4"
+    ],
+    "machines": 3,
+    "load": {
+     "far lane": 0.4,
+     "near lane": 0.2
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "C",
+    "items": [
+     "bob-module-case"
+    ],
+    "machines": 2,
+    "load": {
+     "bob-module-case": 0.4
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-robot-brain-4"
+    ],
+    "machines": 2,
+    "load": {
+     "far lane": 0.2,
+     "near lane": 0.2
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 42,
+   "belt_groups": 6,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 6,
+   "pipe_networks_with_machines": 0,
+   "inserters": 20
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-solder"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "processing-unit",
+     "bob-advanced-processing-unit"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "bob-module-case"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 13,
+    "y": 0,
+    "items": [
+     "bob-module-case"
+    ],
+    "belt": "C",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 1,
+    "y": 6,
+    "items": [
+     "bob-robot-brain-4"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 6,
+    "items": [
+     "bob-robot-brain-4"
+    ],
+    "belt": "O",
+    "column_machines": null
+   }
+  ]
+ },
+ "module_case": {
+  "recipe": "bob-module-case",
+  "machines": 3,
+  "pairs": [
+   [
+    2,
+    1
+   ]
+  ],
+  "belts_in": {
+   "A": "plastic-bar",
+   "B": "steel-plate",
+   "C": null
+  },
+  "fluid": null,
+  "crafts_per_machine": 0.4,
+  "crafts_per_s": 1.2,
+  "crafts_needed": 1.0,
+  "margin": 0.2,
+  "product": "bob-module-case",
+  "product_per_s_full": 1.2,
+  "product_per_s_need": 1.0,
+  "inputs_per_s_full": {
+   "plastic-bar": 1.2,
+   "steel-plate": 1.2
+  },
+  "bbox": [
+   12,
+   4
+  ],
+  "bbox_tiles": 48,
+  "machine_tiles": 12,
+  "tiles_per_machine": 16.0,
+  "belts": 16,
+  "fast": 6,
+  "long_fast": 3,
+  "express": 0,
+  "long_express": 0,
+  "poles": 2,
+  "wires": 1,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 1.08,
+  "inserter_mw_full_duty": 0.22,
+  "flows": [
+   {
+    "pair": 0,
+    "belt": "A",
+    "items": [
+     "plastic-bar"
+    ],
+    "machines": 3,
+    "load": {
+     "plastic-bar": 1.2
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "B",
+    "items": [
+     "steel-plate"
+    ],
+    "machines": 3,
+    "load": {
+     "steel-plate": 1.2
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-module-case"
+    ],
+    "machines": 2,
+    "load": {
+     "far lane": 0.4,
+     "near lane": 0.4
+    }
+   },
+   {
+    "pair": 0,
+    "belt": "O",
+    "items": [
+     "bob-module-case"
+    ],
+    "machines": 1,
+    "load": {
+     "far lane": 0.4,
+     "near lane": 0.0
+    }
+   }
+  ],
+  "flow_errors": [],
+  "fluid_feed_errors": [],
+  "fluid_ports": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "one_lane_groups": [
+    "bob-ultimate-transport-belt#13"
+   ],
+   "belt_pieces": 16,
+   "belt_groups": 4,
+   "one_lane_fills": 1,
+   "open_belt_ends_out_of_blueprint": 4,
+   "pipe_networks_with_machines": 0,
+   "inserters": 9
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 5,
+    "y": 0,
+    "items": [
+     "plastic-bar"
+    ],
+    "belt": "A",
+    "column_machines": null
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "steel-plate"
+    ],
+    "belt": "B",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 3,
+    "items": [
+     "bob-module-case"
+    ],
+    "belt": "O",
+    "column_machines": null
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 11,
+    "y": 3,
+    "items": [
+     "bob-module-case"
+    ],
+    "belt": "O",
+    "column_machines": null
+   }
+  ]
+ },
+ "_total": {
+  "machines": 8,
+  "bbox_tiles_sum": 146,
+  "machine_tiles": 32,
+  "machine_mw": 2.88,
+  "inserter_mw_full_duty": 0.71,
+  "belts": 58,
+  "inserters": 29,
+  "poles": 3,
+  "pipes": 0,
+  "wires": 2,
+  "whole_bbox": [
+   28,
+   7
+  ],
+  "whole_pole_networks": "one network",
+  "whole_errors": {
+   "validate": [],
+   "power": [],
+   "connect": [],
+   "fluid": []
+  },
+  "whole_warnings": []
+ },
+ "_harness": {
+  "entities": 115,
+  "sources": 6,
+  "sinks": 4,
+  "counts": {
+   "bob-ultimate-transport-belt": 58,
+   "bob-electronics-machine-3": 8,
+   "fast-inserter": 16,
+   "long-fast-inserter": 13,
+   "bob-medium-electric-pole-4": 6,
+   "ee-infinity-loader": 6,
+   "mdrn-ultimate-loader": 4,
+   "void-chest": 4
+  },
+  "notes": [],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings_count": 2,
+  "connect_warnings_first": [
+   "belt bob-ultimate-transport-belt#7 dead end at (6, 7) without pickup",
+   "belt bob-ultimate-transport-belt#28 dead end at (13, 7) without pickup"
+  ],
+  "ports_recorded": 10,
+  "ports_inferred": 10,
+  "port_mismatch": [],
+  "infer_notes": [
+   "input belt at x=0: items not resolved",
+   "input belt at x=6: items not resolved",
+   "input belt at x=7: items not resolved",
+   "input belt at x=13: items not resolved",
+   "input belt at x=21: items not resolved",
+   "input belt at x=22: items not resolved"
+  ]
+ }
+}

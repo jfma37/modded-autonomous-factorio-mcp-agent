@@ -77,3 +77,33 @@ def test_fluid_port_and_mixing():
     r = run(m1, m2, *pipes)
     assert has(r['errors'], 'mixes fluids')
     assert not has(run(m1, *pipes[:1])['errors'], 'has no pipe')
+
+# ---- loaders, merges, pipe-to-ground reach, lane overload (added with slices 5-8)
+P['ldr'] = dict(_type='loader-1x1'); S['ldr'] = (1, 1)
+for _md in (11, 27):
+    P[f'ptg{_md}'] = dict(_type='pipe-to-ground', fluid_box=dict(pipe_connections=[dict(connection_type='underground', max_underground_distance=_md)]))
+    S[f'ptg{_md}'] = (1, 1)
+
+def test_input_loader_is_a_sink():
+    chain = [belt(.5, .5), belt(1.5, .5), belt(2.5, .5)]
+    assert has(run(*chain, far())['warnings'], 'dead end')
+    assert not has(run(*chain, dict(name='ldr', x=3.5, y=.5, direction=4, type='input'), far())['warnings'], 'dead end')
+
+def test_output_loader_is_a_source():
+    rest = [belt(1.5, .5), belt(2.5, .5), dict(name='ins', x=2.5, y=1.5, direction=0), dict(name='mach', x=3, y=3, recipe='r'), far()]
+    assert not has(run_strict(dict(name='ldr', x=.5, y=.5, direction=4, type='output'), *rest)['warnings'], 'never fed')
+    assert has(run_strict(dict(name='pipe', x=.5, y=.5), *rest)['warnings'], 'never fed')
+
+def test_pipe_to_ground_reach_from_prototype():
+    def net(kind, k):
+        m1 = dict(name='mach', x=0, y=0, recipe='wa'); m2 = dict(name='mach', x=2 + k, y=0, recipe='oi')
+        return run(m1, m2, dict(name='pipe', x=.5, y=-1.5), dict(name=kind, x=1.5, y=-1.5, direction=12),
+                   dict(name=kind, x=1.5 + k, y=-1.5, direction=4), dict(name='pipe', x=2.5 + k, y=-1.5))
+    assert has(net('ptg27', 20)['errors'], 'mixes fluids')      # 20 tiles: joined by the long pipe-to-ground
+    assert not has(net('ptg11', 20)['errors'], 'mixes fluids')  # too far for the plain one
+    assert has(net('ptg11', 10)['errors'], 'mixes fluids')
+
+def test_lane_overload_warning():
+    es = [dict(name='mach', x=1, y=3, recipe='r'), dict(name='ins', x=.5, y=4.5, direction=0), belt(.5, 5.5), belt(1.5, 5.5), belt(2.5, 5.5), far()]
+    assert has(run(*es, rates={'r': 40.0})['warnings'], 'over 80%')
+    assert not has(run(*es, rates={'r': 20.0})['warnings'], 'over 80%')

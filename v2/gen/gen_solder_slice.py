@@ -18,6 +18,8 @@ sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
 from tesi.connect import check, load_protos
+from tesi.wires import load_wire_reach, wire_poles, validate_wires          # copper wires in the blueprint (slice 3 game test: a script import leaves poles unwired)
+reach = load_wire_reach(a.all_items)
 FURN, MACH = 'bob-electric-chemical-mixing-furnace-2', 'bob-electronics-machine-3'
 BELT, POLE = 'bob-ultimate-transport-belt', 'bob-medium-electric-pole-4'
 FAST, LFAST = 'fast-inserter', 'long-fast-inserter'
@@ -69,7 +71,7 @@ sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply
 rates = {'bob-solder-alloy': protos[FURN]['crafting_speed'] / recipes['bob-solder-alloy'].get('energy_required', .5),
          'bob-solder': protos[MACH]['crafting_speed'] / recipes['bob-solder'].get('energy_required', .5)}
 bp = build(a.pairs)
-e1 = validate(bp, sizes); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE); r = check(bp, protos, sizes, recipes, rates)
+e1 = validate(bp, sizes); bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach); r = check(bp, protos, sizes, recipes, rates)
 ents = bp['blueprint']['entities']; cnt = {}
 for e in ents: cnt[e['name']] = cnt.get(e['name'], 0) + 1
 xs = [x for e in ents for x in (e['position']['x'] - sizes[e['name']][0] / 2, e['position']['x'] + sizes[e['name']][0] / 2)]

@@ -1,54 +1,53 @@
 # Floorplan v3: the two floorplans reconciled, wall with measured pipe lines (2026-12-12)
 
-Offline design, nothing is placed in the game. Rebuild from the repo root: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json` (merged.json is not committed), then `cd v2/floorplan && python3 areas.py && python3 floorplan.py --areas areas-v3.json --pipecap 2172 --lam 0.3 --seed 11 --iters 400000 --agg --out floorplan-v3 && python3 make_doc_v3.py`, then `cd ../gen && python3 gen_wall.py --floorplan ../floorplan/floorplan-v3.json --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out wall_v3 --pipecap 2172`. Slices 1a, 1b, 2 (solder), 3 (wafers, powder) and 4 (resin, synthetic wood, plastic, glass, silicon nitride, carbon) are included as built blocks.
+Offline design, nothing is placed in the game. Rebuild from the repo root: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json` (merged.json is not committed), then `cd v2/floorplan && python3 areas.py && python3 floorplan.py --areas areas-v3.json --pipecap 2172 --lam 0.3 --seed 11 --iters 400000 --agg --out floorplan-v3 && python3 make_doc_v3.py`, then `cd ../gen && python3 gen_wall.py --floorplan ../floorplan/floorplan-v3.json --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out wall_v3 --pipecap 2172`. All 18 blocks are built (slices 1a to 8, final assembly not yet placed): every block size below is a real generated bounding box, no estimate.
 
 ## 1. Result
 
-- Bounding box **269 x 227 = 61,063 tiles** (-37% against my first estimate of 97,528 and -48% against the PC session's strip floorplan of 118,104). The power plant (67 x 54) comes on top of all three.
-- Machines cover 11% of the box, block outlines 41%; the rest is corridors for 87 item belts between blocks (8,990 belt tiles) plus 4,689 belt tiles from the wall to the blocks (straight-line estimates).
-- Wall: 35 item belts + 12 fluid lines (was 35 + 15), 458 entities, 22 x 42 tiles, 0 validator errors. It sits in gap 1 of 4 (gap 0 = west edge, x = 96), an inner gap as in every search so far.
+- Bounding box **270 x 233 = 62,910 tiles** (-35% against my first estimate of 97,528 and -47% against the PC session's strip floorplan of 118,104). The power plant (67 x 54) comes on top of all three.
+- Machines cover 10% of the box, block outlines 43%; the rest is corridors for 87 item belts between blocks (9,232 belt tiles) plus 4,893 belt tiles from the wall to the blocks (straight-line estimates).
+- Wall: 35 item belts + 12 fluid lines (was 35 + 15), 458 entities, 22 x 42 tiles, 0 validator errors. It sits in gap 2 of 4 (gap 0 = west edge, x = 178), an inner gap as in every search so far.
 
 ## 2. How the two floorplans were reconciled
 
 | | PC session v0 | My first estimate | v3 (this) |
 |---|---|---|---|
-| Block size from | 76 strips, each 2 machine rows around a centre of at most 3 belts | machine tiles x 7.2 | the same strips x a built/strip factor, measured on the generated slices (1a, 1b, 2, 3, 4) |
+| Block size from | 76 strips, each 2 machine rows around a centre of at most 3 belts | machine tiles x 7.2 | the real bounding boxes of the generated slices 1a to 8 |
 | Global arrangement | 9 dependency bands side by side, strips stacked in one column per band | 18 blocks in 3 columns, annealed, wall as an inner gap | the same annealing on the v3 sizes |
-| Bounding box | 266 x 444 = 118,104 | 334 x 292 = 97,528 | 269 x 227 = 61,063 |
+| Bounding box | 266 x 444 = 118,104 | 334 x 292 = 97,528 | 270 x 233 = 62,910 |
 | Pipes | one pipe per fluid (from a tank test that cannot measure flow) | 15 lines at a placeholder 1000 /s | 12 lines at the tested 2,172 /s, long runs as pipe-to-ground chains |
 
 Findings:
 
 - The PC strip construction is reproduced exactly by `strips.py` (76 strips, 20,526 strip tiles, 6,568 machine tiles).
-- **Built outline over strip area** is 1.68 (slice 1a, 2,385 vs 1,420), 2.34 (slice 1b, 1,224 vs 524), 1.44 (slice 2, 1,984 vs 1,380), 0.90 (slice 3, 2,574 vs 2,859), 1.04 (slice 4, 800 vs 768), 0.86 (slice 4, 1,008 vs 1,173), 0.93 (slice 4, 546 vs 588), 0.93 (slice 4, 468 vs 504), 1.00 (slice 4 (glass only, fibreglass board estimated), 390 vs 390); together 1.19. The strips leave out poles, crossing belts and cell gaps, but they also assume a wide centre and two output belts per side, so the factor depends on the cell design: the machine columns with one input belt or one pipe per machine (slices 3 and 4) come in at 0.86 to 1.04 of the strip estimate, the solder slice at 1.44, the cable cells need 1.7 to 2.3 times. The built slices hold 480 of 1,240 machines (39%).
-- The blocks still to build (components and boards, 760 of the 1,240 machines) take several input items per machine, like the cable cells, so their true factor is probably above 1.18: treat 1.18 as the low end and the sensitivity below as the realistic range.
-- With that factor the blocks add up to 24,266 tiles (3.69 per machine tile) instead of 47,376 (7.2): about 49% smaller than my first estimate, not 3x smaller.
+- **Built outline over strip area** is 1.69 (slice 1a, 2,400 vs 1,420), 2.38 (slice 1b, 1,248 vs 524), 1.44 (slice 2, 1,984 vs 1,380), 0.90 (slice 3, 2,574 vs 2,859), 1.04 (slice 4, 800 vs 768), 0.86 (slice 4, 1,008 vs 1,173), 0.93 (slice 4, 546 vs 588), 0.93 (slice 4, 468 vs 504), 1.01 (slices 4 + 6, 438 vs 434), 0.66 (slice 5, 1,152 vs 1,748), 1.10 (slice 5, 1,848 vs 1,680), 2.08 (slice 5, 2,376 vs 1,144), 2.08 (slice 5, 756 vs 364), 1.17 (slices 6 + 7, 1,130 vs 970), 1.52 (slices 6 + 7, 4,168 vs 2,748), 1.65 (slices 6 + 7, 2,236 vs 1,352), 1.67 (slices 6 + 7, 1,256 vs 754), 1.26 (slice 8, 146 vs 116); together 1.29. The strips leave out poles, crossing belts and cell gaps, but they also assume a wide centre and two output belts per side, so the factor depends on the cell design: columns with one input belt or one pipe per machine come in below the strip estimate (wafers, slice 4, basic components 0.66), cells with 3 input belts and a fluid trunk need 1.5 to 2.4 times.
+- The blocks add up to 26,534 tiles (4.03 per machine tile) instead of 47,376 (7.2 per machine tile) in my first estimate.
+- Not in the box yet: the hand-over modules between slices (32 splitter distributors, about 2,401 tiles, and the lane packers, see `v2/handover/handover-plan.md`). They sit in the corridors, which are straight-line estimates here; placing them is final assembly.
 - The big difference between the two floorplans is the arrangement, not the blocks: the PC bands leave 83% of the box empty because each band is one tall column (up to 444 tiles), while the annealed arrangement packs the same blocks into 3 columns.
-- Sensitivity to the one calibrated number: factor 1.0 (strips exactly as drawn) gives 57,760 tiles, 1.18 gives 61,063, 2.34 (the worst slice) gives 82,063.
 - Inserter counts differ by method, not by design: the PC counts 3,131 (two items sharing a belt share one inserter), my budget 4,220 (one set per port). Power at the design duty 500.4 MW exact / 561.8 MW worst case is the PC figure and is used for the plant.
 
 ## 3. Blocks
 
 | Block | Machines | Footprint (tiles) | w x h | x, y | Basis |
 |---|---|---|---|---|---|
-| WOOD (col 1) | 53 | 1,008 | 45 x 23 | 6, 2 | built slice 4 |
-| CAB-P (col 1) | 36 | 1,224 | 50 x 25 | 4, 33 | built slice 1b |
-| BRD-E (col 1) | 72 | 1,145 | 48 x 24 | 4, 66 | strip x 1.18 |
-| BRD-A (col 1) | 212 | 3,243 | 57 x 57 | 0, 98 | strip x 1.18 |
-| BEC (col 1) | 91 | 2,063 | 56 x 38 | 0, 163 | strip x 1.18 |
-| CRB (col 1) | 23 | 468 | 31 x 16 | 13, 209 | built slice 4 |
-| SOL (col 2) | 71 | 1,984 | 63 x 32 | 136, 0 | built slice 2 |
-| PE (col 2) | 26 | 430 | 30 x 15 | 152, 40 | strip x 1.18 |
-| FIN (col 2) | 8 | 137 | 17 x 9 | 159, 63 | strip x 1.18 |
-| BRD-X (col 2) | 54 | 890 | 43 x 22 | 146, 80 | strip x 1.18 |
-| EC (col 2) | 109 | 1,982 | 63 x 32 | 136, 110 | strip x 1.18 |
-| BRD-P (col 2) | 100 | 1,595 | 57 x 29 | 139, 150 | strip x 1.18 |
-| CAB-T (col 2) | 90 | 2,385 | 60 x 40 | 138, 187 | built slice 1a |
-| NIT (col 3) | 27 | 546 | 24 x 24 | 239, 2 | built slice 4 |
-| WAF (col 3) | 129 | 2,574 | 36 x 72 | 233, 34 | built slice 3 |
-| PLA (col 3) | 32 | 800 | 35 x 24 | 234, 114 | built slice 4 |
-| IE (col 3) | 84 | 1,350 | 31 x 45 | 236, 146 | strip x 1.18 |
-| GLS (col 3) | 24 | 442 | 18 x 26 | 242, 199 | built slice 4 (glass only, fibreglass board estimated) |
+| NIT (col 1) | 27 | 546 | 29 x 20 | 4, 6 | built slice 4 |
+| PE (col 1) | 26 | 756 | 34 x 23 | 1, 34 | built slice 5 |
+| WAF (col 1) | 129 | 2,574 | 36 x 72 | 0, 66 | built slice 3 |
+| GLS (col 1) | 24 | 438 | 30 x 15 | 3, 146 | built slices 4 + 6 |
+| PLA (col 1) | 32 | 800 | 24 x 35 | 6, 168 | built slice 4 |
+| FIN (col 1) | 8 | 146 | 10 x 15 | 13, 212 | built slice 8 |
+| CAB-T (col 2) | 90 | 2,400 | 70 x 35 | 68, 0 | built slice 1a |
+| IE (col 2) | 84 | 2,376 | 69 x 35 | 68, 43 | built slice 5 |
+| EC (col 2) | 109 | 1,848 | 61 x 31 | 72, 86 | built slice 5 |
+| BRD-X (col 2) | 54 | 1,256 | 51 x 26 | 78, 125 | built slices 6 + 7 |
+| BRD-P (col 2) | 100 | 2,236 | 67 x 34 | 70, 159 | built slices 6 + 7 |
+| SOL (col 2) | 71 | 1,984 | 63 x 32 | 72, 201 | built slice 2 |
+| CRB (col 3) | 23 | 468 | 27 x 18 | 230, 0 | built slice 4 |
+| CAB-P (col 3) | 36 | 1,248 | 50 x 25 | 218, 26 | built slice 1b |
+| BRD-E (col 3) | 72 | 1,130 | 48 x 24 | 220, 59 | built slices 6 + 7 |
+| BEC (col 3) | 91 | 1,152 | 48 x 24 | 220, 91 | built slice 5 |
+| BRD-A (col 3) | 212 | 4,168 | 53 x 79 | 217, 123 | built slices 6 + 7 |
+| WOOD (col 3) | 53 | 1,008 | 45 x 23 | 221, 210 | built slice 4 |
 
 ## 4. Boundary wall (measured pipe lines)
 
@@ -82,18 +81,18 @@ Item belts are 35 where the minimum from the totals is 31: each consumer block g
 
 | Fluid | Block | Rate /s | Tiles | Plain pipe (tested up to 185 boxes) | Pipe-to-ground boxes |
 |---|---|---|---|---|---|
-| bob-ferric-chloride-solution | BRD-A | 320 | 125 | ok | 10 |
-| sulfuric-acid | BRD-P | 40 | 128 | ok | 10 |
-| bob-ferric-chloride-solution | BRD-P | 160 | 128 | ok | 10 |
-| bob-ferric-chloride-solution | BRD-X | 180 | 128 | ok | 10 |
-| bob-nitric-acid | BRD-X | 10 | 128 | ok | 10 |
-| water | CRB | 227 | 125 | ok | 10 |
-| sulfuric-acid | IE | 336 | 211 | too long | 16 |
-| bob-nitrogen | NIT | 180 | 211 | too long | 16 |
-| sulfuric-acid | PE | 144 | 128 | ok | 10 |
-| petroleum-gas | PLA | 2172 | 211 | too long | 16 |
-| bob-chlorine | PLA | 1086 | 211 | too long | 16 |
-| heavy-oil | WOOD | 889 | 125 | ok | 10 |
+| bob-ferric-chloride-solution | BRD-A | 320 | 124 | ok | 10 |
+| sulfuric-acid | BRD-P | 40 | 133 | ok | 10 |
+| bob-ferric-chloride-solution | BRD-P | 160 | 133 | ok | 10 |
+| bob-ferric-chloride-solution | BRD-X | 180 | 133 | ok | 10 |
+| bob-nitric-acid | BRD-X | 10 | 133 | ok | 10 |
+| water | CRB | 227 | 124 | ok | 10 |
+| sulfuric-acid | IE | 336 | 133 | ok | 10 |
+| bob-nitrogen | NIT | 180 | 218 | too long | 18 |
+| sulfuric-acid | PE | 144 | 218 | too long | 18 |
+| petroleum-gas | PLA | 2172 | 218 | too long | 18 |
+| bob-chlorine | PLA | 1086 | 218 | too long | 18 |
+| heavy-oil | WOOD | 889 | 124 | ok | 10 |
 
 Petroleum gas is at exactly the tested rate (2,172 /s), so it has no margin; the first real plastic block should be watched.
 
@@ -105,8 +104,7 @@ Petroleum gas is at exactly the tested rate (2,172 /s), so it has no margin; the
 
 ## 6. Still estimate or open
 
-- Block sizes: the factor 1.18 comes from 9 of 18 blocks; every new slice we generate replaces an estimate with a real outline (order in `new-testworld-foundation.md`).
-- Strips are not yet validated at entity level (belts, pipes, inserters inside a strip); only the generated slices are.
+- Block sizes: all 18 of 18 blocks are real generated outlines; none is tested in the game yet except slice 3 (wafers, passed).
 - Belt tiles are straight-line distances between block centres, not routed.
 - Wall to plant connection and the plant position next to the wall are not placed in this plan.
 - Pipe throughput has no real maximum yet; a pump-fed test with a growing consumer count and a bisect of the 400-box cutoff would give one.

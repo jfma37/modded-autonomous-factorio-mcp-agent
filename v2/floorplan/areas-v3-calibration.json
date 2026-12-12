@@ -1,15 +1,15 @@
 {
  "real": {
   "CAB-T": {
-   "built_bbox": 2385,
+   "built_bbox": 2400,
    "strip_area": 1420,
-   "ratio": 1.68,
+   "ratio": 1.69,
    "machines_in_model": 89
   },
   "CAB-P": {
-   "built_bbox": 1224,
+   "built_bbox": 1248,
    "strip_area": 524,
-   "ratio": 2.336,
+   "ratio": 2.382,
    "machines_in_model": 36
   },
   "SOL": {
@@ -49,17 +49,71 @@
    "machines_in_model": 23
   },
   "GLS": {
-   "built_bbox": 390,
-   "strip_area": 390,
-   "ratio": 1.0,
+   "built_bbox": 438,
+   "strip_area": 434,
+   "ratio": 1.009,
    "machines_in_model": 24
+  },
+  "BEC": {
+   "built_bbox": 1152,
+   "strip_area": 1748,
+   "ratio": 0.659,
+   "machines_in_model": 91
+  },
+  "EC": {
+   "built_bbox": 1848,
+   "strip_area": 1680,
+   "ratio": 1.1,
+   "machines_in_model": 109
+  },
+  "IE": {
+   "built_bbox": 2376,
+   "strip_area": 1144,
+   "ratio": 2.077,
+   "machines_in_model": 84
+  },
+  "PE": {
+   "built_bbox": 756,
+   "strip_area": 364,
+   "ratio": 2.077,
+   "machines_in_model": 26
+  },
+  "BRD-E": {
+   "built_bbox": 1130,
+   "strip_area": 970,
+   "ratio": 1.165,
+   "machines_in_model": 72
+  },
+  "BRD-A": {
+   "built_bbox": 4168,
+   "strip_area": 2748,
+   "ratio": 1.517,
+   "machines_in_model": 212
+  },
+  "BRD-P": {
+   "built_bbox": 2236,
+   "strip_area": 1352,
+   "ratio": 1.654,
+   "machines_in_model": 100
+  },
+  "BRD-X": {
+   "built_bbox": 1256,
+   "strip_area": 754,
+   "ratio": 1.666,
+   "machines_in_model": 54
+  },
+  "FIN": {
+   "built_bbox": 146,
+   "strip_area": 116,
+   "ratio": 1.259,
+   "machines_in_model": 8
   }
  },
- "kappa_together": 1.185,
- "kappa_used": 1.18,
- "machines_calibrated": 480,
+ "kappa_together": 1.293,
+ "kappa_used": 1.29,
+ "machines_calibrated": 1240,
  "machines_total": 1240,
- "block_total": 24266,
+ "block_total": 26534,
  "strip_total": 20526,
- "per_machine_tile": 3.69
+ "per_machine_tile": 4.03
 }
