@@ -51,7 +51,7 @@ Findings:
 
 ## 4. Boundary wall (measured pipe lines)
 
-Fluid line capacity 2,172 /s is a **tested value, not a measured maximum**: 32 bob-chemical-plant-4 on plastic-bar ran at full rate with 2,172 petroleum gas + 1,086 chlorine /s through one supply line of up to 185 pipes. Segments with about 400 or more fluid boxes stopped every plant (cause unknown). Rule used here: every wall fluid line is one infinity pipe; runs longer than the tested 185 boxes are built as copper-tungsten pipe-to-ground chains (27 tiles per pair, 2 fluid boxes).
+Fluid line capacity 2,172 /s is a **tested value, not a measured maximum**: 32 bob-chemical-plant-4 on plastic-bar ran at full rate with 2,172 petroleum gas + 1,086 chlorine /s through one supply line of up to 185 pipes. Segments with about 400 or more fluid boxes stopped every plant: most likely the game segment limit (`max_pipeline_extent`, 320 tiles in Factorio 2, shown as overextended), which a pump resets (see the table below). Rule used here: every wall fluid line is one infinity pipe; runs longer than the tested 185 boxes are built as copper-tungsten pipe-to-ground chains (27 tiles per pair, 2 fluid boxes).
 
 | Item | Wall lines | Kind |
 |---|---|---|
@@ -79,20 +79,22 @@ Item belts are 35 where the minimum from the totals is 31: each consumer block g
 
 ### Fluid runs from the wall (straight-line estimate)
 
-| Fluid | Block | Rate /s | Tiles | Plain pipe (tested up to 185 boxes) | Pipe-to-ground boxes |
-|---|---|---|---|---|---|
-| bob-ferric-chloride-solution | BRD-A | 320 | 124 | ok | 10 |
-| sulfuric-acid | BRD-P | 40 | 133 | ok | 10 |
-| bob-ferric-chloride-solution | BRD-P | 160 | 133 | ok | 10 |
-| bob-ferric-chloride-solution | BRD-X | 180 | 133 | ok | 10 |
-| bob-nitric-acid | BRD-X | 10 | 133 | ok | 10 |
-| water | CRB | 227 | 124 | ok | 10 |
-| sulfuric-acid | IE | 336 | 133 | ok | 10 |
-| bob-nitrogen | NIT | 180 | 218 | too long | 18 |
-| sulfuric-acid | PE | 144 | 218 | too long | 18 |
-| petroleum-gas | PLA | 2172 | 218 | too long | 18 |
-| bob-chlorine | PLA | 1086 | 218 | too long | 18 |
-| heavy-oil | WOOD | 889 | 124 | ok | 10 |
+Segment extent = wall height + run + block height, an upper bound for one fluid segment from the wall's infinity pipe to the last machine. The game marks a segment longer than 320 tiles (`max_pipeline_extent`) as overextended; Joseph's rule (2026-12-12): there, put a 4,800 /s pump (`bob-pump-4`, 80 per tick, 75 kW) in the line, which starts a new segment. The validator (`connect.py`) warns on any segment over the limit.
+
+| Fluid | Block | Rate /s | Tiles | Plain pipe (tested up to 185 boxes) | Pipe-to-ground boxes | Segment extent | Pumps |
+|---|---|---|---|---|---|---|---|
+| bob-ferric-chloride-solution | BRD-A | 320 | 124 | ok | 10 | 245 | 0 |
+| sulfuric-acid | BRD-P | 40 | 133 | ok | 10 | 209 | 0 |
+| bob-ferric-chloride-solution | BRD-P | 160 | 133 | ok | 10 | 209 | 0 |
+| bob-ferric-chloride-solution | BRD-X | 180 | 133 | ok | 10 | 201 | 0 |
+| bob-nitric-acid | BRD-X | 10 | 133 | ok | 10 | 201 | 0 |
+| water | CRB | 227 | 124 | ok | 10 | 184 | 0 |
+| sulfuric-acid | IE | 336 | 133 | ok | 10 | 210 | 0 |
+| bob-nitrogen | NIT | 180 | 218 | too long | 18 | 280 | 0 |
+| sulfuric-acid | PE | 144 | 218 | too long | 18 | 283 | 0 |
+| petroleum-gas | PLA | 2172 | 218 | too long | 18 | 295 | 0 |
+| bob-chlorine | PLA | 1086 | 218 | too long | 18 | 295 | 0 |
+| heavy-oil | WOOD | 889 | 124 | ok | 10 | 189 | 0 |
 
 Petroleum gas is at exactly the tested rate (2,172 /s), so it has no margin; the first real plastic block should be watched.
 
@@ -107,4 +109,4 @@ Petroleum gas is at exactly the tested rate (2,172 /s), so it has no margin; the
 - Block sizes: all 18 of 18 blocks are real generated outlines; none is tested in the game yet except slice 3 (wafers, passed).
 - Belt tiles are straight-line distances between block centres, not routed.
 - Wall to plant connection and the plant position next to the wall are not placed in this plan.
-- Pipe throughput has no real maximum yet; a pump-fed test with a growing consumer count and a bisect of the 400-box cutoff would give one.
+- Pipe throughput has no real maximum yet; part C of `slices-game-test.md` measures the overextended limit and the flow through a pump-split line.

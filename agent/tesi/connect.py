@@ -249,13 +249,14 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
         for vx, vy in DIRV.values():
             n = tile_pipe.get((tl[0] + vx, tl[1] + vy))
             if n is not None and n is not e and opens(e, (tl[0] + vx, tl[1] + vy)) and opens(n, tl): pjoin(e, n)
+    ptg_pairs = []
     for e in ents:
         if ty(e) == 'pipe-to-ground':
             ud = (e.get('direction', 0) + 8) % 16; vx, vy = DIRV[ud]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
             md = next((c.get('max_underground_distance', 11) for c in protos[e['name']].get('fluid_box', {}).get('pipe_connections', []) if c.get('connection_type') == 'underground'), 11)
             for k in range(1, md + 1):                                     # prototype reach: 11 plain (10 tiles between), 27 copper-tungsten
                 o = tile_pipe.get((x + vx * k, y + vy * k))
-                if o is not None and ty(o) == 'pipe-to-ground' and (o.get('direction', 0) + 8) % 16 == OPP[ud]: pjoin(e, o); break
+                if o is not None and ty(o) == 'pipe-to-ground' and (o.get('direction', 0) + 8) % 16 == OPP[ud]: pjoin(e, o); ptg_pairs.append((e, o)); break
     net = {}
     for m, tl, fl in fluid_port:
         pe = tile_pipe.get(tl)
@@ -263,6 +264,28 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
     for k, fs in net.items():
         if len(fs) > 1: errs.append(f"pipe network mixes fluids {sorted(fs)}")
     info['pipe_networks_with_machines'] = len(net)
+    # ---- fluid segment extent (game: "overextended"). Pumps split segments; the limit is the prototype's max_pipeline_extent (Factorio 2 default 320).
+    # Joseph's rule (2026-12-12): where a line is overextended, put a 4,800 /s pump (bob-pump-4, 80 per tick) in it.
+    spar = {id(e): id(e) for e in ents if ty(e) in PIPES and ty(e) != 'pump'}
+    def sf(x):
+        while spar[x] != x: spar[x] = spar[spar[x]]; x = spar[x]
+        return x
+    for tl, e in tile_pipe.items():
+        if ty(e) == 'pump': continue
+        for vx, vy in DIRV.values():
+            n = tile_pipe.get((tl[0] + vx, tl[1] + vy))
+            if n is not None and n is not e and ty(n) != 'pump' and opens(e, (tl[0] + vx, tl[1] + vy)) and opens(n, tl): spar[sf(id(e))] = sf(id(n))
+    for e, o in ptg_pairs: spar[sf(id(e))] = sf(id(o))                       # pipe-to-ground pairs found above
+    seg = {}
+    for e in ents:
+        if id(e) in spar:
+            g = seg.setdefault(sf(id(e)), [[], [], 10 ** 9]); ts = _tiles(boxes[id(e)]); g[0] += [t[0] for t in ts]; g[1] += [t[1] for t in ts]
+            g[2] = min(g[2], protos[e['name']].get('fluid_box', {}).get('max_pipeline_extent') or 320)
+    longest = 0
+    for k, (xs, ys, lim) in seg.items():
+        span = max(max(xs) - min(xs) + 1, max(ys) - min(ys) + 1); longest = max(longest, span)
+        if span > lim: warns.append(f"fluid segment spans {span} tiles > {lim} (game: overextended): put a bob-pump-4 (4,800 /s) in the line")
+    if seg: info['longest_fluid_segment_tiles'] = longest
     # ---- aggregate inserter throughput
     if rates and recipes:
         for e in ents:

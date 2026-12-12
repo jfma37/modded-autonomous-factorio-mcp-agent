@@ -2045,6 +2045,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 24,
    "pipe_networks_with_machines": 5,
+   "longest_fluid_segment_tiles": 33,
    "inserters": 336
   },
   "ports": [
@@ -2603,6 +2604,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 12,
    "pipe_networks_with_machines": 3,
+   "longest_fluid_segment_tiles": 21,
    "inserters": 104
   },
   "ports": [

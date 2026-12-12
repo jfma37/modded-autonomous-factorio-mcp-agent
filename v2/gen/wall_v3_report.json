@@ -8,6 +8,7 @@
   "one_lane_fills": 0,
   "open_belt_ends_out_of_blueprint": 35,
   "pipe_networks_with_machines": 0,
+  "longest_fluid_segment_tiles": 9,
   "inserters": 0
  },
  "entities": 458,

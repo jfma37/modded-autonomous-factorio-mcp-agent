@@ -107,3 +107,13 @@ def test_lane_overload_warning():
     es = [dict(name='mach', x=1, y=3, recipe='r'), dict(name='ins', x=.5, y=4.5, direction=0), belt(.5, 5.5), belt(1.5, 5.5), belt(2.5, 5.5), far()]
     assert has(run(*es, rates={'r': 40.0})['warnings'], 'over 80%')
     assert not has(run(*es, rates={'r': 20.0})['warnings'], 'over 80%')
+
+P['pump'] = dict(_type='pump'); S['pump'] = (1, 2)
+
+def test_overextended_segment_and_pump():
+    pipes = [dict(name='pipe', x=.5, y=y + .5) for y in range(331)]
+    assert has(run(*pipes)['warnings'], 'overextended')
+    cut = [p for p in pipes if not (165 <= p['y'] < 167)]
+    r = run(*cut, dict(name='pump', x=.5, y=166, direction=8))
+    assert not has(r['warnings'], 'overextended') and r['info']['longest_fluid_segment_tiles'] == 165
+    assert not has(run(*pipes[:320])['warnings'], 'overextended')

@@ -729,6 +729,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 6,
    "pipe_networks_with_machines": 2,
+   "longest_fluid_segment_tiles": 30,
    "inserters": 80
   },
   "ports": [
@@ -957,6 +958,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 6,
    "pipe_networks_with_machines": 2,
+   "longest_fluid_segment_tiles": 12,
    "inserters": 32
   },
   "ports": [

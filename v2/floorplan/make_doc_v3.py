@@ -39,15 +39,19 @@ for ci, c in enumerate(F['columns']):
         o = F['blocks'][b]
         w.append(f"| {b} (col {ci + 1}) | {o['machines']} | {AR[b]:,} | {o['w']} x {o['h']} | {o['x']}, {o['y']} | {'built ' + NAMES[b] if b in RB else f'strip x {KU}'} |")
 w += ['', '## 4. Boundary wall (measured pipe lines)', '',
-      'Fluid line capacity 2,172 /s is a **tested value, not a measured maximum**: 32 bob-chemical-plant-4 on plastic-bar ran at full rate with 2,172 petroleum gas + 1,086 chlorine /s through one supply line of up to 185 pipes. Segments with about 400 or more fluid boxes stopped every plant (cause unknown). Rule used here: every wall fluid line is one infinity pipe; runs longer than the tested 185 boxes are built as copper-tungsten pipe-to-ground chains (27 tiles per pair, 2 fluid boxes).', '']
+      'Fluid line capacity 2,172 /s is a **tested value, not a measured maximum**: 32 bob-chemical-plant-4 on plastic-bar ran at full rate with 2,172 petroleum gas + 1,086 chlorine /s through one supply line of up to 185 pipes. Segments with about 400 or more fluid boxes stopped every plant: most likely the game segment limit (`max_pipeline_extent`, 320 tiles in Factorio 2, shown as overextended), which a pump resets (see the table below). Rule used here: every wall fluid line is one infinity pipe; runs longer than the tested 185 boxes are built as copper-tungsten pipe-to-ground chains (27 tiles per pair, 2 fluid boxes).', '']
 cnt = collections.Counter((p['item'], p['kind']) for p in WP)
 w += ['| Item | Wall lines | Kind |', '|---|---|---|']
 for (it, k), n in sorted(cnt.items(), key=lambda kv: (kv[0][1], -kv[1], kv[0][0])): w.append(f"| {it} | {n} | {k} |")
 nitem = sum(n for (it, k), n in cnt.items() if k == 'item')
 w += ['', f"Item belts are {nitem} where the minimum from the totals is 31: each consumer block gets its own belt per item, so copper plate takes {cnt[('copper-plate', 'item')]} instead of 11 and silver plate {cnt[('bob-silver-plate', 'item')]} instead of 1. A splitter chain at the wall could save about {nitem - 31} belts; not done yet.", '',
-      '### Fluid runs from the wall (straight-line estimate)', '', '| Fluid | Block | Rate /s | Tiles | Plain pipe (tested up to 185 boxes) | Pipe-to-ground boxes |', '|---|---|---|---|---|---|']
+      '### Fluid runs from the wall (straight-line estimate)', '',
+      "Segment extent = wall height + run + block height, an upper bound for one fluid segment from the wall's infinity pipe to the last machine. The game marks a segment longer than 320 tiles (`max_pipeline_extent`) as overextended; Joseph's rule (2026-12-12): there, put a 4,800 /s pump (`bob-pump-4`, 80 per tick, 75 kW) in the line, which starts a new segment. The validator (`connect.py`) warns on any segment over the limit.", '',
+      '| Fluid | Block | Rate /s | Tiles | Plain pipe (tested up to 185 boxes) | Pipe-to-ground boxes | Segment extent | Pumps |', '|---|---|---|---|---|---|---|---|']
+import math
 for f in F['fluid_runs']:
-    w.append(f"| {f['item']} | {f['block']} | {f['rate']:.0f} | {f['est_tiles']} | {'too long' if f['plain_pipe_over_tested'] else 'ok'} | {f['boxes_pipe_to_ground']} |")
+    ext = round(WR['height']) + f['est_tiles'] + F['blocks'][f['block']]['h']; npump = max(0, math.ceil(ext / 320) - 1)
+    w.append(f"| {f['item']} | {f['block']} | {f['rate']:.0f} | {f['est_tiles']} | {'too long' if f['plain_pipe_over_tested'] else 'ok'} | {f['boxes_pipe_to_ground']} | {ext} | {npump} |")
 w += ['', 'Petroleum gas is at exactly the tested rate (2,172 /s), so it has no margin; the first real plastic block should be watched.', '',
       '## 5. Power plant', '',
       '- Fixed 810 MW blueprint, fed by three `ee-infinity-loader` coal belts and two infinity water pipes (see `gen_plant.py`).',
@@ -57,6 +61,6 @@ w += ['', 'Petroleum gas is at exactly the tested rate (2,172 /s), so it has no 
       f"- Block sizes: all {len(RB)} of 18 blocks are real generated outlines; none is tested in the game yet except slice 3 (wafers, passed).",
       '- Belt tiles are straight-line distances between block centres, not routed.',
       '- Wall to plant connection and the plant position next to the wall are not placed in this plan.',
-      '- Pipe throughput has no real maximum yet; a pump-fed test with a growing consumer count and a bisect of the 400-box cutoff would give one.']
+      '- Pipe throughput has no real maximum yet; part C of `slices-game-test.md` measures the overextended limit and the flow through a pump-split line.']
 open(H.parent / 'plan/floorplan-reconciled-v3.md', 'w').write('\n'.join(w) + '\n')
 print('\n'.join(w[:14]))

@@ -53,6 +53,7 @@ Known: one line carried 2,172 petroleum gas + 1,086 chlorine /s to 32 plants ove
 1. Read from the game prototypes: `max_pipeline_extent` of the fluid boxes of `pipe`, the plain and copper-tungsten pipe-to-ground, `bob-pump-4`, `infinity-pipe` and `storage-tank` (Factorio 2 default is 320; mod ducts show 1000 in our dump). Hypothesis: the 400-box cutoff is this extent limit.
 2. Straight line: infinity pipe (water, at-least 100%) -> N plain pipes -> `bob-pump-4` -> empty `storage-tank`; flow = tank fill rate over 60 ticks (then empty the tank by script and repeat). N = 50, 185, 300, 319, 320, 321, 400. Same with copper-tungsten pipe-to-ground chains of the same tile extents (does the limit count tiles or boxes?).
 3. If the pump is the limit everywhere below the cutoff, say so: then the line carries at least that much.
+4. Joseph's rule (2026-12-12): when the game shows a pipe as overextended, put a 4,800 /s pump (`bob-pump-4`) in the line. Check it: the N = 400 line with one `bob-pump-4` in the middle should flow again; report the flow.
 
 ## Deliverables (in the repo folder, do not commit or push)
 

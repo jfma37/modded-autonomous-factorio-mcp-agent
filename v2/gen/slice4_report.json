@@ -98,6 +98,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 4,
    "pipe_networks_with_machines": 2,
+   "longest_fluid_segment_tiles": 21,
    "inserters": 26
   }
  },
@@ -150,6 +151,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 4,
    "pipe_networks_with_machines": 4,
+   "longest_fluid_segment_tiles": 25,
    "inserters": 32
   }
  },
@@ -250,6 +252,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 8,
    "pipe_networks_with_machines": 2,
+   "longest_fluid_segment_tiles": 21,
    "inserters": 54
   }
  },
@@ -303,6 +306,7 @@
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 8,
    "pipe_networks_with_machines": 2,
+   "longest_fluid_segment_tiles": 18,
    "inserters": 46
   }
  },
