@@ -1,0 +1,319 @@
+{
+ "resin": {
+  "machine": "bob-assembling-machine-6",
+  "recipe": "bob-resin-wood",
+  "pairs": [
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "machines": 27,
+  "bbox": [
+   26,
+   21
+  ],
+  "bbox_tiles": 546,
+  "machine_tiles": 243,
+  "tiles_per_machine": 20.22,
+  "crafts_per_s": 94.5,
+  "crafts_needed": 93.8,
+  "product_per_s": 94.5,
+  "belts": 126,
+  "fast_inserters": 54,
+  "long_inserters": 0,
+  "poles": 4,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 12.96,
+  "fluid_in_per_s": {},
+  "item_in_per_s": {
+   "wood": 94.5
+  },
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 126,
+   "belt_groups": 6,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 6,
+   "pipe_networks_with_machines": 0,
+   "inserters": 54
+  }
+ },
+ "synwood": {
+  "machine": "bob-chemical-plant-4",
+  "recipe": "bob-synthetic-wood",
+  "pairs": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "machines": 26,
+  "bbox": [
+   22,
+   21
+  ],
+  "bbox_tiles": 462,
+  "machine_tiles": 234,
+  "tiles_per_machine": 17.77,
+  "crafts_per_s": 91.0,
+  "crafts_needed": 88.9,
+  "product_per_s": 182.0,
+  "belts": 84,
+  "fast_inserters": 26,
+  "long_inserters": 0,
+  "poles": 8,
+  "pipes": 42,
+  "pipe_to_ground": 0,
+  "machine_mw": 12.48,
+  "fluid_in_per_s": {
+   "heavy-oil": 910.0
+  },
+  "item_in_per_s": {},
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 26,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 84,
+   "belt_groups": 4,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 4,
+   "pipe_networks_with_machines": 2,
+   "inserters": 26
+  }
+ },
+ "plastic": {
+  "machine": "bob-chemical-plant-4",
+  "recipe": "plastic-bar",
+  "pairs": [
+   [
+    8,
+    8
+   ],
+   [
+    8,
+    8
+   ]
+  ],
+  "machines": 32,
+  "bbox": [
+   32,
+   25
+  ],
+  "bbox_tiles": 800,
+  "machine_tiles": 288,
+  "tiles_per_machine": 25.0,
+  "crafts_per_s": 112.0,
+  "crafts_needed": 108.6,
+  "product_per_s": 224.0,
+  "belts": 100,
+  "fast_inserters": 32,
+  "long_inserters": 0,
+  "poles": 12,
+  "pipes": 148,
+  "pipe_to_ground": 64,
+  "machine_mw": 15.36,
+  "fluid_in_per_s": {
+   "petroleum-gas": 2240.0,
+   "bob-chlorine": 1120.0
+  },
+  "item_in_per_s": {},
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 64,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 100,
+   "belt_groups": 4,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 4,
+   "pipe_networks_with_machines": 4,
+   "inserters": 32
+  }
+ },
+ "glass": {
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "recipe": "bob-glass",
+  "pairs": [
+   [
+    10,
+    10
+   ]
+  ],
+  "machines": 20,
+  "bbox": [
+   13,
+   30
+  ],
+  "bbox_tiles": 390,
+  "machine_tiles": 180,
+  "tiles_per_machine": 19.5,
+  "crafts_per_s": 25.0,
+  "crafts_needed": 25.0,
+  "product_per_s": 25.0,
+  "belts": 90,
+  "fast_inserters": 40,
+  "long_inserters": 0,
+  "poles": 3,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 6.0,
+  "fluid_in_per_s": {},
+  "item_in_per_s": {
+   "bob-quartz": 25.0
+  },
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 90,
+   "belt_groups": 3,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 3,
+   "pipe_networks_with_machines": 0,
+   "inserters": 40
+  }
+ },
+ "nitride": {
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "recipe": "bob-silicon-nitride",
+  "pairs": [
+   [
+    7,
+    7
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "machines": 27,
+  "bbox": [
+   26,
+   21
+  ],
+  "bbox_tiles": 546,
+  "machine_tiles": 243,
+  "tiles_per_machine": 20.22,
+  "crafts_per_s": 14.4,
+  "crafts_needed": 14.4,
+  "product_per_s": 14.4,
+  "belts": 168,
+  "fast_inserters": 27,
+  "long_inserters": 27,
+  "poles": 8,
+  "pipes": 42,
+  "pipe_to_ground": 0,
+  "machine_mw": 8.1,
+  "fluid_in_per_s": {
+   "bob-nitrogen": 180.0
+  },
+  "item_in_per_s": {
+   "bob-silicon-powder": 14.4
+  },
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 27,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 168,
+   "belt_groups": 8,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 8,
+   "pipe_networks_with_machines": 2,
+   "inserters": 54
+  }
+ },
+ "carbon": {
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "recipe": "carbon",
+  "pairs": [
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    5
+   ]
+  ],
+  "machines": 23,
+  "bbox": [
+   26,
+   18
+  ],
+  "bbox_tiles": 468,
+  "machine_tiles": 207,
+  "tiles_per_machine": 20.35,
+  "crafts_per_s": 46.0,
+  "crafts_needed": 45.4,
+  "product_per_s": 92.0,
+  "belts": 144,
+  "fast_inserters": 23,
+  "long_inserters": 23,
+  "poles": 8,
+  "pipes": 36,
+  "pipe_to_ground": 0,
+  "machine_mw": 6.9,
+  "fluid_in_per_s": {
+   "water": 230.0
+  },
+  "item_in_per_s": {
+   "coal": 46.0
+  },
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 23,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 144,
+   "belt_groups": 8,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 8,
+   "pipe_networks_with_machines": 2,
+   "inserters": 46
+  }
+ },
+ "_total": {
+  "machines": 155,
+  "bbox_tiles_sum": 3212,
+  "machine_tiles": 1395,
+  "machine_mw": 61.8,
+  "belts": 712,
+  "inserters": 252,
+  "poles": 43,
+  "pipes": 332,
+  "whole_errors": {
+   "validate": [],
+   "power": [],
+   "connect": []
+  },
+  "whole_warnings": []
+ }
+}

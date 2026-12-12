@@ -16,7 +16,7 @@ This page covers both worlds: the status, method and results of the first world 
 | Component blueprints and final assembly | Built, routed and fixed: the 26 component blueprints are placed and linked; 57 defects in the component book (a missing belt, wrong drops, 52 outputs on one lane only, side-loads) were found by the validator and the ratio audit and fixed ([changes](blueprints/components/CHANGELOG-fixed-book.md), [routing](analysis/component-routing-plan.md)) |
 | One module at 0.2/s, end to end | Reached: robot brain 4 at 0.22/s (110%) over two game hours after milestone 93, on a real 810 MW coal plant (523 MW average, no brownouts) ([report](analysis/blueprint-modifications-2026-12-11.md), [milestones](milestones/TIMELINE.md)) |
 | 1.0/s by copying the module | Assessed, not built: 27% of the blocks and 24% of the machines would exist ([assessment](analysis/factory-completion-assessment.md)) |
-| New test world v2, designed from scratch for 1.0/s | Offline design in progress: chain, line sheet, validator, measurements, floorplan and 4 of 8 build slices done and validated; nothing imported into the game yet ([section below](#v2-test-world)) |
+| New test world v2, designed from scratch for 1.0/s | Offline design in progress: chain, line sheet, validator, measurements, floorplan and build slices 1a to 4 (480 of 1,240 machines) done and validated; nothing imported into the game yet ([section below](#v2-test-world)) |
 
 Raw inputs (ores, water, crude oil) come from real mining and pumping arrays on infinite patches, the intermediate products travel between the blocks, and the component blueprints feed robot brain 4. Surplus co-products still end in void sinks and drains. Since milestone 89 the rates are measured on the connected chain, not only per block.
 
@@ -39,9 +39,9 @@ Step table and decisions: [plan/new-testworld-foundation.md](v2/plan/new-testwor
 | Line sheet and port budget | Done: machines per recipe, belts and inserters per port. [data/linesheet-v2.md](v2/data/linesheet-v2.md), [data/budget-v2.md](v2/data/budget-v2.md) |
 | Connectivity validator | Done: [agent/tesi/connect.py](agent/tesi/connect.py), [docs](agent/docs/connect-validator.md) |
 | In-game measurements (inserters, loaders, power plant, pipes) | Done on the PC, factual results in [measured/](v2/measured/) |
-| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, about 66,000 tiles (range 56,500 to 90,000 depending on how much space the unbuilt blocks need). Wall: 35 item belts and 12 fluid lines. [floorplan/](v2/floorplan/), [gen/wall_v3.txt](v2/gen/wall_v3.txt) |
-| Build slices, generated and validated (0 errors), not imported | 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers. [gen/](v2/gen/) |
-| Build slices still to do | 4 resin, wood, plastic, glass, nitride, carbon (155 machines); 5 components (310); 6 boards (353); 7 circuits and units (89); 8 robot brain and module case (8) |
+| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, about 61,000 tiles (range 57,800 to 82,100 depending on how much space the unbuilt blocks need). Wall: 35 item belts and 12 fluid lines. [floorplan/](v2/floorplan/), [gen/wall_v3.txt](v2/gen/wall_v3.txt) |
+| Build slices, generated and validated (0 errors), not imported | 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers, 4 resin, synthetic wood, plastic, glass, silicon nitride, carbon (155 machines with pipes). [gen/](v2/gen/) |
+| Build slices still to do | 5 components (310); 6 boards (353); 7 circuits and units (89); 8 robot brain and module case (8) |
 | New world, import, 2 game hour run, optimisation, export | Not started |
 
 ### Folders

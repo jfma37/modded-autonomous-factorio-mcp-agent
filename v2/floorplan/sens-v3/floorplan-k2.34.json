@@ -13,8 +13,8 @@
   "pipecap": 2172.0,
   "maxseg": 185
  },
- "wall_gap": 2,
- "wall_x": 192,
+ "wall_gap": 1,
+ "wall_x": 120,
  "blocks": {
   "CAB-T": {
    "machines": 90,
@@ -23,18 +23,18 @@
    "area": 2385,
    "w": 60,
    "h": 40,
-   "x": 90,
-   "y": 104
+   "x": 162,
+   "y": 0
   },
   "CAB-P": {
    "machines": 36,
    "machine_tiles": 144,
    "mw": 13.0,
    "area": 1224,
-   "w": 35,
-   "h": 35,
-   "x": 256,
-   "y": 245
+   "w": 50,
+   "h": 25,
+   "x": 16,
+   "y": 248
   },
   "SOL": {
    "machines": 71,
@@ -43,68 +43,68 @@
    "area": 1984,
    "w": 63,
    "h": 32,
-   "x": 88,
-   "y": 255
+   "x": 160,
+   "y": 222
   },
   "WAF": {
    "machines": 129,
    "machine_tiles": 1161,
    "mw": 61.9,
    "area": 2574,
-   "w": 51,
-   "h": 51,
-   "x": 0,
-   "y": 46
+   "w": 42,
+   "h": 62,
+   "x": 257,
+   "y": 84
   },
   "PLA": {
    "machines": 32,
    "machine_tiles": 288,
    "mw": 15.4,
-   "area": 1797,
-   "w": 52,
-   "h": 35,
-   "x": 0,
-   "y": 2
+   "area": 800,
+   "w": 35,
+   "h": 24,
+   "x": 260,
+   "y": 178
   },
   "WOOD": {
    "machines": 53,
    "machine_tiles": 477,
    "mw": 25.4,
-   "area": 2745,
-   "w": 75,
-   "h": 38,
-   "x": 236,
-   "y": 7
+   "area": 1008,
+   "w": 45,
+   "h": 23,
+   "x": 18,
+   "y": 1
   },
   "GLS": {
    "machines": 24,
    "machine_tiles": 196,
    "mw": 7.4,
-   "area": 1016,
-   "w": 40,
-   "h": 27,
-   "x": 6,
-   "y": 164
+   "area": 493,
+   "w": 32,
+   "h": 16,
+   "x": 262,
+   "y": 154
   },
   "NIT": {
    "machines": 27,
    "machine_tiles": 243,
    "mw": 8.1,
-   "area": 1376,
-   "w": 46,
-   "h": 31,
-   "x": 3,
-   "y": 254
+   "area": 546,
+   "w": 24,
+   "h": 24,
+   "x": 266,
+   "y": 238
   },
   "CRB": {
    "machines": 23,
    "machine_tiles": 207,
    "mw": 6.9,
-   "area": 1179,
-   "w": 49,
-   "h": 25,
-   "x": 96,
-   "y": 0
+   "area": 468,
+   "w": 31,
+   "h": 16,
+   "x": 25,
+   "y": 182
   },
   "BEC": {
    "machines": 91,
@@ -113,8 +113,8 @@
    "area": 4090,
    "w": 79,
    "h": 53,
-   "x": 234,
-   "y": 142
+   "x": 1,
+   "y": 121
   },
   "EC": {
    "machines": 109,
@@ -123,28 +123,28 @@
    "area": 3931,
    "w": 63,
    "h": 63,
-   "x": 88,
-   "y": 33
+   "x": 160,
+   "y": 48
   },
   "IE": {
    "machines": 84,
    "machine_tiles": 336,
    "mw": 30.2,
    "area": 2677,
-   "w": 52,
-   "h": 52,
-   "x": 0,
-   "y": 104
+   "w": 43,
+   "h": 64,
+   "x": 256,
+   "y": 12
   },
   "PE": {
    "machines": 26,
    "machine_tiles": 104,
    "mw": 9.4,
    "area": 852,
-   "w": 36,
-   "h": 24,
-   "x": 8,
-   "y": 200
+   "w": 42,
+   "h": 21,
+   "x": 257,
+   "y": 210
   },
   "BRD-E": {
    "machines": 72,
@@ -153,8 +153,8 @@
    "area": 2270,
    "w": 68,
    "h": 34,
-   "x": 239,
-   "y": 203
+   "x": 6,
+   "y": 206
   },
   "BRD-A": {
    "machines": 212,
@@ -163,8 +163,8 @@
    "area": 6430,
    "w": 81,
    "h": 81,
-   "x": 232,
-   "y": 53
+   "x": 0,
+   "y": 32
   },
   "BRD-P": {
    "machines": 100,
@@ -173,8 +173,8 @@
    "area": 3164,
    "w": 57,
    "h": 57,
-   "x": 92,
-   "y": 152
+   "x": 163,
+   "y": 119
   },
   "BRD-X": {
    "machines": 54,
@@ -183,54 +183,54 @@
    "area": 1764,
    "w": 60,
    "h": 30,
-   "x": 90,
-   "y": 217
+   "x": 162,
+   "y": 184
   },
   "FIN": {
    "machines": 8,
    "machine_tiles": 32,
    "mw": 2.9,
    "area": 271,
-   "w": 21,
-   "h": 14,
-   "x": 16,
-   "y": 232
+   "w": 24,
+   "h": 12,
+   "x": 180,
+   "y": 262
   }
  },
  "columns": [
   [
-   "PLA",
-   "WAF",
-   "IE",
-   "GLS",
-   "PE",
-   "FIN",
-   "NIT"
-  ],
-  [
-   "CRB",
-   "EC",
-   "CAB-T",
-   "BRD-P",
-   "BRD-X",
-   "SOL"
-  ],
-  [
    "WOOD",
    "BRD-A",
    "BEC",
+   "CRB",
    "BRD-E",
    "CAB-P"
+  ],
+  [
+   "CAB-T",
+   "EC",
+   "BRD-P",
+   "BRD-X",
+   "SOL",
+   "FIN"
+  ],
+  [
+   "IE",
+   "WAF",
+   "GLS",
+   "PLA",
+   "PE",
+   "NIT"
   ]
  ],
- "width": 313.5,
- "height": 287,
- "bbox_tiles": 89974.5,
+ "width": 299.5,
+ "height": 274,
+ "bbox_tiles": 82063.0,
  "machine_tiles": 6584,
- "belt_tiles_between_blocks": 11337,
- "belt_tiles_from_wall": 5497,
- "cost": 44933,
- "naive_cost": 120006,
+ "belt_tiles_between_blocks": 10677,
+ "belt_tiles_from_wall": 5241,
+ "cost": 41604,
+ "naive_cost": 116233,
  "edges": [
   {
    "src": "BEC",
@@ -936,8 +936,8 @@
    "item": "bob-ferric-chloride-solution",
    "block": "BRD-A",
    "rate": 320.0,
-   "est_tiles": 153,
-   "boxes_plain_pipe": 153,
+   "est_tiles": 148,
+   "boxes_plain_pipe": 148,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -946,8 +946,8 @@
    "item": "sulfuric-acid",
    "block": "BRD-P",
    "rate": 40.0,
-   "est_tiles": 144,
-   "boxes_plain_pipe": 144,
+   "est_tiles": 140,
+   "boxes_plain_pipe": 140,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -956,8 +956,8 @@
    "item": "bob-ferric-chloride-solution",
    "block": "BRD-P",
    "rate": 160.0,
-   "est_tiles": 144,
-   "boxes_plain_pipe": 144,
+   "est_tiles": 140,
+   "boxes_plain_pipe": 140,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -966,8 +966,8 @@
    "item": "bob-ferric-chloride-solution",
    "block": "BRD-X",
    "rate": 180.0,
-   "est_tiles": 144,
-   "boxes_plain_pipe": 144,
+   "est_tiles": 140,
+   "boxes_plain_pipe": 140,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -976,8 +976,8 @@
    "item": "bob-nitric-acid",
    "block": "BRD-X",
    "rate": 10.0,
-   "est_tiles": 144,
-   "boxes_plain_pipe": 144,
+   "est_tiles": 140,
+   "boxes_plain_pipe": 140,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -986,8 +986,8 @@
    "item": "water",
    "block": "CRB",
    "rate": 227.0,
-   "est_tiles": 144,
-   "boxes_plain_pipe": 144,
+   "est_tiles": 148,
+   "boxes_plain_pipe": 148,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -996,8 +996,8 @@
    "item": "sulfuric-acid",
    "block": "IE",
    "rate": 336.0,
-   "est_tiles": 238,
-   "boxes_plain_pipe": 238,
+   "est_tiles": 226,
+   "boxes_plain_pipe": 226,
    "boxes_pipe_to_ground": 18,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1006,8 +1006,8 @@
    "item": "bob-nitrogen",
    "block": "NIT",
    "rate": 180.0,
-   "est_tiles": 238,
-   "boxes_plain_pipe": 238,
+   "est_tiles": 226,
+   "boxes_plain_pipe": 226,
    "boxes_pipe_to_ground": 18,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1016,8 +1016,8 @@
    "item": "sulfuric-acid",
    "block": "PE",
    "rate": 144.0,
-   "est_tiles": 238,
-   "boxes_plain_pipe": 238,
+   "est_tiles": 226,
+   "boxes_plain_pipe": 226,
    "boxes_pipe_to_ground": 18,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1026,8 +1026,8 @@
    "item": "petroleum-gas",
    "block": "PLA",
    "rate": 2172.0,
-   "est_tiles": 238,
-   "boxes_plain_pipe": 238,
+   "est_tiles": 226,
+   "boxes_plain_pipe": 226,
    "boxes_pipe_to_ground": 18,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1036,8 +1036,8 @@
    "item": "bob-chlorine",
    "block": "PLA",
    "rate": 1086.0,
-   "est_tiles": 238,
-   "boxes_plain_pipe": 238,
+   "est_tiles": 226,
+   "boxes_plain_pipe": 226,
    "boxes_pipe_to_ground": 18,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1046,8 +1046,8 @@
    "item": "heavy-oil",
    "block": "WOOD",
    "rate": 889.0,
-   "est_tiles": 153,
-   "boxes_plain_pipe": 153,
+   "est_tiles": 148,
+   "boxes_plain_pipe": 148,
    "boxes_pipe_to_ground": 12,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true

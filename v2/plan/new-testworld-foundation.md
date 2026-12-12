@@ -74,7 +74,7 @@ Milestones follow your rule: each completed slice gets one Save as and one commi
 | 1b | remaining plain copper cable (28) + gilded cable (3, with 5 cable machines) | 36 | done, validated, not imported |
 | 2 | solder (31) and solder alloy furnaces (40) | 72 built (40 furnaces, 32 solder) | done, validated, not imported |
 | 3 | silicon powder (21) and silicon wafers (108) | 131 built (110 wafer, 21 powder) | done, validated, not imported |
-| 4 | resin-wood (27), synthetic wood (26), plastic (32), glass (20), silicon nitride (27), carbon (23) | 155 | |
+| 4 | resin-wood (27), synthetic wood (26), plastic (32), glass (20), silicon nitride (27), carbon (23) | 155 built (6 blocks, 3,212 tiles) | done, validated (0 errors, fluid feed check + 8 seeded pipe defects caught), not imported; `gen/gen_slice4.py`, KPI `gen/slice4_kpi.md` |
 | 5 | basic electronic components (91), electronic components (109), integrated electronics (84), processing electronics (26) | 310 | |
 | 6 | boards: wooden 7, phenolic 4, fibreglass 4, basic 26, circuit 80, superior 40, multi-layer 23, cp-electronic 26, cp-advanced 80, cp-processing 40, cp-advanced-processing 23 | 353 | |
 | 7 | electronic circuit (13), advanced circuit (48), processing unit (20), advanced processing unit (8) | 89 | |

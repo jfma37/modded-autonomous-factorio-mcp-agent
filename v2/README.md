@@ -13,9 +13,9 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | Line sheet and port budget | Done: machines per recipe, belts and inserters per port. [data/linesheet-v2.md](data/linesheet-v2.md), [data/budget-v2.md](data/budget-v2.md) |
 | Connectivity validator | Done: [agent/tesi/connect.py](../agent/tesi/connect.py), [docs](../agent/docs/connect-validator.md) |
 | In-game measurements (inserters, loaders, power plant, pipes) | Done on the PC, factual results in [measured/](measured/) |
-| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, about 66,000 tiles (range 56,500 to 90,000 depending on how much space the unbuilt blocks need). Wall: 35 item belts and 12 fluid lines. [floorplan/](floorplan/), [gen/wall_v3.txt](gen/wall_v3.txt) |
-| Build slices, generated and validated (0 errors), not imported | 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers. [gen/](gen/) |
-| Build slices still to do | 4 resin, wood, plastic, glass, nitride, carbon (155 machines); 5 components (310); 6 boards (353); 7 circuits and units (89); 8 robot brain and module case (8) |
+| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, about 61,000 tiles (range 57,800 to 82,100 depending on how much space the unbuilt blocks need). Wall: 35 item belts and 12 fluid lines. [floorplan/](floorplan/), [gen/wall_v3.txt](gen/wall_v3.txt) |
+| Build slices, generated and validated (0 errors), not imported | 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers, 4 resin, synthetic wood, plastic, glass, silicon nitride, carbon (155 machines with pipes). [gen/](gen/) |
+| Build slices still to do | 5 components (310); 6 boards (353); 7 circuits and units (89); 8 robot brain and module case (8) |
 | New world, import, 2 game hour run, optimisation, export | Not started |
 
 ## Folders

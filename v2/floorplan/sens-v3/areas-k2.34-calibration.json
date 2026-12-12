@@ -23,13 +23,43 @@
    "strip_area": 2859,
    "ratio": 0.9,
    "machines_in_model": 129
+  },
+  "PLA": {
+   "built_bbox": 800,
+   "strip_area": 768,
+   "ratio": 1.042,
+   "machines_in_model": 32
+  },
+  "WOOD": {
+   "built_bbox": 1008,
+   "strip_area": 1173,
+   "ratio": 0.859,
+   "machines_in_model": 53
+  },
+  "NIT": {
+   "built_bbox": 546,
+   "strip_area": 588,
+   "ratio": 0.929,
+   "machines_in_model": 27
+  },
+  "CRB": {
+   "built_bbox": 468,
+   "strip_area": 504,
+   "ratio": 0.929,
+   "machines_in_model": 23
+  },
+  "GLS": {
+   "built_bbox": 390,
+   "strip_area": 390,
+   "ratio": 1.0,
+   "machines_in_model": 24
   }
  },
- "kappa_together": 1.321,
+ "kappa_together": 1.185,
  "kappa_used": 2.34,
- "machines_calibrated": 325,
+ "machines_calibrated": 480,
  "machines_total": 1240,
- "block_total": 41729,
+ "block_total": 36931,
  "strip_total": 20526,
- "per_machine_tile": 6.34
+ "per_machine_tile": 5.61
 }

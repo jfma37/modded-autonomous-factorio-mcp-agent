@@ -14,7 +14,7 @@
   "maxseg": 185
  },
  "wall_gap": 1,
- "wall_x": 114,
+ "wall_x": 96,
  "blocks": {
   "CAB-T": {
    "machines": 90,
@@ -23,8 +23,8 @@
    "area": 2385,
    "w": 60,
    "h": 40,
-   "x": 153,
-   "y": 4
+   "x": 138,
+   "y": 187
   },
   "CAB-P": {
    "machines": 36,
@@ -33,204 +33,204 @@
    "area": 1224,
    "w": 50,
    "h": 25,
-   "x": 12,
-   "y": 130
+   "x": 4,
+   "y": 33
   },
   "SOL": {
    "machines": 71,
    "machine_tiles": 484,
    "mw": 23.2,
    "area": 1984,
-   "w": 55,
-   "h": 37,
-   "x": 156,
-   "y": 184
+   "w": 63,
+   "h": 32,
+   "x": 136,
+   "y": 0
   },
   "WAF": {
    "machines": 129,
    "machine_tiles": 1161,
    "mw": 61.9,
    "area": 2574,
-   "w": 42,
-   "h": 62,
-   "x": 250,
-   "y": 104
+   "w": 36,
+   "h": 72,
+   "x": 233,
+   "y": 34
   },
   "PLA": {
    "machines": 32,
    "machine_tiles": 288,
    "mw": 15.4,
-   "area": 1014,
-   "w": 39,
-   "h": 26,
-   "x": 251,
-   "y": 30
+   "area": 800,
+   "w": 35,
+   "h": 24,
+   "x": 234,
+   "y": 114
   },
   "WOOD": {
    "machines": 53,
    "machine_tiles": 477,
    "mw": 25.4,
-   "area": 1548,
-   "w": 56,
-   "h": 28,
-   "x": 9,
-   "y": 197
+   "area": 1008,
+   "w": 45,
+   "h": 23,
+   "x": 6,
+   "y": 2
   },
   "GLS": {
    "machines": 24,
    "machine_tiles": 196,
    "mw": 7.4,
-   "area": 573,
-   "w": 34,
-   "h": 17,
-   "x": 254,
-   "y": 5
+   "area": 442,
+   "w": 18,
+   "h": 26,
+   "x": 242,
+   "y": 199
   },
   "NIT": {
    "machines": 27,
    "machine_tiles": 243,
    "mw": 8.1,
-   "area": 776,
-   "w": 40,
-   "h": 20,
-   "x": 250,
-   "y": 200
+   "area": 546,
+   "w": 24,
+   "h": 24,
+   "x": 239,
+   "y": 2
   },
   "CRB": {
    "machines": 23,
    "machine_tiles": 207,
    "mw": 6.9,
-   "area": 665,
-   "w": 32,
-   "h": 22,
-   "x": 21,
-   "y": 0
+   "area": 468,
+   "w": 31,
+   "h": 16,
+   "x": 13,
+   "y": 209
   },
   "BEC": {
    "machines": 91,
    "machine_tiles": 364,
    "mw": 32.8,
-   "area": 2307,
-   "w": 68,
-   "h": 34,
-   "x": 3,
-   "y": 30
+   "area": 2063,
+   "w": 56,
+   "h": 38,
+   "x": 0,
+   "y": 163
   },
   "EC": {
    "machines": 109,
    "machine_tiles": 436,
    "mw": 39.2,
-   "area": 2218,
-   "w": 58,
-   "h": 39,
-   "x": 154,
-   "y": 90
+   "area": 1982,
+   "w": 63,
+   "h": 32,
+   "x": 136,
+   "y": 110
   },
   "IE": {
    "machines": 84,
    "machine_tiles": 336,
    "mw": 30.2,
-   "area": 1510,
-   "w": 48,
-   "h": 32,
-   "x": 246,
-   "y": 64
+   "area": 1350,
+   "w": 31,
+   "h": 45,
+   "x": 236,
+   "y": 146
   },
   "PE": {
    "machines": 26,
    "machine_tiles": 104,
    "mw": 9.4,
-   "area": 480,
-   "w": 27,
-   "h": 18,
-   "x": 257,
-   "y": 174
+   "area": 430,
+   "w": 30,
+   "h": 15,
+   "x": 152,
+   "y": 40
   },
   "BRD-E": {
    "machines": 72,
    "machine_tiles": 288,
    "mw": 25.9,
-   "area": 1280,
-   "w": 51,
-   "h": 26,
-   "x": 12,
-   "y": 163
+   "area": 1145,
+   "w": 48,
+   "h": 24,
+   "x": 4,
+   "y": 66
   },
   "BRD-A": {
    "machines": 212,
    "machine_tiles": 848,
    "mw": 76.3,
-   "area": 3627,
-   "w": 74,
-   "h": 50,
+   "area": 3243,
+   "w": 57,
+   "h": 57,
    "x": 0,
-   "y": 72
+   "y": 98
   },
   "BRD-P": {
    "machines": 100,
    "machine_tiles": 400,
    "mw": 36.0,
-   "area": 1785,
-   "w": 60,
-   "h": 30,
-   "x": 153,
-   "y": 52
+   "area": 1595,
+   "w": 57,
+   "h": 29,
+   "x": 139,
+   "y": 150
   },
   "BRD-X": {
    "machines": 54,
    "machine_tiles": 216,
    "mw": 19.4,
-   "area": 995,
-   "w": 45,
-   "h": 23,
-   "x": 160,
-   "y": 154
+   "area": 890,
+   "w": 43,
+   "h": 22,
+   "x": 146,
+   "y": 80
   },
   "FIN": {
    "machines": 8,
    "machine_tiles": 32,
    "mw": 2.9,
-   "area": 153,
-   "w": 18,
+   "area": 137,
+   "w": 17,
    "h": 9,
-   "x": 174,
-   "y": 136
+   "x": 159,
+   "y": 63
   }
  },
  "columns": [
   [
-   "CRB",
-   "BEC",
-   "BRD-A",
+   "WOOD",
    "CAB-P",
    "BRD-E",
-   "WOOD"
+   "BRD-A",
+   "BEC",
+   "CRB"
   ],
   [
-   "CAB-T",
-   "BRD-P",
-   "EC",
+   "SOL",
+   "PE",
    "FIN",
    "BRD-X",
-   "SOL"
+   "EC",
+   "BRD-P",
+   "CAB-T"
   ],
   [
-   "GLS",
+   "NIT",
+   "WAF",
    "PLA",
    "IE",
-   "WAF",
-   "PE",
-   "NIT"
+   "GLS"
   ]
  ],
- "width": 294.5,
- "height": 225,
- "bbox_tiles": 66262.5,
+ "width": 269.0,
+ "height": 227,
+ "bbox_tiles": 61063.0,
  "machine_tiles": 6584,
- "belt_tiles_between_blocks": 9288,
- "belt_tiles_from_wall": 4741,
- "cost": 34892,
- "naive_cost": 115931,
+ "belt_tiles_between_blocks": 8990,
+ "belt_tiles_from_wall": 4689,
+ "cost": 32926,
+ "naive_cost": 115085,
  "edges": [
   {
    "src": "BEC",
@@ -936,8 +936,8 @@
    "item": "bob-ferric-chloride-solution",
    "block": "BRD-A",
    "rate": 320.0,
-   "est_tiles": 133,
-   "boxes_plain_pipe": 133,
+   "est_tiles": 125,
+   "boxes_plain_pipe": 125,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -946,8 +946,8 @@
    "item": "sulfuric-acid",
    "block": "BRD-P",
    "rate": 40.0,
-   "est_tiles": 126,
-   "boxes_plain_pipe": 126,
+   "est_tiles": 128,
+   "boxes_plain_pipe": 128,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -956,8 +956,8 @@
    "item": "bob-ferric-chloride-solution",
    "block": "BRD-P",
    "rate": 160.0,
-   "est_tiles": 126,
-   "boxes_plain_pipe": 126,
+   "est_tiles": 128,
+   "boxes_plain_pipe": 128,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -966,8 +966,8 @@
    "item": "bob-ferric-chloride-solution",
    "block": "BRD-X",
    "rate": 180.0,
-   "est_tiles": 126,
-   "boxes_plain_pipe": 126,
+   "est_tiles": 128,
+   "boxes_plain_pipe": 128,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -976,8 +976,8 @@
    "item": "bob-nitric-acid",
    "block": "BRD-X",
    "rate": 10.0,
-   "est_tiles": 126,
-   "boxes_plain_pipe": 126,
+   "est_tiles": 128,
+   "boxes_plain_pipe": 128,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -986,8 +986,8 @@
    "item": "water",
    "block": "CRB",
    "rate": 227.0,
-   "est_tiles": 133,
-   "boxes_plain_pipe": 133,
+   "est_tiles": 125,
+   "boxes_plain_pipe": 125,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
@@ -996,8 +996,8 @@
    "item": "sulfuric-acid",
    "block": "IE",
    "rate": 336.0,
-   "est_tiles": 213,
-   "boxes_plain_pipe": 213,
+   "est_tiles": 211,
+   "boxes_plain_pipe": 211,
    "boxes_pipe_to_ground": 16,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1006,8 +1006,8 @@
    "item": "bob-nitrogen",
    "block": "NIT",
    "rate": 180.0,
-   "est_tiles": 213,
-   "boxes_plain_pipe": 213,
+   "est_tiles": 211,
+   "boxes_plain_pipe": 211,
    "boxes_pipe_to_ground": 16,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1016,18 +1016,18 @@
    "item": "sulfuric-acid",
    "block": "PE",
    "rate": 144.0,
-   "est_tiles": 213,
-   "boxes_plain_pipe": 213,
-   "boxes_pipe_to_ground": 16,
-   "plain_pipe_over_tested": true,
+   "est_tiles": 128,
+   "boxes_plain_pipe": 128,
+   "boxes_pipe_to_ground": 10,
+   "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
   },
   {
    "item": "petroleum-gas",
    "block": "PLA",
    "rate": 2172.0,
-   "est_tiles": 213,
-   "boxes_plain_pipe": 213,
+   "est_tiles": 211,
+   "boxes_plain_pipe": 211,
    "boxes_pipe_to_ground": 16,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1036,8 +1036,8 @@
    "item": "bob-chlorine",
    "block": "PLA",
    "rate": 1086.0,
-   "est_tiles": 213,
-   "boxes_plain_pipe": 213,
+   "est_tiles": 211,
+   "boxes_plain_pipe": 211,
    "boxes_pipe_to_ground": 16,
    "plain_pipe_over_tested": true,
    "pipe_to_ground_ok": true
@@ -1046,8 +1046,8 @@
    "item": "heavy-oil",
    "block": "WOOD",
    "rate": 889.0,
-   "est_tiles": 133,
-   "boxes_plain_pipe": 133,
+   "est_tiles": 125,
+   "boxes_plain_pipe": 125,
    "boxes_pipe_to_ground": 10,
    "plain_pipe_over_tested": false,
    "pipe_to_ground_ok": true
