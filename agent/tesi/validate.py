@@ -1,12 +1,13 @@
 """Offline layout validator. Sizes come ONLY from all-items.json (or the old registry format).
 
-Checks: unknown prototypes, bounding-box collisions, inserter pickup/drop endpoints.
+Checks: unknown prototypes, duplicate entity numbers, bounding-box collisions, inserter pickup/drop endpoints.
 Inserter pickup_position / drop_position are RELATIVE vectors from the inserter
 centre (project convention, incl. +-0.2 lane offsets) unless relative=False.
 Belt/pipe connectivity is NOT checked yet; power coverage is optional (validate_power).
 """
 import json
 import math
+from collections import Counter
 from dataclasses import dataclass
 
 EPS = 1e-6
@@ -69,6 +70,8 @@ def validate(bp: dict, sizes: dict, relative: bool = True, inserters=("inserter"
     ents = bp["blueprint"]["entities"]
     errs: list[str] = []
     boxes: list[tuple[dict, Box]] = []
+    counts = Counter(e["entity_number"] for e in ents if "entity_number" in e)
+    errs += [f"duplicate entity_number {n} ({c} entities): the game cannot import it" for n, c in counts.items() if c > 1]
     for e in ents:
         if e["name"] not in sizes:
             errs.append(f"unknown prototype (not in registry sizes): {e['name']} #{e.get('entity_number')}")

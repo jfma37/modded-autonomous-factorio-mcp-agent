@@ -25,6 +25,7 @@ sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
 from tesi.connect import check, load_protos
+from tesi.wires import load_wire_reach, wire_poles, validate_wires
 
 AM6, FURN, PLANT = 'bob-assembling-machine-6', 'bob-electric-chemical-mixing-furnace-2', 'bob-chemical-plant-4'
 BELT, POLE, FAST, LONG, PIPE, PTG = 'bob-ultimate-transport-belt', 'bob-medium-electric-pole-4', 'fast-inserter', 'long-fast-inserter', 'pipe', 'pipe-to-ground'
@@ -145,7 +146,7 @@ def mixed_block(machine, recipe, pairs):
 
 FLUID_MAIN = {'bob-silicon-nitride': 'bob-nitrogen', 'carbon': 'water'}
 BUILD = {'resin': belt_block, 'glass': belt_block, 'synwood': pipe1_block, 'plastic': pipe2_block, 'nitride': mixed_block, 'carbon': mixed_block}
-sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items)
+sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items); reach = load_wire_reach(a.all_items)
 need = {'resin': ('bob-resin-wood', 93.8), 'synwood': ('bob-synthetic-wood', 88.9), 'plastic': ('plastic-bar', 108.6), 'glass': ('bob-glass', 25.0), 'nitride': ('bob-silicon-nitride', 14.4), 'carbon': ('carbon', 45.4)}
 FLUID_IN = {'synwood': {'heavy-oil': 10}, 'plastic': {'petroleum-gas': 20, 'bob-chlorine': 10}, 'nitride': {'bob-nitrogen': 12.5}, 'carbon': {'water': 5}}
 ITEM_IN = {'resin': ('wood', 1), 'glass': ('bob-quartz', 1), 'nitride': ('bob-silicon-powder', 1), 'carbon': ('coal', 1)}
@@ -207,6 +208,7 @@ def bbox(ents):
 
 
 def pack(ents, label):
+    for i, e in enumerate(ents): e['entity_number'] = i + 1       # the pair block builders number from 1 each, so renumber here
     return {'blueprint': {'item': 'blueprint', 'label': label, 'entities': ents, 'version': 562949954076673}}
 
 
@@ -216,8 +218,9 @@ for name, cfg in PLAN.items():
     b, H = BUILD[name](machine, recipe, cfg['pairs'])
     ff = fluid_feed_check(b.e, b.feeds) if b.feeds else ([], 0)
     bp = pack(b.e, f'tesi v2 slice 4 {name}')
+    bp['blueprint']['wires'] = wire_poles(bp, reach); e3 = validate_wires(bp, reach)      # copper wires: a script import does not connect poles by itself
     cps = protos[machine]['crafting_speed'] / recipes[recipe].get('energy_required', .5)
-    e1 = validate(bp, sizes); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE)
+    e1 = validate(bp, sizes); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + e3
     r = check(bp, protos, sizes, recipes, {recipe: cps})
     ents = bp['blueprint']['entities']; cnt = {}
     for e in ents: cnt[e['name']] = cnt.get(e['name'], 0) + 1
@@ -227,7 +230,7 @@ for name, cfg in PLAN.items():
     crafts = n * cps
     rep = dict(machine=machine, recipe=recipe, pairs=cfg['pairs'], machines=n, bbox=[w, h], bbox_tiles=w * h, machine_tiles=9 * n, tiles_per_machine=round(w * h / n, 2),
                crafts_per_s=round(crafts, 2), crafts_needed=need[name][1], product_per_s=round(crafts * res, 1),
-               belts=cnt.get(BELT, 0), fast_inserters=cnt.get(FAST, 0), long_inserters=cnt.get(LONG, 0), poles=cnt.get(POLE, 0), pipes=cnt.get(PIPE, 0), pipe_to_ground=cnt.get(PTG, 0),
+               belts=cnt.get(BELT, 0), fast_inserters=cnt.get(FAST, 0), long_inserters=cnt.get(LONG, 0), poles=cnt.get(POLE, 0), wires=len(bp['blueprint']['wires']), pipes=cnt.get(PIPE, 0), pipe_to_ground=cnt.get(PTG, 0),
                machine_mw=round(n * kw / 1000, 2),
                fluid_in_per_s={f: round(crafts * q, 1) for f, q in FLUID_IN.get(name, {}).items()},
                item_in_per_s=({ITEM_IN[name][0]: round(crafts * ITEM_IN[name][1], 1)} if name in ITEM_IN else {}),
@@ -245,12 +248,14 @@ for ents, x0, y0, w, h in blocks:
         e2_ = json.loads(json.dumps(e)); e2_['position']['x'] += xoff - x0; e2_['position']['y'] += hmax - h - y0; e2_['entity_number'] = len(allents) + 1; allents.append(e2_)
     xoff += w + 2
 whole = pack(allents, 'tesi v2 slice 4 fluids and furnaces')
-e1 = validate(whole, sizes); e2 = validate_power(whole, sizes, supply, consumers, substation=POLE)
+whole['blueprint']['wires'] = wire_poles(whole, reach)
+we = validate_wires(whole, reach); nets = [m for m in we if 'separate networks' in m]       # the blocks are 2 tiles apart in this test layout; poles of neighbouring blocks may be out of reach, the plant link joins them
+e1 = validate(whole, sizes); e2 = validate_power(whole, sizes, supply, consumers, substation=POLE) + [m for m in we if m not in nets]
 rates = {c['recipe']: protos[c['machine']]['crafting_speed'] / recipes[c['recipe']].get('energy_required', .5) for c in PLAN.values()}
 r = check(whole, protos, sizes, recipes, rates)
 tot = dict(machines=sum(v['machines'] for v in report.values()), bbox_tiles_sum=sum(v['bbox_tiles'] for v in report.values()), machine_tiles=sum(v['machine_tiles'] for v in report.values()),
            machine_mw=round(sum(v['machine_mw'] for v in report.values()), 2), belts=sum(v['belts'] for v in report.values()),
-           inserters=sum(v['fast_inserters'] + v['long_inserters'] for v in report.values()), poles=sum(v['poles'] for v in report.values()),
+           inserters=sum(v['fast_inserters'] + v['long_inserters'] for v in report.values()), poles=sum(v['poles'] for v in report.values()), wires=len(whole['blueprint']['wires']), whole_pole_networks=(nets[0] if nets else 'one network'),
            pipes=sum(v['pipes'] + v['pipe_to_ground'] for v in report.values()),
            whole_errors=dict(validate=e1, power=e2, connect=r['errors']), whole_warnings=r['warnings'])
 report['_total'] = tot
@@ -307,6 +312,8 @@ def kpi_md():
           f"- `validate` (collisions, inserter endpoints), `validate_power` (every consumer inside a pole supply area, poles connected) and `connect.check` (belts, pipes, fluid ports, inserter throughput per machine): {sum(len(report[n]['validate_errors']) + len(report[n]['power_errors']) + len(report[n]['connect_errors']) for n in PLAN) + sum(len(v) for v in t['whole_errors'].values())} errors and {sum(len(report[n]['connect_warnings']) for n in PLAN) + len(t['whole_warnings'])} warnings on the six blocks and on the combined blueprint ({t['machines']} machines).",
           f"- Independent fluid feed check in this script: all {sum(report[n]['fluid_ports_checked'] for n in PLAN)} machine fluid ports sit on the pipe network of their own fluid's trunk, and no network reaches two fluids. `--selftest` seeds 8 pipe defects (missing jump, jump facing away, plain pipe joining two fluids, gaps in a trunk, missing port pipe); all 8 are reported.",
           '- Inserters: fast inserter 12.5 /s onto a belt (measured); the busiest ones carry 7 /s (synthetic wood, plastic), long fast inserters 4 /s (carbon). No port needs more than one inserter.',
+          f"- Lane load on the output belts: at most {max(float(x) for n in PLAN for p in ports(n) if p.get('lanes') for x in p['lanes'].split('/')):.1f} /s on a lane = {max(float(x) for n in PLAN for p in ports(n) if p.get('lanes') for x in p['lanes'].split('/')) / 37.5:.0%} of the 37.5 /s lane limit. The slice 3 game test showed what a lane at 89.6% costs: the last inserter on that lane ran at 87.5% (one wafer machine made 4.9 /s instead of 5.6).",
+          f"- Copper wires: every block carries its pole wires in the blueprint ({sum(report[n]['wires'] for n in PLAN)} wires, one network per block; `tesi/wires.py`), because the slice 3 game test showed that a script import leaves poles unconnected. In the combined test layout the poles form {t['whole_pole_networks'].split('form ')[-1].split(' separate')[0]} networks (blocks 2 tiles apart, out of wire reach of each other): the plant link must join them. Duplicate entity numbers are now a validator error (the first slice 4 draft had them).",
           '', '## Open', '',
           '- Not imported into the game yet. Port tiles and pipe-to-ground facing follow the prototype data; the in-game test must confirm that every plant and furnace reports a working fluid input (status not no_input_fluid).',
           '- Wood hand-over is not designed: the four synthetic wood belts (2 x 49 and 2 x 42 /s) must be merged and split between the resin belts (two inputs of 49.0 and 45.5 /s) and the wooden board consumers (84 /s).',

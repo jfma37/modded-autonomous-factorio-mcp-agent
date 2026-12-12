@@ -49,7 +49,7 @@ Step table and decisions: [plan/new-testworld-foundation.md](v2/plan/new-testwor
 | Folder | What is in it |
 |---|---|
 | `data/` | Registry, line sheet and port budget for the chain (JSON and readable tables) |
-| `tools/` | `build_merged.py` (item export to the prototype table the generators read), `linesheet.py`, `budget.py` |
+| `tools/` | `build_merged.py` (item export to the prototype table the generators read), `linesheet.py`, `budget.py`, `add_wires.py` (adds the copper pole wires to a finished blueprint; a script import does not connect poles) |
 | `plan/` | Step table, floorplan write-ups (v3 is current, `floorplan-blocks-v2.md` is the first estimate, `floorplan-and-wall-v2.md` is the strip floorplan from the measuring session), token plan |
 | `floorplan/` | Block floorplan search (`floorplan.py`), strip construction (`strips.py`), block areas (`areas.py`), pictures and tables |
 | `gen/` | Blueprint generators and their outputs: build slices (`gen_*_slice*.py`), boundary wall (`gen_wall.py`), power plant feed (`gen_plant.py`), each with a `.txt` importable string, `.json`, validation report and KPI file |

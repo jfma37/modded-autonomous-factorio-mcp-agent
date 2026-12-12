@@ -67,6 +67,8 @@ Fluid totals at full machine capacity: heavy-oil 910 /s, petroleum-gas 2240 /s, 
 - `validate` (collisions, inserter endpoints), `validate_power` (every consumer inside a pole supply area, poles connected) and `connect.check` (belts, pipes, fluid ports, inserter throughput per machine): 0 errors and 0 warnings on the six blocks and on the combined blueprint (155 machines).
 - Independent fluid feed check in this script: all 140 machine fluid ports sit on the pipe network of their own fluid's trunk, and no network reaches two fluids. `--selftest` seeds 8 pipe defects (missing jump, jump facing away, plain pipe joining two fluids, gaps in a trunk, missing port pipe); all 8 are reported.
 - Inserters: fast inserter 12.5 /s onto a belt (measured); the busiest ones carry 7 /s (synthetic wood, plastic), long fast inserters 4 /s (carbon). No port needs more than one inserter.
+- Lane load on the output belts: at most 28.0 /s on a lane = 75% of the 37.5 /s lane limit. The slice 3 game test showed what a lane at 89.6% costs: the last inserter on that lane ran at 87.5% (one wafer machine made 4.9 /s instead of 5.6).
+- Copper wires: every block carries its pole wires in the blueprint (37 wires, one network per block; `tesi/wires.py`), because the slice 3 game test showed that a script import leaves poles unconnected. In the combined test layout the poles form 2 networks (blocks 2 tiles apart, out of wire reach of each other): the plant link must join them. Duplicate entity numbers are now a validator error (the first slice 4 draft had them).
 
 ## Open
 
