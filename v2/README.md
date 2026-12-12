@@ -17,7 +17,8 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | Build slices, generated and validated (0 errors) | All 8: 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers (**tested in the game: 615 wafers /s, [results](measured/slice3/results.md)**), 4 resin, synthetic wood, plastic, glass, silicon nitride, carbon, 5 components (310 machines), 6 boards (353), 7 circuits and processing units (89), 8 robot brain and module case (8). 1,244 machines (exact need 1,237; the rest are whole cells and pairs). [gen/](gen/) |
 | Hand-overs between slices | Designed offline: 32 splitter distributors (max-flow checked) and 13 kinds of lane packers for the 46 two-item belts. [handover/handover-plan.md](handover/handover-plan.md) |
 | Game tests of every slice | **Passed 2026-12-12**: all 33 recipes of slices 1a to 8 at or above need in ten 60 s windows, robot brain 4 at 1.00 /s, 16,352 entities imported without a difference, about 486 MW. All 26 lane packer lanes pass (packer 5 first failed because one test sink, a loader into a void chest, takes only about 58 /s; with two sinks it gives 30.7 /s per lane). Pipe lines: 320 tiles per axis, then a `bob-pump-4`. [measured/slices/results.md](measured/slices/results.md) |
-| Final assembly, setup in the v2 world, 2 game hour run, optimisation, export | Not started (the v2 world exists; slice 3 was imported and measured next to the real power plant) |
+| Final assembly | **Done offline 2026-12-12**: all 26 blocks, 32 distributors, 46 lane packers, boundary sources, 810 MW plant and poles in one blueprint, 563 nets routed (534 belts, 29 pipes), 0 collisions, 0 connection errors, one power network. Factory 311 x 388 = 120,668 tiles, 27,789 entities, 1,244 machines, about 534 MW. [assembly/](assembly/), KPI [assembly/final_kpi.md](assembly/final_kpi.md) |
+| Setup in the v2 world, whole-chain run, optimisation, export | Setup procedure written, not run (needs the go-ahead): [plan/final-assembly-setup.md](plan/final-assembly-setup.md) |
 
 ## Folders
 
@@ -28,6 +29,7 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | `plan/` | Step table, floorplan write-ups (v3 is current, `floorplan-blocks-v2.md` is the first estimate, `floorplan-and-wall-v2.md` is the strip floorplan from the measuring session), token plan |
 | `floorplan/` | Block floorplan search (`floorplan.py`), strip construction (`strips.py`), block areas (`areas.py`), pictures and tables |
 | `gen/` | Blueprint generators and their outputs: build slices (`gen_*_slice*.py` for 1 to 4, `gen_slices.py` + `celllib.py` for 5 to 8), test harnesses (`harness.py` + `harnesslib.py`, `*_harness.txt`), boundary wall (`gen_wall.py`), power plant feed (`gen_plant.py`), each with a `.txt` importable string, `.json`, validation report and KPI file; `test_expect.py` writes the expected game test numbers |
+| `assembly/` | Final assembly: placement, belt and pipe router, power, checks, KPI table and picture; the whole factory as `final.json` and `final.txt` |
 | `handover/` | Item flows between slices (`flows.py`), splitter distributors and lane packers (`gen_handover.py`, modules in `modules/`), lane packer test harness (`pack_harness.py`) |
 | `measured/` | Measurements taken in the game (inserter and loader rates, power plant, pipe tests), the scripts that took them, and the strip floorplan of the measuring session |
 | `token-tools/` | Small tools and rules to keep the cost of long sessions down |

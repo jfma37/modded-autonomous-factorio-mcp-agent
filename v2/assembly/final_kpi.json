@@ -1,0 +1,414 @@
+{
+ "area": {
+  "factory": [
+   311,
+   388,
+   120668
+  ],
+  "plant": [
+   67,
+   56,
+   3752
+  ],
+  "with_plant": [
+   384,
+   388,
+   148992
+  ],
+  "blocks": {
+   "block": 27972,
+   "packer": 690,
+   "distributor": 2401
+  },
+  "occupied_tiles": 33313,
+  "machine_tiles": 6606
+ },
+ "machines": {
+  "bob-electronics-machine-3": 918,
+  "bob-assembling-machine-6": 158,
+  "bob-electric-chemical-mixing-furnace-2": 110,
+  "bob-chemical-plant-4": 58
+ },
+ "recipes": [
+  {
+   "recipe": "advanced-circuit",
+   "machine": "bob-electronics-machine-3",
+   "n": 48,
+   "crafts_cap": 32.0,
+   "crafts_need": 32.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-advanced-processing-unit",
+   "machine": "bob-electronics-machine-3",
+   "n": 8,
+   "crafts_cap": 2.1333333333333333,
+   "crafts_need": 2.0,
+   "util": 0.9375,
+   "margin": 0.06666666666666665
+  },
+  {
+   "recipe": "bob-basic-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 26,
+   "crafts_cap": 104.0,
+   "crafts_need": 104.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-basic-electronic-components",
+   "machine": "bob-electronics-machine-3",
+   "n": 91,
+   "crafts_cap": 91.0,
+   "crafts_need": 90.8,
+   "util": 0.9978021978021978,
+   "margin": 0.0022026431718062955
+  },
+  {
+   "recipe": "bob-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 80,
+   "crafts_cap": 64.0,
+   "crafts_need": 64.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-electronic-components",
+   "machine": "bob-electronics-machine-3",
+   "n": 109,
+   "crafts_cap": 124.57142857142857,
+   "crafts_need": 124.0,
+   "util": 0.9954128440366973,
+   "margin": 0.004608294930875667
+  },
+  {
+   "recipe": "bob-fibreglass-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 4,
+   "crafts_cap": 32.0,
+   "crafts_need": 25.0,
+   "util": 0.78125,
+   "margin": 0.28
+  },
+  {
+   "recipe": "bob-gilded-copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "n": 3,
+   "crafts_cap": 24.0,
+   "crafts_need": 24.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-glass",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "n": 20,
+   "crafts_cap": 25.0,
+   "crafts_need": 25.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-integrated-electronics",
+   "machine": "bob-electronics-machine-3",
+   "n": 84,
+   "crafts_cap": 67.2,
+   "crafts_need": 67.2,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-module-case",
+   "machine": "bob-electronics-machine-3",
+   "n": 3,
+   "crafts_cap": 1.2,
+   "crafts_need": 1.0,
+   "util": 0.8333333333333334,
+   "margin": 0.19999999999999996
+  },
+  {
+   "recipe": "bob-multi-layer-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 23,
+   "crafts_cap": 18.4,
+   "crafts_need": 18.0,
+   "util": 0.9782608695652175,
+   "margin": 0.022222222222222143
+  },
+  {
+   "recipe": "bob-phenolic-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 4,
+   "crafts_cap": 32.0,
+   "crafts_need": 32.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-processing-electronics",
+   "machine": "bob-electronics-machine-3",
+   "n": 26,
+   "crafts_cap": 14.857142857142858,
+   "crafts_need": 14.4,
+   "util": 0.9692307692307692,
+   "margin": 0.031746031746031855
+  },
+  {
+   "recipe": "bob-resin-wood",
+   "machine": "bob-assembling-machine-6",
+   "n": 27,
+   "crafts_cap": 94.5,
+   "crafts_need": 93.8,
+   "util": 0.9925925925925926,
+   "margin": 0.007462686567164312
+  },
+  {
+   "recipe": "bob-robot-brain-4",
+   "machine": "bob-electronics-machine-3",
+   "n": 5,
+   "crafts_cap": 1.0,
+   "crafts_need": 1.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-silicon-nitride",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "n": 27,
+   "crafts_cap": 14.4,
+   "crafts_need": 14.4,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-silicon-powder",
+   "machine": "bob-assembling-machine-6",
+   "n": 21,
+   "crafts_cap": 14.7,
+   "crafts_need": 14.4,
+   "util": 0.979591836734694,
+   "margin": 0.02083333333333326
+  },
+  {
+   "recipe": "bob-silicon-wafer",
+   "machine": "bob-assembling-machine-6",
+   "n": 110,
+   "crafts_cap": 77.0,
+   "crafts_need": 75.4,
+   "util": 0.9792207792207793,
+   "margin": 0.021220159151193574
+  },
+  {
+   "recipe": "bob-solder",
+   "machine": "bob-electronics-machine-3",
+   "n": 32,
+   "crafts_cap": 64.0,
+   "crafts_need": 61.8,
+   "util": 0.965625,
+   "margin": 0.035598705501618255
+  },
+  {
+   "recipe": "bob-solder-alloy",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "n": 40,
+   "crafts_cap": 22.857142857142858,
+   "crafts_need": 22.473,
+   "util": 0.98319375,
+   "margin": 0.017093528106744138
+  },
+  {
+   "recipe": "bob-superior-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 40,
+   "crafts_cap": 32.0,
+   "crafts_need": 32.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "bob-synthetic-wood",
+   "machine": "bob-chemical-plant-4",
+   "n": 26,
+   "crafts_cap": 91.0,
+   "crafts_need": 88.9,
+   "util": 0.976923076923077,
+   "margin": 0.023622047244094446
+  },
+  {
+   "recipe": "bob-tinned-copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "n": 36,
+   "crafts_cap": 288.0,
+   "crafts_need": 274.133,
+   "util": 0.9518506944444444,
+   "margin": 0.050584935049775126
+  },
+  {
+   "recipe": "bob-wooden-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 7,
+   "crafts_cap": 56.0,
+   "crafts_need": 52.0,
+   "util": 0.9285714285714286,
+   "margin": 0.07692307692307687
+  },
+  {
+   "recipe": "carbon",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "n": 23,
+   "crafts_cap": 46.0,
+   "crafts_need": 45.4,
+   "util": 0.9869565217391304,
+   "margin": 0.013215859030837107
+  },
+  {
+   "recipe": "copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "n": 87,
+   "crafts_cap": 696.0,
+   "crafts_need": 667.2,
+   "util": 0.9586206896551724,
+   "margin": 0.043165467625899234
+  },
+  {
+   "recipe": "cp-advanced-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 80,
+   "crafts_cap": 64.0,
+   "crafts_need": 64.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "cp-advanced-processing-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 23,
+   "crafts_cap": 18.4,
+   "crafts_need": 18.0,
+   "util": 0.9782608695652175,
+   "margin": 0.022222222222222143
+  },
+  {
+   "recipe": "cp-electronic-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 26,
+   "crafts_cap": 104.0,
+   "crafts_need": 104.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "cp-processing-board",
+   "machine": "bob-electronics-machine-3",
+   "n": 40,
+   "crafts_cap": 32.0,
+   "crafts_need": 32.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "electronic-circuit",
+   "machine": "bob-electronics-machine-3",
+   "n": 13,
+   "crafts_cap": 104.0,
+   "crafts_need": 104.0,
+   "util": 1.0,
+   "margin": 0.0
+  },
+  {
+   "recipe": "plastic-bar",
+   "machine": "bob-chemical-plant-4",
+   "n": 32,
+   "crafts_cap": 112.0,
+   "crafts_need": 108.6,
+   "util": 0.9696428571428571,
+   "margin": 0.03130755064456725
+  },
+  {
+   "recipe": "processing-unit",
+   "machine": "bob-electronics-machine-3",
+   "n": 20,
+   "crafts_cap": 8.0,
+   "crafts_need": 8.0,
+   "util": 1.0,
+   "margin": 0.0
+  }
+ ],
+ "robot_brain_capacity": 1.0,
+ "entities": 27789,
+ "counts": {
+  "bob-ultimate-transport-belt": 14259,
+  "bob-ultimate-underground-belt": 4166,
+  "fast-inserter": 2415,
+  "pipe": 1724,
+  "long-fast-inserter": 1461,
+  "bob-electronics-machine-3": 918,
+  "pipe-to-ground": 718,
+  "bob-ultimate-splitter": 582,
+  "bob-medium-electric-pole-4": 330,
+  "bob-express-inserter": 215,
+  "bob-assembling-machine-6": 158,
+  "bob-copper-tungsten-pipe-to-ground": 156,
+  "bob-substation-4": 133,
+  "bob-electric-chemical-mixing-furnace-2": 110,
+  "long-bob-express-inserter": 103,
+  "bob-steam-turbine-3": 90,
+  "bob-boiler-5": 90,
+  "ee-infinity-loader": 68,
+  "bob-chemical-plant-4": 58,
+  "infinity-pipe": 31,
+  "mdrn-ultimate-loader": 2,
+  "void-chest": 2
+ },
+ "routed": {
+  "ee-infinity-loader": 65,
+  "bob-ultimate-transport-belt": 4074,
+  "bob-ultimate-underground-belt": 4160,
+  "infinity-pipe": 29,
+  "bob-copper-tungsten-pipe-to-ground": 156,
+  "pipe": 48
+ },
+ "routed_belt_tiles": 8234,
+ "routed_ug_span_tiles": 38349,
+ "routed_pipe_tiles": 233,
+ "routed_ptg_span_tiles": 1423,
+ "inserters": {
+  "fast-inserter": 2415,
+  "long-fast-inserter": 1461,
+  "bob-express-inserter": 215,
+  "long-bob-express-inserter": 103
+ },
+ "packer_inserters": 159,
+ "power": {
+  "machines_mw": {
+   "bob-electronics-machine-3": 326.4,
+   "bob-electric-chemical-mixing-furnace-2": 32.7,
+   "bob-assembling-machine-6": 74.4,
+   "bob-chemical-plant-4": 27.1
+  },
+  "drain_mw": 15.6,
+  "machines_total": 476.2,
+  "inserters_full_duty": 123.0,
+  "measured_based": 534.4
+ },
+ "nets": {
+  "total": 563,
+  "belt": 534,
+  "fluid": 29,
+  "wall": 65,
+  "wall_fluid": 29
+ },
+ "checks": {
+  "validate": 0,
+  "connect_errors": 0,
+  "connect_warnings": 316,
+  "wires": 0,
+  "unpowered": 0,
+  "foreign_feeds": 0,
+  "pairing": 0,
+  "longest_fluid_segment": 148
+ }
+}

@@ -77,11 +77,22 @@ def validate(bp: dict, sizes: dict, relative: bool = True, inserters=("inserter"
             errs.append(f"unknown prototype (not in registry sizes): {e['name']} #{e.get('entity_number')}")
             continue
         boxes.append((e, _box(e, sizes)))
-    # collisions (O(n^2), fine for sub-factory sized layouts)
-    for i, (ea, a) in enumerate(boxes):
-        for eb, b in boxes[i + 1:]:
-            if a.overlaps(b):
-                errs.append(f"collision: {ea['name']}#{ea.get('entity_number')} x {eb['name']}#{eb.get('entity_number')}")
+    # collisions: boxes that share a tile cell (same pairs and order as the plain O(n^2) scan)
+    cells = {}
+    for i, (_, b) in enumerate(boxes):
+        for cx in range(math.floor(b.x0 + EPS), math.ceil(b.x1 - EPS)):
+            for cy in range(math.floor(b.y0 + EPS), math.ceil(b.y1 - EPS)):
+                cells.setdefault((cx, cy), []).append(i)
+    pairs = set()
+    for lst in cells.values():
+        for a_ in range(len(lst)):
+            for b_ in range(a_ + 1, len(lst)):
+                i, j = lst[a_], lst[b_]
+                if boxes[i][1].overlaps(boxes[j][1]): pairs.add((min(i, j), max(i, j)))
+    for i, j in sorted(pairs):
+        ea, eb = boxes[i][0], boxes[j][0]
+        errs.append(f"collision: {ea['name']}#{ea.get('entity_number')} x {eb['name']}#{eb.get('entity_number')}")
+    hits = _point_index(boxes)
     # inserter endpoints must land on something
     for e, _ in boxes:
         if "inserter" not in e["name"]:
@@ -93,13 +104,25 @@ def validate(bp: dict, sizes: dict, relative: bool = True, inserters=("inserter"
                 continue  # default vector, assumed valid
             vx, vy = (v["x"], v["y"]) if isinstance(v, dict) else v  # the game exports [x, y]
             x, y = (p["x"] + vx, p["y"] + vy) if relative else (vx, vy)
-            if not any(b.contains(x, y) for o, b in boxes if o is not e):
+            if not hits(x, y, e):
                 errs.append(f"inserter#{e.get('entity_number')} {key} ({x:.2f},{y:.2f}) hits nothing")
-    errs += _loader_errors(boxes)
+    errs += _loader_errors(boxes, hits)
     return errs
 
 
-def _loader_errors(boxes) -> list[str]:
+def _point_index(boxes):
+    """hits(x, y, skip): does any box other than skip's contain the point (box edges included, as Box.contains)."""
+    cells = {}
+    for e, b in boxes:
+        for cx in range(math.floor(b.x0 - EPS), math.floor(b.x1 + EPS) + 1):
+            for cy in range(math.floor(b.y0 - EPS), math.floor(b.y1 + EPS) + 1):
+                cells.setdefault((cx, cy), []).append((e, b))
+    def hits(x, y, skip):
+        return any(o is not skip and b.contains(x, y) for o, b in cells.get((math.floor(x), math.floor(y)), []))
+    return hits
+
+
+def _loader_errors(boxes, hits=None) -> list[str]:
     """A 1x1 loader needs something on its container side: ahead when loading in ("input"),
     behind when unloading ("output")."""
     ahead = {0: (0, -1), 4: (1, 0), 8: (0, 1), 12: (-1, 0)}
@@ -110,7 +133,7 @@ def _loader_errors(boxes) -> list[str]:
         dx, dy = ahead[e.get("direction", 0)]
         sign = 1 if e["type"] == "input" else -1
         x, y = e["position"]["x"] + sign * dx, e["position"]["y"] + sign * dy
-        if not any(b.contains(x, y) for o, b in boxes if o is not e):
+        if not (hits(x, y, e) if hits else any(b.contains(x, y) for o, b in boxes if o is not e)):
             errs.append(f"loader#{e.get('entity_number')} has nothing at ({x:.2f},{y:.2f}) to load/unload")
     return errs
 

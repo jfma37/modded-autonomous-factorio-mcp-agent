@@ -77,9 +77,15 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
     for e in ents:
         if ty(e) in PIPES:
             for t in _tiles(boxes[id(e)]): tile_pipe[t] = e
-    def at(x, y, skip):
-        for e in ents:
-            if e is not skip and _in(boxes[id(e)], x, y) and ty(e) != 'inserter': return e
+    order = {id(e): i for i, e in enumerate(ents)}
+    tile_any = {}                                                            # tile -> entities (not inserters) covering it, for at()
+    for e in ents:
+        if ty(e) == 'inserter': continue
+        for t in _tiles(boxes[id(e)]): tile_any.setdefault(t, []).append(e)
+    def at(x, y, skip):                                                      # first entity in blueprint order whose box holds the point
+        cand = {id(e): e for i in {math.floor(x - 1e-6), math.floor(x + 1e-6)} for j in {math.floor(y - 1e-6), math.floor(y + 1e-6)} for e in tile_any.get((i, j), [])}
+        hit = [e for e in cand.values() if e is not skip and _in(boxes[id(e)], x, y)]
+        return min(hit, key=lambda e: order[id(e)]) if hit else None
     # ---- inserters
     ins = []
     for e in ents:

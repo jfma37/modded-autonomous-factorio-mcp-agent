@@ -1,0 +1,73 @@
+# Setting up the final assembly in the v2 world (plan for the session on the PC)
+
+Status: **prepared, not run.** It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
+
+Goal: bring the whole factory (`v2/assembly/final.txt`, one blueprint with the factory, the boundary sources and the 810 MW plant) into the v2 world, prove it was built exactly as designed, start the plant, and run a short smoke test. The 2 game hour whole-chain run is step 3 below and needs its own go-ahead (it can follow straight on if Joseph approves both).
+
+Not part of this: optimisation (compaction), export of a thesis version, the old world (never touched).
+
+## What gets imported
+
+| | |
+|---|---|
+| Blueprint | `v2\assembly\final.txt` (0eN string, 240,933 characters); the same content as JSON in `final.json` (positions of every entity, for checks) |
+| Entities | 27,789 (counts per name in `final_report.json`, `counts`) |
+| Factory box | 311 x 388 tiles, blueprint tiles x 0 to 310, y 0 to 387 |
+| Plant | 67 x 56 tiles west of the factory (x -73 to -7): 90 `bob-boiler-5`, 90 `bob-steam-turbine-3`, 3 coal `ee-infinity-loader`, 2 water `infinity-pipe`, 12 substations |
+| Whole blueprint | 384 x 388 tiles, x -73 to 310 |
+| Boundary | 65 `ee-infinity-loader` (type output, both lane filters set) and 29 `infinity-pipe` (at-least 100%, fluid name set) on the factory edge |
+| Output | robot brains leave block 8 through 2 `mdrn-ultimate-loader` (type input) into 2 `void-chest` (loaders at blueprint tiles (109, 349) and (120, 349), right under block 8, chests one tile below) |
+| Power | one copper network: 133 `bob-substation-4`, 330 `bob-medium-electric-pole-4`, all wires stored in the blueprint |
+| Expected numbers | `v2\assembly\final_kpi.json`: machines per recipe, crafts/s need (`recipes[].crafts_need`), entity counts, power estimate |
+
+Expected power at full rate: about **534 MW** (measured slice test 555.7 MW minus 25.2 MW of test sink loaders, plus 159 lane packer inserters). Upper bound with every inserter at full duty: about 600 MW. The plant serves up to 805 MW and collapses to 0 at exactly 810 MW, so there is room.
+
+## Steps
+
+1. **State and backup.** Old server not running; v2 server up (`agent\tools\v2-start-server.cmd`), the same way as for the slice tests. Plain save, then Save as `factorio-testworld-v2-before-final-assembly` (`agent\tools\v2-save-as.cmd`), and copy the save zip to `factorio-test\saves\backup-<date>-before-final-assembly.zip` as done before the packer rounds.
+2. **Clear the surface.** Count entities by name, then destroy every entity on the v2 surface except characters (harnesses at x 400 to 800, y 412 to 860, Part C lines south of them, slice 3 harness and old plant near (140, 0)). Count again: expected 0 apart from characters. Terrain stays. List anything that would not go.
+3. **Chunks.** Generate the area x -100 to 340, y -30 to 420 (`request_to_generate_chunks` + `force_generate_chunk_requests`) and check the tiles there are buildable (no water, no cliffs, no resources).
+4. **Import.** Use the way that restored the wires in the slice tests: string into a blueprint item, `build_blueprint` with force, revive every ghost with raise events (`raise_built`), so `ee-infinity-loader` gets its hidden chest. Aim for blueprint coordinates = world coordinates (factory top left tile at (0, 0)). After building, compare entity 1 of `final.json` with what stands there; if the build is shifted, note the shift and use it in every check below.
+5. **Fidelity** against `final.json`, listing every difference:
+   - count per entity name (27,789 in all);
+   - every entity at its position and direction (shift applied);
+   - machine recipes (1,244 machines);
+   - `ee-infinity-loader` type and both lane filters (68);
+   - `infinity-pipe` fluid names (31);
+   - pipe-to-ground directions (`bob-copper-tungsten-pipe-to-ground` 156, `pipe-to-ground` 718), underground belt types (4,166);
+   - custom inserter vectors on a sample of at least 200 inserters;
+   - electric networks among all poles: expected **1**.
+6. **Start the plant.** 20 coal into the fuel slot of each of the 90 boilers (cold start kick, as measured on 2026-12-12); after that the 3 coal loaders keep them fed.
+7. **Smoke test, 10 game minutes,** sampled every 60 s:
+   - plant output and demand (MW), lowest boiler fuel;
+   - status histogram per block (working, item_ingredient_shortage, fluid_ingredient_shortage / no_input_fluid, full_output, no_power, other);
+   - after 5 minutes: every fluid machine has its fluid, every boundary loader is moving items (belt in front not empty);
+   - robot brains in the 2 void chests: time of the first one and the count in the last 60 s.
+
+   Gate: one electric network, no machine in `no_power` at any sample, power below 805 MW, every fluid network filled after 5 minutes, no machine in `other` (missing recipe, blocked output into nothing), first robot brains delivered. The rate does not have to be 1.0 yet: the chain is still filling.
+8. Plain save, then Save as `factorio-testworld-v2-final-assembly`. Leave the v2 server as you found it (running if Joseph is connected); do not start the old server.
+
+## Step 3: whole-chain run (separate go-ahead)
+
+1. Warm up until a 60 s window gives at least 0.98 robot brains /s, at most 30 game minutes. Report the time it took.
+2. Then 2 game hours as 120 windows of 60 s. Per window: robot brains into the void chests, crafts/s per recipe (`products_finished`), status histogram per recipe, plant MW, game ticks per real second (UPS).
+3. Gates:
+   - robot brain 4: mean over the 120 windows at least 0.995 /s (0.5% counting tolerance as in the slice tests), no block of 10 windows below 0.98 /s;
+   - every recipe at or above its `crafts_need` in `final_kpi.json` (same tolerance);
+   - no machine in `no_power`; power below 805 MW.
+
+   The step table asked for 1.0 /s "with 10% margin". The design has no spare robot brain machine (5 machines, need 5.0), so 1.1 /s cannot happen; the gate above is the one every slice passed.
+4. Idle time (thesis KPI c): per machine type and per recipe, the share of samples not `working`, and why.
+5. Things to watch, with the number:
+   - 17 recipes have less than 0.5% spare capacity (list in `final_kpi.md`): any loss there shows directly in the robot brain rate. Say which one first falls short.
+   - The 32 distributors split evenly when nothing backs up; consumers with unequal rates (for example basic circuit board takers at 4 and 8 /s, cp-electronic 40 and 64 /s, gilded cable 33.2 and 38.8 /s) could see a small shortfall until their belts fill. Report per distributor output whether the belt in front of the consumer is full.
+   - 34 connect notes say a lane group passes 80% where belts of several distributors join in the check; the slices passed their lane checks in the game. Report any machine at a belt end below 100%.
+   - Fluid: longest segment 148 tiles, no pumps placed. Any machine short of fluid?
+
+## Deliverables (in the repo folder, do not commit or push)
+
+`v2\measured\final\` with `setup.json` (counts before and after clearing, import method, shift), `fidelity.json`, `smoke.json` and `smoke.md`, and for step 3 `run.json` (per window), `run.md` (gates, idle time, power, UPS, surprises), plus the scripts you used. Report anything that contradicts the design, with the number.
+
+## Rules
+
+Work only inside `C:\projects\modded-bobs-automation-test` and the v2 world. Do not touch the old world's save, `blueprints\components\components automation blueprint book.txt` (unrelated local change) or `.git`. No deletions of files (the world clear in step 2 is about entities in the v2 world only, after the backup). Never write the RCON password into any file or message.
