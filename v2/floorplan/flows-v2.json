@@ -1,0 +1,517 @@
+{
+ "slice_map": {
+  "copper-cable": "S1",
+  "bob-tinned-copper-cable": "S1",
+  "bob-gilded-copper-cable": "S1",
+  "bob-solder": "S2",
+  "bob-solder-alloy": "S2",
+  "bob-silicon-wafer": "S3",
+  "bob-silicon-powder": "S3",
+  "bob-resin-wood": "S4",
+  "bob-synthetic-wood": "S4",
+  "plastic-bar": "S4",
+  "bob-glass": "S4",
+  "bob-silicon-nitride": "S4",
+  "carbon": "S4",
+  "bob-basic-electronic-components": "S5",
+  "bob-electronic-components": "S5",
+  "bob-integrated-electronics": "S5",
+  "bob-processing-electronics": "S5",
+  "bob-wooden-board": "S6",
+  "bob-phenolic-board": "S6",
+  "bob-fibreglass-board": "S6",
+  "bob-basic-circuit-board": "S6",
+  "bob-circuit-board": "S6",
+  "bob-superior-circuit-board": "S6",
+  "bob-multi-layer-circuit-board": "S6",
+  "cp-electronic-circuit-board": "S6",
+  "cp-advanced-circuit-board": "S6",
+  "cp-processing-board": "S6",
+  "cp-advanced-processing-board": "S6",
+  "electronic-circuit": "S7",
+  "advanced-circuit": "S7",
+  "processing-unit": "S7",
+  "bob-advanced-processing-unit": "S7",
+  "bob-robot-brain-4": "S8",
+  "bob-module-case": "S8"
+ },
+ "flows": [
+  {
+   "item": "bob-advanced-processing-unit",
+   "type": "item",
+   "src": "S7",
+   "dst": "S8",
+   "rate": 2.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-basic-electronic-components",
+   "type": "item",
+   "src": "S5",
+   "dst": "S6",
+   "rate": 908.0,
+   "belts": 13
+  },
+  {
+   "item": "bob-electronic-components",
+   "type": "item",
+   "src": "S5",
+   "dst": "S6",
+   "rate": 620.0,
+   "belts": 9
+  },
+  {
+   "item": "bob-gilded-copper-cable",
+   "type": "item",
+   "src": "S1",
+   "dst": "S5",
+   "rate": 72.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-glass",
+   "type": "item",
+   "src": "S4",
+   "dst": "S6",
+   "rate": 25.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-integrated-electronics",
+   "type": "item",
+   "src": "S5",
+   "dst": "S6",
+   "rate": 336.0,
+   "belts": 5
+  },
+  {
+   "item": "bob-processing-electronics",
+   "type": "item",
+   "src": "S5",
+   "dst": "S6",
+   "rate": 72.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-resin",
+   "type": "item",
+   "src": "S4",
+   "dst": "S2",
+   "rate": 61.8,
+   "belts": 1
+  },
+  {
+   "item": "bob-resin",
+   "type": "item",
+   "src": "S4",
+   "dst": "S6",
+   "rate": 32.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-silicon-nitride",
+   "type": "item",
+   "src": "S4",
+   "dst": "S5",
+   "rate": 14.4,
+   "belts": 1
+  },
+  {
+   "item": "bob-silicon-powder",
+   "type": "item",
+   "src": "S3",
+   "dst": "S4",
+   "rate": 14.4,
+   "belts": 1
+  },
+  {
+   "item": "bob-silicon-wafer",
+   "type": "item",
+   "src": "S3",
+   "dst": "S5",
+   "rate": 603.2,
+   "belts": 9
+  },
+  {
+   "item": "bob-solder",
+   "type": "item",
+   "src": "S2",
+   "dst": "S8",
+   "rate": 5.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-solder",
+   "type": "item",
+   "src": "S2",
+   "dst": "S6",
+   "rate": 304.0,
+   "belts": 5
+  },
+  {
+   "item": "bob-tinned-copper-cable",
+   "type": "item",
+   "src": "S1",
+   "dst": "S5",
+   "rate": 822.4,
+   "belts": 11
+  },
+  {
+   "item": "carbon",
+   "type": "item",
+   "src": "S4",
+   "dst": "S5",
+   "rate": 90.8,
+   "belts": 2
+  },
+  {
+   "item": "copper-cable",
+   "type": "item",
+   "src": "S1",
+   "dst": "S7",
+   "rate": 128.0,
+   "belts": 2
+  },
+  {
+   "item": "copper-cable",
+   "type": "item",
+   "src": "S1",
+   "dst": "S6",
+   "rate": 312.0,
+   "belts": 5
+  },
+  {
+   "item": "cp-advanced-circuit-board",
+   "type": "item",
+   "src": "S6",
+   "dst": "S7",
+   "rate": 64.0,
+   "belts": 1
+  },
+  {
+   "item": "cp-advanced-processing-board",
+   "type": "item",
+   "src": "S6",
+   "dst": "S7",
+   "rate": 18.0,
+   "belts": 1
+  },
+  {
+   "item": "cp-electronic-circuit-board",
+   "type": "item",
+   "src": "S6",
+   "dst": "S7",
+   "rate": 104.0,
+   "belts": 2
+  },
+  {
+   "item": "cp-processing-board",
+   "type": "item",
+   "src": "S6",
+   "dst": "S7",
+   "rate": 32.0,
+   "belts": 1
+  },
+  {
+   "item": "plastic-bar",
+   "type": "item",
+   "src": "S4",
+   "dst": "S5",
+   "rate": 191.2,
+   "belts": 3
+  },
+  {
+   "item": "plastic-bar",
+   "type": "item",
+   "src": "S4",
+   "dst": "S6",
+   "rate": 25.0,
+   "belts": 1
+  },
+  {
+   "item": "plastic-bar",
+   "type": "item",
+   "src": "S4",
+   "dst": "S8",
+   "rate": 1.0,
+   "belts": 1
+  },
+  {
+   "item": "processing-unit",
+   "type": "item",
+   "src": "S7",
+   "dst": "S8",
+   "rate": 2.0,
+   "belts": 1
+  },
+  {
+   "item": "wood",
+   "type": "item",
+   "src": "S4",
+   "dst": "S6",
+   "rate": 84.0,
+   "belts": 2
+  }
+ ],
+ "boundary": [
+  {
+   "item": "bob-aluminium-plate",
+   "type": "item",
+   "dst": "S7",
+   "rate": 64.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-chlorine",
+   "type": "fluid",
+   "dst": "S4",
+   "rate": 1086.0,
+   "belts": 0
+  },
+  {
+   "item": "bob-ferric-chloride-solution",
+   "type": "fluid",
+   "dst": "S6",
+   "rate": 660.0,
+   "belts": 0
+  },
+  {
+   "item": "bob-gold-plate",
+   "type": "item",
+   "dst": "S7",
+   "rate": 20.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-gold-plate",
+   "type": "item",
+   "dst": "S6",
+   "rate": 36.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-gold-plate",
+   "type": "item",
+   "dst": "S1",
+   "rate": 24.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-nitric-acid",
+   "type": "fluid",
+   "dst": "S7",
+   "rate": 10.0,
+   "belts": 0
+  },
+  {
+   "item": "bob-nitrogen",
+   "type": "fluid",
+   "dst": "S4",
+   "rate": 180.0,
+   "belts": 0
+  },
+  {
+   "item": "bob-quartz",
+   "type": "item",
+   "dst": "S4",
+   "rate": 25.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-silicon-plate",
+   "type": "item",
+   "dst": "S3",
+   "rate": 89.8,
+   "belts": 2
+  },
+  {
+   "item": "bob-silver-plate",
+   "type": "item",
+   "dst": "S2",
+   "rate": 22.47,
+   "belts": 1
+  },
+  {
+   "item": "bob-silver-plate",
+   "type": "item",
+   "dst": "S6",
+   "rate": 32.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-tin-plate",
+   "type": "item",
+   "dst": "S1",
+   "rate": 274.13,
+   "belts": 4
+  },
+  {
+   "item": "bob-tin-plate",
+   "type": "item",
+   "dst": "S2",
+   "rate": 202.25,
+   "belts": 3
+  },
+  {
+   "item": "bob-tin-plate",
+   "type": "item",
+   "dst": "S6",
+   "rate": 64.0,
+   "belts": 1
+  },
+  {
+   "item": "bob-titanium-plate",
+   "type": "item",
+   "dst": "S7",
+   "rate": 32.0,
+   "belts": 1
+  },
+  {
+   "item": "coal",
+   "type": "item",
+   "dst": "S4",
+   "rate": 45.4,
+   "belts": 1
+  },
+  {
+   "item": "copper-plate",
+   "type": "item",
+   "dst": "S1",
+   "rate": 667.2,
+   "belts": 9
+  },
+  {
+   "item": "copper-plate",
+   "type": "item",
+   "dst": "S2",
+   "rate": 22.47,
+   "belts": 1
+  },
+  {
+   "item": "copper-plate",
+   "type": "item",
+   "dst": "S6",
+   "rate": 132.0,
+   "belts": 2
+  },
+  {
+   "item": "heavy-oil",
+   "type": "fluid",
+   "dst": "S4",
+   "rate": 889.0,
+   "belts": 0
+  },
+  {
+   "item": "iron-plate",
+   "type": "item",
+   "dst": "S7",
+   "rate": 104.0,
+   "belts": 2
+  },
+  {
+   "item": "petroleum-gas",
+   "type": "fluid",
+   "dst": "S4",
+   "rate": 2172.0,
+   "belts": 0
+  },
+  {
+   "item": "steel-plate",
+   "type": "item",
+   "dst": "S8",
+   "rate": 1.0,
+   "belts": 1
+  },
+  {
+   "item": "sulfuric-acid",
+   "type": "fluid",
+   "dst": "S7",
+   "rate": 40.0,
+   "belts": 0
+  },
+  {
+   "item": "sulfuric-acid",
+   "type": "fluid",
+   "dst": "S5",
+   "rate": 480.0,
+   "belts": 0
+  },
+  {
+   "item": "water",
+   "type": "fluid",
+   "dst": "S4",
+   "rate": 227.0,
+   "belts": 0
+  }
+ ],
+ "inner": {
+  "S7": [
+   [
+    "advanced-circuit",
+    32.0
+   ],
+   [
+    "electronic-circuit",
+    104.0
+   ],
+   [
+    "processing-unit",
+    6.0
+   ]
+  ],
+  "S6": [
+   [
+    "bob-basic-circuit-board",
+    104.0
+   ],
+   [
+    "bob-circuit-board",
+    64.0
+   ],
+   [
+    "bob-fibreglass-board",
+    50.0
+   ],
+   [
+    "bob-multi-layer-circuit-board",
+    18.0
+   ],
+   [
+    "bob-phenolic-board",
+    64.0
+   ],
+   [
+    "bob-superior-circuit-board",
+    32.0
+   ],
+   [
+    "bob-wooden-board",
+    104.0
+   ]
+  ],
+  "S8": [
+   [
+    "bob-module-case",
+    1.0
+   ]
+  ],
+  "S2": [
+   [
+    "bob-solder-alloy",
+    247.2
+   ]
+  ],
+  "S1": [
+   [
+    "copper-cable",
+    894.4
+   ]
+  ],
+  "S4": [
+   [
+    "wood",
+    93.8
+   ]
+  ]
+ }
+}

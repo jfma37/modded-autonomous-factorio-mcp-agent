@@ -1,0 +1,38 @@
+{
+ "validate_errors": [],
+ "connect_errors": [],
+ "connect_warnings": [],
+ "info": {
+  "belt_pieces": 280,
+  "belt_groups": 35,
+  "one_lane_fills": 0,
+  "open_belt_ends_out_of_blueprint": 35,
+  "pipe_networks_with_machines": 0,
+  "inserters": 0
+ },
+ "entities": 490,
+ "counts": {
+  "infinity-chest": 35,
+  "mdrn-ultimate-loader": 35,
+  "bob-ultimate-transport-belt": 280,
+  "infinity-pipe": 15,
+  "pipe": 120,
+  "bob-medium-electric-pole-4": 5
+ },
+ "bbox": [
+  -11.0,
+  0.0,
+  11.0,
+  48.0
+ ],
+ "width": 22.0,
+ "height": 48.0,
+ "item_belts": 35,
+ "fluid_lines": 15,
+ "feed": "mdrn",
+ "rows": {
+  "east": 24,
+  "west": 11
+ },
+ "pipecap": 1000.0
+}

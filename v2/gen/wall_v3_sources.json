@@ -1,0 +1,366 @@
+[
+ {
+  "kind": "item",
+  "name": "bob-quartz",
+  "x": 1.5,
+  "y": 0.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 1.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 2.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 3.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 4.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 5.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 6.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 7.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 8.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 9.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 10.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-silver-plate",
+  "x": 1.5,
+  "y": 11.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-titanium-plate",
+  "x": 1.5,
+  "y": 12.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 13.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-silicon-plate",
+  "x": 1.5,
+  "y": 14.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-silicon-plate",
+  "x": 1.5,
+  "y": 15.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "steel-plate",
+  "x": 1.5,
+  "y": 16.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-gold-plate",
+  "x": 1.5,
+  "y": 17.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 18.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-silver-plate",
+  "x": 1.5,
+  "y": 19.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 20.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 21.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": 1.5,
+  "y": 22.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": 1.5,
+  "y": 23.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "fluid",
+  "name": "bob-chlorine",
+  "x": 1.5,
+  "y": 25.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "petroleum-gas",
+  "x": 1.5,
+  "y": 27.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "bob-ferric-chloride-solution",
+  "x": 1.5,
+  "y": 29.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "sulfuric-acid",
+  "x": 1.5,
+  "y": 31.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "sulfuric-acid",
+  "x": 1.5,
+  "y": 33.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "bob-ferric-chloride-solution",
+  "x": 1.5,
+  "y": 35.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "bob-nitric-acid",
+  "x": 1.5,
+  "y": 37.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "sulfuric-acid",
+  "x": 1.5,
+  "y": 39.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "bob-nitrogen",
+  "x": 1.5,
+  "y": 41.5,
+  "count": null
+ },
+ {
+  "kind": "item",
+  "name": "coal",
+  "x": -1.5,
+  "y": 0.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-aluminium-plate",
+  "x": -1.5,
+  "y": 1.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-tin-plate",
+  "x": -1.5,
+  "y": 2.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": -1.5,
+  "y": 3.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "bob-gold-plate",
+  "x": -1.5,
+  "y": 4.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": -1.5,
+  "y": 5.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": -1.5,
+  "y": 6.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": -1.5,
+  "y": 7.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "copper-plate",
+  "x": -1.5,
+  "y": 8.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "iron-plate",
+  "x": -1.5,
+  "y": 9.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "item",
+  "name": "iron-plate",
+  "x": -1.5,
+  "y": 10.5,
+  "count": 200,
+  "entity": "ee-infinity-loader"
+ },
+ {
+  "kind": "fluid",
+  "name": "water",
+  "x": -1.5,
+  "y": 12.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "bob-ferric-chloride-solution",
+  "x": -1.5,
+  "y": 14.5,
+  "count": null
+ },
+ {
+  "kind": "fluid",
+  "name": "heavy-oil",
+  "x": -1.5,
+  "y": 16.5,
+  "count": null
+ }
+]

@@ -6,7 +6,7 @@ import collections, json, math, subprocess, time
 from pathlib import Path
 
 from .blueprint import decode
-from .saves import WORLD, log_snapshot, snapshot_name
+from .saves import MARKER, MILESTONES, WORLD, log_snapshot, snapshot_name
 from .validate import load_sizes, validate
 
 BRANCH = "main"
@@ -19,13 +19,13 @@ class Refused(Exception):
 
 def serving(saves: Path) -> str:
     """Name of the save the running server loaded (written by testworld.py serve)."""
-    marker = saves / ".serving"
+    marker = saves / MARKER
     return marker.read_text(encoding="utf-8").strip() if marker.exists() else ""
 
 
 def missing_entries(saves: Path, repo: Path) -> list[str]:
     """Snapshots without a milestone entry (made by hand, or a milestone that stopped half way)."""
-    timeline = repo / "milestones" / "TIMELINE.md"
+    timeline = repo / MILESTONES / "TIMELINE.md"
     text = timeline.read_text(encoding="utf-8") if timeline.exists() else ""
     return [p.stem for p in sorted(saves.glob(f"{WORLD}-*.zip")) if f"`{p.stem}`" not in text]
 
@@ -144,7 +144,7 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
         raise Refused(f"{save}.zip did not appear")
     log_snapshot(saves, save)
 
-    root = repo / "milestones"
+    root = repo / MILESTONES
     root.mkdir(exist_ok=True)
     number = 1 + max([int(p.name.split("-")[0]) for p in root.iterdir() if p.is_dir()], default=0)
     slug = save[len(WORLD) + 1:].replace(" ", "-")
@@ -176,9 +176,9 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
         print(f"- {number:02d} | {stamp} | {name} | {rates} | `{save}`", file=f)
 
     first = next(iter(targets))
-    _git(repo, "add", "--", "milestones")
+    _git(repo, "add", "--", MILESTONES)
     _git(repo, "commit", "-m", f"Milestone {number:02d}: {name}: {measured[first]:.2f}/s {first}\n\n"
-                               "Co-Authored-By: Claude <noreply@anthropic.com>", "--", "milestones")
+                               "Co-Authored-By: Claude <noreply@anthropic.com>", "--", MILESTONES)
     result = push(repo) if do_push else "committed locally, not pushed"
     return f"Milestone {number:02d} {name}: {rates}; save {save}; {result}"
 
@@ -201,7 +201,7 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
     else:
         raise Refused(f"{save}.zip did not appear")
     log_snapshot(saves, save)
-    root = repo / "milestones"
+    root = repo / MILESTONES
     timeline = root / "TIMELINE.md"
     lines = []
     for i, (label, area, expected) in enumerate(blueprints, 1):
@@ -232,9 +232,9 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
         lines.append(f"- {step}.{i:02d} | {stamp} | {label} placed, {len(ents)}/{expected} entities, not routed | `{save}`")
     with timeline.open("a", encoding="utf-8") as f:
         print("\n".join(lines), file=f)
-    _git(repo, "add", "--", "milestones")
+    _git(repo, "add", "--", MILESTONES)
     _git(repo, "commit", "-m", f"Milestone {step}: placed {', '.join(b[0] for b in blueprints)}\n\n"
-                               "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>", "--", "milestones")
+                               "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>", "--", MILESTONES)
     return f"{', '.join(b[0] for b in blueprints)}; save {save}; " + (push(repo) if do_push else "committed locally, not pushed")
 
 
@@ -255,7 +255,7 @@ def record_routes(rcon, name: str, step: str, entities: list, facts: dict, *, re
         raise Refused(f"{save}.zip did not appear")
     log_snapshot(saves, save)
     count = collections.Counter(e["name"] for e in entities)
-    folder = repo / "milestones" / f"{step}-{name.replace(' ', '-')}"
+    folder = repo / MILESTONES / f"{step}-{name.replace(' ', '-')}"
     folder.mkdir()
     (folder / "routes.json").write_text(json.dumps(entities), encoding="utf-8")
     kpi = {"milestone": step, "name": name, "kind": "routing (checked in game)", "save": f"{save}.zip",
@@ -266,9 +266,9 @@ def record_routes(rcon, name: str, step: str, entities: list, facts: dict, *, re
     (folder / "kpi.md").write_text(f"# Milestone {step}: {name}\n\n| KPI | Value |\n|---|---|\n"
                                    + "".join(f"| {k} | {v} |\n" for k, v in rows), encoding="utf-8")
     stamp = time.strftime("%Y-%m-%d %H:%M")
-    with (repo / "milestones" / "TIMELINE.md").open("a", encoding="utf-8") as f:
+    with (repo / MILESTONES / "TIMELINE.md").open("a", encoding="utf-8") as f:
         print(f"- {step} | {stamp} | {name} | {sum(count.values())} entities | `{save}`", file=f)
-    _git(repo, "add", "--", "milestones")
+    _git(repo, "add", "--", MILESTONES)
     _git(repo, "commit", "-m", f"Milestone {step}: {name}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-         "--", "milestones")
+         "--", MILESTONES)
     return f"{name}; save {save}; committed locally"

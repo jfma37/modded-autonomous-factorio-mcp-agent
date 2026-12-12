@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-12",
+ "world": "factorio-testworld-v2",
+ "game": "Factorio 2.1.25, Bob's + Editor Extensions",
+ "force_bonuses": {
+  "inserter_stack_size_bonus": 6,
+  "bulk_inserter_capacity_bonus": 17,
+  "researched": "521 of 675 technologies"
+ },
+ "inserter": {
+  "fast-inserter": {
+   "chest_to_chest": 17.8,
+   "pick_belt": 12.4,
+   "drop_belt": 12.5,
+   "full_kw": 24.3
+  },
+  "bob-express-inserter": {
+   "chest_to_chest": 52.9,
+   "pick_belt": 30.4,
+   "drop_belt": 26.1,
+   "full_kw": 90.7
+  },
+  "bob-express-bulk-inserter": {
+   "chest_to_chest": 136.0,
+   "pick_belt": 38.2,
+   "drop_belt": 32.0,
+   "full_kw": 226.5
+  },
+  "bulk-inserter": {
+   "chest_to_chest": 44.5,
+   "full_kw": 69.0
+  },
+  "inserter": {
+   "chest_to_chest": 6.1,
+   "full_kw": 6.3
+  },
+  "long-handed-inserter": {
+   "chest_to_chest": 8.6,
+   "full_kw": 8.9
+  },
+  "long-fast-inserter": {
+   "chest_to_chest": 17.8,
+   "full_kw": 24.3
+  },
+  "long-bob-express-inserter": {
+   "chest_to_chest": 52.9,
+   "full_kw": 90.7
+  },
+  "long-bob-express-bulk-inserter": {
+   "chest_to_chest": 136.0,
+   "full_kw": 226.5
+  },
+  "bob-steam-inserter": {
+   "note": "status no_input_fluid: needs steam, not usable on an electric-only factory"
+  },
+  "vectors_chest_to_chest": {
+   "note": "items/s, same for pickup/drop distances 1..3 when equal; unequal (1 and 3) halves express and bulk (26.1, 67.2) and drops fast to 11.2",
+   "fast-inserter": {
+    "1/1": 17.4,
+    "2/2": 17.4,
+    "3/3": 17.4,
+    "1/3": 11.2,
+    "3/1": 11.2,
+    "2/3": 17.4
+   },
+   "bob-express-inserter": {
+    "1/1": 52.3,
+    "2/2": 52.3,
+    "3/3": 52.3,
+    "1/3": 26.1,
+    "3/1": 26.1,
+    "2/3": 52.3
+   },
+   "bob-express-bulk-inserter": {
+    "1/1": 134.4,
+    "2/2": 136.0,
+    "3/3": 134.4,
+    "1/3": 67.2,
+    "3/1": 67.2,
+    "2/3": 136.0
+   }
+  }
+ },
+ "power_plant": {
+  "blueprint": "810MW steam turbines (fixed)",
+  "boilers": 90,
+  "turbines": 90,
+  "capacity_mw": 810,
+  "served_mw": [
+   100,
+   543,
+   810
+  ],
+  "overload_900_mw_gives": 810,
+  "mw": 810,
+  "coal_per_s": 201.7,
+  "coal_fuel_mj": 4,
+  "per_unit_mw": 9,
+  "area_tiles": "67 x 54 (x 28..93, y -26.5..26.5 when imported at 60,0)"
+ },
+ "machines_kw_max": {
+  "bob-electronics-machine-3": 360,
+  "bob-assembling-machine-6": 480,
+  "bob-electric-chemical-mixing-furnace-2": 300,
+  "bob-chemical-plant-4": 480
+ },
+ "pipes": {
+  "result": "Infinity pipe -> 3, 30, 100, 300 pipes, or one copper-tungsten pipe-to-ground span of gap 26 -> empty 100,000 storage tank: tank full 1 tick after clear in every case, so no per-second rate can be read; infinity pipes refill the connected segment at once. Needs real pumps and consumers.",
+  "capacity_each": 100,
+  "pipe_to_ground_max_span": {
+   "pipe-to-ground": 11,
+   "bob-copper-pipe-to-ground": 11,
+   "bob-aluminium-pipe-to-ground": 19,
+   "bob-plastic-pipe-to-ground": 19,
+   "bob-bronze-pipe-to-ground": 15,
+   "bob-steel-pipe-to-ground": 15,
+   "bob-brass-pipe-to-ground": 23,
+   "bob-titanium-pipe-to-ground": 23,
+   "bob-copper-tungsten-pipe-to-ground": 27,
+   "bob-tungsten-pipe-to-ground": 27
+  },
+  "pumps_per_tick": {
+   "pump": 20,
+   "bob-pump-2": 40,
+   "bob-pump-3": 60,
+   "bob-pump-4": 80
+  }
+ },
+ "belt": {
+  "bob-ultimate-transport-belt_items_per_s_both_lanes": 75.0
+ },
+ "loader_note": "Retested with power: mdrn-ultimate-loader (type output, direction = belt flow, infinity-chest behind, belt ahead, substation in range) fills both lanes, 75.6 items/s. It has an electric source, so unpowered it moves nothing. ee-infinity-loader needs raise_built=true when created by script (EE then makes its hidden ee-infinity-loader-chest) AND filters synced to that hidden chest; a blueprint import does this by itself. With filters iron-plate and copper-plate: lane 1 and 2 full, 74.0 items/s, no power, no chest.",
+ "feed_in_810mw_test": "coal: script top-up of every boiler fuel slot to 50 every 0.5 s (loaders were unpowered, moved nothing); water: infinity-pipe water 100% at-least on both top inlets (36.5,-27.5) and (84.5,-27.5). So 5,400 water/s was not a measured pipe rate.",
+ "import_fidelity": "cable_slice_run.txt: 240 of 240 entities built, all 15 recipes kept, drop vectors -0.8 and -1.8 kept on the real inserter entities. Tiny blueprint: infinity-chest filter (iron-plate, 200, exactly, remove_unfiltered true), infinity-pipe (water 100% at-least; crude-oil 25% exactly), mdrn loaders (type, direction) and ee-infinity-loader (both lane filters and its hidden chest) all kept."
+}

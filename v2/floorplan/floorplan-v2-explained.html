@@ -1,0 +1,170 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font-family:"Segoe UI",Arial,sans-serif;margin:24px 30px;color:#222;background:#fff;width:1062px}
+h1{margin:0 0 4px 0;font-size:26px} h2{font-size:18px;margin:26px 0 8px 0} p,li{font-size:14px;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:12.5px} td,th{border:1px solid #bbb;padding:5px 7px;vertical-align:top} th{background:#f0f0f0;text-align:left}
+.sw{display:inline-block;width:14px;height:14px;border:1px solid #333;vertical-align:-2px;margin-right:5px}
+</style></head><body>
+<h1>Floorplan v2, explained</h1>
+<p>Top view of the planned factory for <b>1.0 robot brain 4 per second</b>. Every box is one <b>block</b>: a group of machines that make one family of products. The <span style="color:#d00000;font-weight:700">red title</span> above a box says what the block makes, the black acronym inside is the name used in the tables, then machine count and power. Arrows show which block feeds which, line thickness is the number of full belts (75 items/s each); the 11 heaviest flows carry a numbered dot explained in the table below the map, thin grey arrows are the lighter ones (87 item belts between blocks in total). Everything is <b>an estimate</b> until real slice outlines replace it.</p>
+<p><span class="sw" style="background:#d4e8ff"></span>west column &nbsp; <span class="sw" style="background:#d9f2d3"></span>middle column &nbsp; <span class="sw" style="background:#ffe8c2"></span>east column &nbsp; <span class="sw" style="background:#eee"></span>boundary wall in the middle</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="1233" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect x="357.0" y="52.0" width="66.0" height="1161.0" fill="#eeeeee" stroke="#333" stroke-width="2"/>
+<text x="390.0" y="30.0" text-anchor="middle" font-size="15" font-weight="700" fill="#d00000">Boundary wall (supply spine)</text>
+<text x="390.0" y="45.0" text-anchor="middle" font-size="11" fill="#444">35 item belts + 15 fluid lines, both directions</text>
+<text transform="translate(390.0,632.5) rotate(-90)" text-anchor="middle" font-size="13" fill="#666">raw plates, coal, quartz, gases, acids (infinite supply)</text>
+<line x1="148.5" y1="599.5" x2="148.5" y2="527.5" stroke="#444" stroke-opacity="0.8" stroke-width="2.6" marker-end="url(#ar)"/>
+<line x1="148.5" y1="710.5" x2="148.5" y2="782.5" stroke="#444" stroke-opacity="0.8" stroke-width="3.5" marker-end="url(#ar)"/>
+<line x1="258.0" y1="659.7757009345794" x2="516.0" y2="671.0280373831775" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="258.0" y1="698.6635514018692" x2="546.0" y2="813.5046728971963" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="267.0" y1="474.7102803738318" x2="527.2078651685392" y2="619.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="148.5" y1="782.5" x2="148.5" y2="527.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="246.0" y1="835.0373831775702" x2="546.0" y2="844.3831775700934" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="630.0" y1="733.0" x2="630.0" y2="805.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="629.4328358208954" y1="733.0" x2="627.1641791044776" y2="961.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="629.0344827586207" y1="889.0" x2="627.3793103448276" y2="961.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="149.89615384615385" y1="953.5" x2="148.80384615384614" y2="527.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="149.625" y1="953.5" x2="148.95833333333334" y2="881.5" stroke="#444" stroke-opacity="0.8" stroke-width="3.05" marker-end="url(#ar)"/>
+<line x1="210.0" y1="989.2963671128107" x2="876.0" y2="937.0860420650096" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="582.6393442622951" y1="160.0" x2="197.1762295081967" y2="599.5" stroke="#444" stroke-opacity="0.8" stroke-width="2.1500000000000004" marker-end="url(#ar)"/>
+<line x1="629.7822580645161" y1="160.0" x2="628.7782258064516" y2="409.0" stroke="#444" stroke-opacity="0.8" stroke-width="3.05" marker-end="url(#ar)"/>
+<line x1="629.0924369747898" y1="160.0" x2="627.8823529411765" y2="232.0" stroke="#444" stroke-opacity="0.8" stroke-width="2.6" marker-end="url(#ar)"/>
+<line x1="148.5" y1="1106.5" x2="148.5" y2="710.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="525.0" y1="463.12187500000005" x2="267.0" y2="426.03437499999995" stroke="#444" stroke-opacity="0.8" stroke-width="2.6" marker-end="url(#ar)"/>
+<line x1="629.0227272727273" y1="547.0" x2="629.5681818181818" y2="619.0" stroke="#444" stroke-opacity="0.8" stroke-width="2.6" marker-end="url(#ar)"/>
+<line x1="628.780487804878" y1="547.0" x2="629.8292682926829" y2="805.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="864.0" y1="758.9950738916256" x2="744.0" y2="716.4334975369459" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="864.0" y1="798.5862068965517" x2="714.0" y2="829.6206896551723" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="627.4022988505747" y1="337.0" x2="629.5632183908045" y2="619.0" stroke="#444" stroke-opacity="0.8" stroke-width="2.1500000000000004" marker-end="url(#ar)"/>
+<line x1="627.28" y1="337.0" x2="629.776" y2="805.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="933.5727272727272" y1="1034.5" x2="934.2272727272727" y2="962.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="876.0" y1="916.0738916256158" x2="714.0" y2="870.5862068965519" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="837.0" y1="572.0294117647059" x2="732.0" y2="524.6764705882354" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="892.3941908713693" y1="665.5" x2="641.0352697095436" y2="961.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="934.5" y1="665.5" x2="934.5" y2="737.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="888.5837104072399" y1="566.5" x2="675.6990950226244" y2="337.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="580.2043121149898" y1="1066.0" x2="226.36447638603698" y2="527.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="519.0" y1="1069.3515625" x2="225.7682926829268" y2="881.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="628.7378640776699" y1="1066.0" x2="629.8155339805825" y2="733.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="628.876923076923" y1="1066.0" x2="629.7846153846153" y2="889.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="627.8194444444445" y1="1066.0" x2="627.1527777777778" y2="994.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="837.0" y1="356.375" x2="732.0" y2="417.625" stroke="#444" stroke-opacity="0.8" stroke-width="2.6" marker-end="url(#ar)"/>
+<line x1="837.0" y1="294.7439024390244" x2="732.0" y2="289.6219512195122" stroke="#444" stroke-opacity="0.8" stroke-width="2.6" marker-end="url(#ar)"/>
+<line x1="934.1334586466166" y1="494.5" x2="933.1184210526316" y2="1034.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="934.5" y1="494.5" x2="934.5" y2="902.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="149.58857142857144" y1="218.5" x2="149.17714285714285" y2="290.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.7000000000000002" marker-end="url(#ar)"/>
+<line x1="149.84245076586433" y1="218.5" x2="148.60831509846827" y2="782.5" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<line x1="184.6948640483384" y1="218.5" x2="593.082326283988" y2="1066.0" stroke="#999" stroke-opacity="0.35" stroke-width="1.25" marker-end="url(#ar)"/>
+<rect x="42.0" y="74.5" width="216.0" height="144.0" fill="#d4e8ff" stroke="#333" stroke-width="1.4"/>
+<text x="44.0" y="69.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Synthetic wood and resin</text>
+<text x="150.0" y="144.5" text-anchor="middle" font-size="20" font-weight="700" fill="#111">WOOD</text>
+<text x="150.0" y="160.5" text-anchor="middle" font-size="11" fill="#333">53 machines, 25.4 MW</text>
+<text x="150.0" y="173.5" text-anchor="middle" font-size="10" fill="#666">72 x 48 tiles (estimate)</text>
+<rect x="30.0" y="290.5" width="237.0" height="237.0" fill="#d4e8ff" stroke="#333" stroke-width="1.4"/>
+<text x="32.0" y="285.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Advanced circuit line (boards + circuit)</text>
+<text x="148.5" y="407.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">BRD-A</text>
+<text x="148.5" y="423.0" text-anchor="middle" font-size="11" fill="#333">212 machines, 76.3 MW</text>
+<text x="148.5" y="436.0" text-anchor="middle" font-size="10" fill="#666">79 x 79 tiles (estimate)</text>
+<rect x="39.0" y="599.5" width="219.0" height="111.0" fill="#d4e8ff" stroke="#333" stroke-width="1.4"/>
+<text x="41.0" y="594.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Basic electronic components</text>
+<text x="148.5" y="653.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">BEC</text>
+<text x="148.5" y="669.0" text-anchor="middle" font-size="11" fill="#333">91 machines, 32.8 MW</text>
+<text x="148.5" y="682.0" text-anchor="middle" font-size="10" fill="#666">73 x 37 tiles (estimate)</text>
+<rect x="51.0" y="782.5" width="195.0" height="99.0" fill="#d4e8ff" stroke="#333" stroke-width="1.4"/>
+<text x="53.0" y="777.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Electronic circuit line (boards + circuit)</text>
+<text x="148.5" y="830.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">BRD-E</text>
+<text x="148.5" y="846.0" text-anchor="middle" font-size="11" fill="#333">72 machines, 25.9 MW</text>
+<text x="148.5" y="859.0" text-anchor="middle" font-size="10" fill="#666">65 x 33 tiles (estimate)</text>
+<rect x="90.0" y="953.5" width="120.0" height="81.0" fill="#d4e8ff" stroke="#333" stroke-width="1.4"/>
+<text x="92.0" y="948.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Plain and gilded copper cable</text>
+<text x="150.0" y="992.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111">CAB-P</text>
+<text x="150.0" y="1008.0" text-anchor="middle" font-size="11" fill="#333">36 machines, 13.0 MW</text>
+<text x="150.0" y="1021.0" text-anchor="middle" font-size="10" fill="#666">40 x 27 tiles (estimate)</text>
+<rect x="66.0" y="1106.5" width="165.0" height="84.0" fill="#d4e8ff" stroke="#333" stroke-width="1.4"/>
+<text x="68.0" y="1101.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Carbon</text>
+<text x="148.5" y="1146.5" text-anchor="middle" font-size="20" font-weight="700" fill="#111">CRB</text>
+<text x="148.5" y="1162.5" text-anchor="middle" font-size="11" fill="#333">23 machines, 6.9 MW</text>
+<text x="148.5" y="1175.5" text-anchor="middle" font-size="10" fill="#666">55 x 28 tiles (estimate)</text>
+<rect x="522.0" y="52.0" width="216.0" height="108.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="524.0" y="47.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Tinned copper cable</text>
+<text x="630.0" y="104.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">CAB-T</text>
+<text x="630.0" y="120.0" text-anchor="middle" font-size="11" fill="#333">90 machines, 32.4 MW</text>
+<text x="630.0" y="133.0" text-anchor="middle" font-size="10" fill="#666">72 x 36 tiles (estimate)</text>
+<rect x="522.0" y="232.0" width="210.0" height="105.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="524.0" y="227.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Integrated electronics</text>
+<text x="627.0" y="282.5" text-anchor="middle" font-size="20" font-weight="700" fill="#111">IE</text>
+<text x="627.0" y="298.5" text-anchor="middle" font-size="11" fill="#333">84 machines, 30.2 MW</text>
+<text x="627.0" y="311.5" text-anchor="middle" font-size="10" fill="#666">70 x 35 tiles (estimate)</text>
+<rect x="525.0" y="409.0" width="207.0" height="138.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="527.0" y="404.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Electronic components</text>
+<text x="628.5" y="476.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">EC</text>
+<text x="628.5" y="492.0" text-anchor="middle" font-size="11" fill="#333">109 machines, 39.2 MW</text>
+<text x="628.5" y="505.0" text-anchor="middle" font-size="10" fill="#666">69 x 46 tiles (estimate)</text>
+<rect x="516.0" y="619.0" width="228.0" height="114.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="518.0" y="614.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Processing unit line (boards + unit)</text>
+<text x="630.0" y="674.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">BRD-P</text>
+<text x="630.0" y="690.0" text-anchor="middle" font-size="11" fill="#333">100 machines, 36.0 MW</text>
+<text x="630.0" y="703.0" text-anchor="middle" font-size="10" fill="#666">76 x 38 tiles (estimate)</text>
+<rect x="546.0" y="805.0" width="168.0" height="84.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="548.0" y="800.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Adv. processing unit line (boards + unit)</text>
+<text x="630.0" y="845.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">BRD-X</text>
+<text x="630.0" y="861.0" text-anchor="middle" font-size="11" fill="#333">54 machines, 19.4 MW</text>
+<text x="630.0" y="874.0" text-anchor="middle" font-size="10" fill="#666">56 x 28 tiles (estimate)</text>
+<rect x="594.0" y="961.0" width="66.0" height="33.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="596.0" y="956.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Robot brain 4 (final product)</text>
+<text x="627.0" y="975.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">FIN</text>
+<text x="627.0" y="1007.0" text-anchor="middle" font-size="10.5" fill="#333" paint-order="stroke" stroke="white" stroke-width="3">8 machines, 2.9 MW</text>
+<rect x="519.0" y="1066.0" width="219.0" height="147.0" fill="#d9f2d3" stroke="#333" stroke-width="1.4"/>
+<text x="521.0" y="1061.0" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Solder and solder alloy</text>
+<text x="628.5" y="1137.5" text-anchor="middle" font-size="20" font-weight="700" fill="#111">SOL</text>
+<text x="628.5" y="1153.5" text-anchor="middle" font-size="11" fill="#333">71 machines, 23.2 MW</text>
+<text x="628.5" y="1166.5" text-anchor="middle" font-size="10" fill="#666">73 x 49 tiles (estimate)</text>
+<rect x="837.0" y="104.5" width="195.0" height="390.0" fill="#ffe8c2" stroke="#333" stroke-width="1.4"/>
+<text x="839.0" y="99.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Silicon powder and wafers</text>
+<text x="934.5" y="297.5" text-anchor="middle" font-size="20" font-weight="700" fill="#111">WAF</text>
+<text x="934.5" y="313.5" text-anchor="middle" font-size="11" fill="#333">129 machines, 61.9 MW</text>
+<text x="934.5" y="326.5" text-anchor="middle" font-size="10" fill="#666">65 x 130 tiles (estimate)</text>
+<rect x="837.0" y="566.5" width="195.0" height="99.0" fill="#ffe8c2" stroke="#333" stroke-width="1.4"/>
+<text x="839.0" y="561.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Plastic bar</text>
+<text x="934.5" y="614.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111">PLA</text>
+<text x="934.5" y="630.0" text-anchor="middle" font-size="11" fill="#333">32 machines, 15.4 MW</text>
+<text x="934.5" y="643.0" text-anchor="middle" font-size="10" fill="#666">65 x 33 tiles (estimate)</text>
+<rect x="864.0" y="737.5" width="141.0" height="93.0" fill="#ffe8c2" stroke="#333" stroke-width="1.4"/>
+<text x="866.0" y="732.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Glass and fibreglass board</text>
+<text x="934.5" y="782.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111">GLS</text>
+<text x="934.5" y="798.0" text-anchor="middle" font-size="11" fill="#333">24 machines, 7.4 MW</text>
+<text x="934.5" y="811.0" text-anchor="middle" font-size="10" fill="#666">47 x 31 tiles (estimate)</text>
+<rect x="876.0" y="902.5" width="117.0" height="60.0" fill="#ffe8c2" stroke="#333" stroke-width="1.4"/>
+<text x="878.0" y="897.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Processing electronics</text>
+<text x="934.5" y="930.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">PE</text>
+<text x="934.5" y="975.5" text-anchor="middle" font-size="10.5" fill="#333" paint-order="stroke" stroke="white" stroke-width="3">26 machines, 9.4 MW</text>
+<rect x="870.0" y="1034.5" width="126.0" height="126.0" fill="#ffe8c2" stroke="#333" stroke-width="1.4"/>
+<text x="872.0" y="1029.5" font-size="12.5" font-weight="700" fill="#d00000" paint-order="stroke" stroke="white" stroke-width="3.5" stroke-linejoin="round">Silicon nitride</text>
+<text x="933.0" y="1095.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111">NIT</text>
+<text x="933.0" y="1111.5" text-anchor="middle" font-size="11" fill="#333">27 machines, 8.1 MW</text>
+<text x="933.0" y="1124.5" text-anchor="middle" font-size="10" fill="#666">42 x 42 tiles (estimate)</text>
+<g><circle cx="148.5" cy="746.5" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="148.5" y="750.5" text-anchor="middle" font-size="11" font-weight="700" fill="white">1</text></g>
+<g><circle cx="149.3" cy="917.5" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="149.3" y="921.5" text-anchor="middle" font-size="11" font-weight="700" fill="white">2</text></g>
+<g><circle cx="629.0" cy="349.2" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="629.0" y="353.2" text-anchor="middle" font-size="11" font-weight="700" fill="white">3</text></g>
+<g><circle cx="148.5" cy="563.5" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="148.5" y="567.5" text-anchor="middle" font-size="11" font-weight="700" fill="white">4</text></g>
+<g><circle cx="628.5" cy="196.0" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="628.5" y="200.0" text-anchor="middle" font-size="11" font-weight="700" fill="white">5</text></g>
+<g><circle cx="396.0" cy="444.6" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="396.0" y="448.6" text-anchor="middle" font-size="11" font-weight="700" fill="white">6</text></g>
+<g><circle cx="629.3" cy="583.0" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="629.3" y="587.0" text-anchor="middle" font-size="11" font-weight="700" fill="white">7</text></g>
+<g><circle cx="784.5" cy="387.0" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="784.5" y="391.0" text-anchor="middle" font-size="11" font-weight="700" fill="white">8</text></g>
+<g><circle cx="784.5" cy="292.2" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="784.5" y="296.2" text-anchor="middle" font-size="11" font-weight="700" fill="white">9</text></g>
+<g><circle cx="389.9" cy="379.8" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="389.9" y="383.8" text-anchor="middle" font-size="11" font-weight="700" fill="white">10</text></g>
+<g><circle cx="629.1" cy="562.6" r="9" fill="#222" stroke="white" stroke-width="1.5"/><text x="629.1" y="566.6" text-anchor="middle" font-size="11" font-weight="700" fill="white">11</text></g>
+</svg>
+<h2>The heaviest flows (numbered dots on the map)</h2><table style="width:auto"><tr><th>Dot</th><th>Flow</th><th>Belts</th><th>Items</th></tr><tr><td><b>1</b></td><td>BEC to BRD-E</td><td>6</td><td>basic electronic components 416/s</td></tr><tr><td><b>2</b></td><td>CAB-P to BRD-E</td><td>5</td><td>copper cable 312/s</td></tr><tr><td><b>3</b></td><td>CAB-T to EC</td><td>5</td><td>tinned copper cable 372/s</td></tr><tr><td><b>4</b></td><td>BEC to BRD-A</td><td>4</td><td>basic electronic components 256/s</td></tr><tr><td><b>5</b></td><td>CAB-T to IE</td><td>4</td><td>tinned copper cable 269/s</td></tr><tr><td><b>6</b></td><td>EC to BRD-A</td><td>4</td><td>electronic components 256/s</td></tr><tr><td><b>7</b></td><td>EC to BRD-P</td><td>4</td><td>electronic components 256/s</td></tr><tr><td><b>8</b></td><td>WAF to EC</td><td>4</td><td>silicon wafer 248/s</td></tr><tr><td><b>9</b></td><td>WAF to IE</td><td>4</td><td>silicon wafer 269/s</td></tr><tr><td><b>10</b></td><td>CAB-T to BEC</td><td>3</td><td>tinned copper cable 182/s</td></tr><tr><td><b>11</b></td><td>IE to BRD-P</td><td>3</td><td>integrated electronics 192/s</td></tr></table>
+<h2>How to read it</h2>
+<ul>
+<li><b>Order of production.</b> Cable, wafers, plastic, wood, glass and solder (the raw-ish parts) feed the component blocks (BEC, EC, IE, PE). The components feed the four board lines (BRD-E, BRD-A, BRD-P, BRD-X), which make the circuits and units. FIN assembles the robot brain 4.</li>
+<li><b>Why the wall is in the middle.</b> The search was free to put the wall at any gap between the columns, and in all six runs it chose an inner gap, never the edge: supply then leaves in both directions and no block is far from it. The blocks that take many item belts from the wall (cable, solder, boards) sit next to it. The far east column holds blocks whose wall supply is mostly pipes or one to three belts (wafers, plastic, glass, nitride, processing electronics).</li>
+<li><b>Why the gaps are wide.</b> Between the columns run corridors: one tile per belt that passes. Machines cover only about 7% of the area; most of the footprint is belts and corridors, which is what the later compaction step attacks (direct insertion, better placement of the cable and solder blocks).</li>
+<li><b>What is not shown.</b> The power plant (67 x 57 tiles, next to the factory, fed with coal and water at the boundary) and the exact belt routes. Box sizes are machine tiles x 7.2, the average measured on the two cable slices. The vertical gaps between stacked boxes are drawn 16 tiles wider than the real 8 so the titles and dots fit; horizontal distances and box sizes are to scale.</li>
+</ul>
+<h2>The blocks</h2>
+<table><tr><th>Acronym</th><th>Makes</th><th>Details</th><th>Machines</th><th>Supplied by the wall</th><th>Feeds (belts)</th></tr>
+<tr><td><b>WOOD</b></td><td style="color:#d00000;font-weight:600">Synthetic wood and resin</td><td>Synthetic wood from heavy oil, and resin from wood.</td><td>53</td><td>heavy oil pipe</td><td>BRD-A (2), SOL (1), BRD-E (1)</td></tr><tr><td><b>BRD-A</b></td><td style="color:#d00000;font-weight:600">Advanced circuit line (boards + circuit)</td><td>Phenolic, circuit and cp-advanced boards, then the advanced circuit (32 /s). Largest consumer: 212 machines.</td><td>212</td><td>ferric chloride pipe, aluminium plate 1 belt, tin plate 1 belt, copper plate 1 belt</td><td>BRD-P (1)</td></tr><tr><td><b>BEC</b></td><td style="color:#d00000;font-weight:600">Basic electronic components</td><td>Basic electronic components: the most used part (908 /s) from tinned cable + carbon.</td><td>91</td><td>nothing</td><td>BRD-E (6), BRD-A (4), BRD-X (2), BRD-P (2)</td></tr><tr><td><b>BRD-E</b></td><td style="color:#d00000;font-weight:600">Electronic circuit line (boards + circuit)</td><td>Wooden, basic and cp-electronic circuit boards, then the electronic circuit (104 /s).</td><td>72</td><td>iron plate 2 belts</td><td>BRD-X (1), BRD-A (1)</td></tr><tr><td><b>CAB-P</b></td><td style="color:#d00000;font-weight:600">Plain and gilded copper cable</td><td>Plain copper cable for the boards and advanced circuits, plus gilded cable (cable + gold plate). Slice 1b.</td><td>36</td><td>copper plate 4 belts, gold plate 1 belt</td><td>BRD-E (5), BRD-A (2), PE (1)</td></tr><tr><td><b>CRB</b></td><td style="color:#d00000;font-weight:600">Carbon</td><td>Carbon from coal + water, used by the basic components.</td><td>23</td><td>water pipe, coal 1 belt</td><td>BEC (2)</td></tr><tr><td><b>CAB-T</b></td><td style="color:#d00000;font-weight:600">Tinned copper cable</td><td>Copper cable made next to the machines that tin it (3 cable machines feed 2 tinning machines directly). Slice 1a.</td><td>90</td><td>copper plate 6 belts, tin plate 4 belts</td><td>EC (5), IE (4), BEC (3)</td></tr><tr><td><b>IE</b></td><td style="color:#d00000;font-weight:600">Integrated electronics</td><td>Integrated electronics from plastic, sulfuric acid, tinned cable and wafers (336 /s).</td><td>84</td><td>sulfuric acid pipe</td><td>BRD-P (3), BRD-X (2)</td></tr><tr><td><b>EC</b></td><td style="color:#d00000;font-weight:600">Electronic components</td><td>Electronic components from plastic, tinned cable and wafers (620 /s).</td><td>109</td><td>nothing</td><td>BRD-P (4), BRD-A (4), BRD-X (2)</td></tr><tr><td><b>BRD-P</b></td><td style="color:#d00000;font-weight:600">Processing unit line (boards + unit)</td><td>Superior and cp-processing boards, then the processing unit.</td><td>100</td><td>ferric chloride pipe, sulfuric acid pipe, silver plate 1 belt, titanium plate 1 belt, copper plate 1 belt</td><td>FIN (1), BRD-X (1)</td></tr><tr><td><b>BRD-X</b></td><td style="color:#d00000;font-weight:600">Adv. processing unit line (boards + unit)</td><td>Multi-layer and cp-advanced-processing boards, then the advanced processing unit.</td><td>54</td><td>ferric chloride pipe, gold plate 1 belt, copper plate 1 belt, nitric acid pipe</td><td>FIN (1)</td></tr><tr><td><b>FIN</b></td><td style="color:#d00000;font-weight:600">Robot brain 4 (final product)</td><td>Module case and the robot brain 4 itself, 1.0 /s. The product leaves here.</td><td>8</td><td>steel plate 1 belt</td><td>final product</td></tr><tr><td><b>SOL</b></td><td style="color:#d00000;font-weight:600">Solder and solder alloy</td><td>Solder alloy furnaces (tin, copper, silver) and solder machines (alloy + resin). Solder goes to every cp-board machine.</td><td>71</td><td>tin plate 3 belts, silver plate 1 belt, copper plate 1 belt</td><td>BRD-E (2), FIN (1), BRD-X (1), BRD-P (1), BRD-A (1)</td></tr><tr><td><b>WAF</b></td><td style="color:#d00000;font-weight:600">Silicon powder and wafers</td><td>Silicon plate to silicon powder and to wafers (1 plate makes 8 wafers). Biggest block: 129 machines.</td><td>129</td><td>silicon plate 2 belts</td><td>IE (4), EC (4), PE (2), NIT (1)</td></tr><tr><td><b>PLA</b></td><td style="color:#d00000;font-weight:600">Plastic bar</td><td>Plastic bar from petroleum gas + chlorine in chemical plants. Needs 5 of the 15 wall fluid lines.</td><td>32</td><td>petroleum gas pipe, chlorine pipe</td><td>EC (2), IE (1), GLS (1), FIN (1)</td></tr><tr><td><b>GLS</b></td><td style="color:#d00000;font-weight:600">Glass and fibreglass board</td><td>Glass from quartz, fibreglass board from glass + plastic.</td><td>24</td><td>quartz 1 belt</td><td>BRD-X (1), BRD-P (1)</td></tr><tr><td><b>PE</b></td><td style="color:#d00000;font-weight:600">Processing electronics</td><td>Processing electronics from wafers, gilded cable, silicon nitride and sulfuric acid.</td><td>26</td><td>sulfuric acid pipe</td><td>BRD-X (1)</td></tr><tr><td><b>NIT</b></td><td style="color:#d00000;font-weight:600">Silicon nitride</td><td>Silicon nitride from silicon powder + nitrogen (tiny flow, 14 /s).</td><td>27</td><td>nitrogen pipe</td><td>PE (1)</td></tr>
+</table>
+</body></html>

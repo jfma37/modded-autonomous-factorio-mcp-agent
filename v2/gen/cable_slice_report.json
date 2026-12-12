@@ -1,0 +1,70 @@
+{
+ "run": {
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 180,
+   "belt_groups": 4,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 4,
+   "pipe_networks_with_machines": 0,
+   "inserters": 39
+  },
+  "machines": 15,
+  "copper_cable_machines": 9,
+  "tinned_machines": 6,
+  "bbox_tiles": 360,
+  "machine_tiles": 60,
+  "entity_counts": {
+   "bob-ultimate-transport-belt": 180,
+   "bob-electronics-machine-3": 15,
+   "fast-inserter": 9,
+   "long-bob-express-inserter": 12,
+   "bob-express-inserter": 18,
+   "bob-medium-electric-pole-4": 6
+  },
+  "belts": 180,
+  "inserters": 39,
+  "poles": 6,
+  "machine_mw": 5.4,
+  "tinned_out_per_s": 144.0,
+  "copper_in_per_s": 72.0,
+  "tin_in_per_s": 48.0
+ },
+ "slice": {
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 1080,
+   "belt_groups": 24,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 24,
+   "pipe_networks_with_machines": 0,
+   "inserters": 234
+  },
+  "machines": 90,
+  "copper_cable_machines": 54,
+  "tinned_machines": 36,
+  "bbox_tiles": 2385,
+  "machine_tiles": 360,
+  "entity_counts": {
+   "bob-ultimate-transport-belt": 1080,
+   "bob-electronics-machine-3": 90,
+   "fast-inserter": 54,
+   "long-bob-express-inserter": 72,
+   "bob-express-inserter": 108,
+   "bob-medium-electric-pole-4": 36
+  },
+  "belts": 1080,
+  "inserters": 234,
+  "poles": 36,
+  "machine_mw": 32.4,
+  "tinned_out_per_s": 864.0,
+  "copper_in_per_s": 432.0,
+  "tin_in_per_s": 288.0
+ }
+}

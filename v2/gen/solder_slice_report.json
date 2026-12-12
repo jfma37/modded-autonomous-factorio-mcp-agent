@@ -1,0 +1,34 @@
+{
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings": [],
+ "info": {
+  "belt_pieces": 744,
+  "belt_groups": 24,
+  "one_lane_fills": 0,
+  "open_belt_ends_out_of_blueprint": 24,
+  "pipe_networks_with_machines": 0,
+  "inserters": 208
+ },
+ "machines": 72,
+ "furnaces": 40,
+ "solder_machines": 32,
+ "bbox_tiles": 1984,
+ "bbox": [
+  64,
+  31
+ ],
+ "machine_tiles": 488,
+ "belts": 744,
+ "inserters": 208,
+ "poles": 24,
+ "machine_mw": 23.52,
+ "alloy_capacity_per_s": 251.4,
+ "alloy_demand_per_s": 256.0,
+ "solder_out_per_s": 314.3,
+ "tin_in_per_s": 205.7,
+ "copper_in_per_s": 22.9,
+ "silver_in_per_s": 22.9,
+ "resin_in_per_s": 62.9
+}

@@ -1,0 +1,472 @@
+[
+ {
+  "item": "bob-quartz",
+  "kind": "item",
+  "side": "east",
+  "row": 0,
+  "dst": "GLS",
+  "rate_share": 25.0,
+  "stub_end_x": 10.5,
+  "y": 0.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 1,
+  "dst": "CAB-T",
+  "rate_share": 68.5,
+  "stub_end_x": 10.5,
+  "y": 1.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 2,
+  "dst": "CAB-T",
+  "rate_share": 68.5,
+  "stub_end_x": 10.5,
+  "y": 2.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 3,
+  "dst": "CAB-T",
+  "rate_share": 68.5,
+  "stub_end_x": 10.5,
+  "y": 3.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 4,
+  "dst": "CAB-T",
+  "rate_share": 68.5,
+  "stub_end_x": 10.5,
+  "y": 4.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 5,
+  "dst": "CAB-T",
+  "rate_share": 69.0,
+  "stub_end_x": 10.5,
+  "y": 5.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 6,
+  "dst": "CAB-T",
+  "rate_share": 69.0,
+  "stub_end_x": 10.5,
+  "y": 6.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 7,
+  "dst": "CAB-T",
+  "rate_share": 69.0,
+  "stub_end_x": 10.5,
+  "y": 7.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 8,
+  "dst": "CAB-T",
+  "rate_share": 69.0,
+  "stub_end_x": 10.5,
+  "y": 8.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 9,
+  "dst": "CAB-T",
+  "rate_share": 69.0,
+  "stub_end_x": 10.5,
+  "y": 9.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 10,
+  "dst": "CAB-T",
+  "rate_share": 69.0,
+  "stub_end_x": 10.5,
+  "y": 10.5
+ },
+ {
+  "item": "bob-silver-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 11,
+  "dst": "BRD-P",
+  "rate_share": 32.0,
+  "stub_end_x": 10.5,
+  "y": 11.5
+ },
+ {
+  "item": "bob-titanium-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 12,
+  "dst": "BRD-P",
+  "rate_share": 32.0,
+  "stub_end_x": 10.5,
+  "y": 12.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 13,
+  "dst": "BRD-P",
+  "rate_share": 32.0,
+  "stub_end_x": 10.5,
+  "y": 13.5
+ },
+ {
+  "item": "bob-silicon-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 14,
+  "dst": "WAF",
+  "rate_share": 44.9,
+  "stub_end_x": 10.5,
+  "y": 14.5
+ },
+ {
+  "item": "bob-silicon-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 15,
+  "dst": "WAF",
+  "rate_share": 44.9,
+  "stub_end_x": 10.5,
+  "y": 15.5
+ },
+ {
+  "item": "steel-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 16,
+  "dst": "FIN",
+  "rate_share": 1.0,
+  "stub_end_x": 10.5,
+  "y": 16.5
+ },
+ {
+  "item": "bob-gold-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 17,
+  "dst": "BRD-X",
+  "rate_share": 56.0,
+  "stub_end_x": 10.5,
+  "y": 17.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 18,
+  "dst": "BRD-X",
+  "rate_share": 36.0,
+  "stub_end_x": 10.5,
+  "y": 18.5
+ },
+ {
+  "item": "bob-silver-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 19,
+  "dst": "SOL",
+  "rate_share": 22.5,
+  "stub_end_x": 10.5,
+  "y": 19.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 20,
+  "dst": "SOL",
+  "rate_share": 67.4,
+  "stub_end_x": 10.5,
+  "y": 20.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 21,
+  "dst": "SOL",
+  "rate_share": 67.4,
+  "stub_end_x": 10.5,
+  "y": 21.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 22,
+  "dst": "SOL",
+  "rate_share": 67.4,
+  "stub_end_x": 10.5,
+  "y": 22.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "east",
+  "row": 23,
+  "dst": "SOL",
+  "rate_share": 22.5,
+  "stub_end_x": 10.5,
+  "y": 23.5
+ },
+ {
+  "item": "bob-chlorine",
+  "kind": "fluid",
+  "side": "east",
+  "row": 25,
+  "dst": "PLA",
+  "rate_share": 1086.0,
+  "stub_end_x": 9.5,
+  "y": 25.5
+ },
+ {
+  "item": "petroleum-gas",
+  "kind": "fluid",
+  "side": "east",
+  "row": 27,
+  "dst": "PLA",
+  "rate_share": 2172.0,
+  "stub_end_x": 9.5,
+  "y": 27.5
+ },
+ {
+  "item": "bob-ferric-chloride-solution",
+  "kind": "fluid",
+  "side": "east",
+  "row": 29,
+  "dst": "BRD-P",
+  "rate_share": 160.0,
+  "stub_end_x": 9.5,
+  "y": 29.5
+ },
+ {
+  "item": "sulfuric-acid",
+  "kind": "fluid",
+  "side": "east",
+  "row": 31,
+  "dst": "BRD-P",
+  "rate_share": 40.0,
+  "stub_end_x": 9.5,
+  "y": 31.5
+ },
+ {
+  "item": "sulfuric-acid",
+  "kind": "fluid",
+  "side": "east",
+  "row": 33,
+  "dst": "IE",
+  "rate_share": 336.0,
+  "stub_end_x": 9.5,
+  "y": 33.5
+ },
+ {
+  "item": "bob-ferric-chloride-solution",
+  "kind": "fluid",
+  "side": "east",
+  "row": 35,
+  "dst": "BRD-X",
+  "rate_share": 180.0,
+  "stub_end_x": 9.5,
+  "y": 35.5
+ },
+ {
+  "item": "bob-nitric-acid",
+  "kind": "fluid",
+  "side": "east",
+  "row": 37,
+  "dst": "BRD-X",
+  "rate_share": 10.0,
+  "stub_end_x": 9.5,
+  "y": 37.5
+ },
+ {
+  "item": "sulfuric-acid",
+  "kind": "fluid",
+  "side": "east",
+  "row": 39,
+  "dst": "PE",
+  "rate_share": 144.0,
+  "stub_end_x": 9.5,
+  "y": 39.5
+ },
+ {
+  "item": "bob-nitrogen",
+  "kind": "fluid",
+  "side": "east",
+  "row": 41,
+  "dst": "NIT",
+  "rate_share": 180.0,
+  "stub_end_x": 9.5,
+  "y": 41.5
+ },
+ {
+  "item": "coal",
+  "kind": "item",
+  "side": "west",
+  "row": 0,
+  "dst": "CRB",
+  "rate_share": 45.4,
+  "stub_end_x": -10.5,
+  "y": 0.5
+ },
+ {
+  "item": "bob-aluminium-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 1,
+  "dst": "BRD-A",
+  "rate_share": 64.0,
+  "stub_end_x": -10.5,
+  "y": 1.5
+ },
+ {
+  "item": "bob-tin-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 2,
+  "dst": "BRD-A",
+  "rate_share": 64.0,
+  "stub_end_x": -10.5,
+  "y": 2.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 3,
+  "dst": "BRD-A",
+  "rate_share": 64.0,
+  "stub_end_x": -10.5,
+  "y": 3.5
+ },
+ {
+  "item": "bob-gold-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 4,
+  "dst": "CAB-P",
+  "rate_share": 24.0,
+  "stub_end_x": -10.5,
+  "y": 4.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 5,
+  "dst": "CAB-P",
+  "rate_share": 63.3,
+  "stub_end_x": -10.5,
+  "y": 5.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 6,
+  "dst": "CAB-P",
+  "rate_share": 63.3,
+  "stub_end_x": -10.5,
+  "y": 6.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 7,
+  "dst": "CAB-P",
+  "rate_share": 63.3,
+  "stub_end_x": -10.5,
+  "y": 7.5
+ },
+ {
+  "item": "copper-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 8,
+  "dst": "CAB-P",
+  "rate_share": 63.3,
+  "stub_end_x": -10.5,
+  "y": 8.5
+ },
+ {
+  "item": "iron-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 9,
+  "dst": "BRD-E",
+  "rate_share": 52.0,
+  "stub_end_x": -10.5,
+  "y": 9.5
+ },
+ {
+  "item": "iron-plate",
+  "kind": "item",
+  "side": "west",
+  "row": 10,
+  "dst": "BRD-E",
+  "rate_share": 52.0,
+  "stub_end_x": -10.5,
+  "y": 10.5
+ },
+ {
+  "item": "water",
+  "kind": "fluid",
+  "side": "west",
+  "row": 12,
+  "dst": "CRB",
+  "rate_share": 227.0,
+  "stub_end_x": -9.5,
+  "y": 12.5
+ },
+ {
+  "item": "bob-ferric-chloride-solution",
+  "kind": "fluid",
+  "side": "west",
+  "row": 14,
+  "dst": "BRD-A",
+  "rate_share": 320.0,
+  "stub_end_x": -9.5,
+  "y": 14.5
+ },
+ {
+  "item": "heavy-oil",
+  "kind": "fluid",
+  "side": "west",
+  "row": 16,
+  "dst": "WOOD",
+  "rate_share": 889.0,
+  "stub_end_x": -9.5,
+  "y": 16.5
+ }
+]

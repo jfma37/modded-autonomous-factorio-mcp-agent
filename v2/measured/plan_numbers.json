@@ -1,0 +1,17 @@
+{
+ "inserters": {
+  "fast-inserter": 2887,
+  "bob-express-inserter": 206,
+  "bob-express-bulk-inserter": 38
+ },
+ "inserters_total": 3131,
+ "inserter_kw_duty_scaled": 39722,
+ "machines_kw_max": 464400,
+ "machines_kw_exact": 460642,
+ "perimeter_fail": [],
+ "total_mw_exact_load": 500.4,
+ "total_mw_worst_case": 561.8,
+ "plants_for_exact_load": 1,
+ "plants_for_worst_case": 1,
+ "coal_per_s_exact": 124.6
+}

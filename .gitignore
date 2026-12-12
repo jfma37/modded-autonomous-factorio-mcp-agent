@@ -9,3 +9,6 @@ __pycache__/
 .pytest_cache/
 *.pyc
 *.log
+
+# v2 generated, rebuilt with v2/tools/build_merged.py
+v2/merged.json

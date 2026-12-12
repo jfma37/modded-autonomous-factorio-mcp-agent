@@ -1,0 +1,1796 @@
+{
+ "params": {
+  "registry": "registry-v2.json",
+  "merged": "/tmp/work/v2/merged.json",
+  "out": "linesheet-v2",
+  "hand": 8,
+  "derate": 0.8,
+  "belt": 75.0
+ },
+ "machines": {
+  "bob-electronics-machine-3": {
+   "n": 913,
+   "tiles": 3652,
+   "mw": 328.68
+  },
+  "bob-electric-chemical-mixing-furnace-2": {
+   "n": 110,
+   "tiles": 990,
+   "mw": 33.0
+  },
+  "bob-assembling-machine-6": {
+   "n": 156,
+   "tiles": 1404,
+   "mw": 74.88
+  },
+  "bob-chemical-plant-4": {
+   "n": 58,
+   "tiles": 522,
+   "mw": 27.84
+  }
+ },
+ "total_machines": 1237,
+ "total_tiles": 6568,
+ "total_mw": 464.4,
+ "inserter_limits_per_s": {
+  "fast-inserter": 12.4,
+  "bob-express-inserter": 26.1
+ },
+ "inserter_ports_total": {
+  "fast-inserter": 4417,
+  "bob-express-inserter": 4220
+ },
+ "ports_over_one_fast": 8,
+ "recipes": [
+  {
+   "recipe": "bob-robot-brain-4",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 5.0,
+   "n": 5,
+   "util": 1.0,
+   "tiles": 20,
+   "mw": 1.8,
+   "crafts_per_s": 1.0,
+   "ports": [
+    [
+     "in",
+     "processing-unit",
+     0.4,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-solder",
+     1.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-advanced-processing-unit",
+     0.4,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-module-case",
+     0.2,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-robot-brain-4",
+     0.2,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "processing-unit",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 20.0,
+   "n": 20,
+   "util": 1.0,
+   "tiles": 80,
+   "mw": 7.2,
+   "crafts_per_s": 8.0,
+   "ports": [
+    [
+     "in",
+     "advanced-circuit",
+     1.6,
+     1,
+     1
+    ],
+    [
+     "in",
+     "cp-processing-board",
+     1.6,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-titanium-plate",
+     1.6,
+     1,
+     1
+    ],
+    [
+     "out",
+     "processing-unit",
+     0.4,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "advanced-circuit",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 48.0,
+   "n": 48,
+   "util": 1.0,
+   "tiles": 192,
+   "mw": 17.28,
+   "crafts_per_s": 32.0,
+   "ports": [
+    [
+     "in",
+     "electronic-circuit",
+     1.33,
+     1,
+     1
+    ],
+    [
+     "in",
+     "cp-advanced-circuit-board",
+     1.33,
+     1,
+     1
+    ],
+    [
+     "in",
+     "copper-cable",
+     2.67,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-aluminium-plate",
+     1.33,
+     1,
+     1
+    ],
+    [
+     "out",
+     "advanced-circuit",
+     0.67,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "electronic-circuit",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 13.0,
+   "n": 13,
+   "util": 1.0,
+   "tiles": 52,
+   "mw": 4.68,
+   "crafts_per_s": 104.0,
+   "ports": [
+    [
+     "in",
+     "cp-electronic-circuit-board",
+     8.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "iron-plate",
+     8.0,
+     1,
+     1
+    ],
+    [
+     "out",
+     "electronic-circuit",
+     8.0,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "cp-electronic-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 26.0,
+   "n": 26,
+   "util": 1.0,
+   "tiles": 104,
+   "mw": 9.36,
+   "crafts_per_s": 104.0,
+   "ports": [
+    [
+     "in",
+     "bob-basic-electronic-components",
+     16.0,
+     2,
+     1
+    ],
+    [
+     "in",
+     "bob-solder",
+     4.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-basic-circuit-board",
+     4.0,
+     1,
+     1
+    ],
+    [
+     "out",
+     "cp-electronic-circuit-board",
+     4.0,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-basic-electronic-components",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 90.8,
+   "n": 91,
+   "util": 0.998,
+   "tiles": 364,
+   "mw": 32.76,
+   "crafts_per_s": 90.8,
+   "ports": [
+    [
+     "in",
+     "bob-tinned-copper-cable",
+     2.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "carbon",
+     1.0,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-basic-electronic-components",
+     9.98,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-tinned-copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 34.27,
+   "n": 35,
+   "util": 0.979,
+   "tiles": 140,
+   "mw": 12.6,
+   "crafts_per_s": 274.133,
+   "ports": [
+    [
+     "in",
+     "copper-cable",
+     23.5,
+     2,
+     1
+    ],
+    [
+     "in",
+     "bob-tin-plate",
+     7.83,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-tinned-copper-cable",
+     23.5,
+     2,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 83.4,
+   "n": 84,
+   "util": 0.993,
+   "tiles": 336,
+   "mw": 30.24,
+   "crafts_per_s": 667.2,
+   "ports": [
+    [
+     "in",
+     "copper-plate",
+     7.94,
+     1,
+     1
+    ],
+    [
+     "out",
+     "copper-cable",
+     15.89,
+     2,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "carbon",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "speed": 4,
+   "exact": 22.7,
+   "n": 23,
+   "util": 0.987,
+   "tiles": 207,
+   "mw": 6.9,
+   "crafts_per_s": 45.4,
+   "ports": [
+    [
+     "in",
+     "coal",
+     1.97,
+     1,
+     1
+    ],
+    [
+     "out",
+     "carbon",
+     3.95,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-solder",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 30.9,
+   "n": 31,
+   "util": 0.997,
+   "tiles": 124,
+   "mw": 11.16,
+   "crafts_per_s": 61.8,
+   "ports": [
+    [
+     "in",
+     "bob-solder-alloy",
+     7.97,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-resin",
+     1.99,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-solder",
+     9.97,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-solder-alloy",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "speed": 4,
+   "exact": 39.33,
+   "n": 40,
+   "util": 0.983,
+   "tiles": 360,
+   "mw": 12.0,
+   "crafts_per_s": 22.473,
+   "ports": [
+    [
+     "in",
+     "bob-tin-plate",
+     5.06,
+     1,
+     1
+    ],
+    [
+     "in",
+     "copper-plate",
+     0.56,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-silver-plate",
+     0.56,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-solder-alloy",
+     6.18,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-resin-wood",
+   "machine": "bob-assembling-machine-6",
+   "speed": 3.5,
+   "exact": 26.8,
+   "n": 27,
+   "util": 0.993,
+   "tiles": 243,
+   "mw": 12.96,
+   "crafts_per_s": 93.8,
+   "ports": [
+    [
+     "in",
+     "wood",
+     3.47,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-resin",
+     3.47,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-synthetic-wood",
+   "machine": "bob-chemical-plant-4",
+   "speed": 3.5,
+   "exact": 25.4,
+   "n": 26,
+   "util": 0.977,
+   "tiles": 234,
+   "mw": 12.48,
+   "crafts_per_s": 88.9,
+   "ports": [
+    [
+     "out",
+     "wood",
+     6.84,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-basic-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 26.0,
+   "n": 26,
+   "util": 1.0,
+   "tiles": 104,
+   "mw": 9.36,
+   "crafts_per_s": 104.0,
+   "ports": [
+    [
+     "in",
+     "bob-wooden-board",
+     4.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "copper-cable",
+     12.0,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-basic-circuit-board",
+     4.0,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-wooden-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 6.5,
+   "n": 7,
+   "util": 0.929,
+   "tiles": 28,
+   "mw": 2.52,
+   "crafts_per_s": 52.0,
+   "ports": [
+    [
+     "in",
+     "wood",
+     7.43,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-wooden-board",
+     14.86,
+     2,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "cp-advanced-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 80.0,
+   "n": 80,
+   "util": 1.0,
+   "tiles": 320,
+   "mw": 28.8,
+   "crafts_per_s": 64.0,
+   "ports": [
+    [
+     "in",
+     "bob-circuit-board",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-basic-electronic-components",
+     3.2,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-electronic-components",
+     3.2,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-solder",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "out",
+     "cp-advanced-circuit-board",
+     0.8,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 80.0,
+   "n": 80,
+   "util": 1.0,
+   "tiles": 320,
+   "mw": 28.8,
+   "crafts_per_s": 64.0,
+   "ports": [
+    [
+     "in",
+     "bob-phenolic-board",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "copper-plate",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-tin-plate",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-circuit-board",
+     0.8,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-phenolic-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 4.0,
+   "n": 4,
+   "util": 1.0,
+   "tiles": 16,
+   "mw": 1.44,
+   "crafts_per_s": 32.0,
+   "ports": [
+    [
+     "in",
+     "wood",
+     8.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-resin",
+     8.0,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-phenolic-board",
+     16.0,
+     2,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-electronic-components",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 108.5,
+   "n": 109,
+   "util": 0.995,
+   "tiles": 436,
+   "mw": 39.24,
+   "crafts_per_s": 124.0,
+   "ports": [
+    [
+     "in",
+     "plastic-bar",
+     1.14,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-tinned-copper-cable",
+     3.41,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-silicon-wafer",
+     2.28,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-electronic-components",
+     5.69,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "plastic-bar",
+   "machine": "bob-chemical-plant-4",
+   "speed": 3.5,
+   "exact": 31.03,
+   "n": 32,
+   "util": 0.97,
+   "tiles": 288,
+   "mw": 15.36,
+   "crafts_per_s": 108.6,
+   "ports": [
+    [
+     "out",
+     "plastic-bar",
+     6.79,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-silicon-wafer",
+   "machine": "bob-assembling-machine-6",
+   "speed": 3.5,
+   "exact": 107.71,
+   "n": 108,
+   "util": 0.997,
+   "tiles": 972,
+   "mw": 51.84,
+   "crafts_per_s": 75.4,
+   "ports": [
+    [
+     "in",
+     "bob-silicon-plate",
+     0.7,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-silicon-wafer",
+     5.59,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "cp-processing-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 40.0,
+   "n": 40,
+   "util": 1.0,
+   "tiles": 160,
+   "mw": 14.4,
+   "crafts_per_s": 32.0,
+   "ports": [
+    [
+     "in",
+     "bob-superior-circuit-board",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-basic-electronic-components",
+     3.2,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-electronic-components",
+     6.4,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-integrated-electronics",
+     4.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-solder",
+     1.6,
+     1,
+     1
+    ],
+    [
+     "out",
+     "cp-processing-board",
+     0.8,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-superior-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 40.0,
+   "n": 40,
+   "util": 1.0,
+   "tiles": 160,
+   "mw": 14.4,
+   "crafts_per_s": 32.0,
+   "ports": [
+    [
+     "in",
+     "bob-fibreglass-board",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "copper-plate",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-silver-plate",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-superior-circuit-board",
+     0.8,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-fibreglass-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 3.12,
+   "n": 4,
+   "util": 0.781,
+   "tiles": 16,
+   "mw": 1.44,
+   "crafts_per_s": 25.0,
+   "ports": [
+    [
+     "in",
+     "plastic-bar",
+     6.25,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-glass",
+     6.25,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-fibreglass-board",
+     12.5,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-glass",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "speed": 4,
+   "exact": 20.0,
+   "n": 20,
+   "util": 1.0,
+   "tiles": 180,
+   "mw": 6.0,
+   "crafts_per_s": 25.0,
+   "ports": [
+    [
+     "in",
+     "bob-quartz",
+     1.25,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-glass",
+     1.25,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-integrated-electronics",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 84.0,
+   "n": 84,
+   "util": 1.0,
+   "tiles": 336,
+   "mw": 30.24,
+   "crafts_per_s": 67.2,
+   "ports": [
+    [
+     "in",
+     "plastic-bar",
+     0.8,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-tinned-copper-cable",
+     3.2,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-silicon-wafer",
+     3.2,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-integrated-electronics",
+     4.0,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-advanced-processing-unit",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 7.5,
+   "n": 8,
+   "util": 0.938,
+   "tiles": 32,
+   "mw": 2.88,
+   "crafts_per_s": 2.0,
+   "ports": [
+    [
+     "in",
+     "processing-unit",
+     0.75,
+     1,
+     1
+    ],
+    [
+     "in",
+     "electronic-circuit",
+     5.0,
+     1,
+     1
+    ],
+    [
+     "in",
+     "cp-advanced-processing-board",
+     2.25,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-gold-plate",
+     2.5,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-advanced-processing-unit",
+     0.25,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "cp-advanced-processing-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 22.5,
+   "n": 23,
+   "util": 0.978,
+   "tiles": 92,
+   "mw": 8.28,
+   "crafts_per_s": 18.0,
+   "ports": [
+    [
+     "in",
+     "bob-multi-layer-circuit-board",
+     0.78,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-basic-electronic-components",
+     4.7,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-electronic-components",
+     4.7,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-integrated-electronics",
+     6.26,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-processing-electronics",
+     3.13,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-solder",
+     3.13,
+     1,
+     1
+    ],
+    [
+     "out",
+     "cp-advanced-processing-board",
+     0.78,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-multi-layer-circuit-board",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 22.5,
+   "n": 23,
+   "util": 0.978,
+   "tiles": 92,
+   "mw": 8.28,
+   "crafts_per_s": 18.0,
+   "ports": [
+    [
+     "in",
+     "bob-fibreglass-board",
+     0.78,
+     1,
+     1
+    ],
+    [
+     "in",
+     "copper-plate",
+     1.57,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-gold-plate",
+     1.57,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-multi-layer-circuit-board",
+     0.78,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-processing-electronics",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 25.2,
+   "n": 26,
+   "util": 0.969,
+   "tiles": 104,
+   "mw": 9.36,
+   "crafts_per_s": 14.4,
+   "ports": [
+    [
+     "in",
+     "bob-silicon-wafer",
+     3.32,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-gilded-copper-cable",
+     2.77,
+     1,
+     1
+    ],
+    [
+     "in",
+     "bob-silicon-nitride",
+     0.55,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-processing-electronics",
+     2.77,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-gilded-copper-cable",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 3.0,
+   "n": 3,
+   "util": 1.0,
+   "tiles": 12,
+   "mw": 1.08,
+   "crafts_per_s": 24.0,
+   "ports": [
+    [
+     "in",
+     "copper-cable",
+     24.0,
+     2,
+     1
+    ],
+    [
+     "in",
+     "bob-gold-plate",
+     8.0,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-gilded-copper-cable",
+     24.0,
+     2,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  },
+  {
+   "recipe": "bob-silicon-nitride",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "speed": 4,
+   "exact": 27.0,
+   "n": 27,
+   "util": 1.0,
+   "tiles": 243,
+   "mw": 8.1,
+   "crafts_per_s": 14.4,
+   "ports": [
+    [
+     "in",
+     "bob-silicon-powder",
+     0.53,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-silicon-nitride",
+     0.53,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-silicon-powder",
+   "machine": "bob-assembling-machine-6",
+   "speed": 3.5,
+   "exact": 20.57,
+   "n": 21,
+   "util": 0.98,
+   "tiles": 189,
+   "mw": 10.08,
+   "crafts_per_s": 14.4,
+   "ports": [
+    [
+     "in",
+     "bob-silicon-plate",
+     0.69,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-silicon-powder",
+     0.69,
+     1,
+     1
+    ]
+   ],
+   "other_options": []
+  },
+  {
+   "recipe": "bob-module-case",
+   "machine": "bob-electronics-machine-3",
+   "speed": 4,
+   "exact": 2.5,
+   "n": 3,
+   "util": 0.833,
+   "tiles": 12,
+   "mw": 1.08,
+   "crafts_per_s": 1.0,
+   "ports": [
+    [
+     "in",
+     "plastic-bar",
+     0.33,
+     1,
+     1
+    ],
+    [
+     "in",
+     "steel-plate",
+     0.33,
+     1,
+     1
+    ],
+    [
+     "out",
+     "bob-module-case",
+     0.33,
+     1,
+     1
+    ]
+   ],
+   "other_options": [
+    "bob-assembling-machine-6"
+   ]
+  }
+ ],
+ "items": {
+  "processing-unit": {
+   "type": "item",
+   "made": 8.0,
+   "used": 8.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-solder": {
+   "type": "item",
+   "made": 309.0,
+   "used": 309.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 5
+  },
+  "bob-advanced-processing-unit": {
+   "type": "item",
+   "made": 2.0,
+   "used": 2.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-module-case": {
+   "type": "item",
+   "made": 1.0,
+   "used": 1.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-robot-brain-4": {
+   "type": "item",
+   "made": 1.0,
+   "used": 0.0,
+   "boundary_in": 0,
+   "surplus": 1.0,
+   "belts": 0
+  },
+  "advanced-circuit": {
+   "type": "item",
+   "made": 32.0,
+   "used": 32.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "cp-processing-board": {
+   "type": "item",
+   "made": 32.0,
+   "used": 32.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "sulfuric-acid": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 520.0,
+   "boundary_in": 520.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "bob-titanium-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 32.0,
+   "boundary_in": 32.0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "electronic-circuit": {
+   "type": "item",
+   "made": 104.0,
+   "used": 104.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "cp-advanced-circuit-board": {
+   "type": "item",
+   "made": 64.0,
+   "used": 64.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "copper-cable": {
+   "type": "item",
+   "made": 1334.4,
+   "used": 1334.4,
+   "boundary_in": 0,
+   "surplus": 0.0,
+   "belts": 18
+  },
+  "bob-aluminium-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 64.0,
+   "boundary_in": 64.0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "cp-electronic-circuit-board": {
+   "type": "item",
+   "made": 104.0,
+   "used": 104.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "iron-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 104.0,
+   "boundary_in": 104.0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-basic-electronic-components": {
+   "type": "item",
+   "made": 908.0,
+   "used": 908.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 13
+  },
+  "bob-basic-circuit-board": {
+   "type": "item",
+   "made": 104.0,
+   "used": 104.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-tinned-copper-cable": {
+   "type": "item",
+   "made": 822.4,
+   "used": 822.4,
+   "boundary_in": 0.0,
+   "surplus": 0,
+   "belts": 11
+  },
+  "carbon": {
+   "type": "item",
+   "made": 90.8,
+   "used": 90.8,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-tin-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 540.39,
+   "boundary_in": 540.39,
+   "surplus": 0,
+   "belts": 8
+  },
+  "copper-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 821.67,
+   "boundary_in": 821.67,
+   "surplus": 0,
+   "belts": 11
+  },
+  "water": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 227.0,
+   "boundary_in": 227.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "coal": {
+   "type": "item",
+   "made": 0.0,
+   "used": 45.4,
+   "boundary_in": 45.4,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-solder-alloy": {
+   "type": "item",
+   "made": 247.2,
+   "used": 247.2,
+   "boundary_in": 0.0,
+   "surplus": 0,
+   "belts": 4
+  },
+  "bob-resin": {
+   "type": "item",
+   "made": 93.8,
+   "used": 93.8,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-silver-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 54.47,
+   "boundary_in": 54.47,
+   "surplus": 0,
+   "belts": 1
+  },
+  "wood": {
+   "type": "item",
+   "made": 177.8,
+   "used": 177.8,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 3
+  },
+  "heavy-oil": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 889.0,
+   "boundary_in": 889.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "bob-wooden-board": {
+   "type": "item",
+   "made": 104.0,
+   "used": 104.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-circuit-board": {
+   "type": "item",
+   "made": 64.0,
+   "used": 64.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-electronic-components": {
+   "type": "item",
+   "made": 620.0,
+   "used": 620.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 9
+  },
+  "bob-phenolic-board": {
+   "type": "item",
+   "made": 64.0,
+   "used": 64.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-ferric-chloride-solution": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 660.0,
+   "boundary_in": 660.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "plastic-bar": {
+   "type": "item",
+   "made": 217.2,
+   "used": 217.2,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 3
+  },
+  "bob-silicon-wafer": {
+   "type": "item",
+   "made": 603.2,
+   "used": 603.2,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 9
+  },
+  "petroleum-gas": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 2172.0,
+   "boundary_in": 2172.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "bob-chlorine": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 1086.0,
+   "boundary_in": 1086.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "bob-silicon-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 89.8,
+   "boundary_in": 89.8,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-superior-circuit-board": {
+   "type": "item",
+   "made": 32.0,
+   "used": 32.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-integrated-electronics": {
+   "type": "item",
+   "made": 336.0,
+   "used": 336.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 5
+  },
+  "bob-fibreglass-board": {
+   "type": "item",
+   "made": 50.0,
+   "used": 50.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-glass": {
+   "type": "item",
+   "made": 25.0,
+   "used": 25.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-quartz": {
+   "type": "item",
+   "made": 0.0,
+   "used": 25.0,
+   "boundary_in": 25.0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "cp-advanced-processing-board": {
+   "type": "item",
+   "made": 18.0,
+   "used": 18.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-nitric-acid": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 10.0,
+   "boundary_in": 10.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "bob-gold-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 80.0,
+   "boundary_in": 80.0,
+   "surplus": 0,
+   "belts": 2
+  },
+  "bob-multi-layer-circuit-board": {
+   "type": "item",
+   "made": 18.0,
+   "used": 18.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-processing-electronics": {
+   "type": "item",
+   "made": 72.0,
+   "used": 72.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-gilded-copper-cable": {
+   "type": "item",
+   "made": 72.0,
+   "used": 72.0,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-silicon-nitride": {
+   "type": "item",
+   "made": 14.4,
+   "used": 14.4,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-silicon-powder": {
+   "type": "item",
+   "made": 14.4,
+   "used": 14.4,
+   "boundary_in": 0,
+   "surplus": 0,
+   "belts": 1
+  },
+  "bob-nitrogen": {
+   "type": "fluid",
+   "made": 0.0,
+   "used": 180.0,
+   "boundary_in": 180.0,
+   "surplus": 0,
+   "belts": null
+  },
+  "steel-plate": {
+   "type": "item",
+   "made": 0.0,
+   "used": 1.0,
+   "boundary_in": 1.0,
+   "surplus": 0,
+   "belts": 1
+  }
+ }
+}

@@ -1,0 +1,249 @@
+"""Connectivity validator (offline). Complements tesi/validate.py (sizes, collisions, inserter endpoints).
+Checks: inserter endpoints (default + custom vectors) and what they connect, belts (head-on, sideloads,
+underground pairing, dead ends, unfed or never-emptied belt groups, one-lane fills), pipes (machine fluid
+ports connected, mixed fluids in one network), aggregate inserter throughput per machine vs recipe need.
+Directions use the 16-way scale: 0 N, 4 E, 8 S, 12 W. Sizes: tesi.validate.load_sizes(all-items.json).
+Inserter pickup/drop vectors are relative to the inserter centre (project convention).
+Result: dict(errors=[...], warnings=[...], info={...}); errors fail validation, warnings are lane or flow notes."""
+import json, math
+DIRV = {0: (0, -1), 4: (1, 0), 8: (0, 1), 12: (-1, 0)}
+OPP = {0: 8, 4: 12, 8: 0, 12: 4}
+BELTS = ('transport-belt', 'underground-belt', 'splitter')
+PIPES = ('pipe', 'pipe-to-ground', 'storage-tank', 'pump', 'infinity-pipe', 'offshore-pump')
+
+def rot(v, d):
+    x, y = v
+    for _ in range((d // 4) % 4): x, y = -y, x
+    return x, y
+
+# Measured in game on the PC, Factorio 2.1.25, items/s (chest to chest, pickup from a belt, drop onto a belt). Long variants move as many items as the short ones.
+# Equal pickup and drop distances keep the rate; 1 tile / 3 tiles halves express and bulk. bob-steam-inserter does not run (fluid powered).
+MEASURED = {
+    'fast-inserter': (17.8, 12.4, 12.5), 'long-fast-inserter': (17.8, 12.4, 12.5),
+    'bob-express-inserter': (52.9, 30.4, 26.1), 'long-bob-express-inserter': (52.9, 30.4, 26.1),
+    'bob-express-bulk-inserter': (136.0, 38.2, 32.0), 'long-bob-express-bulk-inserter': (136.0, 38.2, 32.0),
+    'bulk-inserter': (44.5, None, None), 'long-bulk-inserter': (44.5, None, None),
+    'inserter': (6.1, None, None), 'long-handed-inserter': (8.6, None, None),
+}
+NOT_RUNNABLE = {'bob-steam-inserter': 'fluid powered, status no_input_fluid in the test', 'long-bob-steam-inserter': 'fluid powered, status no_input_fluid in the test',
+                'ee-super-inserter': 'editor cheat entity'}
+
+def inserter_rate(name, src_kind, dst_kind, rotation_speed, hand=8, derate=0.8):
+    """items/s of one inserter. kinds are 'belt' or anything else ('box'). Measured values when known, else the old formula (flagged by the caller)."""
+    m = MEASURED.get(name)
+    if m is None: return 60 * rotation_speed * hand * derate, False
+    cc, pick, drop = m
+    if src_kind == 'belt' and dst_kind != 'belt': v = pick
+    elif dst_kind == 'belt' and src_kind != 'belt': v = drop
+    elif src_kind == 'belt' and dst_kind == 'belt': v = min(x for x in (pick, drop) if x) if (pick and drop) else None
+    else: v = cc
+    if v is None: return cc * 0.70, False            # belt rate not measured: 70% of chest to chest is what fast and express showed
+    return v, True
+
+def load_protos(merged_path):
+    m = json.load(open(merged_path)); out = {}
+    for t, d in m.items():
+        if not isinstance(d, dict): continue
+        if t in BELTS + PIPES + ('inserter', 'assembling-machine', 'furnace', 'container', 'infinity-container', 'logistic-container', 'loader', 'loader-1x1', 'boiler', 'generator'):
+            for n, p in d.items(): out[n] = dict(p, _type=t)
+    return out, m.get('recipe', {})
+
+def _box(e, sizes):
+    w, h = sizes[e['name']]
+    if e.get('direction', 0) in (4, 12): w, h = h, w
+    p = e['position']; return (p['x'] - w / 2, p['y'] - h / 2, p['x'] + w / 2, p['y'] + h / 2)
+
+def _in(b, x, y): return b[0] - 1e-6 <= x <= b[2] + 1e-6 and b[1] - 1e-6 <= y <= b[3] + 1e-6
+def _tiles(b):
+    return [(i, j) for i in range(math.floor(b[0] + 1e-6), math.ceil(b[2] - 1e-6)) for j in range(math.floor(b[1] + 1e-6), math.ceil(b[3] - 1e-6))]
+
+def _amt(x): return x['name'], x.get('amount', 1) * x.get('probability', 1)
+
+def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, strict=False):
+    """strict=True also warns about belt groups that are picked from but have no feeder (a whole-factory blueprint
+    must have none; a single block expects its inputs from outside, so they are only counted in info)."""
+    ents = [e for e in bp['blueprint']['entities'] if e['name'] in sizes and e['name'] in protos]
+    errs, warns, info = [], [], {}
+    nid = lambda e: f"{e['name']}#{e.get('entity_number')}"
+    ty = lambda e: protos[e['name']]['_type']
+    boxes = {id(e): _box(e, sizes) for e in ents}
+    bb = (min(b[0] for b in boxes.values()), min(b[1] for b in boxes.values()), max(b[2] for b in boxes.values()), max(b[3] for b in boxes.values())) if ents else (0, 0, 0, 0)
+    tile_belt = {}  # tile -> belt-like entity
+    for e in ents:
+        if ty(e) in BELTS:
+            for t in _tiles(boxes[id(e)]): tile_belt[t] = e
+    tile_pipe = {}
+    for e in ents:
+        if ty(e) in PIPES:
+            for t in _tiles(boxes[id(e)]): tile_pipe[t] = e
+    def at(x, y, skip):
+        for e in ents:
+            if e is not skip and _in(boxes[id(e)], x, y) and ty(e) != 'inserter': return e
+    # ---- inserters
+    ins = []
+    for e in ents:
+        if ty(e) != 'inserter': continue
+        p = protos[e['name']]; d = e.get('direction', 0)
+        pv = e.get('pickup_position') or rot(p.get('pickup_position', [0, -1]), d)
+        dv = e.get('drop_position') or rot(p.get('insert_position', [0, 1.2]), d)
+        pv = (pv['x'], pv['y']) if isinstance(pv, dict) else pv; dv = (dv['x'], dv['y']) if isinstance(dv, dict) else dv
+        x, y = e['position']['x'], e['position']['y']
+        a, b = at(x + pv[0], y + pv[1], e), at(x + dv[0], y + dv[1], e)
+        if a is None: errs.append(f"inserter {nid(e)} pickup hits nothing")
+        if b is None: errs.append(f"inserter {nid(e)} drop hits nothing")
+        kind = lambda t: None if t is None else ('machine' if 'crafting_speed' in protos[t['name']] else 'belt' if ty(t) in BELTS else 'pipe' if ty(t) in PIPES else 'box')
+        if a is not None and b is not None and kind(a) == 'belt' and kind(b) == 'belt': warns.append(f"inserter {nid(e)} moves belt to belt")
+        lane = None
+        if b is not None and kind(b) == 'belt':
+            bd = DIRV[b.get('direction', 0)]; cx, cy = b['position']['x'], b['position']['y']
+            if ty(b) == 'splitter':  # lane vs the nearest half
+                cx, cy = (math.floor(x + dv[0]) + .5, cy) if bd[0] == 0 else (cx, math.floor(y + dv[1]) + .5)
+            side = bd[0] * (y + dv[1] - cy) - bd[1] * (x + dv[0] - cx)
+            lane = 'R' if side > 1e-6 else 'L' if side < -1e-6 else '?'
+        ka = 'belt' if kind(a) == 'belt' else 'box'; kb = 'belt' if kind(b) == 'belt' else 'box'
+        tp, known = inserter_rate(e['name'], ka, kb, p['rotation_speed'], hand, derate)
+        if e['name'] in NOT_RUNNABLE: errs.append(f"inserter {nid(e)} cannot be used: {NOT_RUNNABLE[e['name']]}")
+        elif not known: warns.append(f"inserter {nid(e)} rate is not measured, estimate {tp:.1f}/s")
+        ins.append(dict(e=e, src=a, dst=b, lane=lane, tp=tp))
+    # ---- belts: edges
+    def feeds(a):  # (target belt entity, how) for belt-like entity a, or ('end', tile) / boundary
+        t = ty(a); d = a.get('direction', 0); out = []
+        if t == 'underground-belt' and a.get('type', 'input') == 'input': return []  # via pairing
+        tiles = _tiles(boxes[id(a)]); vx, vy = DIRV[d]
+        for (i, j) in tiles: out.append((i + vx, j + vy))
+        return out
+    edges, ends, bnd_out, head_on = [], [], [], set()
+    for a in [e for e in ents if ty(e) in BELTS]:
+        d = a.get('direction', 0)
+        if ty(a) == 'underground-belt' and a.get('type', 'input') == 'input':
+            vx, vy = DIRV[d]; md = protos[a['name']].get('max_distance', 5); found = None
+            x, y = math.floor(a['position']['x']), math.floor(a['position']['y'])
+            for k in range(1, md + 2):
+                o = tile_belt.get((x + vx * k, y + vy * k))
+                if o is not None and ty(o) == 'underground-belt' and o.get('direction', 0) in (d, OPP[d]):
+                    if o.get('direction', 0) == d and o.get('type', 'input') == 'output': found = o
+                    break
+            if found is None: errs.append(f"underground {nid(a)} has no exit within {md} tiles")
+            else: edges.append((a, found))
+            continue
+        for tl in feeds(a):
+            b = tile_belt.get(tl)
+            if b is None:
+                (bnd_out if not (bb[0] - 1e-6 <= tl[0] + .5 <= bb[2] + 1e-6 and bb[1] - 1e-6 <= tl[1] + .5 <= bb[3] + 1e-6) else ends).append((a, tl)); continue
+            if b is a: continue
+            bd = b.get('direction', 0)
+            if bd == OPP[d] and ty(b) != 'splitter':
+                if (id(b), id(a)) not in head_on: head_on.add((id(a), id(b))); errs.append(f"head-on belts {nid(a)} and {nid(b)}")
+                continue
+            if ty(b) == 'underground-belt' and b.get('type', 'input') == 'output' and bd == d:
+                errs.append(f"belt {nid(a)} runs into underground exit {nid(b)} from behind"); continue
+            if ty(b) == 'splitter' and bd != d: warns.append(f"belt {nid(a)} meets splitter {nid(b)} from the side"); continue
+            edges.append((a, b))
+    # sideloads
+    feeders = {}
+    for a, b in edges: feeders.setdefault(id(b), []).append(a)
+    for e in ents:
+        if ty(e) != 'transport-belt': continue
+        fs = feeders.get(id(e), []); d = e.get('direction', 0)
+        straight = [f for f in fs if f.get('direction', 0) == d]; side = [f for f in fs if f.get('direction', 0) != d]
+        if side and (straight or len(side) > 1):
+            for f in side: warns.append(f"sideload {nid(f)} -> {nid(e)} (one lane only)")
+    # groups
+    par = {id(e): id(e) for e in ents if ty(e) in BELTS}
+    def find(x):
+        while par[x] != x: par[x] = par[par[x]]; x = par[x]
+        return x
+    for a, b in edges: par[find(id(a))] = find(id(b))
+    grp = {}
+    for e in ents:
+        if ty(e) in BELTS: grp.setdefault(find(id(e)), []).append(e)
+    pick = {}; drop = {}
+    for r in ins:
+        if r['src'] is not None and ty(r['src']) in BELTS: pick.setdefault(find(id(r['src'])), []).append(r)
+        if r['dst'] is not None and ty(r['dst']) in BELTS: drop.setdefault(find(id(r['dst'])), []).append(r)
+    fed_ids = {id(b) for _, b in edges}
+    def behind_outside(e):
+        vx, vy = DIRV[e.get('direction', 0)]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
+        return not (bb[0] <= x - vx + .5 <= bb[2] and bb[1] <= y - vy + .5 <= bb[3])
+    bnd_in = {find(id(e)) for e in ents if ty(e) == 'transport-belt' and id(e) not in fed_ids and behind_outside(e)}
+    bnd_out_g = {find(id(a)) for a, _ in bnd_out}
+    onelane = 0
+    for g, es in grp.items():
+        src = bool(drop.get(g)) or g in bnd_in
+        snk = bool(pick.get(g)) or g in bnd_out_g
+        if pick.get(g) and not src:
+            if strict: warns.append(f"belt group of {nid(es[0])} ({len(es)} pieces) is picked from but never fed")
+            else: info['input_groups_from_outside'] = info.get('input_groups_from_outside', 0) + 1
+        if drop.get(g) and not snk: warns.append(f"belt group of {nid(es[0])} ({len(es)} pieces) is filled but never emptied")
+        lanes = {r['lane'] for r in drop.get(g, []) if r['lane'] in ('L', 'R')}
+        if drop.get(g) and len(lanes) == 1:
+            onelane += 1; info.setdefault('one_lane_groups', []).append(nid(es[0]))
+    for a, tl in ends:
+        pk = {id(r['src']) for r in ins if r['src'] is not None}
+        prev = [f for f in feeders.get(id(a), [])]
+        if id(a) not in pk and not any(id(f) in pk for f in prev): warns.append(f"belt {nid(a)} dead end at {tl} without pickup")
+    info['belt_pieces'] = sum(len(v) for v in grp.values()); info['belt_groups'] = len(grp); info['one_lane_fills'] = onelane
+    info['open_belt_ends_out_of_blueprint'] = len(bnd_out)
+    # ---- pipes / fluids
+    fluid_port = []  # (machine, port tile, fluid or None)
+    for e in ents:
+        p = protos[e['name']]
+        if 'crafting_speed' not in p or not p.get('fluid_boxes') or not e.get('recipe'): continue
+        rc = (recipes or {}).get(e['recipe'])
+        if rc is None: continue
+        fi = [x['name'] for x in rc.get('ingredients', []) if x.get('type') == 'fluid']
+        fo = [_amt(x)[0] for x in (rc.get('results') or []) if x.get('type') == 'fluid']
+        ci = co = 0; d = e.get('direction', 0)
+        for fb in p['fluid_boxes']:
+            pt = fb.get('production_type')
+            if pt == 'input': fl = fi[ci] if ci < len(fi) else None; ci += 1
+            elif pt == 'output': fl = fo[co] if co < len(fo) else None; co += 1
+            else: continue
+            if fl is None: continue
+            for pc in fb.get('pipe_connections', []):
+                if 'position' not in pc: continue
+                lp = rot(pc['position'], d); ld = (pc['direction'] + d) % 16; vx, vy = DIRV[ld]
+                tx, ty_ = e['position']['x'] + lp[0] + vx, e['position']['y'] + lp[1] + vy
+                tl = (math.floor(tx), math.floor(ty_)); fluid_port.append((e, tl, fl))
+                if tl not in tile_pipe: errs.append(f"{nid(e)} fluid port ({fl}) at tile {tl} has no pipe")
+    ppar = {id(e): id(e) for e in ents if ty(e) in PIPES}
+    def pf(x):
+        while ppar[x] != x: ppar[x] = ppar[ppar[x]]; x = ppar[x]
+        return x
+    def pjoin(a, b): ppar[pf(id(a))] = pf(id(b))
+    def opens(e, tl):  # does pipe-like e connect toward tile tl?
+        if ty(e) != 'pipe-to-ground': return True
+        vx, vy = DIRV[e.get('direction', 0)]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
+        return (x + vx, y + vy) == tl
+    for tl, e in tile_pipe.items():
+        for vx, vy in DIRV.values():
+            n = tile_pipe.get((tl[0] + vx, tl[1] + vy))
+            if n is not None and n is not e and opens(e, (tl[0] + vx, tl[1] + vy)) and opens(n, tl): pjoin(e, n)
+    for e in ents:
+        if ty(e) == 'pipe-to-ground':
+            ud = (e.get('direction', 0) + 8) % 16; vx, vy = DIRV[ud]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
+            md = 11
+            for k in range(1, md + 2):
+                o = tile_pipe.get((x + vx * k, y + vy * k))
+                if o is not None and ty(o) == 'pipe-to-ground' and (o.get('direction', 0) + 8) % 16 == OPP[ud]: pjoin(e, o); break
+    net = {}
+    for m, tl, fl in fluid_port:
+        pe = tile_pipe.get(tl)
+        if pe is not None: net.setdefault(pf(id(pe)), set()).add(fl)
+    for k, fs in net.items():
+        if len(fs) > 1: errs.append(f"pipe network mixes fluids {sorted(fs)}")
+    info['pipe_networks_with_machines'] = len(net)
+    # ---- aggregate inserter throughput
+    if rates and recipes:
+        for e in ents:
+            r = e.get('recipe')
+            if 'crafting_speed' not in protos.get(e['name'], {}) or r not in rates or r not in recipes: continue
+            rc = recipes[r]; cps = rates[r]  # crafts/s per machine at design load
+            need_in = sum(_amt(x)[1] for x in rc['ingredients'] if x.get('type', 'item') == 'item') * cps
+            need_out = sum(_amt(x)[1] for x in (rc.get('results') or []) if x.get('type', 'item') == 'item') * cps
+            cap_in = sum(q['tp'] for q in ins if q['dst'] is e); cap_out = sum(q['tp'] for q in ins if q['src'] is e)
+            if cap_in + 1e-9 < need_in: errs.append(f"{nid(e)} ({r}) input inserters {cap_in:.1f}/s < need {need_in:.1f}/s")
+            if cap_out + 1e-9 < need_out: errs.append(f"{nid(e)} ({r}) output inserters {cap_out:.1f}/s < need {need_out:.1f}/s")
+    info['inserters'] = len(ins)
+    return dict(errors=errs, warnings=warns, info=info)
+

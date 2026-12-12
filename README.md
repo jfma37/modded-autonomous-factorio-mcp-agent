@@ -1,6 +1,6 @@
 # Factorio AI Automation: Bob's robot brain 4
 
-A modded Factorio 2.1 factory used as a small, fully measurable model of a manufacturing supply chain. The target is `bob-robot-brain-4` at 1/s; the current step is one module at 0.2/s, to be copied five times.
+A modded Factorio 2.1 factory used as a small, fully measurable model of a manufacturing supply chain. The target is `bob-robot-brain-4` at 1/s. Step 1, one module at 0.2/s built from the project owner's blueprints, is reached (0.22/s measured). Step 2 is a second, separate test world designed from scratch for 1.0/s; it is an offline design so far ([v2/](v2/README.md)).
 
 ## Status
 
@@ -11,12 +11,14 @@ A modded Factorio 2.1 factory used as a small, fully measurable model of a manuf
 | Connections from the resource arrays to the smelting and chemical blocks | Built (all 34 ore and 5 fluid inputs, see below) |
 | Connections between the smelting and chemical blocks themselves | Built and re-laid as tidy lanes and streets (belts, splitters, pipes and pumps replace the temporary sources; surplus co-products keep a drain, see [plan and layout](analysis/connection-plan.md)) |
 | Real resource extraction (mining, pumping) | Built and measured: 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feed all 34 ore and 5 fluid inputs ([milestone 41](milestones/41-resource-gathering/kpi.md), [method](blueprints/resource-gathering/README.md)) |
-| Component blueprints and final assembly | Not built |
-| End-to-end 0.2/s, then 1.0/s | Not measured |
+| Component blueprints and final assembly | Built, routed and fixed: the 26 component blueprints are placed and linked; 57 defects in the component book (a missing belt, wrong drops, 52 outputs on one lane only, side-loads) were found by the validator and the ratio audit and fixed ([changes](blueprints/components/CHANGELOG-fixed-book.md), [routing](analysis/component-routing-plan.md)) |
+| One module at 0.2/s, end to end | Reached: robot brain 4 at 0.22/s (110%) over two game hours after milestone 93, on a real 810 MW coal plant (523 MW average, no brownouts) ([report](analysis/blueprint-modifications-2026-12-11.md), [milestones](milestones/TIMELINE.md)) |
+| 1.0/s by copying the module | Assessed, not built: 27% of the blocks and 24% of the machines would exist ([assessment](analysis/factory-completion-assessment.md)) |
+| New test world v2, designed from scratch for 1.0/s | Offline design in progress: chain, line sheet, validator, measurements, floorplan and 4 of 8 build slices done and validated; nothing imported into the game yet ([v2/](v2/README.md)) |
 
-Raw inputs (ores, water, crude oil) now come from real mining and pumping arrays on infinite patches; the intermediate products now travel between the blocks, while the products for the component blueprints and the surplus co-products still end in void sinks and drains. The measured rates show what each block can do, not what the connected chain delivers.
+Raw inputs (ores, water, crude oil) come from real mining and pumping arrays on infinite patches, the intermediate products travel between the blocks, and the component blueprints feed robot brain 4. Surplus co-products still end in void sinks and drains. Since milestone 89 the rates are measured on the connected chain, not only per block.
 
-Totals for the 40 built blocks: 678 production machines, 1,215 inserters, 3,058 belt entities, 2,638 pipe and pump entities, 22,644 tiles² (sum of each block's bounding box) and 597 MW rated maximum power.
+Totals for the 40 upstream blocks (milestone 41): 678 production machines, 1,215 inserters, 3,058 belt entities, 2,638 pipe and pump entities, 22,644 tiles² (sum of each block's bounding box) and 597 MW rated maximum power. Whole factory at 0.2/s (census of 2026-12-11): 79 blocks, 964 production machines, 1,048 extraction machines and 63,857 entities.
 
 ## How the process works
 
@@ -25,7 +27,7 @@ The blueprint designs and machine ratios are the project owner's. An AI agent (C
 1. **Data.** The game's own recipes and entity sizes are exported to `data/all-items.json`, so no name or ratio is guessed.
 2. **Read.** Blueprint strings are decoded into JSON: machines, recipes, belts, pipes, inserter pickup and drop vectors.
 3. **Calculate.** Output and input rates per blueprint, then the demand of the whole chain.
-4. **Validate offline.** A Python script checks unknown entities, overlaps, inserter endpoints and loader orientation. It does not yet check belt or pipe connectivity.
+4. **Validate offline.** Python scripts check unknown entities, overlaps, inserter endpoints and loader orientation, and (connectivity validator) belt, pipe and inserter connections, power coverage and inserter capacity against the recipe need ([details](agent/docs/connect-validator.md)).
 5. **Build.** A small bridge mod places the blueprint in one headless test world, controlled over a local connection (RCON).
 6. **Measure and accept.** After 120 s of game time to warm up, finished crafts are counted over a 60 s window. The block is accepted only if it is fully powered, has no validator errors and reaches its target (0.5% tolerance).
 7. **Record.** The world is saved under the blueprint's name, and the blueprint plus its KPIs are committed to `milestones/`.
@@ -69,6 +71,9 @@ For these last two, the acceptance target was set to what the design delivers, n
 - **Power and space are real constraints.** Electrolysis blocks use far more power per machine than smelting; water electrolysis alone is rated near 100 MW.
 - **Verified names and data matter.** In-game names differ from internal IDs (Solder plate is `bob-solder-alloy`), and one wrong assumption can send a calculation to the wrong recipe.
 - **Make progress reproducible.** A named save and a committed KPI record per block give a timeline that can be checked later.
+- **Inserters, not machines, set the limit.** In the component area the machines were sized for 0.2/s, but a tinned cable machine needs 24 cable/s and one fast inserter moves about 12/s from a belt. The inserter rates are now measured per type ([v2/measured](v2/measured/measurements-v2.json)) and the validator checks every machine port against them.
+- **Lanes matter.** An output dropped on one lane only caps a belt at half its rate, and two items on one lane of a shared belt can deadlock it. Both were found in the component area.
+- **One wrong setting can starve a chain.** An oxygen drain set to level 50 (read by the game as 5000%) let the tanks fill over hours and stopped nitrogen, ammonia and finally the silicon chain. Only a long measurement found it.
 
 ## Real-world applications
 
@@ -94,6 +99,8 @@ Claude (cloud)              Author's PC
                               world: factorio-testworld (Editor Extensions test world)
 ```
 
+The second world, `factorio-testworld-v2`, is served the same way by the `v2-*.cmd` tools. Both worlds share one game folder, so only one server can run at a time.
+
 Only two things cross between the halves: blueprint data going to the game and measured numbers coming back. The bridge mod turns a few fixed commands (clear an area, place sources, import a blueprint, read back what was built, measure output, report machine status, place and check power, save) into short JSON replies, so the agent never has to type long game console commands.
 
 Power comes only from infinity substations wired into one network with a single infinity accumulator, so an unpowered machine is visible in the status check and blocks acceptance.
@@ -111,12 +118,14 @@ Every by-product has a use or a sink, because a blocked output stops the machine
 | Folder | What is in it |
 |---|---|
 | `blueprints/components/` | Component blueprint book |
-| `blueprints/intermediates/` | Smelting and chemicals blueprint books |
+| `blueprints/intermediates/` | Smelting and chemicals blueprint books (original and fixed) |
+| `blueprints/power/` | The 810 MW steam turbine plant (original and fixed copy with coal belts) |
 | `blueprints/resource-gathering/` | Ore drilling blueprint: a realistic resource supply, to be used instead of infinity chests |
 | `data/` | `all-items.json` (recipe and item export), its index, the factory planner export |
-| `analysis/` | Calculation reports |
+| `analysis/` | Calculation reports, component routing plan, completion assessment at 0.2/s and 1.0/s |
 | `milestones/` | One folder per accepted block (blueprint, KPIs) and `TIMELINE.md` |
-| `agent/` | `tesi-bridge` mod, MCP server, offline validator, tools, tests, [workflow notes](agent/docs/workflow.md) |
+| `agent/` | `tesi-bridge` mod, MCP server, offline validators (`tesi/validate.py` and the [connectivity validator](agent/docs/connect-validator.md)), tools, tests, [workflow notes](agent/docs/workflow.md) |
+| `v2/` | The new test world for 1.0/s: data, generators, floorplan, measurements and plans ([index](v2/README.md)) |
 
 ## Running it
 
@@ -125,6 +134,7 @@ On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
 - `start-server.cmd`, then `play.cmd`
 - `save-now.cmd` saves without stopping
 - `stop-server.cmd` saves and quits
+- `v2-start-server.cmd`, `v2-play.cmd`, `v2-save-now.cmd`, `v2-save-as.cmd` and `v2-stop-server.cmd` do the same for `factorio-testworld-v2` (stop the other server first)
 
 > **Steam:** keeping Steam open is preferred, but not required. `play.cmd` joins under one fixed player name taken from `config/player-name.txt` (written into the client's `player-data.json`) and stops the game from relaunching through the Steam install. So joining with Steam closed gives you the same character, inventory and editor mode, and the world is not affected, because it lives in the server's save. If `config/player-name.txt` is missing, `play.cmd` warns and the client joins under whatever name Steam gives it; without Steam running that creates a new, empty character, so in that case keep Steam open.
 

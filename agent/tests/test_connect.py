@@ -1,0 +1,79 @@
+import sys, os
+
+from tesi.connect import check
+
+P = {
+    'belt': dict(_type='transport-belt'),
+    'ug': dict(_type='underground-belt', max_distance=5),
+    'ins': dict(_type='inserter', rotation_speed=0.04, pickup_position=[0, -1], insert_position=[0, 1.2]),
+    'mach': dict(_type='assembling-machine', crafting_speed=4, fluid_boxes=[dict(production_type='input', pipe_connections=[dict(flow_direction='input', direction=0, position=[0.5, -0.5])])]),
+    'pipe': dict(_type='pipe'),
+}
+S = {'belt': (1, 1), 'ug': (1, 1), 'ins': (1, 1), 'mach': (2, 2), 'pipe': (1, 1)}
+REC = {'r': dict(ingredients=[dict(type='item', name='a', amount=30)], results=[dict(type='item', name='b', amount=1)]),
+       'wa': dict(ingredients=[dict(type='fluid', name='water', amount=1)], results=[]),
+       'oi': dict(ingredients=[dict(type='fluid', name='oil', amount=1)], results=[])}
+
+def bp(*es):
+    out = []
+    for i, e in enumerate(es):
+        e = dict(e); e['entity_number'] = i + 1; e['position'] = dict(x=e.pop('x'), y=e.pop('y')); out.append(e)
+    return {'blueprint': {'entities': out}}
+def run(*es, **kw): return check(bp(*es), P, S, REC, **kw)
+def run_strict(*es, **kw): return check(bp(*es), P, S, REC, strict=True, **kw)
+def belt(x, y, d=4, **k): return dict(name='belt', x=x, y=y, direction=d, **k)
+def far(): return dict(name='mach', x=10, y=10)
+def has(lst, txt): return any(txt in s for s in lst)
+
+def test_good_chain():
+    r = run(belt(.5, .5), belt(1.5, .5), belt(2.5, .5), dict(name='ins', x=2.5, y=1.5, direction=0), dict(name='mach', x=3, y=3, recipe='r'))
+    assert r['errors'] == [] and not has(r['warnings'], 'dead end')
+
+def test_head_on():
+    assert has(run(belt(.5, .5, 4), belt(1.5, .5, 12), far())['errors'], 'head-on')
+
+def test_inserter_hits_nothing():
+    assert has(run(dict(name='ins', x=5.5, y=5.5, direction=0), far())['errors'], 'hits nothing')
+
+def test_dead_end_without_pickup():
+    assert has(run(belt(.5, .5), belt(1.5, .5), belt(2.5, .5), far())['warnings'], 'dead end')
+
+def test_sideload():
+    r = run(belt(.5, .5), belt(1.5, .5), belt(2.5, .5), belt(1.5, -.5, 8), far())
+    assert has(r['warnings'], 'sideload')
+
+def test_curve_is_not_sideload():
+    r = run(belt(.5, .5, 4), belt(1.5, .5, 8), belt(1.5, 1.5, 8), far())
+    assert not has(r['warnings'], 'sideload')
+
+def test_underground_pair_and_missing_exit():
+    ok = run(dict(name='ug', x=.5, y=.5, direction=4, type='input'), dict(name='ug', x=3.5, y=.5, direction=4, type='output'), far())
+    assert not has(ok['errors'], 'underground')
+    bad = run(dict(name='ug', x=.5, y=.5, direction=4, type='input'), far())
+    assert has(bad['errors'], 'no exit')
+
+def test_throughput_flagged():
+    es = [belt(.5, .5), dict(name='ins', x=.5, y=1.5, direction=0), dict(name='mach', x=1, y=3, recipe='r')]
+    assert has(run(*es, rates={'r': 1.0})['errors'], 'input inserters')
+    assert not has(run(*es, rates={'r': 0.1})['errors'], 'input inserters')
+
+def test_unfed_group():
+    r = run(dict(name='mach', x=-5, y=-5), belt(.5, .5), belt(1.5, .5), dict(name='ins', x=1.5, y=1.5, direction=0), dict(name='mach', x=2, y=3, recipe='r'), far())
+    assert not has(r['warnings'], 'never fed') and r['info']['input_groups_from_outside'] == 1
+    r = run_strict(dict(name='mach', x=-5, y=-5), belt(.5, .5), belt(1.5, .5), dict(name='ins', x=1.5, y=1.5, direction=0), dict(name='mach', x=2, y=3, recipe='r'), far())
+    assert has(r['warnings'], 'never fed')
+
+def test_one_lane_fill_and_both_lanes():
+    base = [dict(name='mach', x=1, y=1, recipe='r'), dict(name='ins', x=1.5, y=2.5, direction=0), belt(.5, 3.5), belt(1.5, 3.5), belt(2.5, 3.5), dict(name='mach', x=10, y=10)]
+    one = run(*base)
+    assert one['info']['one_lane_fills'] == 1
+    both = run(*base, dict(name='ins', x=.5, y=4.5, direction=8), dict(name='mach', x=1, y=6, recipe='r'))
+    assert both['info']['one_lane_fills'] == 0
+
+def test_fluid_port_and_mixing():
+    m1 = dict(name='mach', x=0, y=0, recipe='wa'); m2 = dict(name='mach', x=4, y=0, recipe='oi')
+    assert has(run(m1, far())['errors'], 'has no pipe')
+    pipes = [dict(name='pipe', x=.5 + i, y=-1.5) for i in range(5)]
+    r = run(m1, m2, *pipes)
+    assert has(r['errors'], 'mixes fluids')
+    assert not has(run(m1, *pipes[:1])['errors'], 'has no pipe')

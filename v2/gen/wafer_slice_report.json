@@ -1,0 +1,32 @@
+{
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings": [],
+ "info": {
+  "belt_pieces": 594,
+  "belt_groups": 18,
+  "one_lane_fills": 0,
+  "open_belt_ends_out_of_blueprint": 18,
+  "pipe_networks_with_machines": 0,
+  "inserters": 262
+ },
+ "machines": 131,
+ "wafer_machines": 110,
+ "powder_machines": 21,
+ "bbox_tiles": 2574,
+ "bbox": [
+  78,
+  33
+ ],
+ "machine_tiles": 1179,
+ "belts": 594,
+ "inserters": 262,
+ "poles": 18,
+ "machine_mw": 62.88,
+ "wafer_out_per_s": 616.0,
+ "powder_out_per_s": 14.7,
+ "plate_in_per_s": 91.7,
+ "wafer_out_belts": 10,
+ "wafer_per_out_belt": 61.6
+}

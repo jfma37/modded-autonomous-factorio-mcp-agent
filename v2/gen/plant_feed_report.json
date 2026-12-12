@@ -1,0 +1,49 @@
+{
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings": [],
+ "info": {
+  "input_groups_from_outside": 3,
+  "belt_pieces": 141,
+  "belt_groups": 3,
+  "one_lane_fills": 0,
+  "open_belt_ends_out_of_blueprint": 0,
+  "pipe_networks_with_machines": 0,
+  "inserters": 90
+ },
+ "entities": 783,
+ "added": 5,
+ "counts": {
+  "bob-substation-4": 12,
+  "pipe": 263,
+  "pipe-to-ground": 92,
+  "bob-steam-turbine-3": 90,
+  "bob-boiler-5": 90,
+  "bob-ultimate-transport-belt": 135,
+  "bob-ultimate-underground-belt": 6,
+  "fast-inserter": 90,
+  "ee-infinity-loader": 3,
+  "infinity-pipe": 2
+ },
+ "bbox": [
+  1.0,
+  0.0,
+  68.0,
+  56.0
+ ],
+ "width": 67.0,
+ "height": 56.0,
+ "coal_feed_x": [
+  12.5,
+  34.5,
+  56.5
+ ],
+ "water_inlet_x": [
+  10.5,
+  58.5
+ ],
+ "max_mw": 810,
+ "coal_per_s_full_load": 202.5,
+ "water_per_s_full_load": 5400
+}

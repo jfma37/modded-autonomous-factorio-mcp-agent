@@ -1,0 +1,945 @@
+{
+ "params": {
+  "factor": 7.2,
+  "iters": 400000,
+  "seed": 11,
+  "vgap": 8,
+  "gapmin": 8,
+  "out": "floorplan-v2",
+  "lam": 0.3,
+  "agg": false,
+  "maxar": 1.6
+ },
+ "wall_gap": 1,
+ "wall_x": 120,
+ "blocks": {
+  "CAB-T": {
+   "machines": 90,
+   "machine_tiles": 360,
+   "mw": 32.4,
+   "area": 2592,
+   "w": 72,
+   "h": 36,
+   "x": 164,
+   "y": 0
+  },
+  "CAB-P": {
+   "machines": 36,
+   "machine_tiles": 144,
+   "mw": 13.0,
+   "area": 1037,
+   "w": 40,
+   "h": 27,
+   "x": 20,
+   "y": 229
+  },
+  "SOL": {
+   "machines": 71,
+   "machine_tiles": 484,
+   "mw": 23.2,
+   "area": 3485,
+   "w": 73,
+   "h": 49,
+   "x": 163,
+   "y": 242
+  },
+  "WAF": {
+   "machines": 129,
+   "machine_tiles": 1161,
+   "mw": 61.9,
+   "area": 8359,
+   "w": 65,
+   "h": 130,
+   "x": 269,
+   "y": 2
+  },
+  "PLA": {
+   "machines": 32,
+   "machine_tiles": 288,
+   "mw": 15.4,
+   "area": 2074,
+   "w": 65,
+   "h": 33,
+   "x": 269,
+   "y": 140
+  },
+  "WOOD": {
+   "machines": 53,
+   "machine_tiles": 477,
+   "mw": 25.4,
+   "area": 3434,
+   "w": 72,
+   "h": 48,
+   "x": 4,
+   "y": 0
+  },
+  "GLS": {
+   "machines": 24,
+   "machine_tiles": 196,
+   "mw": 7.4,
+   "area": 1411,
+   "w": 47,
+   "h": 31,
+   "x": 278,
+   "y": 181
+  },
+  "NIT": {
+   "machines": 27,
+   "machine_tiles": 243,
+   "mw": 8.1,
+   "area": 1750,
+   "w": 42,
+   "h": 42,
+   "x": 280,
+   "y": 248
+  },
+  "CRB": {
+   "machines": 23,
+   "machine_tiles": 207,
+   "mw": 6.9,
+   "area": 1490,
+   "w": 55,
+   "h": 28,
+   "x": 12,
+   "y": 264
+  },
+  "BEC": {
+   "machines": 91,
+   "machine_tiles": 364,
+   "mw": 32.8,
+   "area": 2621,
+   "w": 73,
+   "h": 37,
+   "x": 3,
+   "y": 143
+  },
+  "EC": {
+   "machines": 109,
+   "machine_tiles": 436,
+   "mw": 39.2,
+   "area": 3139,
+   "w": 69,
+   "h": 46,
+   "x": 165,
+   "y": 88
+  },
+  "IE": {
+   "machines": 84,
+   "machine_tiles": 336,
+   "mw": 30.2,
+   "area": 2419,
+   "w": 70,
+   "h": 35,
+   "x": 164,
+   "y": 44
+  },
+  "PE": {
+   "machines": 26,
+   "machine_tiles": 104,
+   "mw": 9.4,
+   "area": 749,
+   "w": 39,
+   "h": 20,
+   "x": 282,
+   "y": 220
+  },
+  "BRD-E": {
+   "machines": 72,
+   "machine_tiles": 288,
+   "mw": 25.9,
+   "area": 2074,
+   "w": 65,
+   "h": 33,
+   "x": 7,
+   "y": 188
+  },
+  "BRD-A": {
+   "machines": 212,
+   "machine_tiles": 848,
+   "mw": 76.3,
+   "area": 6106,
+   "w": 79,
+   "h": 79,
+   "x": 0,
+   "y": 56
+  },
+  "BRD-P": {
+   "machines": 100,
+   "machine_tiles": 400,
+   "mw": 36.0,
+   "area": 2880,
+   "w": 76,
+   "h": 38,
+   "x": 162,
+   "y": 142
+  },
+  "BRD-X": {
+   "machines": 54,
+   "machine_tiles": 216,
+   "mw": 19.4,
+   "area": 1555,
+   "w": 56,
+   "h": 28,
+   "x": 172,
+   "y": 188
+  },
+  "FIN": {
+   "machines": 8,
+   "machine_tiles": 32,
+   "mw": 2.9,
+   "area": 230,
+   "w": 22,
+   "h": 11,
+   "x": 188,
+   "y": 224
+  }
+ },
+ "columns": [
+  [
+   "WOOD",
+   "BRD-A",
+   "BEC",
+   "BRD-E",
+   "CAB-P",
+   "CRB"
+  ],
+  [
+   "CAB-T",
+   "IE",
+   "EC",
+   "BRD-P",
+   "BRD-X",
+   "FIN",
+   "SOL"
+  ],
+  [
+   "WAF",
+   "PLA",
+   "GLS",
+   "PE",
+   "NIT"
+  ]
+ ],
+ "width": 334.0,
+ "height": 292,
+ "bbox_tiles": 97528.0,
+ "machine_tiles": 6584,
+ "belt_tiles_between_blocks": 10442,
+ "belt_tiles_from_wall": 6058,
+ "cost": 47259,
+ "naive_cost": 129103,
+ "edges": [
+  {
+   "src": "BEC",
+   "dst": "BRD-A",
+   "belts": 4,
+   "items": [
+    [
+     "bob-basic-electronic-components",
+     256.0
+    ]
+   ]
+  },
+  {
+   "src": "BEC",
+   "dst": "BRD-E",
+   "belts": 6,
+   "items": [
+    [
+     "bob-basic-electronic-components",
+     416.0
+    ]
+   ]
+  },
+  {
+   "src": "BEC",
+   "dst": "BRD-P",
+   "belts": 2,
+   "items": [
+    [
+     "bob-basic-electronic-components",
+     128.0
+    ]
+   ]
+  },
+  {
+   "src": "BEC",
+   "dst": "BRD-X",
+   "belts": 2,
+   "items": [
+    [
+     "bob-basic-electronic-components",
+     108.0
+    ]
+   ]
+  },
+  {
+   "src": "BRD-A",
+   "dst": "BRD-P",
+   "belts": 1,
+   "items": [
+    [
+     "advanced-circuit",
+     32.0
+    ]
+   ]
+  },
+  {
+   "src": "BRD-E",
+   "dst": "BRD-A",
+   "belts": 1,
+   "items": [
+    [
+     "electronic-circuit",
+     64.0
+    ]
+   ]
+  },
+  {
+   "src": "BRD-E",
+   "dst": "BRD-X",
+   "belts": 1,
+   "items": [
+    [
+     "electronic-circuit",
+     40.0
+    ]
+   ]
+  },
+  {
+   "src": "BRD-P",
+   "dst": "BRD-X",
+   "belts": 1,
+   "items": [
+    [
+     "processing-unit",
+     6.0
+    ]
+   ]
+  },
+  {
+   "src": "BRD-P",
+   "dst": "FIN",
+   "belts": 1,
+   "items": [
+    [
+     "processing-unit",
+     2.0
+    ]
+   ]
+  },
+  {
+   "src": "BRD-X",
+   "dst": "FIN",
+   "belts": 1,
+   "items": [
+    [
+     "bob-advanced-processing-unit",
+     2.0
+    ]
+   ]
+  },
+  {
+   "src": "CAB-P",
+   "dst": "BRD-A",
+   "belts": 2,
+   "items": [
+    [
+     "copper-cable",
+     128.0
+    ]
+   ]
+  },
+  {
+   "src": "CAB-P",
+   "dst": "BRD-E",
+   "belts": 5,
+   "items": [
+    [
+     "copper-cable",
+     312.0
+    ]
+   ]
+  },
+  {
+   "src": "CAB-P",
+   "dst": "PE",
+   "belts": 1,
+   "items": [
+    [
+     "bob-gilded-copper-cable",
+     72.0
+    ]
+   ]
+  },
+  {
+   "src": "CAB-T",
+   "dst": "BEC",
+   "belts": 3,
+   "items": [
+    [
+     "bob-tinned-copper-cable",
+     181.6
+    ]
+   ]
+  },
+  {
+   "src": "CAB-T",
+   "dst": "EC",
+   "belts": 5,
+   "items": [
+    [
+     "bob-tinned-copper-cable",
+     372.0
+    ]
+   ]
+  },
+  {
+   "src": "CAB-T",
+   "dst": "IE",
+   "belts": 4,
+   "items": [
+    [
+     "bob-tinned-copper-cable",
+     268.8
+    ]
+   ]
+  },
+  {
+   "src": "CRB",
+   "dst": "BEC",
+   "belts": 2,
+   "items": [
+    [
+     "carbon",
+     90.8
+    ]
+   ]
+  },
+  {
+   "src": "EC",
+   "dst": "BRD-A",
+   "belts": 4,
+   "items": [
+    [
+     "bob-electronic-components",
+     256.0
+    ]
+   ]
+  },
+  {
+   "src": "EC",
+   "dst": "BRD-P",
+   "belts": 4,
+   "items": [
+    [
+     "bob-electronic-components",
+     256.0
+    ]
+   ]
+  },
+  {
+   "src": "EC",
+   "dst": "BRD-X",
+   "belts": 2,
+   "items": [
+    [
+     "bob-electronic-components",
+     108.0
+    ]
+   ]
+  },
+  {
+   "src": "GLS",
+   "dst": "BRD-P",
+   "belts": 1,
+   "items": [
+    [
+     "bob-fibreglass-board",
+     32.0
+    ]
+   ]
+  },
+  {
+   "src": "GLS",
+   "dst": "BRD-X",
+   "belts": 1,
+   "items": [
+    [
+     "bob-fibreglass-board",
+     18.0
+    ]
+   ]
+  },
+  {
+   "src": "IE",
+   "dst": "BRD-P",
+   "belts": 3,
+   "items": [
+    [
+     "bob-integrated-electronics",
+     192.0
+    ]
+   ]
+  },
+  {
+   "src": "IE",
+   "dst": "BRD-X",
+   "belts": 2,
+   "items": [
+    [
+     "bob-integrated-electronics",
+     144.0
+    ]
+   ]
+  },
+  {
+   "src": "NIT",
+   "dst": "PE",
+   "belts": 1,
+   "items": [
+    [
+     "bob-silicon-nitride",
+     14.4
+    ]
+   ]
+  },
+  {
+   "src": "PE",
+   "dst": "BRD-X",
+   "belts": 1,
+   "items": [
+    [
+     "bob-processing-electronics",
+     72.0
+    ]
+   ]
+  },
+  {
+   "src": "PLA",
+   "dst": "EC",
+   "belts": 2,
+   "items": [
+    [
+     "plastic-bar",
+     124.0
+    ]
+   ]
+  },
+  {
+   "src": "PLA",
+   "dst": "FIN",
+   "belts": 1,
+   "items": [
+    [
+     "plastic-bar",
+     1.0
+    ]
+   ]
+  },
+  {
+   "src": "PLA",
+   "dst": "GLS",
+   "belts": 1,
+   "items": [
+    [
+     "plastic-bar",
+     25.0
+    ]
+   ]
+  },
+  {
+   "src": "PLA",
+   "dst": "IE",
+   "belts": 1,
+   "items": [
+    [
+     "plastic-bar",
+     67.2
+    ]
+   ]
+  },
+  {
+   "src": "SOL",
+   "dst": "BRD-A",
+   "belts": 1,
+   "items": [
+    [
+     "bob-solder",
+     64.0
+    ]
+   ]
+  },
+  {
+   "src": "SOL",
+   "dst": "BRD-E",
+   "belts": 2,
+   "items": [
+    [
+     "bob-solder",
+     104.0
+    ]
+   ]
+  },
+  {
+   "src": "SOL",
+   "dst": "BRD-P",
+   "belts": 1,
+   "items": [
+    [
+     "bob-solder",
+     64.0
+    ]
+   ]
+  },
+  {
+   "src": "SOL",
+   "dst": "BRD-X",
+   "belts": 1,
+   "items": [
+    [
+     "bob-solder",
+     72.0
+    ]
+   ]
+  },
+  {
+   "src": "SOL",
+   "dst": "FIN",
+   "belts": 1,
+   "items": [
+    [
+     "bob-solder",
+     5.0
+    ]
+   ]
+  },
+  {
+   "src": "WAF",
+   "dst": "EC",
+   "belts": 4,
+   "items": [
+    [
+     "bob-silicon-wafer",
+     248.0
+    ]
+   ]
+  },
+  {
+   "src": "WAF",
+   "dst": "IE",
+   "belts": 4,
+   "items": [
+    [
+     "bob-silicon-wafer",
+     268.8
+    ]
+   ]
+  },
+  {
+   "src": "WAF",
+   "dst": "NIT",
+   "belts": 1,
+   "items": [
+    [
+     "bob-silicon-powder",
+     14.4
+    ]
+   ]
+  },
+  {
+   "src": "WAF",
+   "dst": "PE",
+   "belts": 2,
+   "items": [
+    [
+     "bob-silicon-wafer",
+     86.4
+    ]
+   ]
+  },
+  {
+   "src": "WOOD",
+   "dst": "BRD-A",
+   "belts": 2,
+   "items": [
+    [
+     "bob-resin",
+     32.0
+    ],
+    [
+     "wood",
+     32.0
+    ]
+   ]
+  },
+  {
+   "src": "WOOD",
+   "dst": "BRD-E",
+   "belts": 1,
+   "items": [
+    [
+     "wood",
+     52.0
+    ]
+   ]
+  },
+  {
+   "src": "WOOD",
+   "dst": "SOL",
+   "belts": 1,
+   "items": [
+    [
+     "bob-resin",
+     61.8
+    ]
+   ]
+  }
+ ],
+ "boundary": [
+  {
+   "item": "bob-aluminium-plate",
+   "dst": "BRD-A",
+   "rate": 64.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-chlorine",
+   "dst": "PLA",
+   "rate": 1086.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "bob-ferric-chloride-solution",
+   "dst": "BRD-A",
+   "rate": 320.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "bob-ferric-chloride-solution",
+   "dst": "BRD-P",
+   "rate": 160.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "bob-ferric-chloride-solution",
+   "dst": "BRD-X",
+   "rate": 180.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "bob-gold-plate",
+   "dst": "BRD-X",
+   "rate": 20.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-gold-plate",
+   "dst": "BRD-X",
+   "rate": 36.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-gold-plate",
+   "dst": "CAB-P",
+   "rate": 24.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-nitric-acid",
+   "dst": "BRD-X",
+   "rate": 10.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "bob-nitrogen",
+   "dst": "NIT",
+   "rate": 180.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "bob-quartz",
+   "dst": "GLS",
+   "rate": 25.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-silicon-plate",
+   "dst": "WAF",
+   "rate": 14.4,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-silicon-plate",
+   "dst": "WAF",
+   "rate": 75.4,
+   "type": "item",
+   "belts": 2
+  },
+  {
+   "item": "bob-silver-plate",
+   "dst": "BRD-P",
+   "rate": 32.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-silver-plate",
+   "dst": "SOL",
+   "rate": 22.5,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-tin-plate",
+   "dst": "BRD-A",
+   "rate": 64.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "bob-tin-plate",
+   "dst": "CAB-T",
+   "rate": 274.1,
+   "type": "item",
+   "belts": 4
+  },
+  {
+   "item": "bob-tin-plate",
+   "dst": "SOL",
+   "rate": 202.3,
+   "type": "item",
+   "belts": 3
+  },
+  {
+   "item": "bob-titanium-plate",
+   "dst": "BRD-P",
+   "rate": 32.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "coal",
+   "dst": "CRB",
+   "rate": 45.4,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "copper-plate",
+   "dst": "BRD-A",
+   "rate": 64.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "copper-plate",
+   "dst": "BRD-P",
+   "rate": 32.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "copper-plate",
+   "dst": "BRD-X",
+   "rate": 36.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "copper-plate",
+   "dst": "CAB-P",
+   "rate": 253.1,
+   "type": "item",
+   "belts": 4
+  },
+  {
+   "item": "copper-plate",
+   "dst": "CAB-T",
+   "rate": 414.1,
+   "type": "item",
+   "belts": 6
+  },
+  {
+   "item": "copper-plate",
+   "dst": "SOL",
+   "rate": 22.5,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "heavy-oil",
+   "dst": "WOOD",
+   "rate": 889.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "iron-plate",
+   "dst": "BRD-E",
+   "rate": 104.0,
+   "type": "item",
+   "belts": 2
+  },
+  {
+   "item": "petroleum-gas",
+   "dst": "PLA",
+   "rate": 2172.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "steel-plate",
+   "dst": "FIN",
+   "rate": 1.0,
+   "type": "item",
+   "belts": 1
+  },
+  {
+   "item": "sulfuric-acid",
+   "dst": "BRD-P",
+   "rate": 40.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "sulfuric-acid",
+   "dst": "IE",
+   "rate": 336.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "sulfuric-acid",
+   "dst": "PE",
+   "rate": 144.0,
+   "type": "fluid",
+   "belts": 0
+  },
+  {
+   "item": "water",
+   "dst": "CRB",
+   "rate": 227.0,
+   "type": "fluid",
+   "belts": 0
+  }
+ ],
+ "power_plant": {
+  "w": 67,
+  "h": 54,
+  "tiles": 3618
+ },
+ "mw_machines": 465.8
+}

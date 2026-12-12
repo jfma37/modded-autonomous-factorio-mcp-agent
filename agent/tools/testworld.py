@@ -1,4 +1,5 @@
-"""Run the isolated test copy of Factorio on localhost. The only world is "factorio-testworld".
+"""Run the isolated test copy of Factorio on localhost. Worlds: "factorio-testworld" (default) and
+"factorio-testworld-v2" (set TESI_WORLD, or use the v2-*.cmd wrappers; own save, ports 27016/34198, milestones-v2/).
 
     python tools/testworld.py serve          # serve factorio-testworld until stopped (work is kept)
     python tools/testworld.py serve --fresh  # rebuild it from the scenario (the old save is backed up)
@@ -22,7 +23,7 @@ sys.path.insert(0, str(REPO))
 from mcp_server.rcon import Rcon          # noqa: E402
 from tesi.blueprint import decode, encode  # noqa: E402
 from tesi import milestone  # noqa: E402
-from tesi.saves import WORLD, log_snapshot, snapshot_name  # noqa: E402
+from tesi.saves import GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, log_snapshot, snapshot_name  # noqa: E402
 
 ROOT = REPO.parent
 GAME = ROOT / "factorio-test"
@@ -30,8 +31,8 @@ EXE = GAME / "bin" / "x64" / "factorio.exe"
 SAVES = GAME / "saves"
 WORLD_SAVE = SAVES / f"{WORLD}.zip"
 SAVE_EVERY = 600    # wall-clock seconds between plain saves while serving
-PORT = 27015        # RCON (TCP)
-GAME_PORT = 34197   # game (UDP), what the client connects to
+PORT = RCON_PORT    # RCON (TCP): 27015, v2 27016 (tesi.saves)
+# GAME_PORT (UDP, what the client connects to): 34197, v2 34198 (tesi.saves)
 
 
 def password() -> str:
@@ -46,9 +47,9 @@ def common():
 
 
 def server_settings() -> Path:
-    f = GAME / "config" / "server-settings.json"
+    f = GAME / "config" / (f"server-settings-{SUFFIX}.json" if SUFFIX else "server-settings.json")
     s = json.loads((GAME / "data" / "server-settings.example.json").read_text(encoding="utf-8"))
-    s.update(name="tesi-test", visibility={"public": False, "lan": False},
+    s.update(name="tesi-test" + (f"-{SUFFIX}" if SUFFIX else ""), visibility={"public": False, "lan": False},
              require_user_verification=False, auto_pause=False, autosave_interval=0)
     f.write_text(json.dumps(s, indent=2), encoding="utf-8")
     return f
@@ -57,7 +58,7 @@ def server_settings() -> Path:
 @contextmanager
 def server(*start: str):
     """Start a headless server (localhost only), yield an Rcon, quit it on exit."""
-    log = (GAME / "server-console.log").open("w", encoding="utf-8")
+    log = (GAME / (f"server-console-{SUFFIX}.log" if SUFFIX else "server-console.log")).open("w", encoding="utf-8")
     p = subprocess.Popen(common() + [
         *start, "--server-settings", str(server_settings()),
         "--bind", f"127.0.0.1:{GAME_PORT}", "--rcon-bind", f"127.0.0.1:{PORT}", "--rcon-password", password()],
@@ -215,7 +216,8 @@ def serve():
     with server("--start-server", str(WORLD_SAVE)) as r:
         print(f"serving {WORLD}: game 127.0.0.1:{GAME_PORT}, RCON 127.0.0.1:{PORT}. "
               "Stop with stop-server or Ctrl+C", flush=True)
-        (SAVES / ".serving").write_text(WORLD_SAVE.stem, encoding="utf-8")
+        (SAVES / MARKER).write_text(WORLD_SAVE.stem, encoding="utf-8")
+        print("entities in the world:", lua(r, "local n = 0 for _, s in pairs(game.surfaces) do n = n + #s.find_entities() end rcon.print(n)"), flush=True)
         for name in milestone.missing_entries(SAVES, ROOT):
             print("warning: save", name, "has no entry in milestones/TIMELINE.md", flush=True)
         done = set()
@@ -235,7 +237,7 @@ def serve():
         except (KeyboardInterrupt, OSError):
             pass
         finally:
-            (SAVES / ".serving").unlink(missing_ok=True)
+            (SAVES / MARKER).unlink(missing_ok=True)
     print("server stopped, work saved in", WORLD_SAVE)
 
 
