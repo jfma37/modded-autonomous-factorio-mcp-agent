@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "pipe",
+  "line_tiles": 320,
+  "pump_at_tile": 160,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 321,
+  "pump_at_tile": 160,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 400,
+  "pump_at_tile": 200,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 320,
+  "pump_at_tile": 154,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 321,
+  "pump_at_tile": 154,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 400,
+  "pump_at_tile": 210,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "blueprint_wires": 5,
+ "revive": {
+  "poles": 6,
+  "networks": 1,
+  "sizes": [
+   6
+  ],
+  "wires": 5,
+  "infinity_loaders": 6,
+  "hidden_chests": 6,
+  "import_reply": "ghosts 115 revived 115"
+ },
+ "bridge": {
+  "poles": 6,
+  "networks": 1,
+  "sizes": [
+   6
+  ],
+  "wires": 5,
+  "infinity_loaders": 6,
+  "hidden_chests": 6,
+  "import_reply": "{\"ok\":true,\"entities\":115,\"revived_from_ghost\":115}"
+ }
+}

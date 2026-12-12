@@ -1,0 +1,252 @@
+{
+ "8": {
+  "offset": [
+   400.0,
+   401.0
+  ],
+  "blueprint_entities": 115,
+  "matched": 115,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 6,
+   "assembler-lamp": 8
+  },
+  "custom_vector_inserters_checked": 3,
+  "blueprint_wires": 5,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 58,
+   "bob-electronics-machine-3": 8,
+   "fast-inserter": 16,
+   "long-fast-inserter": 13,
+   "bob-medium-electric-pole-4": 6,
+   "ee-infinity-loader": 6,
+   "mdrn-ultimate-loader": 4,
+   "void-chest": 4
+  }
+ },
+ "pack": {
+  "offset": [
+   460.0,
+   401.0
+  ],
+  "blueprint_entities": 241,
+  "matched": 241,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 26
+  },
+  "custom_vector_inserters_checked": 0,
+  "blueprint_wires": 21,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 120,
+   "fast-inserter": 47,
+   "bob-medium-electric-pole-4": 22,
+   "ee-infinity-loader": 26,
+   "mdrn-ultimate-loader": 13,
+   "void-chest": 13
+  }
+ },
+ "1b": {
+  "offset": [
+   603.0,
+   401.0
+  ],
+  "blueprint_entities": 356,
+  "matched": 356,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 6,
+   "assembler-lamp": 36
+  },
+  "custom_vector_inserters_checked": 32,
+  "blueprint_wires": 11,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 180,
+   "bob-electronics-machine-3": 36,
+   "fast-inserter": 33,
+   "long-bob-express-inserter": 5,
+   "bob-express-inserter": 66,
+   "bob-medium-electric-pole-4": 12,
+   "mdrn-ultimate-loader": 9,
+   "void-chest": 9,
+   "ee-infinity-loader": 6
+  }
+ },
+ "1a": {
+  "offset": [
+   683.0,
+   401.0
+  ],
+  "blueprint_entities": 1501,
+  "matched": 1501,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 18,
+   "assembler-lamp": 90
+  },
+  "custom_vector_inserters_checked": 36,
+  "blueprint_wires": 42,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 1080,
+   "bob-electronics-machine-3": 90,
+   "fast-inserter": 54,
+   "long-bob-express-inserter": 72,
+   "bob-express-inserter": 108,
+   "bob-medium-electric-pole-4": 43,
+   "mdrn-ultimate-loader": 18,
+   "void-chest": 18,
+   "ee-infinity-loader": 18
+  }
+ },
+ "2": {
+  "offset": [
+   400.0,
+   461.0
+  ],
+  "blueprint_entities": 1086,
+  "matched": 1086,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 16,
+   "assembler-lamp": 72
+  },
+  "custom_vector_inserters_checked": 16,
+  "blueprint_wires": 29,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 744,
+   "bob-electric-chemical-mixing-furnace-2": 40,
+   "fast-inserter": 136,
+   "long-fast-inserter": 72,
+   "bob-electronics-machine-3": 32,
+   "bob-medium-electric-pole-4": 30,
+   "mdrn-ultimate-loader": 8,
+   "void-chest": 8,
+   "ee-infinity-loader": 16
+  }
+ },
+ "4": {
+  "offset": [
+   500.0,
+   461.0
+  ],
+  "blueprint_entities": 1573,
+  "matched": 1573,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 11,
+   "assembler-lamp": 155
+  },
+  "custom_vector_inserters_checked": 73,
+  "blueprint_wires": 56,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 712,
+   "bob-assembling-machine-6": 27,
+   "fast-inserter": 202,
+   "bob-medium-electric-pole-4": 57,
+   "pipe": 268,
+   "bob-chemical-plant-4": 58,
+   "pipe-to-ground": 64,
+   "bob-electric-chemical-mixing-furnace-2": 70,
+   "long-fast-inserter": 50,
+   "mdrn-ultimate-loader": 22,
+   "void-chest": 22,
+   "ee-infinity-loader": 11,
+   "infinity-pipe": 10
+  }
+ },
+ "7": {
+  "offset": [
+   690.0,
+   461.0
+  ],
+  "blueprint_entities": 1301,
+  "matched": 1301,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 20,
+   "assembler-lamp": 89
+  },
+  "custom_vector_inserters_checked": 44,
+  "blueprint_wires": 24,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 628,
+   "bob-electronics-machine-3": 89,
+   "fast-inserter": 178,
+   "long-fast-inserter": 165,
+   "bob-medium-electric-pole-4": 25,
+   "pipe": 112,
+   "pipe-to-ground": 56,
+   "ee-infinity-loader": 20,
+   "mdrn-ultimate-loader": 12,
+   "void-chest": 12,
+   "infinity-pipe": 4
+  }
+ },
+ "5": {
+  "offset": [
+   400.0,
+   521.0
+  ],
+  "blueprint_entities": 4598,
+  "matched": 4598,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 64,
+   "assembler-lamp": 310
+  },
+  "custom_vector_inserters_checked": 146,
+  "blueprint_wires": 84,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 2220,
+   "bob-electronics-machine-3": 310,
+   "fast-inserter": 620,
+   "long-fast-inserter": 529,
+   "bob-medium-electric-pole-4": 85,
+   "pipe": 458,
+   "pipe-to-ground": 220,
+   "ee-infinity-loader": 64,
+   "mdrn-ultimate-loader": 40,
+   "void-chest": 40,
+   "infinity-pipe": 12
+  }
+ },
+ "6": {
+  "offset": [
+   400.0,
+   581.0
+  ],
+  "blueprint_entities": 5581,
+  "matched": 5581,
+  "differences": [],
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 108,
+   "assembler-lamp": 353
+  },
+  "custom_vector_inserters_checked": 162,
+  "blueprint_wires": 116,
+  "wires_missing": 0,
+  "counts_blueprint": {
+   "bob-ultimate-transport-belt": 2642,
+   "bob-electronics-machine-3": 353,
+   "fast-inserter": 665,
+   "bob-express-inserter": 41,
+   "bob-medium-electric-pole-4": 117,
+   "long-fast-inserter": 632,
+   "long-bob-express-inserter": 26,
+   "pipe": 575,
+   "pipe-to-ground": 286,
+   "ee-infinity-loader": 108,
+   "mdrn-ultimate-loader": 64,
+   "void-chest": 64,
+   "infinity-pipe": 8
+  }
+ }
+}

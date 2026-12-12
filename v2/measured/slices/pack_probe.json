@@ -1,0 +1,406 @@
+{
+ "4": [
+  {
+   "at": [
+    1.5,
+    0.5
+   ],
+   "pickup": [
+    0.5,
+    0.5
+   ],
+   "drop": [
+    2.7,
+    0.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 20,
+    "working": 80
+   }
+  },
+  {
+   "at": [
+    3.5,
+    0.5
+   ],
+   "pickup": [
+    4.5,
+    0.5
+   ],
+   "drop": [
+    2.3,
+    0.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 19,
+    "working": 81
+   }
+  },
+  {
+   "at": [
+    1.5,
+    1.5
+   ],
+   "pickup": [
+    0.5,
+    1.5
+   ],
+   "drop": [
+    2.7,
+    1.5
+   ],
+   "status": {
+    "working": 74,
+    "waiting_for_space_in_destination": 26
+   }
+  },
+  {
+   "at": [
+    3.5,
+    1.5
+   ],
+   "pickup": [
+    4.5,
+    1.5
+   ],
+   "drop": [
+    2.3,
+    1.5
+   ],
+   "status": {
+    "working": 80,
+    "waiting_for_space_in_destination": 20
+   }
+  },
+  {
+   "at": [
+    1.5,
+    2.5
+   ],
+   "pickup": [
+    0.5,
+    2.5
+   ],
+   "drop": [
+    2.7,
+    2.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 19,
+    "working": 81
+   }
+  }
+ ],
+ "5": [
+  {
+   "at": [
+    1.5,
+    0.5
+   ],
+   "pickup": [
+    0.5,
+    0.5
+   ],
+   "drop": [
+    2.7,
+    0.5
+   ],
+   "status": {
+    "working": 82,
+    "waiting_for_space_in_destination": 18
+   }
+  },
+  {
+   "at": [
+    3.5,
+    0.5
+   ],
+   "pickup": [
+    4.5,
+    0.5
+   ],
+   "drop": [
+    2.3,
+    0.5
+   ],
+   "status": {
+    "working": 81,
+    "waiting_for_space_in_destination": 19
+   }
+  },
+  {
+   "at": [
+    1.5,
+    1.5
+   ],
+   "pickup": [
+    0.5,
+    1.5
+   ],
+   "drop": [
+    2.7,
+    1.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 27,
+    "working": 73
+   }
+  },
+  {
+   "at": [
+    3.5,
+    1.5
+   ],
+   "pickup": [
+    4.5,
+    1.5
+   ],
+   "drop": [
+    2.3,
+    1.5
+   ],
+   "status": {
+    "working": 71,
+    "waiting_for_space_in_destination": 29
+   }
+  },
+  {
+   "at": [
+    1.5,
+    2.5
+   ],
+   "pickup": [
+    0.5,
+    2.5
+   ],
+   "drop": [
+    2.7,
+    2.5
+   ],
+   "status": {
+    "working": 82,
+    "waiting_for_space_in_destination": 18
+   }
+  },
+  {
+   "at": [
+    3.5,
+    2.5
+   ],
+   "pickup": [
+    4.5,
+    2.5
+   ],
+   "drop": [
+    2.3,
+    2.5
+   ],
+   "status": {
+    "working": 41,
+    "waiting_for_space_in_destination": 59
+   }
+  }
+ ],
+ "8": [
+  {
+   "at": [
+    1.5,
+    0.5
+   ],
+   "pickup": [
+    0.5,
+    0.5
+   ],
+   "drop": [
+    2.7,
+    0.5
+   ],
+   "status": {
+    "working": 82,
+    "waiting_for_space_in_destination": 18
+   }
+  },
+  {
+   "at": [
+    3.5,
+    0.5
+   ],
+   "pickup": [
+    4.5,
+    0.5
+   ],
+   "drop": [
+    2.3,
+    0.5
+   ],
+   "status": {
+    "working": 79,
+    "waiting_for_space_in_destination": 21
+   }
+  },
+  {
+   "at": [
+    1.5,
+    1.5
+   ],
+   "pickup": [
+    0.5,
+    1.5
+   ],
+   "drop": [
+    2.7,
+    1.5
+   ],
+   "status": {
+    "working": 75,
+    "waiting_for_space_in_destination": 25
+   }
+  },
+  {
+   "at": [
+    3.5,
+    1.5
+   ],
+   "pickup": [
+    4.5,
+    1.5
+   ],
+   "drop": [
+    2.3,
+    1.5
+   ],
+   "status": {
+    "working": 75,
+    "waiting_for_space_in_destination": 25
+   }
+  },
+  {
+   "at": [
+    1.5,
+    2.5
+   ],
+   "pickup": [
+    0.5,
+    2.5
+   ],
+   "drop": [
+    2.7,
+    2.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 23,
+    "working": 77
+   }
+  },
+  {
+   "at": [
+    3.5,
+    2.5
+   ],
+   "pickup": [
+    4.5,
+    2.5
+   ],
+   "drop": [
+    2.3,
+    2.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 56,
+    "working": 44
+   }
+  }
+ ],
+ "12": [
+  {
+   "at": [
+    1.5,
+    0.5
+   ],
+   "pickup": [
+    0.5,
+    0.5
+   ],
+   "drop": [
+    2.7,
+    0.5
+   ],
+   "status": {
+    "working": 80,
+    "waiting_for_space_in_destination": 20
+   }
+  },
+  {
+   "at": [
+    3.5,
+    0.5
+   ],
+   "pickup": [
+    4.5,
+    0.5
+   ],
+   "drop": [
+    2.3,
+    0.5
+   ],
+   "status": {
+    "working": 80,
+    "waiting_for_space_in_destination": 20
+   }
+  },
+  {
+   "at": [
+    1.5,
+    1.5
+   ],
+   "pickup": [
+    0.5,
+    1.5
+   ],
+   "drop": [
+    2.7,
+    1.5
+   ],
+   "status": {
+    "waiting_for_space_in_destination": 20,
+    "working": 80
+   }
+  },
+  {
+   "at": [
+    3.5,
+    1.5
+   ],
+   "pickup": [
+    4.5,
+    1.5
+   ],
+   "drop": [
+    2.3,
+    1.5
+   ],
+   "status": {
+    "working": 78,
+    "waiting_for_space_in_destination": 22
+   }
+  },
+  {
+   "at": [
+    3.5,
+    2.5
+   ],
+   "pickup": [
+    4.5,
+    2.5
+   ],
+   "drop": [
+    2.3,
+    2.5
+   ],
+   "status": {
+    "working": 58,
+    "waiting_for_space_in_destination": 42
+   }
+  }
+ ]
+}

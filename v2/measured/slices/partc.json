@@ -1,0 +1,418 @@
+[
+ {
+  "kind": "pipe",
+  "line_tiles": 50,
+  "extent_with_source": 51,
+  "fluid_boxes_in_line": 50,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 98.4313725233078
+   },
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 98.4313725233078
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 185,
+  "extent_with_source": 186,
+  "fluid_boxes_in_line": 185,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 99.56989246606827
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 99.56989246606827
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 300,
+  "extent_with_source": 301,
+  "fluid_boxes_in_line": 300,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 99.7342192530632
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 99.7342192530632
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 318,
+  "extent_with_source": 319,
+  "fluid_boxes_in_line": 318,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 99.74921625852585
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 99.74921625852585
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 319,
+  "extent_with_source": 320,
+  "fluid_boxes_in_line": 319,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 99.75
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 99.75
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 320,
+  "extent_with_source": 321,
+  "fluid_boxes_in_line": 320,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   0.0,
+   0.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 74,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   },
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 321,
+  "extent_with_source": 322,
+  "fluid_boxes_in_line": 321,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   0.0,
+   0.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   },
+   {
+    "ticks": 74,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   }
+  ]
+ },
+ {
+  "kind": "pipe",
+  "line_tiles": 400,
+  "extent_with_source": 401,
+  "fluid_boxes_in_line": 400,
+  "ug_pairs": 0,
+  "flow_per_s": [
+   0.0,
+   0.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   },
+   {
+    "ticks": 74,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 50,
+  "extent_with_source": 51,
+  "fluid_boxes_in_line": 24,
+  "ug_pairs": 1,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 96.79999995231628
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 96.79999995231628
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 185,
+  "extent_with_source": 186,
+  "fluid_boxes_in_line": 29,
+  "ug_pairs": 6,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 97.33333331346512
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 97.33333331346512
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 300,
+  "extent_with_source": 301,
+  "fluid_boxes_in_line": 40,
+  "ug_pairs": 10,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 98.04878044128418
+   },
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 98.04878044128418
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 318,
+  "extent_with_source": 319,
+  "fluid_boxes_in_line": 32,
+  "ug_pairs": 11,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 97.57575756311417
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 97.57575756311417
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 319,
+  "extent_with_source": 320,
+  "fluid_boxes_in_line": 33,
+  "ug_pairs": 11,
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 74,
+    "amount": 5920,
+    "pump": "working",
+    "line": 97.6470587849617
+   },
+   {
+    "ticks": 75,
+    "amount": 6000,
+    "pump": "working",
+    "line": 97.6470587849617
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 320,
+  "extent_with_source": 321,
+  "fluid_boxes_in_line": 34,
+  "ug_pairs": 11,
+  "flow_per_s": [
+   0.0,
+   0.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   },
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 321,
+  "extent_with_source": 322,
+  "fluid_boxes_in_line": 35,
+  "ug_pairs": 11,
+  "flow_per_s": [
+   0.0,
+   0.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   },
+   {
+    "ticks": 74,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   }
+  ]
+ },
+ {
+  "kind": "ug",
+  "line_tiles": 400,
+  "extent_with_source": 401,
+  "fluid_boxes_in_line": 36,
+  "ug_pairs": 14,
+  "flow_per_s": [
+   0.0,
+   0.0
+  ],
+  "pump_status": "working",
+  "readings": [
+   {
+    "ticks": 75,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   },
+   {
+    "ticks": 74,
+    "amount": 0,
+    "pump": "working",
+    "line": 100
+   }
+  ]
+ }
+]

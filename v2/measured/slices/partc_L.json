@@ -1,0 +1,67 @@
+[
+ {
+  "east": 50,
+  "south": 50,
+  "pipes": 100,
+  "bounding_box_tiles": [
+   51,
+   51
+  ],
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "east": 150,
+  "south": 150,
+  "pipes": 300,
+  "bounding_box_tiles": [
+   151,
+   151
+  ],
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "east": 180,
+  "south": 180,
+  "pipes": 360,
+  "bounding_box_tiles": [
+   181,
+   181
+  ],
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "east": 250,
+  "south": 250,
+  "pipes": 500,
+  "bounding_box_tiles": [
+   251,
+   251
+  ],
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ },
+ {
+  "east": 319,
+  "south": 319,
+  "pipes": 638,
+  "bounding_box_tiles": [
+   320,
+   320
+  ],
+  "flow_per_s": [
+   4800.0,
+   4800.0
+  ]
+ }
+]
