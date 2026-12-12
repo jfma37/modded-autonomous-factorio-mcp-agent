@@ -1,10 +1,10 @@
 {
- "entities": 241,
+ "entities": 246,
  "sources": 26,
  "sinks": 13,
  "counts": {
-  "bob-ultimate-transport-belt": 120,
-  "fast-inserter": 47,
+  "bob-ultimate-transport-belt": 123,
+  "fast-inserter": 49,
   "bob-medium-electric-pole-4": 22,
   "ee-infinity-loader": 26,
   "mdrn-ultimate-loader": 13,
@@ -14,7 +14,7 @@
  "validate_errors": [],
  "power_errors": [],
  "connect_errors": [],
- "connect_warnings_count": 54,
+ "connect_warnings_count": 56,
  "connect_warnings_first": [
   "inserter fast-inserter#7 moves belt to belt",
   "inserter fast-inserter#8 moves belt to belt",
@@ -109,11 +109,11 @@
    "design_Q": 28.174,
    "inserters_P": [
     "fast-inserter",
-    3
+    4
    ],
    "inserters_Q": [
     "fast-inserter",
-    3
+    4
    ],
    "packed_belt_x": 34.5,
    "lanes": "P on the east lane, Q on the west lane (belt flows south)"

@@ -4,10 +4,11 @@ Each packer sits 8 tiles from the next: ee-infinity-loader sources on its P and 
 so the inserters run flat out. Measured per packer: items/s on each lane of the packed belt (P lands on the east lane, Q on the west lane)
 against the design rate in handover.json, and so the belt-to-belt rate of one fast inserter (design assumes 9.92 /s = 80% of 12.4).
 Output: pack_harness.json/.txt and pack_harness_report.json (per packer: x offset, items, design rates, inserters).
-Usage (from v2/handover): pack_harness.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent"""
+Usage (from v2/handover): pack_harness.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent [--only 5 --out pack5_harness]"""
 import argparse, json, pathlib, sys
 ap = argparse.ArgumentParser(); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
-ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='pack_harness'); a = ap.parse_args()
+ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='pack_harness')
+ap.add_argument('--only', type=int, action='append', default=[], help='packer ids to include (default all)'); a = ap.parse_args()
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, a.tesi_path); sys.path.insert(0, str(H.parent / 'gen'))
 from tesi.validate import load_sizes, validate, load_power, validate_power
@@ -19,8 +20,8 @@ sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply
 HO = json.load(open(H / 'handover.json'))
 SP = 8
 ents, ports, rows = [], [], []
-hmax = max(p['height'] for p in HO['packers'])
-for i, p in enumerate(HO['packers']):
+hmax = max(p['height'] for p in HO['packers'] if not a.only or p['id'] in a.only)
+for i, p in enumerate(p for p in HO['packers'] if not a.only or p['id'] in a.only):
     m = json.load(open(H / p['file'].replace('.txt', '.json')))
     ox, oy = i * SP, hmax - p['height']                      # bottoms aligned, so every sink sits on the same row
     for e in m['blueprint']['entities']:

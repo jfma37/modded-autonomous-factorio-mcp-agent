@@ -57,9 +57,13 @@ for i in range(len(rows)):
         p_, q_ = r['items']; packers.append(dict(slice=r['slice'], block=r['block'], x=r['x'], P=p_, Q=q_, rP=r['rate'].get(p_, 0), rQ=r['rate'].get(q_, 0)))
 
 
+LANE_BUSY = 0.70 * 37.5   # game test 2026-12-12 (v2/measured/slices): pack 5's lane at 28.17 /s (75% of 37.5) with 3 fast inserters gave 25.14 /s, the third
+                          # inserter waiting for room; lanes up to 63% met their design, fast inserters moved up to 10.25 /s belt to belt. So a lane above 70% gets one more inserter.
+
+
 def inserters_for(rate):
-    n = max(1, math.ceil(rate / PER_FAST - 1e-9))
-    return (FAST, n) if n <= 4 else (EXP, max(1, math.ceil(rate / PER_EXP - 1e-9)))
+    n = max(1, math.ceil(rate / PER_FAST - 1e-9)) + (1 if rate > LANE_BUSY else 0)
+    return (FAST, n) if n <= 4 else (EXP, max(1, math.ceil(rate / PER_EXP - 1e-9)) + (1 if rate > LANE_BUSY else 0))
 
 
 def packer(P, Q, rP, rQ, label):

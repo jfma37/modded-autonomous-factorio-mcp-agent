@@ -1,0 +1,48 @@
+{
+ "entities": 29,
+ "sources": 2,
+ "sinks": 1,
+ "counts": {
+  "bob-ultimate-transport-belt": 15,
+  "fast-inserter": 8,
+  "bob-medium-electric-pole-4": 2,
+  "ee-infinity-loader": 2,
+  "mdrn-ultimate-loader": 1,
+  "void-chest": 1
+ },
+ "notes": [],
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings_count": 8,
+ "connect_warnings_first": [
+  "inserter fast-inserter#16 moves belt to belt",
+  "inserter fast-inserter#17 moves belt to belt",
+  "inserter fast-inserter#18 moves belt to belt",
+  "inserter fast-inserter#19 moves belt to belt",
+  "inserter fast-inserter#20 moves belt to belt",
+  "inserter fast-inserter#21 moves belt to belt",
+  "inserter fast-inserter#22 moves belt to belt",
+  "inserter fast-inserter#23 moves belt to belt"
+ ],
+ "packers": [
+  {
+   "id": 5,
+   "x0": 0,
+   "P": "bob-basic-electronic-components",
+   "Q": "bob-electronic-components",
+   "design_P": 28.174,
+   "design_Q": 28.174,
+   "inserters_P": [
+    "fast-inserter",
+    4
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    4
+   ],
+   "packed_belt_x": 2.5,
+   "lanes": "P on the east lane, Q on the west lane (belt flows south)"
+  }
+ ]
+}
