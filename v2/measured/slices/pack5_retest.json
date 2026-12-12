@@ -1,0 +1,269 @@
+{
+ "window_ticks": [
+  714252,
+  717856,
+  721466,
+  725060,
+  728659,
+  732261,
+  735853,
+  739453,
+  743057,
+  746666,
+  750247
+ ],
+ "samples": 2360,
+ "game_speed_values": [
+  1
+ ],
+ "fidelity": {
+  "offset": [
+   570.0,
+   413.0
+  ],
+  "blueprint_entities": 29,
+  "matched": 29,
+  "differences": [],
+  "wires_missing": 0,
+  "built_not_in_blueprint": {
+   "ee-infinity-loader-chest": 2
+  },
+  "inserters": [
+   {
+    "x": 1.5,
+    "y": 0.5,
+    "direction": 12,
+    "built_pickup": [
+     -1,
+     0
+    ],
+    "built_drop": [
+     1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 1.5,
+    "y": 1.5,
+    "direction": 12,
+    "built_pickup": [
+     -1,
+     0
+    ],
+    "built_drop": [
+     1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 1.5,
+    "y": 2.5,
+    "direction": 12,
+    "built_pickup": [
+     -1,
+     0
+    ],
+    "built_drop": [
+     1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 1.5,
+    "y": 3.5,
+    "direction": 12,
+    "built_pickup": [
+     -1,
+     0
+    ],
+    "built_drop": [
+     1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 3.5,
+    "y": 0.5,
+    "direction": 4,
+    "built_pickup": [
+     1,
+     0
+    ],
+    "built_drop": [
+     -1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 3.5,
+    "y": 1.5,
+    "direction": 4,
+    "built_pickup": [
+     1,
+     0
+    ],
+    "built_drop": [
+     -1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 3.5,
+    "y": 2.5,
+    "direction": 4,
+    "built_pickup": [
+     1,
+     0
+    ],
+    "built_drop": [
+     -1.19921875,
+     0
+    ]
+   },
+   {
+    "x": 3.5,
+    "y": 3.5,
+    "direction": 4,
+    "built_pickup": [
+     1,
+     0
+    ],
+    "built_drop": [
+     -1.19921875,
+     0
+    ]
+   }
+  ]
+ },
+ "lanes": {
+  "P": {
+   "item": "bob-basic-electronic-components",
+   "need": 28.17,
+   "mean": 35.853,
+   "min_window": 35.843,
+   "per_window": [
+    35.844,
+    35.867,
+    35.86,
+    35.843,
+    35.847,
+    35.846,
+    35.85,
+    35.86,
+    35.844,
+    35.873
+   ],
+   "pass": true
+  },
+  "Q": {
+   "item": "bob-electronic-components",
+   "need": 28.17,
+   "mean": 23.415,
+   "min_window": 23.39,
+   "per_window": [
+    23.424,
+    23.418,
+    23.406,
+    23.423,
+    23.42,
+    23.419,
+    23.417,
+    23.407,
+    23.425,
+    23.39
+   ],
+   "pass": false
+  }
+ },
+ "inserters": [
+  {
+   "side": "P",
+   "x": 1.5,
+   "y": 0.5,
+   "samples": 2360,
+   "status": {
+    "waiting_for_space_in_destination": 458,
+    "working": 1902
+   },
+   "waiting_for_room_percent": 19.4
+  },
+  {
+   "side": "P",
+   "x": 1.5,
+   "y": 1.5,
+   "samples": 2360,
+   "status": {
+    "working": 1904,
+    "waiting_for_space_in_destination": 456
+   },
+   "waiting_for_room_percent": 19.3
+  },
+  {
+   "side": "P",
+   "x": 1.5,
+   "y": 2.5,
+   "samples": 2360,
+   "status": {
+    "waiting_for_space_in_destination": 586,
+    "working": 1774
+   },
+   "waiting_for_room_percent": 24.8
+  },
+  {
+   "side": "P",
+   "x": 1.5,
+   "y": 3.5,
+   "samples": 2360,
+   "status": {
+    "working": 922,
+    "waiting_for_space_in_destination": 1438
+   },
+   "waiting_for_room_percent": 60.9
+  },
+  {
+   "side": "Q",
+   "x": 3.5,
+   "y": 0.5,
+   "samples": 2360,
+   "status": {
+    "working": 1831,
+    "waiting_for_space_in_destination": 529
+   },
+   "waiting_for_room_percent": 22.4
+  },
+  {
+   "side": "Q",
+   "x": 3.5,
+   "y": 1.5,
+   "samples": 2360,
+   "status": {
+    "working": 1564,
+    "waiting_for_space_in_destination": 796
+   },
+   "waiting_for_room_percent": 33.7
+  },
+  {
+   "side": "Q",
+   "x": 3.5,
+   "y": 2.5,
+   "samples": 2360,
+   "status": {
+    "waiting_for_space_in_destination": 1777,
+    "working": 583
+   },
+   "waiting_for_room_percent": 75.3
+  },
+  {
+   "side": "Q",
+   "x": 3.5,
+   "y": 3.5,
+   "samples": 2360,
+   "status": {
+    "waiting_for_space_in_destination": 2014,
+    "working": 346
+   },
+   "waiting_for_room_percent": 85.3
+  }
+ ],
+ "pass": false
+}

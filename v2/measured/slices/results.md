@@ -84,6 +84,8 @@ Counted exactly with a pulse-read belt tile and an adding combinator per packer 
 - **A third inserter on the Q lane is slower**: the lane totals are 25.14 /s (electronic components, 8.38 per inserter) and 27.94 /s (gold plate, 9.31), against 30.73 on the P side. In packers 5 and 8 that third inserter waited for space on the destination belt in 56 to 59 of 100 samples (others 18 to 29), see `pack_probe.json`. Why the Q side differs from the P side is not established.
 - Packer 8 passes with 7% to spare; packer 5 needs a change (for example a fourth Q inserter or a different split), not yet designed or tested.
 
+**Update after three follow-up rounds (same day): packer 5 passes as built.** The short Q lane came from the test sink, not the packer. One `mdrn-ultimate-loader` into a `void-chest` took only 56 to 59 /s from a packed belt, east lane first, so the west (Q) lane backed up. With the belt split to two sinks, packer 5 (3 + 3 fast inserters) gave 30.73 /s on both lanes (gate 28.17). A fourth inserter per side did not help with one sink (P 35.85, Q 23.42) and was dropped. Details: `pack5_retest.md`, `pack5_variants.md`, `pack5_variants2.md`, `pack5_variants3.md`.
+
 ## Power
 
 | | MW |
@@ -121,4 +123,4 @@ This replaces the earlier guess that "about 400 fluid boxes" was the cutoff. The
 
 ## Files
 
-`results.json` (per window, per recipe and lane, status histograms), `fidelity.json`, `wires.json`, `raw_samples.jsonl.gz`, `measure.log`; scripts: `common.py`, `rc.py` (reads the RCON password from the repo root file), `wire_test.py`, `power.py` then `link_rest.py`, `fidelity.py`, `lane_counters.py`, `measure.py`, `analyse.py`, `slow_probe.py`, `pack_probe.py`, `partc*.py`.
+`results.json` (per window, per recipe and lane, status histograms), `fidelity.json`, `wires.json`, `raw_samples.jsonl.gz`, `measure.log`; scripts: `common.py`, `rc.py` (reads the RCON password from the repo root file), `wire_test.py`, `power.py` then `link_rest.py`, `fidelity.py`, `lane_counters.py`, `measure.py`, `analyse.py`, `slow_probe.py`, `pack_probe.py`, `partc*.py`. Packer 5 follow-up: `pack5_retest.*`, `pack5_variants.*`, `pack5_variants2.*`, `pack5_variants3.*` (json, md, py each), `pack5_lane_diag.py`; their harnesses are in `v2/handover/` (`pack5_harness`, `pack5_variants*_harness`, made by `pack_variants.py`).
