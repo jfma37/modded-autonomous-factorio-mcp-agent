@@ -1,0 +1,10 @@
+{
+ "blueprint_entities": 1041,
+ "matched": 1041,
+ "diffs": [],
+ "built_total_in_area": 1178,
+ "built_not_in_blueprint": {
+  "ee-infinity-loader-chest": 6,
+  "assembler-lamp": 131
+ }
+}

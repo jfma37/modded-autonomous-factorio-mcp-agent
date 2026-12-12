@@ -1,0 +1,4 @@
+for _,n in ipairs({"bob-silicon-wafer","bob-silicon-powder"}) do local r=prototypes.recipe[n] local t={} for _,p in ipairs(r.products) do t[#t+1]="P "..p.name.." "..(p.amount or "?").." prob "..(p.probability or 1) end for _,p in ipairs(r.ingredients) do t[#t+1]="I "..p.name.." "..p.amount end rcon.print(n.." energy "..r.energy.." "..table.concat(t,"; ")) end
+local m=prototypes.entity["bob-assembling-machine-6"] rcon.print("speed "..m.get_crafting_speed().." kw "..(m.energy_usage*60/1000).." belt "..prototypes.entity["bob-ultimate-transport-belt"].belt_speed)
+local e=game.surfaces.nauvis.find_entities_filtered{name="bob-assembling-machine-6",limit=1}[1]
+rcon.print("effects prod "..e.productivity_bonus.." speed "..e.speed_bonus.." cs "..e.crafting_speed.." mods "..tostring(e.get_module_inventory() and #e.get_module_inventory()))

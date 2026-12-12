@@ -1,0 +1,3186 @@
+{
+ "gate": {
+  "wafers_per_s_min": 603.2,
+  "powder_per_s_min": 14.4,
+  "pass": true,
+  "per_window": [
+   [
+    1,
+    615.2,
+    14.7,
+    0
+   ],
+   [
+    2,
+    615.47,
+    14.7,
+    0
+   ],
+   [
+    3,
+    615.2,
+    14.7,
+    0
+   ],
+   [
+    4,
+    615.2,
+    14.7,
+    0
+   ],
+   [
+    5,
+    612.8,
+    14.66,
+    0
+   ],
+   [
+    6,
+    615.2,
+    14.7,
+    0
+   ],
+   [
+    7,
+    615.33,
+    14.7,
+    0
+   ],
+   [
+    8,
+    615.33,
+    14.7,
+    0
+   ],
+   [
+    9,
+    615.2,
+    14.7,
+    0
+   ],
+   [
+    10,
+    615.47,
+    14.7,
+    0
+   ]
+  ]
+ },
+ "design": {
+  "wafers_per_s": 616.0,
+  "powder_per_s": 14.7,
+  "machine_MW_rated": 62.88
+ },
+ "windows": [
+  {
+   "window": 1,
+   "tick_from": 379267,
+   "tick_to": 382867,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.2,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.2,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.4,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.854,
+     "full_output": 0.125,
+     "item_ingredient_shortage": 0.021
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.9,
+    "powder_plates_per_s": 14.7,
+    "total": 91.6
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.494
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    872,
+    1019
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.958,
+      3.5
+     ],
+     "lane_load_per_s_est": [
+      27.73,
+      32.81
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.458
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      4.3
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.375,
+      0.333
+     ],
+     "lane_load_per_s_est": [
+      3.52,
+      3.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 18,
+     "item_ingredient_shortage": 3
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 2,
+   "tick_from": 382867,
+   "tick_to": 386467,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.47,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.47,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.67,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.903,
+     "full_output": 0.083,
+     "item_ingredient_shortage": 0.014
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.93,
+    "powder_plates_per_s": 14.7,
+    "total": 91.63
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.491
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    794,
+    993
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.958,
+      3.5
+     ],
+     "lane_load_per_s_est": [
+      27.73,
+      32.81
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.458
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      4.3
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.375,
+      0.333
+     ],
+     "lane_load_per_s_est": [
+      3.52,
+      3.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 12,
+     "item_ingredient_shortage": 2
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 3,
+   "tick_from": 386467,
+   "tick_to": 390067,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.2,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.2,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.4,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.861,
+     "full_output": 0.125,
+     "item_ingredient_shortage": 0.014
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.9,
+    "powder_plates_per_s": 14.7,
+    "total": 91.6
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.491
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    812,
+    1003
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.958,
+      3.5
+     ],
+     "lane_load_per_s_est": [
+      27.73,
+      32.81
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.458
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      4.3
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.375,
+      0.333
+     ],
+     "lane_load_per_s_est": [
+      3.52,
+      3.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 18,
+     "item_ingredient_shortage": 2
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 4,
+   "tick_from": 390067,
+   "tick_to": 393667,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.2,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.2,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.4,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.854,
+     "full_output": 0.125,
+     "item_ingredient_shortage": 0.021
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.9,
+    "powder_plates_per_s": 14.7,
+    "total": 91.6
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.493
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    820,
+    1010
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.958,
+      3.5
+     ],
+     "lane_load_per_s_est": [
+      27.73,
+      32.81
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.458
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      4.3
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.375,
+      0.333
+     ],
+     "lane_load_per_s_est": [
+      3.52,
+      3.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 18,
+     "item_ingredient_shortage": 3
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 5,
+   "tick_from": 393667,
+   "tick_to": 397285,
+   "seconds": 60.3,
+   "samples": 145,
+   "wafers_per_s": 612.8,
+   "powder_per_s": 14.66,
+   "wafers_per_s_prodstats": 612.8,
+   "powder_per_s_prodstats": 14.66,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.45,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 122.59,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 122.59,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 122.59,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 122.59,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.66
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.91,
+     "full_output": 0.083,
+     "item_ingredient_shortage": 0.007
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.6,
+    "powder_plates_per_s": 14.66,
+    "total": 91.26
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.49
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    791,
+    986
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.986,
+      3.483
+     ],
+     "lane_load_per_s_est": [
+      28.0,
+      32.65
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.455,
+      3
+     ],
+     "lane_load_per_s_est": [
+      32.39,
+      28.12
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.103,
+      3.524
+     ],
+     "lane_load_per_s_est": [
+      29.09,
+      33.04
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.524,
+      3.103
+     ],
+     "lane_load_per_s_est": [
+      33.04,
+      29.09
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.103,
+      3.524
+     ],
+     "lane_load_per_s_est": [
+      29.09,
+      33.04
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.524,
+      3.103
+     ],
+     "lane_load_per_s_est": [
+      33.04,
+      29.09
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.103,
+      3.524
+     ],
+     "lane_load_per_s_est": [
+      29.09,
+      33.04
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.524,
+      3.103
+     ],
+     "lane_load_per_s_est": [
+      33.04,
+      29.09
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.103,
+      3.524
+     ],
+     "lane_load_per_s_est": [
+      29.09,
+      33.04
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.524,
+      3.103
+     ],
+     "lane_load_per_s_est": [
+      33.04,
+      29.09
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.359,
+      0.448
+     ],
+     "lane_load_per_s_est": [
+      3.36,
+      4.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.366,
+      0.359
+     ],
+     "lane_load_per_s_est": [
+      3.43,
+      3.36
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 12,
+     "item_ingredient_shortage": 1
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 6,
+   "tick_from": 397285,
+   "tick_to": 400885,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.2,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.2,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.4,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.861,
+     "full_output": 0.125,
+     "item_ingredient_shortage": 0.014
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.9,
+    "powder_plates_per_s": 14.7,
+    "total": 91.6
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.493
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    844,
+    1017
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.917,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      27.34,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3.042
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.417
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.375
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 18,
+     "item_ingredient_shortage": 2
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 7,
+   "tick_from": 400885,
+   "tick_to": 404485,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.33,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.33,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.53,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.875,
+     "full_output": 0.111,
+     "item_ingredient_shortage": 0.014
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.92,
+    "powder_plates_per_s": 14.7,
+    "total": 91.62
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.492
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    805,
+    1002
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.917,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      27.34,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3.042
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.417
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.375
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 16,
+     "item_ingredient_shortage": 2
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 8,
+   "tick_from": 404485,
+   "tick_to": 408085,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.33,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.33,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.53,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.882,
+     "full_output": 0.097,
+     "item_ingredient_shortage": 0.021
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.92,
+    "powder_plates_per_s": 14.7,
+    "total": 91.62
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.49
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    812,
+    995
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.917,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      27.34,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3.042
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.417
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.375
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 14,
+     "item_ingredient_shortage": 3
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 9,
+   "tick_from": 408085,
+   "tick_to": 411685,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.2,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.2,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.4,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.861,
+     "full_output": 0.125,
+     "item_ingredient_shortage": 0.014
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.9,
+    "powder_plates_per_s": 14.7,
+    "total": 91.6
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.493
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    787,
+    1012
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.917,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      27.34,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3.042
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.417
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.375
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 18,
+     "item_ingredient_shortage": 2
+    }
+   },
+   "no_power_samples": 0
+  },
+  {
+   "window": 10,
+   "tick_from": 411685,
+   "tick_to": 415285,
+   "seconds": 60.0,
+   "samples": 144,
+   "wafers_per_s": 615.47,
+   "powder_per_s": 14.7,
+   "wafers_per_s_prodstats": 615.47,
+   "powder_per_s_prodstats": 14.7,
+   "per_block_per_s": {
+    "0": {
+     "wafers": 122.67,
+     "powder": 0.0
+    },
+    "1": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "2": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "3": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "4": {
+     "wafers": 123.2,
+     "powder": 0.0
+    },
+    "5": {
+     "wafers": 0.0,
+     "powder": 14.7
+    }
+   },
+   "status_avg_machines": {
+    "wafer": {
+     "working": 109.903,
+     "full_output": 0.083,
+     "item_ingredient_shortage": 0.014
+    },
+    "powder": {
+     "working": 21.0
+    }
+   },
+   "plates_drawn_per_s": {
+    "wafer_plates_per_s": 76.93,
+    "powder_plates_per_s": 14.7,
+    "total": 91.63
+   },
+   "slice_MW_estimate": {
+    "network_total_avg": 69.49,
+    "by_prototype_avg": {
+     "bob-steam-turbine-3": 69.491
+    }
+   },
+   "plant_coal_in_boilers_min_avg": [
+    849,
+    991
+   ],
+   "product_belts": {
+    "0.5": {
+     "last_tile_items_per_lane_avg": [
+      2.917,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      27.34,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.9,
+     "belt_pieces": 33
+    },
+    "12.5": {
+     "last_tile_items_per_lane_avg": [
+      3.458,
+      3.042
+     ],
+     "lane_load_per_s_est": [
+      32.42,
+      28.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.8,
+     "belt_pieces": 33
+    },
+    "13.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "25.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "26.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "38.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "39.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "51.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "52.5": {
+     "last_tile_items_per_lane_avg": [
+      3.083,
+      3.542
+     ],
+     "lane_load_per_s_est": [
+      28.91,
+      33.2
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "64.5": {
+     "last_tile_items_per_lane_avg": [
+      3.542,
+      3.083
+     ],
+     "lane_load_per_s_est": [
+      33.2,
+      28.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 109.7,
+     "belt_pieces": 33
+    },
+    "65.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.417
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.91
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.5,
+     "belt_pieces": 33
+    },
+    "77.5": {
+     "last_tile_items_per_lane_avg": [
+      0.333,
+      0.375
+     ],
+     "lane_load_per_s_est": [
+      3.12,
+      3.52
+     ],
+     "first_tile_items_per_lane_avg": [
+      0,
+      0
+     ],
+     "first_tile_max": [
+      0,
+      0
+     ],
+     "belt_total_items_avg": 13.4,
+     "belt_pieces": 33
+    }
+   },
+   "machines_not_always_working": {
+    "18014": {
+     "full_output": 12,
+     "item_ingredient_shortage": 2
+    }
+   },
+   "no_power_samples": 0
+  }
+ ]
+}
