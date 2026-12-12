@@ -9,3 +9,5 @@
 7. Memory files: replace outdated lines, keep each under 4 KB. Do not log history there (git TIMELINE already has it).
 8. Do not re-run a validation or audit when no file changed since it passed.
 9. Replies to Joseph: result first, under 80 words unless he asked a question.
+
+9. `STATE.md` is the local hand-off note of the current work. It is replaced each phase and is not committed (listed in .gitignore).

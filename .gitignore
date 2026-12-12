@@ -12,3 +12,4 @@ __pycache__/
 
 # v2 generated, rebuilt with v2/tools/build_merged.py
 v2/merged.json
+v2/token-tools/STATE.md
