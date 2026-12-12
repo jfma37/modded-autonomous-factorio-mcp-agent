@@ -1,4 +1,5 @@
 # v2: a new test world designed from scratch for 1.0 robot brain 4/s
+<!-- The v2 section of the main README.md is generated from this file: after editing it run `python v2/tools/sync_readme.py` from the repo root. -->
 
 The first world (milestones 1 to 93) copies the project owner's blueprints and reaches 0.22/s for one module. v2 asks a different question: what is the best layout for 1.0/s when the factory is designed from the recipe table, with plates, wafer inputs and fluids supplied at a boundary wall, and judged on footprint, belt and pipe length, power and idle machines? It runs in its own world, `factorio-testworld-v2`, which never touches the first one. Everything is designed and validated offline first; nothing has been imported into the game yet.
 
