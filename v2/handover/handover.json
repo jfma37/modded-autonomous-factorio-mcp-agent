@@ -6636,24 +6636,22 @@
    "rate_Q": 28.174,
    "inserters_P": [
     "fast-inserter",
-    4
+    3
    ],
    "inserters_Q": [
     "fast-inserter",
-    4
+    3
    ],
-   "height": 5,
-   "entities": 24,
+   "height": 4,
+   "entities": 19,
    "errors": [],
    "warnings": [
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
     "inserter fast-inserter#16 moves belt to belt",
     "inserter fast-inserter#17 moves belt to belt",
-    "inserter fast-inserter#18 moves belt to belt",
-    "inserter fast-inserter#19 moves belt to belt",
-    "inserter fast-inserter#20 moves belt to belt",
-    "inserter fast-inserter#21 moves belt to belt",
-    "inserter fast-inserter#22 moves belt to belt",
-    "inserter fast-inserter#23 moves belt to belt"
+    "inserter fast-inserter#18 moves belt to belt"
    ],
    "id": 5,
    "file": "modules/pack_5.txt",

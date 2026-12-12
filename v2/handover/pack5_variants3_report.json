@@ -1,0 +1,85 @@
+{
+ "entities": 86,
+ "sources": 6,
+ "sinks": 5,
+ "counts": {
+  "bob-ultimate-transport-belt": 43,
+  "fast-inserter": 20,
+  "bob-medium-electric-pole-4": 5,
+  "bob-ultimate-splitter": 2,
+  "ee-infinity-loader": 6,
+  "mdrn-ultimate-loader": 5,
+  "void-chest": 5
+ },
+ "notes": [],
+ "validate_errors": [],
+ "power_errors": [],
+ "connect_errors": [],
+ "connect_warnings_count": 20,
+ "connect_warnings_first": [
+  "inserter fast-inserter#13 moves belt to belt",
+  "inserter fast-inserter#14 moves belt to belt",
+  "inserter fast-inserter#15 moves belt to belt",
+  "inserter fast-inserter#16 moves belt to belt",
+  "inserter fast-inserter#17 moves belt to belt",
+  "inserter fast-inserter#18 moves belt to belt",
+  "inserter fast-inserter#38 moves belt to belt",
+  "inserter fast-inserter#39 moves belt to belt",
+  "inserter fast-inserter#40 moves belt to belt",
+  "inserter fast-inserter#41 moves belt to belt"
+ ],
+ "variants": [
+  {
+   "variant": "S1 3+3, splitter to 2 sinks",
+   "x0": 0,
+   "packed_belt_x": 2.5,
+   "need_P": 28.174,
+   "need_Q": 28.174,
+   "inserters_P": [
+    "fast-inserter",
+    3
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    3
+   ],
+   "lanes": "packer 5 as first built; packed belt -> splitter -> 2 belts -> 2 sinks"
+  },
+  {
+   "variant": "S2 4+4, splitter to 2 sinks",
+   "x0": 8,
+   "packed_belt_x": 10.5,
+   "need_P": 28.174,
+   "need_Q": 28.174,
+   "inserters_P": [
+    "fast-inserter",
+    4
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    4
+   ],
+   "lanes": "packer 5 with the extra inserters; splitter -> 2 sinks"
+  },
+  {
+   "variant": "S3 3+3, one sink (control)",
+   "x0": 16,
+   "packed_belt_x": 18.5,
+   "need_P": 28.174,
+   "need_Q": 28.174,
+   "inserters_P": [
+    "fast-inserter",
+    3
+   ],
+   "inserters_Q": [
+    "fast-inserter",
+    3
+   ],
+   "lanes": "packer 5 as first built, one sink as in every earlier test"
+  }
+ ],
+ "module_check": {
+  "errors": [],
+  "warnings": []
+ }
+}

@@ -55,6 +55,10 @@ Known: one line carried 2,172 petroleum gas + 1,086 chlorine /s to 32 plants ove
 3. If the pump is the limit everywhere below the cutoff, say so: then the line carries at least that much.
 4. Joseph's rule (2026-12-12): when the game shows a pipe as overextended, put a 4,800 /s pump (`bob-pump-4`) in the line. Check it: the N = 400 line with one `bob-pump-4` in the middle should flow again; report the flow.
 
+## Finding for later tests
+
+One sink (`mdrn-ultimate-loader` into a `void-chest`) took only 56 to 59 items/s from a packed belt in every packer run, the east lane of a south-flowing belt first; the west lane then backed up. Slice 3's wafer belts passed 61.5 /s through one sink, so the limit depends on how the items sit on the belt; why is not established. Packer 5 looked 10.8% short until its belt was split to two sinks (`v2/measured/slices/pack5_variants3.md`). A harness output that carries more than about 50 /s needs a splitter and two sinks. The slices all passed with one sink per belt, so their results stand.
+
 ## Deliverables (in the repo folder, do not commit or push)
 
 `v2\measured\slices\` with `results.json` (all numbers above, per window, per harness and recipe), `results.md` (short table per slice: designed against measured, gate pass or fail, surprises), `fidelity.json`, the wires finding (step 2), Part C results if done, and the scripts you used. Report anything that contradicts the design, with the number.

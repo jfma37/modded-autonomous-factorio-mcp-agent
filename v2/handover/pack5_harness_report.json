@@ -1,10 +1,10 @@
 {
- "entities": 29,
+ "entities": 24,
  "sources": 2,
  "sinks": 1,
  "counts": {
-  "bob-ultimate-transport-belt": 15,
-  "fast-inserter": 8,
+  "bob-ultimate-transport-belt": 12,
+  "fast-inserter": 6,
   "bob-medium-electric-pole-4": 2,
   "ee-infinity-loader": 2,
   "mdrn-ultimate-loader": 1,
@@ -14,16 +14,14 @@
  "validate_errors": [],
  "power_errors": [],
  "connect_errors": [],
- "connect_warnings_count": 8,
+ "connect_warnings_count": 6,
  "connect_warnings_first": [
+  "inserter fast-inserter#13 moves belt to belt",
+  "inserter fast-inserter#14 moves belt to belt",
+  "inserter fast-inserter#15 moves belt to belt",
   "inserter fast-inserter#16 moves belt to belt",
   "inserter fast-inserter#17 moves belt to belt",
-  "inserter fast-inserter#18 moves belt to belt",
-  "inserter fast-inserter#19 moves belt to belt",
-  "inserter fast-inserter#20 moves belt to belt",
-  "inserter fast-inserter#21 moves belt to belt",
-  "inserter fast-inserter#22 moves belt to belt",
-  "inserter fast-inserter#23 moves belt to belt"
+  "inserter fast-inserter#18 moves belt to belt"
  ],
  "packers": [
   {
@@ -35,11 +33,11 @@
    "design_Q": 28.174,
    "inserters_P": [
     "fast-inserter",
-    4
+    3
    ],
    "inserters_Q": [
     "fast-inserter",
-    4
+    3
    ],
    "packed_belt_x": 2.5,
    "lanes": "P on the east lane, Q on the west lane (belt flows south)"

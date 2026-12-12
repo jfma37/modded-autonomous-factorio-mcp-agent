@@ -114,7 +114,9 @@ def infer_ports(bp, sizes, protos, recipes):
 
 
 def build_harness(whole, ports, label, ctx):
-    """ctx: sizes, protos, recipes, supply, consumers, reach, rates, validate, validate_power, check, wire_poles, validate_wires."""
+    """ctx: sizes, protos, recipes, supply, consumers, reach, rates, validate, validate_power, check, wire_poles, validate_wires.
+    Measured 2026-12-12: one sink (mdrn-ultimate-loader + void-chest) drained only 56-59 items/s from a lane-packed belt (east lane of a south belt first; slice 3 wafer belts did pass 61.5 /s);
+    an output above about 50 /s needs a splitter and two sinks (see v2/handover/pack_variants.py --set 3)."""
     sizes, reach = ctx['sizes'], ctx['reach']
     bp = copy.deepcopy(whole); ents = bp['blueprint']['entities']; bp['blueprint']['label'] = label
     occ = set()
