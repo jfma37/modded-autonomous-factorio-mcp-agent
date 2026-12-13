@@ -107,7 +107,7 @@ The project runs as a human-in-the-loop engineering pipeline. The project owner 
 
 | Role | Who | Responsibilities |
 |---|---|---|
-| Project owner | Joseph | Goals, constraints (machine tiers, sources, layout rules), approval of every irreversible step: releases to `main`, opening the game, building in a world |
+| Project owner, blueprint designer, debugger | Joseph | Goals, constraints (machine tiers, sources, layout rules), approval of every irreversible step: releases to `main`, opening the game, building in a world |
 | Coordinator agent | Claude, project chat | Takes requests, opens one work thread per task, summarises results |
 | Design agent | Claude, cloud work thread | Data analysis, line balancing, generators, routing, validation, KPI reports, commits to a work branch |
 | Execution agent | Claude Code on the owner's PC, started through Remote Control | Runs the game server, imports blueprints, runs measurement scripts, writes results |
