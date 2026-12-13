@@ -484,7 +484,7 @@ Only two things cross between the halves: blueprint data going to the game, and 
    - the owner's 75-mod list (Bob's mods, Editor Extensions 2.7.1, Creative Mod items);
    - `agent/mod/tesi-bridge`.
 3. **Worlds.** `factorio-testworld` (first world) and `factorio-testworld-v2` (second world) are Editor Extensions test-world scenarios: infinite reach, no walking, mining or crafting. Both share one game folder, so only one server runs at a time.
-4. **RCON.** The server listens on 127.0.0.1 only. The password lives in `.rcon-password` at the repo root and is not committed.
+4. **RCON.** The server listens on 127.XXX only.
 5. **Python.**
    - `pip install -r agent/requirements.txt`, then `python -m pytest agent/tests`.
    - For the v2 generators: `python v2/tools/build_merged.py data/all-items.json v2/merged.json`.
