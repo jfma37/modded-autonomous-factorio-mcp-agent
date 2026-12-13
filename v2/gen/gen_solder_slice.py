@@ -9,11 +9,12 @@ Pair block (16 tiles wide) = two mirrored columns around two shared input belts:
   Furnaces take tin (short inserter) and copper+silver (long inserter, one item per lane on that belt) from the middle belts.
   Solder machines take resin from the outer belt next to them (short) and put solder on the outer-most belt (long inserter, alternating far/near lane,
   so one belt carries 4 x 10 = 40 solder/s on both lanes).
-4 pair blocks = 40 furnaces + 32 solder machines (linesheet: 40 + 31). All belts run south; inputs enter at the top edge, solder leaves at the bottom edge.
-Usage: gen_solder_slice.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out solder_slice [--pairs 4]"""
+Default (sized for 1.05 robot brains/s): 3 pair blocks of 5 F + 4 S per column and 1 pair block of 6 F + 5 S per column = 42 furnaces + 34 solder machines
+(line sheet at 1.05: 42 + 33). Before (1.0/s): 4 pair blocks of 5 F + 4 S = 40 + 32. All belts run south; inputs enter at the top edge, solder leaves at the bottom edge.
+Usage: gen_solder_slice.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out solder_slice [--cols '4,4;5,5']"""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser(); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
-ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='solder_slice'); ap.add_argument('--pairs', type=int, default=4); a = ap.parse_args()
+ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='solder_slice'); ap.add_argument('--cols', default='4,4;4,4;4,4;5,5', help='solder machines in the west,east column of each pair block (a column with k solder machines has k + 1 furnaces)'); a = ap.parse_args()
 sys.path.insert(0, a.tesi_path)
 from tesi.validate import load_sizes, validate, load_power, validate_power
 from tesi.blueprint import encode
@@ -28,13 +29,14 @@ PITCH, H, WIDTH = 7, 31, 16          # row pitch of the cell, cell height, pair 
 MIRROR_DIR = {E: W, W: E, N: N, S: S}
 
 
-def build(pairs):
+def build(cols):
     ents = []
+    Hb = 7 * max(max(c) for c in cols) + 3                       # block height: every belt runs to the bottom
 
     def add(name, x, y, **k):
         ents.append(dict(entity_number=len(ents) + 1, name=name, position=dict(x=x, y=y), **k))
 
-    for p in range(pairs):
+    for p, (kw, ke) in enumerate(cols):
         ox = p * WIDTH
 
         def put(name, x, y, mirror, **k):
@@ -48,14 +50,14 @@ def build(pairs):
 
         # belts, all flowing south
         for bx in (0.5, 1.5, 7.5, 8.5, 14.5, 15.5):
-            for y in range(H): add(BELT, ox + bx, y + .5, direction=S)
-        for mirror in (False, True):
-            for i in range(5):                                   # furnaces
+            for y in range(Hb): add(BELT, ox + bx, y + .5, direction=S)
+        for mirror, k in ((False, kw), (True, ke)):
+            for i in range(k + 1):                                   # furnaces
                 r = i * PITCH
                 put(FURN, 4.5, r + 1.5, mirror, recipe='bob-solder-alloy')
                 put(FAST, 6.5, r + .5, mirror, direction=E)      # tin from the middle belt next to the furnace
                 put(LFAST, 6.5, r + 1.5, mirror, direction=E)    # copper + silver from the far middle belt
-            for i in range(4):                                   # solder machines
+            for i in range(k):                                   # solder machines
                 s = i * PITCH + 4
                 put(MACH, 4.0, s + 1.0, mirror, recipe='bob-solder')
                 put(FAST, 2.5, s + .5, mirror, direction=W)      # resin from the outer belt next to it
@@ -63,14 +65,15 @@ def build(pairs):
                 else: put(LFAST, 2.5, s + 1.5, mirror, direction=E, pickup_position=[2, 0], drop_position=[-1.8, 0])   # near lane
                 put(FAST, 3.5, s - .5, mirror, direction=N)      # alloy from the furnace above
                 put(FAST, 3.5, s + 2.5, mirror, direction=S)     # alloy from the furnace below
-            for py in (6.5, 17.5, 27.5): put(POLE, 5.5, py, mirror)
+            for py in (6.5, 17.5, 27.5, 34.5, 41.5)[:k - 1]: put(POLE, 5.5, py, mirror)
     return {'blueprint': {'item': 'blueprint', 'label': 'tesi v2 solder slice 2', 'entities': ents, 'version': 562949954076673}}
 
 
 sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items)
 rates = {'bob-solder-alloy': protos[FURN]['crafting_speed'] / recipes['bob-solder-alloy'].get('energy_required', .5),
          'bob-solder': protos[MACH]['crafting_speed'] / recipes['bob-solder'].get('energy_required', .5)}
-bp = build(a.pairs)
+cols = [tuple(int(v) for v in q.split(',')) for q in a.cols.split(';')]
+bp = build(cols)
 e1 = validate(bp, sizes); bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach); r = check(bp, protos, sizes, recipes, rates)
 ents = bp['blueprint']['entities']; cnt = {}
 for e in ents: cnt[e['name']] = cnt.get(e['name'], 0) + 1

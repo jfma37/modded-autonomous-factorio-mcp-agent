@@ -8,38 +8,38 @@ What a hand-over is here: the belts that make an item and the belts that use it,
 
 | Item | Made /s | Producer belts (slice: count) | Used /s | Consumer belts (slice block: count) | Module |
 |---|---|---|---|---|---|
-| advanced-circuit | 32 | 7: 4 | 32 | 7 processing_unit: 1 | [dist_advanced_circuit.txt](modules/dist_advanced_circuit.txt) |
-| advanced-processing-unit | 2.13 | 7: 2 | 2 | 8 robot_brain_4 (lane): 1 | [dist_advanced_processing_unit.txt](modules/dist_advanced_processing_unit.txt) |
-| basic-circuit-board | 104 | 6: 10 | 104 | 6 cp_electronic_board: 14 | [dist_basic_circuit_board.txt](modules/dist_basic_circuit_board.txt) |
-| basic-electronic-components | 910 | 5: 16 | 907.99 | 6 cp_advanced_board: 4; 6 cp_advanced_processing_board (lane): 4; 6 cp_electronic_board: 7; 6 cp_processing_board (lane): 8 | [dist_basic_electronic_components.txt](modules/dist_basic_electronic_components.txt) |
-| circuit-board | 64 | 6: 4 | 64 | 6 cp_advanced_board (lane): 8 | [dist_circuit_board.txt](modules/dist_circuit_board.txt) |
-| electronic-components | 622.86 | 5: 12 | 619.99 | 6 cp_advanced_board: 4; 6 cp_advanced_processing_board (lane): 4; 6 cp_processing_board: 4 | [dist_electronic_components.txt](modules/dist_electronic_components.txt) |
-| fibreglass-board | 64 | 6: 2 | 50 | 6 multi_layer_board: 2; 6 superior_board: 2 | [dist_fibreglass_board.txt](modules/dist_fibreglass_board.txt) |
-| gilded-copper-cable | 72 | 1b: 2 | 72 | 5 processing_electronics: 2 | [dist_gilded_copper_cable.txt](modules/dist_gilded_copper_cable.txt) |
-| glass | 25 | 4: 2 | 25 | 6 fibreglass_board: 1 | [dist_glass.txt](modules/dist_glass.txt) |
-| integrated-electronics | 336 | 5: 8 | 335.98 | 6 cp_advanced_processing_board (lane): 8; 6 cp_processing_board (lane): 8 | [dist_integrated_electronics.txt](modules/dist_integrated_electronics.txt) |
-| module-case | 1.2 | 8: 2 | 1 | 8 robot_brain_4: 2 | [dist_module_case.txt](modules/dist_module_case.txt) |
-| multi-layer-circuit-board | 18.4 | 6: 2 | 18.01 | 6 cp_advanced_processing_board (lane): 4 | [dist_multi_layer_circuit_board.txt](modules/dist_multi_layer_circuit_board.txt) |
-| phenolic-board | 64 | 6: 2 | 64 | 6 circuit_board: 4 | [dist_phenolic_board.txt](modules/dist_phenolic_board.txt) |
-| processing-electronics | 74.29 | 5: 4 | 71.99 | 6 cp_advanced_processing_board (lane): 8 | [dist_processing_electronics.txt](modules/dist_processing_electronics.txt) |
-| resin | 94.5 | 4: 4 | 93.76 | 2 solder_slice: 8; 6 phenolic_board: 1 | [dist_resin.txt](modules/dist_resin.txt) |
-| silicon-nitride | 14.4 | 4: 4 | 14.4 | 5 processing_electronics: 4 | [dist_silicon_nitride.txt](modules/dist_silicon_nitride.txt) |
-| silicon-powder | 14.7 | 3: 2 | 14.39 | 4 slice4: 4 | [dist_silicon_powder.txt](modules/dist_silicon_powder.txt) |
-| silicon-wafer | 616 | 3: 10 | 603.18 | 5 electronic_components: 6; 5 integrated_electronics: 4; 5 processing_electronics: 2 | [dist_silicon_wafer.txt](modules/dist_silicon_wafer.txt) |
-| solder | 320 | 2: 8 | 308.99 | 6 cp_advanced_board (lane): 8; 6 cp_advanced_processing_board (lane): 4; 6 cp_electronic_board: 7; 6 cp_processing_board (lane): 4; 8 robot_brain_4: 1 | [dist_solder.txt](modules/dist_solder.txt) |
-| superior-circuit-board | 32 | 6: 2 | 32 | 6 cp_processing_board (lane): 4 | [dist_superior_circuit_board.txt](modules/dist_superior_circuit_board.txt) |
-| tinned-copper-cable | 864 | 1a: 18 | 822.41 | 5 basic_components: 8; 5 electronic_components: 6; 5 integrated_electronics: 4 | [dist_tinned_copper_cable.txt](modules/dist_tinned_copper_cable.txt) |
-| wooden-board | 112 | 6: 4 | 104 | 6 basic_circuit_board: 5 | [dist_wooden_board.txt](modules/dist_wooden_board.txt) |
-| carbon | 92 | 4: 4 | 90.78 | 5 basic_components: 8 | [dist_carbon.txt](modules/dist_carbon.txt) |
-| copper-cable | 448 | 1b: 7 | 440 | 6 basic_circuit_board: 5; 7 advanced_circuit: 2 | [dist_copper_cable.txt](modules/dist_copper_cable.txt) |
-| cp-advanced-circuit-board | 64 | 6: 8 | 64 | 7 advanced_circuit (lane): 4 | [dist_cp_advanced_circuit_board.txt](modules/dist_cp_advanced_circuit_board.txt) |
-| cp-advanced-processing-board | 18.4 | 6: 8 | 18 | 7 advanced_processing_unit (lane): 1 | [dist_cp_advanced_processing_board.txt](modules/dist_cp_advanced_processing_board.txt) |
-| cp-electronic-circuit-board | 104 | 6: 14 | 104 | 7 electronic_circuit: 2 | [dist_cp_electronic_circuit_board.txt](modules/dist_cp_electronic_circuit_board.txt) |
-| cp-processing-board | 32 | 6: 8 | 32 | 7 processing_unit: 1 | [dist_cp_processing_board.txt](modules/dist_cp_processing_board.txt) |
-| electronic-circuit | 104 | 7: 4 | 104 | 7 advanced_circuit: 2; 7 advanced_processing_unit: 1 | [dist_electronic_circuit.txt](modules/dist_electronic_circuit.txt) |
-| plastic-bar | 224 | 4: 4 | 217.22 | 5 electronic_components: 12; 5 integrated_electronics: 8; 6 fibreglass_board: 1; 8 module_case: 1 | [dist_plastic_bar.txt](modules/dist_plastic_bar.txt) |
-| processing-unit | 8 | 7: 2 | 8 | 7 advanced_processing_unit: 2; 8 robot_brain_4 (lane): 1 | [dist_processing_unit.txt](modules/dist_processing_unit.txt) |
-| wood | 182 | 4: 4 | 177.8 | 4 slice4: 2; 6 phenolic_board: 1; 6 wooden_board: 2 | [dist_wood.txt](modules/dist_wood.txt) |
+| advanced-circuit | 34 | 7: 4 | 33.6 | 7 processing_unit: 1 | [dist_advanced_circuit.txt](modules/dist_advanced_circuit.txt) |
+| advanced-processing-unit | 2.13 | 7: 2 | 2.1 | 8 robot_brain_4 (lane): 1 | [dist_advanced_processing_unit.txt](modules/dist_advanced_processing_unit.txt) |
+| basic-circuit-board | 112 | 6: 10 | 109.2 | 6 cp_electronic_board: 14 | [dist_basic_circuit_board.txt](modules/dist_basic_circuit_board.txt) |
+| basic-electronic-components | 960 | 5: 16 | 953.4 | 6 cp_advanced_board: 4; 6 cp_advanced_processing_board (lane): 4; 6 cp_electronic_board: 7; 6 cp_processing_board (lane): 8 | [dist_basic_electronic_components.txt](modules/dist_basic_electronic_components.txt) |
+| circuit-board | 67.2 | 6: 4 | 67.2 | 6 cp_advanced_board (lane): 8 | [dist_circuit_board.txt](modules/dist_circuit_board.txt) |
+| electronic-components | 651.43 | 5: 12 | 651 | 6 cp_advanced_board: 4; 6 cp_advanced_processing_board (lane): 4; 6 cp_processing_board: 4 | [dist_electronic_components.txt](modules/dist_electronic_components.txt) |
+| fibreglass-board | 64 | 6: 2 | 52.5 | 6 multi_layer_board: 2; 6 superior_board: 2 | [dist_fibreglass_board.txt](modules/dist_fibreglass_board.txt) |
+| gilded-copper-cable | 96 | 1b: 2 | 75.6 | 5 processing_electronics: 2 | [dist_gilded_copper_cable.txt](modules/dist_gilded_copper_cable.txt) |
+| glass | 26.25 | 4: 2 | 26.25 | 6 fibreglass_board: 1 | [dist_glass.txt](modules/dist_glass.txt) |
+| integrated-electronics | 356 | 5: 8 | 352.8 | 6 cp_advanced_processing_board (lane): 8; 6 cp_processing_board (lane): 8 | [dist_integrated_electronics.txt](modules/dist_integrated_electronics.txt) |
+| module-case | 1.2 | 8: 2 | 1.06 | 8 robot_brain_4: 2 | [dist_module_case.txt](modules/dist_module_case.txt) |
+| multi-layer-circuit-board | 19.2 | 6: 2 | 18.88 | 6 cp_advanced_processing_board (lane): 4 | [dist_multi_layer_circuit_board.txt](modules/dist_multi_layer_circuit_board.txt) |
+| phenolic-board | 96 | 6: 4 | 67.2 | 6 circuit_board: 4 | [dist_phenolic_board.txt](modules/dist_phenolic_board.txt) |
+| processing-electronics | 77.14 | 5: 4 | 75.6 | 6 cp_advanced_processing_board (lane): 8 | [dist_processing_electronics.txt](modules/dist_processing_electronics.txt) |
+| resin | 101.5 | 4: 4 | 98.46 | 2 solder_slice: 8; 6 phenolic_board: 2 | [dist_resin.txt](modules/dist_resin.txt) |
+| silicon-nitride | 15.47 | 4: 4 | 15.12 | 5 processing_electronics: 4 | [dist_silicon_nitride.txt](modules/dist_silicon_nitride.txt) |
+| silicon-powder | 15.4 | 3: 2 | 15.12 | 4 slice4: 4 | [dist_silicon_powder.txt](modules/dist_silicon_powder.txt) |
+| silicon-wafer | 638.4 | 3: 12 | 633.37 | 5 electronic_components: 6; 5 integrated_electronics: 4; 5 processing_electronics: 2 | [dist_silicon_wafer.txt](modules/dist_silicon_wafer.txt) |
+| solder | 340 | 2: 8 | 324.45 | 6 cp_advanced_board (lane): 8; 6 cp_advanced_processing_board (lane): 4; 6 cp_electronic_board: 7; 6 cp_processing_board (lane): 4; 8 robot_brain_4: 1 | [dist_solder.txt](modules/dist_solder.txt) |
+| superior-circuit-board | 33.6 | 6: 2 | 33.6 | 6 cp_processing_board (lane): 4 | [dist_superior_circuit_board.txt](modules/dist_superior_circuit_board.txt) |
+| tinned-copper-cable | 864 | 1a: 18 | 863.57 | 5 basic_components: 8; 5 electronic_components: 6; 5 integrated_electronics: 4 | [dist_tinned_copper_cable.txt](modules/dist_tinned_copper_cable.txt) |
+| wooden-board | 112 | 6: 4 | 109.2 | 6 basic_circuit_board: 5 | [dist_wooden_board.txt](modules/dist_wooden_board.txt) |
+| carbon | 96 | 4: 4 | 95.36 | 5 basic_components: 8 | [dist_carbon.txt](modules/dist_carbon.txt) |
+| copper-cable | 464 | 1b: 8 | 462 | 6 basic_circuit_board: 5; 7 advanced_circuit: 2 | [dist_copper_cable.txt](modules/dist_copper_cable.txt) |
+| cp-advanced-circuit-board | 67.2 | 6: 8 | 67.2 | 7 advanced_circuit (lane): 4 | [dist_cp_advanced_circuit_board.txt](modules/dist_cp_advanced_circuit_board.txt) |
+| cp-advanced-processing-board | 19.2 | 6: 8 | 18.9 | 7 advanced_processing_unit (lane): 1 | [dist_cp_advanced_processing_board.txt](modules/dist_cp_advanced_processing_board.txt) |
+| cp-electronic-circuit-board | 112 | 6: 14 | 109.2 | 7 electronic_circuit: 2 | [dist_cp_electronic_circuit_board.txt](modules/dist_cp_electronic_circuit_board.txt) |
+| cp-processing-board | 33.6 | 6: 8 | 33.6 | 7 processing_unit: 1 | [dist_cp_processing_board.txt](modules/dist_cp_processing_board.txt) |
+| electronic-circuit | 112 | 7: 4 | 109.2 | 7 advanced_circuit: 2; 7 advanced_processing_unit: 1 | [dist_electronic_circuit.txt](modules/dist_electronic_circuit.txt) |
+| plastic-bar | 238 | 4: 6 | 228.05 | 5 electronic_components: 12; 5 integrated_electronics: 8; 6 fibreglass_board: 1; 8 module_case: 1 | [dist_plastic_bar.txt](modules/dist_plastic_bar.txt) |
+| processing-unit | 8.4 | 7: 2 | 8.4 | 7 advanced_processing_unit: 2; 8 robot_brain_4 (lane): 1 | [dist_processing_unit.txt](modules/dist_processing_unit.txt) |
+| wood | 189 | 4: 4 | 186.69 | 4 slice4: 2; 6 phenolic_board: 2; 6 wooden_board: 2 | [dist_wood.txt](modules/dist_wood.txt) |
 
 Made = what the producer belts carry with every producing machine at full speed (the supply side of the distributor check); used = what the consumer belts take at the need rate.
 
@@ -49,76 +49,78 @@ Supply = what the producer belts carry with every producing machine at full spee
 
 | Item | Belts in | Belts out | Brick rows | Size (w x h) | Splitters | Supply /s | Demand /s | Max flow /s | Sim | Feasible | Errors |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| advanced-circuit | 4 | 1 | 0 | 4 x 11 | 6 | 32 | 32 | 32 | 100.0% | yes | 0 |
-| advanced-processing-unit | 2 | 1 | 0 | 2 x 5 | 1 | 2.13 | 2 | 2 | 100.0% | yes | 0 |
-| basic-circuit-board | 10 | 14 | 3 | 14 x 5 | 20 | 104 | 104 | 104 | 100.0% | yes | 0 |
-| basic-electronic-components | 16 | 23 | 14 | 23 x 16 | 154 | 910 | 907.99 | 907.99 | 100.0% | yes | 0 |
-| circuit-board | 4 | 8 | 1 | 8 x 3 | 4 | 64 | 64 | 64 | 100.0% | yes | 0 |
-| electronic-components | 12 | 12 | 22 | 12 x 24 | 121 | 622.86 | 619.99 | 619.99 | 99.8% | yes | 0 |
-| fibreglass-board | 2 | 4 | 1 | 4 x 3 | 2 | 64 | 50 | 50 | 100.0% | yes | 0 |
-| gilded-copper-cable | 2 | 2 | 1 | 2 x 3 | 1 | 72 | 72 | 72 | 100.0% | yes | 0 |
-| glass | 2 | 1 | 0 | 2 x 5 | 1 | 25 | 25 | 25 | 100.0% | yes | 0 |
-| integrated-electronics | 8 | 16 | 15 | 16 x 17 | 113 | 336 | 335.98 | 335.98 | 100.0% | yes | 0 |
-| module-case | 2 | 2 | 0 | 2 x 2 | 0 | 1.2 | 1 | 1 | 100.0% | yes | 0 |
-| multi-layer-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 18.4 | 18.01 | 18.01 | 100.0% | yes | 0 |
-| phenolic-board | 2 | 4 | 1 | 4 x 3 | 2 | 64 | 64 | 64 | 100.0% | yes | 0 |
-| processing-electronics | 4 | 8 | 2 | 8 x 4 | 7 | 74.29 | 71.99 | 71.99 | 100.0% | yes | 0 |
-| resin | 4 | 9 | 4 | 9 x 6 | 16 | 94.5 | 93.76 | 93.76 | 100.0% | yes | 0 |
-| silicon-nitride | 4 | 4 | 3 | 4 x 5 | 5 | 14.4 | 14.4 | 14.4 | 100.0% | yes | 0 |
-| silicon-powder | 2 | 4 | 1 | 4 x 3 | 2 | 14.7 | 14.39 | 14.39 | 100.0% | yes | 0 |
-| silicon-wafer | 10 | 12 | 7 | 12 x 9 | 39 | 616 | 603.18 | 603.18 | 100.0% | yes | 0 |
-| solder | 8 | 24 | 4 | 24 x 6 | 46 | 320 | 308.99 | 308.99 | 100.0% | yes | 0 |
-| superior-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 32 | 32 | 32 | 100.0% | yes | 0 |
-| tinned-copper-cable | 18 | 18 | 44 | 18 x 46 | 374 | 864 | 822.41 | 822.41 | 100.0% | yes | 0 |
-| wooden-board | 4 | 5 | 2 | 5 x 4 | 4 | 112 | 104 | 104 | 100.0% | yes | 0 |
-| carbon | 4 | 8 | 1 | 8 x 3 | 4 | 92 | 90.78 | 90.78 | 100.0% | yes | 0 |
-| copper-cable | 7 | 7 | 8 | 7 x 10 | 24 | 448 | 440 | 440 | 100.0% | yes | 0 |
-| cp-advanced-circuit-board | 8 | 4 | 0 | 8 x 14 | 22 | 64 | 64 | 64 | 100.0% | yes | 0 |
-| cp-advanced-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 18.4 | 18 | 18 | 100.0% | yes | 0 |
-| cp-electronic-circuit-board | 14 | 2 | 0 | 14 x 38 | 90 | 104 | 104 | 104 | 100.0% | yes | 0 |
-| cp-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 32 | 32 | 32 | 100.0% | yes | 0 |
-| electronic-circuit | 4 | 3 | 0 | 4 x 5 | 3 | 104 | 104 | 104 | 100.0% | yes | 0 |
-| plastic-bar | 4 | 22 | 10 | 22 x 12 | 105 | 224 | 217.22 | 217.22 | 100.0% | yes | 0 |
-| processing-unit | 2 | 3 | 3 | 3 x 5 | 3 | 8 | 8 | 8 | 100.0% | yes | 0 |
-| wood | 4 | 5 | 5 | 5 x 7 | 10 | 182 | 177.8 | 177.8 | 100.0% | yes | 0 |
+| advanced-circuit | 4 | 1 | 0 | 4 x 11 | 6 | 34 | 33.6 | 33.6 | 100.0% | yes | 0 |
+| advanced-processing-unit | 2 | 1 | 0 | 2 x 5 | 1 | 2.13 | 2.1 | 2.1 | 100.0% | yes | 0 |
+| basic-circuit-board | 10 | 14 | 3 | 14 x 5 | 20 | 112 | 109.2 | 109.2 | 100.0% | yes | 0 |
+| basic-electronic-components | 16 | 23 | 5 | 23 x 7 | 55 | 960 | 953.4 | 953.4 | 100.0% | yes | 0 |
+| circuit-board | 4 | 8 | 1 | 8 x 3 | 4 | 67.2 | 67.2 | 67.2 | 100.0% | yes | 0 |
+| electronic-components | 12 | 12 | 15 | 12 x 17 | 83 | 651.43 | 651 | 651 | 100.0% | yes | 0 |
+| fibreglass-board | 2 | 4 | 2 | 4 x 4 | 3 | 64 | 52.5 | 52.5 | 100.0% | yes | 0 |
+| gilded-copper-cable | 2 | 2 | 0 | 2 x 2 | 0 | 96 | 75.6 | 75.6 | 100.0% | yes | 0 |
+| glass | 2 | 1 | 0 | 2 x 5 | 1 | 26.25 | 26.25 | 26.25 | 100.0% | yes | 0 |
+| integrated-electronics | 8 | 16 | 5 | 16 x 7 | 38 | 356 | 352.8 | 352.8 | 100.0% | yes | 0 |
+| module-case | 2 | 2 | 1 | 2 x 3 | 1 | 1.2 | 1.06 | 1.06 | 100.0% | yes | 0 |
+| multi-layer-circuit-board | 2 | 4 | 1 | 4 x 3 | 2 | 19.2 | 18.88 | 18.88 | 100.0% | yes | 0 |
+| phenolic-board | 4 | 4 | 2 | 4 x 4 | 3 | 96 | 67.2 | 67.2 | 100.0% | yes | 0 |
+| processing-electronics | 4 | 8 | 3 | 8 x 5 | 11 | 77.14 | 75.6 | 75.6 | 100.0% | yes | 0 |
+| resin | 4 | 10 | 4 | 10 x 6 | 18 | 101.5 | 98.46 | 98.46 | 100.0% | yes | 0 |
+| silicon-nitride | 4 | 4 | 1 | 4 x 3 | 2 | 15.47 | 15.12 | 15.12 | 100.0% | yes | 0 |
+| silicon-powder | 2 | 4 | 2 | 4 x 4 | 3 | 15.4 | 15.12 | 15.12 | 100.0% | yes | 0 |
+| silicon-wafer | 12 | 12 | 10 | 12 x 12 | 55 | 638.4 | 633.37 | 633.37 | 100.0% | yes | 0 |
+| solder | 8 | 24 | 4 | 24 x 6 | 46 | 340 | 324.45 | 324.45 | 100.0% | yes | 0 |
+| superior-circuit-board | 2 | 4 | 2 | 4 x 4 | 3 | 33.6 | 33.6 | 33.6 | 100.0% | yes | 0 |
+| tinned-copper-cable | 18 | 18 | 44 | 18 x 46 | 374 | 864 | 863.57 | 863.57 | 100.0% | yes | 0 |
+| wooden-board | 4 | 5 | 3 | 5 x 5 | 6 | 112 | 109.2 | 109.2 | 100.0% | yes | 0 |
+| carbon | 4 | 8 | 1 | 8 x 3 | 4 | 96 | 95.36 | 95.36 | 100.0% | yes | 0 |
+| copper-cable | 8 | 7 | 2 | 8 x 7 | 14 | 464 | 462 | 462 | 100.0% | yes | 0 |
+| cp-advanced-circuit-board | 8 | 4 | 0 | 8 x 14 | 22 | 67.2 | 67.2 | 67.2 | 100.0% | yes | 0 |
+| cp-advanced-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 19.2 | 18.9 | 18.9 | 100.0% | yes | 0 |
+| cp-electronic-circuit-board | 14 | 2 | 0 | 14 x 38 | 90 | 112 | 109.2 | 109.2 | 100.0% | yes | 0 |
+| cp-processing-board | 8 | 1 | 0 | 8 x 23 | 28 | 33.6 | 33.6 | 33.6 | 100.0% | yes | 0 |
+| electronic-circuit | 4 | 3 | 2 | 4 x 7 | 6 | 112 | 109.2 | 109.2 | 100.0% | yes | 0 |
+| plastic-bar | 6 | 22 | 3 | 22 x 5 | 32 | 238 | 228.05 | 228.05 | 99.8% | yes | 0 |
+| processing-unit | 2 | 3 | 3 | 3 x 5 | 3 | 8.4 | 8.4 | 8.4 | 100.0% | yes | 0 |
+| wood | 4 | 6 | 2 | 6 x 4 | 5 | 189 | 186.69 | 186.69 | 100.0% | yes | 0 |
 
-32 distributors, 1239 splitters, 865 belt tiles, 3802 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
+32 distributors, 967 splitters, 847 belt tiles, 3243 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
 
 ## Lane packers
 
 | # | East lane (P) /s | West lane (Q) /s | Inserters P | Inserters Q | Used by | Errors |
 |---|---|---|---|---|---|---|
-| [1](modules/pack_1.txt) | copper-plate 5.618 | silver-plate 5.618 | 1 fast-inserter | 1 fast-inserter | 4 belts | 0 |
-| [2](modules/pack_2.txt) | circuit-board 8 | solder 8 | 2 fast-inserter | 2 fast-inserter | 8 belts | 0 |
-| [3](modules/pack_3.txt) | superior-circuit-board 8 | solder 16 | 2 fast-inserter | 3 fast-inserter | 4 belts | 0 |
-| [4](modules/pack_4.txt) | integrated-electronics 24 | basic-electronic-components 16 | 4 fast-inserter | 3 fast-inserter | 8 belts | 0 |
-| [5](modules/pack_5.txt) | basic-electronic-components 28.174 | electronic-components 28.174 | 4 fast-inserter | 4 fast-inserter | 3 belts | 0 |
-| [6](modules/pack_6.txt) | multi-layer-circuit-board 4.696 | solder 18.783 | 1 fast-inserter | 3 fast-inserter | 3 belts | 0 |
-| [7](modules/pack_7.txt) | integrated-electronics 18.783 | processing-electronics 9.391 | 3 fast-inserter | 2 fast-inserter | 7 belts | 0 |
-| [8](modules/pack_8.txt) | basic-electronic-components 23.478 | electronic-components 23.478 | 4 fast-inserter | 4 fast-inserter | 1 belts | 0 |
-| [9](modules/pack_9.txt) | multi-layer-circuit-board 3.913 | solder 15.652 | 1 fast-inserter | 3 fast-inserter | 1 belts | 0 |
-| [10](modules/pack_10.txt) | integrated-electronics 12.522 | processing-electronics 6.261 | 2 fast-inserter | 1 fast-inserter | 1 belts | 0 |
-| [11](modules/pack_11.txt) | cp-advanced-circuit-board 16 | aluminium-plate 16 | 3 fast-inserter | 3 fast-inserter | 4 belts | 0 |
-| [12](modules/pack_12.txt) | cp-advanced-processing-board 18 | gold-plate 20 | 3 fast-inserter | 3 fast-inserter | 1 belts | 0 |
-| [13](modules/pack_13.txt) | processing-unit 2 | advanced-processing-unit 2 | 1 fast-inserter | 1 fast-inserter | 1 belts | 0 |
+| [1](modules/pack_1.txt) | copper-plate 5.618 | silver-plate 5.618 | 1 fast-inserter | 1 fast-inserter | 3 belts | 0 |
+| [2](modules/pack_2.txt) | copper-plate 6.742 | silver-plate 6.742 | 1 fast-inserter | 1 fast-inserter | 1 belts | 0 |
+| [3](modules/pack_3.txt) | circuit-board 8.8 | solder 8.8 | 2 fast-inserter | 2 fast-inserter | 4 belts | 0 |
+| [4](modules/pack_4.txt) | circuit-board 8 | solder 8 | 2 fast-inserter | 2 fast-inserter | 4 belts | 0 |
+| [5](modules/pack_5.txt) | superior-circuit-board 8.8 | solder 17.6 | 2 fast-inserter | 3 fast-inserter | 2 belts | 0 |
+| [6](modules/pack_6.txt) | integrated-electronics 28.8 | basic-electronic-components 19.2 | 4 fast-inserter | 3 fast-inserter | 2 belts | 0 |
+| [7](modules/pack_7.txt) | integrated-electronics 24 | basic-electronic-components 16 | 4 fast-inserter | 3 fast-inserter | 6 belts | 0 |
+| [8](modules/pack_8.txt) | superior-circuit-board 8 | solder 16 | 2 fast-inserter | 3 fast-inserter | 2 belts | 0 |
+| [9](modules/pack_9.txt) | basic-electronic-components 28.35 | electronic-components 28.35 | 4 fast-inserter | 4 fast-inserter | 4 belts | 0 |
+| [10](modules/pack_10.txt) | multi-layer-circuit-board 4.725 | solder 18.9 | 1 fast-inserter | 3 fast-inserter | 4 belts | 0 |
+| [11](modules/pack_11.txt) | integrated-electronics 18.9 | processing-electronics 9.45 | 3 fast-inserter | 2 fast-inserter | 8 belts | 0 |
+| [12](modules/pack_12.txt) | cp-advanced-circuit-board 17.129 | aluminium-plate 17.129 | 3 fast-inserter | 3 fast-inserter | 3 belts | 0 |
+| [13](modules/pack_13.txt) | cp-advanced-circuit-board 15.812 | aluminium-plate 15.812 | 3 fast-inserter | 3 fast-inserter | 1 belts | 0 |
+| [14](modules/pack_14.txt) | cp-advanced-processing-board 18.9 | gold-plate 21 | 3 fast-inserter | 3 fast-inserter | 1 belts | 0 |
+| [15](modules/pack_15.txt) | processing-unit 2.1 | advanced-processing-unit 2.1 | 1 fast-inserter | 1 fast-inserter | 1 belts | 0 |
 
-46 packed belts of 13 kinds, 234 inserters in all.
+46 packed belts of 15 kinds, 236 inserters in all.
 
 ## Boundary items (from the wall)
 
 | Item | Used /s | Consumer belts |
 |---|---|---|
-| aluminium-plate | 64 | 7 advanced_circuit (lane): 4 |
-| gold-plate | 80 | 1b cable_slice_1b: 1; 6 multi_layer_board: 1; 7 advanced_processing_unit (lane): 1 |
-| quartz | 25 | 4 slice4: 1 |
-| silicon-plate | 89.8 | 3 wafer_slice: 6 |
-| silver-plate | 54.48 | 2 solder_slice (lane): 4; 6 superior_board: 1 |
-| tin-plate | 540.38 | 1a cable_slice_slice: 9; 2 solder_slice: 4; 6 circuit_board: 2 |
-| titanium-plate | 32 | 7 processing_unit: 2 |
-| coal | 45.39 | 4 slice4: 4 |
-| copper-plate | 821.64 | 1a cable_slice_slice: 9; 1b cable_slice_1b: 5; 2 solder_slice (lane): 4; 6 circuit_board: 2; 6 multi_layer_board: 1; 6 superior_board: 1 |
-| iron-plate | 104 | 7 electronic_circuit: 2 |
-| steel-plate | 1 | 8 module_case: 1 |
+| aluminium-plate | 67.2 | 7 advanced_circuit (lane): 4 |
+| gold-plate | 84 | 1b cable_slice_1b: 1; 6 multi_layer_board: 1; 7 advanced_processing_unit (lane): 1 |
+| quartz | 26.25 | 4 slice4: 1 |
+| silicon-plate | 94.29 | 3 wafer_slice: 7 |
+| silver-plate | 57.2 | 2 solder_slice (lane): 4; 6 superior_board: 1 |
+| tin-plate | 567.37 | 1a cable_slice_slice: 9; 2 solder_slice: 4; 6 circuit_board: 2 |
+| titanium-plate | 33.6 | 7 processing_unit: 2 |
+| coal | 47.68 | 4 slice4: 4 |
+| copper-plate | 862.8 | 1a cable_slice_slice: 9; 1b cable_slice_1b: 6; 2 solder_slice (lane): 4; 6 circuit_board: 2; 6 multi_layer_board: 1; 6 superior_board: 1 |
+| iron-plate | 109.2 | 7 electronic_circuit: 2 |
+| steel-plate | 1.05 | 8 module_case: 1 |
 
 Copper, tin, silver and gold reach some consumers as one lane of a packed belt; the wall delivers single-item belts, so those go through a lane packer too (listed above).
 

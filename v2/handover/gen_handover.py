@@ -23,7 +23,7 @@ from tesi.connect import check, load_protos
 from tesi.wires import load_wire_reach, wire_poles, validate_wires
 import flows as F
 import splitsim as SIM
-SIM_TOL = 0.995                                                          # every output gets at least 99.5% of its demand
+SIM_TOL = 0.995                                                          # every output gets at least 99.5% of its demand at 1.0/s
 BELT, SPLIT, POLE, FAST, EXP = 'bob-ultimate-transport-belt', 'bob-ultimate-splitter', 'bob-medium-electric-pole-4', 'fast-inserter', 'bob-express-inserter'
 S, E, W = 8, 4, 12
 # Per inserter design rates of a lane packer (belt to belt). The whole-chain rerun of 2026-12-13 (v2/measured/final2/diag2) saw packer 7's fast
@@ -32,7 +32,10 @@ S, E, W = 8, 4, 12
 CAP, PER_FAST, PER_EXP = 75.0, 7.5, 0.7 * 26.1
 sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items); reach = load_wire_reach(a.all_items)
 F.SIZES = sizes
-need = {r['recipe']: r['crafts_per_s'] for r in json.load(open(a.linesheet))['recipes']}
+_LS = json.load(open(a.linesheet)); need = {r['recipe']: r['crafts_per_s'] for r in _LS['recipes']}
+SCALE = _LS['params'].get('scale', 1.0)   # line sheet sized for SCALE x 1.0 robot brains/s (1.05 since 2026-12-13): the splitter simulation checks the
+                                          # 1.0/s demand (design demand / SCALE) against the producers' full capacity, as before; an item whose machines
+                                          # fit the 1.05 demand exactly (tinned cable 864 vs 863.6) cannot be split evenly to 99.5% at 1.05
 units = F.load(sizes, protos, recipes)
 rows, util, count = F.belt_flows(units, protos, recipes, need)
 cap_rows, _, _ = F.belt_flows(units, protos, recipes, {r: 1e9 for r in need})          # every machine at full speed: what a producer belt can give
@@ -153,9 +156,10 @@ def distributor(item, ins, outs, label):
         bp, rep = distributor_k(item, ins, outs, label, k, cols)
         if not rep['feasible']: continue
         T = max(240.0, 6 * rep['width'] * rep['height'] * 8 / max(1e-9, sum(outs)))     # long enough to fill every tile several times
-        res = SIM.simulate(bp['blueprint']['entities'], {c: v for c, v in zip(cols, ins)}, {c: v for c, v in zip(rep['output_columns'], outs)}, T=T)
-        ratio = min(res[c] / v for c, v in zip(rep['output_columns'], outs) if v > 0)
-        rep['sim'] = dict(T=T, min_ratio=round(ratio, 4), delivered=[round(res[c], 2) for c in rep['output_columns']])
+        outs_t = [v / SCALE for v in outs]
+        res = SIM.simulate(bp['blueprint']['entities'], {c: v for c, v in zip(cols, ins)}, {c: v for c, v in zip(rep['output_columns'], outs_t)}, T=T)
+        ratio = min(res[c] / v for c, v in zip(rep['output_columns'], outs_t) if v > 0)
+        rep['sim'] = dict(T=T, demand_scale=round(1 / SCALE, 4), min_ratio=round(ratio, 4), delivered=[round(res[c], 2) for c in rep['output_columns']])
         if ratio >= SIM_TOL: break
     rep['brick_rows'] = k; rep['sim_pass'] = rep['sim']['min_ratio'] >= SIM_TOL
     return bp, rep

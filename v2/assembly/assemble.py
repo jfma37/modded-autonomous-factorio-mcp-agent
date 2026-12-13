@@ -306,6 +306,9 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
         if nover == 0 and not failed: break
         hS[occS > 1] += 0.6; hH[occH > 1] += 0.6; hV[occV > 1] += 0.6
         pres *= 1.5
+    for arr, nm, k in ((occS, 'S', 0), (occH, 'H', 1), (occV, 'V', 2)):              # what is still overused, and by which nets
+        for i in np.nonzero(arr > 1)[0].tolist():
+            log(f'  overused {nm} tile {(i % W, i // W)}: nets {[nid for nid, u in usage.items() if i in u[k]]}, path count {[sum(1 for t in usage[nid][k] if t == i) for nid, u in usage.items() if i in u[k]]}')
     return paths, failed, int((occS > 1).sum() + (occH > 1).sum() + (occV > 1).sum())
 
 
@@ -475,7 +478,7 @@ def recipe_rates(ents, protos, recipes, linesheet):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=4); ap.add_argument('--iters', type=int, default=60)
+    ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=int, default=60)
     ap.add_argument('--out', default='final')
     a = ap.parse_args()
     t0 = time.time(); logf = open(a.out + '.log', 'w')

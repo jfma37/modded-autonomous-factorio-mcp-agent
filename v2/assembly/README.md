@@ -2,7 +2,9 @@
 
 Puts every tested piece together into one blueprint: the 26 blocks of slices 1a to 8, the 32 splitter distributors and 46 lane packers of `v2/handover/`, the boundary sources, the 810 MW plant and the power poles, then routes every belt and pipe between them and validates the result. Offline only; the setup in the world is [../plan/final-assembly-setup.md](../plan/final-assembly-setup.md).
 
-**Result (2026-12-13, after the distributor fix):** factory 311 x 442 = 137,462 tiles (plant 67 x 56 to the west), 28,719 entities, 1,244 machines, 563 nets all routed (534 belt, 29 fluid), 0 collisions, 0 connection errors, 0 underground pairing errors, one power network with every consumer covered. KPI table: [final_kpi.md](final_kpi.md). Picture: [final.png](final.png).
+**Result (2026-12-13, about 5% spare machines, line sheet sized for 1.05 /s):** factory 339 x 445 = 150,855 tiles, 29,842 entities, 1,306 machines, 576 nets all routed (545 belt, 31 fluid), 0 collisions, 0 connection errors, 0 underground pairing errors, one power network; default `--side-gap` is now 3 (with 4 one belt net crossed its own tile and the router could not resolve it). Third run (previous build) 0.947 /s.
+
+**Earlier result (2026-12-13, after the distributor fix):** factory 311 x 442 = 137,462 tiles (plant 67 x 56 to the west), 28,719 entities, 1,244 machines, 563 nets all routed (534 belt, 29 fluid), 0 collisions, 0 connection errors, 0 underground pairing errors, one power network with every consumer covered. KPI table: [final_kpi.md](final_kpi.md). Picture: [final.png](final.png).
 
 ## Files
 
@@ -24,7 +26,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 Needs Python 3 with numpy and Pillow, g++ (Linux or WSL), and `v2/merged.json` (built by `v2/tools/build_merged.py`). From `v2/assembly/`:
 
 ```
-python3 assemble.py --out final           # about 10 s; --channel 8 --side-gap 4 are the defaults
+python3 assemble.py --out final           # about 10 s; --channel 8 --side-gap 3 are the defaults
 python3 kpi.py --out final
 python3 render.py final.json final_routes.json final.png 4
 ```

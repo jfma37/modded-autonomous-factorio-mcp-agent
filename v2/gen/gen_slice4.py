@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Layout generator, slice 4: the six recipes that need fluids or furnaces, 155 machines at 1.0 robot brain/s.
+"""Layout generator, slice 4: the six recipes that need fluids or furnaces, 164 machines, sized for 1.05 robot brains/s (line sheet --scale 1.05).
 
-  resin       27 x bob-assembling-machine-6   bob-resin-wood      wood belt in, resin belts out
-  synwood     26 x bob-chemical-plant-4       bob-synthetic-wood  heavy oil pipe in, wood belts out
-  plastic     32 x bob-chemical-plant-4       plastic-bar         petroleum gas + chlorine pipes in, plastic belts out
-  glass       20 x bob-electric-chemical-mixing-furnace-2  bob-glass   quartz belt in, glass belts out
-  nitride     27 x furnace-2                  bob-silicon-nitride silicon powder belt + nitrogen pipe in, nitride belts out
-  carbon      23 x furnace-2                  carbon              coal belt + water pipe in, carbon belts out
+  resin       29 x bob-assembling-machine-6   bob-resin-wood      wood belt in, resin belts out
+  synwood     27 x bob-chemical-plant-4       bob-synthetic-wood  heavy oil pipe in, wood belts out
+  plastic     34 x bob-chemical-plant-4       plastic-bar         petroleum gas + chlorine pipes in, plastic belts out
+  glass       21 x bob-electric-chemical-mixing-furnace-2  bob-glass   quartz belt in, glass belts out
+  nitride     29 x furnace-2                  bob-silicon-nitride silicon powder belt + nitrogen pipe in, nitride belts out
+  carbon      24 x furnace-2                  carbon              coal belt + water pipe in, carbon belts out
 
 Every block is built from pair blocks (two mirrored columns of 3x3 machines, pitch 3 tiles, all belts run south, inputs enter at the top edge, products leave at the bottom edge).
 Cell types (tile x inside one pair block):
@@ -18,7 +18,7 @@ Cell types (tile x inside one pair block):
          item in by a short fast inserter from belt 1, product by a long fast inserter over belt 1 onto belt 0
 Machine ports face the pipe zone (west column direction E, east column direction W). Product inserters alternate far and near lane.
 Usage: gen_slice4.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out slice4"""
-import argparse, json, math, sys
+import argparse, json, math, os, sys
 ap = argparse.ArgumentParser(); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
 ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='slice4'); ap.add_argument('--selftest', action='store_true', help='seed pipe defects and check that they are caught'); a = ap.parse_args()
 sys.path.insert(0, a.tesi_path)
@@ -32,12 +32,12 @@ BELT, POLE, FAST, LONG, PIPE, PTG = 'bob-ultimate-transport-belt', 'bob-medium-e
 N, E, S, W = 0, 4, 8, 12
 # machines per column of every pair block, chosen so that no belt carries more than 75 items/s and each block meets the line sheet need
 PLAN = {
-    'resin': dict(machine=AM6, recipe='bob-resin-wood', pairs=[(7, 7), (7, 6)]),
-    'synwood': dict(machine=PLANT, recipe='bob-synthetic-wood', pairs=[(7, 6), (7, 6)]),
-    'plastic': dict(machine=PLANT, recipe='plastic-bar', pairs=[(8, 8), (8, 8)]),
-    'glass': dict(machine=FURN, recipe='bob-glass', pairs=[(10, 10)]),
-    'nitride': dict(machine=FURN, recipe='bob-silicon-nitride', pairs=[(7, 7), (7, 6)]),
-    'carbon': dict(machine=FURN, recipe='carbon', pairs=[(6, 6), (6, 5)]),
+    'resin': dict(machine=AM6, recipe='bob-resin-wood', pairs=[(8, 7), (7, 7)]),
+    'synwood': dict(machine=PLANT, recipe='bob-synthetic-wood', pairs=[(7, 7), (7, 6)]),
+    'plastic': dict(machine=PLANT, recipe='plastic-bar', pairs=[(6, 6), (6, 6), (5, 5)]),
+    'glass': dict(machine=FURN, recipe='bob-glass', pairs=[(11, 10)]),
+    'nitride': dict(machine=FURN, recipe='bob-silicon-nitride', pairs=[(8, 7), (7, 7)]),
+    'carbon': dict(machine=FURN, recipe='carbon', pairs=[(6, 6), (6, 6)]),
 }
 
 
@@ -147,7 +147,8 @@ def mixed_block(machine, recipe, pairs):
 FLUID_MAIN = {'bob-silicon-nitride': 'bob-nitrogen', 'carbon': 'water'}
 BUILD = {'resin': belt_block, 'glass': belt_block, 'synwood': pipe1_block, 'plastic': pipe2_block, 'nitride': mixed_block, 'carbon': mixed_block}
 sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items); reach = load_wire_reach(a.all_items)
-need = {'resin': ('bob-resin-wood', 93.8), 'synwood': ('bob-synthetic-wood', 88.9), 'plastic': ('plastic-bar', 108.6), 'glass': ('bob-glass', 25.0), 'nitride': ('bob-silicon-nitride', 14.4), 'carbon': ('carbon', 45.4)}
+_ls = {r['recipe']: r['crafts_per_s'] for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'linesheet-v2.json')))['recipes']}
+need = {k: (r, _ls[r]) for k, r in {'resin': 'bob-resin-wood', 'synwood': 'bob-synthetic-wood', 'plastic': 'plastic-bar', 'glass': 'bob-glass', 'nitride': 'bob-silicon-nitride', 'carbon': 'carbon'}.items()}   # crafts/s at the design rate (line sheet)
 FLUID_IN = {'synwood': {'heavy-oil': 10}, 'plastic': {'petroleum-gas': 20, 'bob-chlorine': 10}, 'nitride': {'bob-nitrogen': 12.5}, 'carbon': {'water': 5}}
 ITEM_IN = {'resin': ('wood', 1), 'glass': ('bob-quartz', 1), 'nitride': ('bob-silicon-powder', 1), 'carbon': ('coal', 1)}
 
@@ -216,6 +217,11 @@ report = {}; allents = []; blocks = []
 for name, cfg in PLAN.items():
     machine, recipe = cfg['machine'], cfg['recipe']
     b, H = BUILD[name](machine, recipe, cfg['pairs'])
+    bot = {}                                                                  # pairs of unequal height: extend every belt column to the block bottom so all outputs leave at the bottom edge
+    for e in b.e:
+        if e['name'] == BELT: bot[e['position']['x']] = max(bot.get(e['position']['x'], -1), e['position']['y'])
+    for x, yb in sorted(bot.items()):
+        for y in range(int(yb + .5), H): b.add(BELT, x, y + .5, direction=S)
     ff = fluid_feed_check(b.e, b.feeds) if b.feeds else ([], 0)
     bp = pack(b.e, f'tesi v2 slice 4 {name}')
     bp['blueprint']['wires'] = wire_poles(bp, reach); e3 = validate_wires(bp, reach)      # copper wires: a script import does not connect poles by itself

@@ -4,6 +4,57 @@
   "recipe": "bob-resin-wood",
   "pairs": [
    [
+    8,
+    7
+   ],
+   [
+    7,
+    7
+   ]
+  ],
+  "machines": 29,
+  "bbox": [
+   26,
+   24
+  ],
+  "bbox_tiles": 624,
+  "machine_tiles": 261,
+  "tiles_per_machine": 21.52,
+  "crafts_per_s": 101.5,
+  "crafts_needed": 98.49,
+  "product_per_s": 101.5,
+  "belts": 144,
+  "fast_inserters": 58,
+  "long_inserters": 0,
+  "poles": 4,
+  "wires": 3,
+  "pipes": 0,
+  "pipe_to_ground": 0,
+  "machine_mw": 13.92,
+  "fluid_in_per_s": {},
+  "item_in_per_s": {
+   "wood": 101.5
+  },
+  "fluid_feed_errors": [],
+  "fluid_ports_checked": 0,
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "info": {
+   "belt_pieces": 144,
+   "belt_groups": 6,
+   "one_lane_fills": 0,
+   "open_belt_ends_out_of_blueprint": 6,
+   "pipe_networks_with_machines": 0,
+   "inserters": 58
+  }
+ },
+ "synwood": {
+  "machine": "bob-chemical-plant-4",
+  "recipe": "bob-synthetic-wood",
+  "pairs": [
+   [
     7,
     7
    ],
@@ -14,80 +65,29 @@
   ],
   "machines": 27,
   "bbox": [
-   26,
-   21
-  ],
-  "bbox_tiles": 546,
-  "machine_tiles": 243,
-  "tiles_per_machine": 20.22,
-  "crafts_per_s": 94.5,
-  "crafts_needed": 93.8,
-  "product_per_s": 94.5,
-  "belts": 126,
-  "fast_inserters": 54,
-  "long_inserters": 0,
-  "poles": 4,
-  "wires": 3,
-  "pipes": 0,
-  "pipe_to_ground": 0,
-  "machine_mw": 12.96,
-  "fluid_in_per_s": {},
-  "item_in_per_s": {
-   "wood": 94.5
-  },
-  "fluid_feed_errors": [],
-  "fluid_ports_checked": 0,
-  "validate_errors": [],
-  "power_errors": [],
-  "connect_errors": [],
-  "connect_warnings": [],
-  "info": {
-   "belt_pieces": 126,
-   "belt_groups": 6,
-   "one_lane_fills": 0,
-   "open_belt_ends_out_of_blueprint": 6,
-   "pipe_networks_with_machines": 0,
-   "inserters": 54
-  }
- },
- "synwood": {
-  "machine": "bob-chemical-plant-4",
-  "recipe": "bob-synthetic-wood",
-  "pairs": [
-   [
-    7,
-    6
-   ],
-   [
-    7,
-    6
-   ]
-  ],
-  "machines": 26,
-  "bbox": [
    22,
    21
   ],
   "bbox_tiles": 462,
-  "machine_tiles": 234,
-  "tiles_per_machine": 17.77,
-  "crafts_per_s": 91.0,
-  "crafts_needed": 88.9,
-  "product_per_s": 182.0,
+  "machine_tiles": 243,
+  "tiles_per_machine": 17.11,
+  "crafts_per_s": 94.5,
+  "crafts_needed": 93.345,
+  "product_per_s": 189.0,
   "belts": 84,
-  "fast_inserters": 26,
+  "fast_inserters": 27,
   "long_inserters": 0,
   "poles": 8,
   "wires": 7,
   "pipes": 42,
   "pipe_to_ground": 0,
-  "machine_mw": 12.48,
+  "machine_mw": 12.96,
   "fluid_in_per_s": {
-   "heavy-oil": 910.0
+   "heavy-oil": 945.0
   },
   "item_in_per_s": {},
   "fluid_feed_errors": [],
-  "fluid_ports_checked": 26,
+  "fluid_ports_checked": 27,
   "validate_errors": [],
   "power_errors": [],
   "connect_errors": [],
@@ -99,7 +99,7 @@
    "open_belt_ends_out_of_blueprint": 4,
    "pipe_networks_with_machines": 2,
    "longest_fluid_segment_tiles": 21,
-   "inserters": 26
+   "inserters": 27
   }
  },
  "plastic": {
@@ -107,52 +107,56 @@
   "recipe": "plastic-bar",
   "pairs": [
    [
-    8,
-    8
+    6,
+    6
    ],
    [
-    8,
-    8
+    6,
+    6
+   ],
+   [
+    5,
+    5
    ]
   ],
-  "machines": 32,
+  "machines": 34,
   "bbox": [
-   32,
-   25
+   48,
+   19
   ],
-  "bbox_tiles": 800,
-  "machine_tiles": 288,
-  "tiles_per_machine": 25.0,
-  "crafts_per_s": 112.0,
-  "crafts_needed": 108.6,
-  "product_per_s": 224.0,
-  "belts": 100,
-  "fast_inserters": 32,
+  "bbox_tiles": 912,
+  "machine_tiles": 306,
+  "tiles_per_machine": 26.82,
+  "crafts_per_s": 119.0,
+  "crafts_needed": 114.03,
+  "product_per_s": 238.0,
+  "belts": 114,
+  "fast_inserters": 34,
   "long_inserters": 0,
   "poles": 12,
   "wires": 11,
-  "pipes": 148,
-  "pipe_to_ground": 64,
-  "machine_mw": 15.36,
+  "pipes": 159,
+  "pipe_to_ground": 68,
+  "machine_mw": 16.32,
   "fluid_in_per_s": {
-   "petroleum-gas": 2240.0,
-   "bob-chlorine": 1120.0
+   "petroleum-gas": 2380.0,
+   "bob-chlorine": 1190.0
   },
   "item_in_per_s": {},
   "fluid_feed_errors": [],
-  "fluid_ports_checked": 64,
+  "fluid_ports_checked": 68,
   "validate_errors": [],
   "power_errors": [],
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
-   "belt_pieces": 100,
-   "belt_groups": 4,
+   "belt_pieces": 114,
+   "belt_groups": 6,
    "one_lane_fills": 0,
-   "open_belt_ends_out_of_blueprint": 4,
-   "pipe_networks_with_machines": 4,
-   "longest_fluid_segment_tiles": 25,
-   "inserters": 32
+   "open_belt_ends_out_of_blueprint": 6,
+   "pipe_networks_with_machines": 6,
+   "longest_fluid_segment_tiles": 19,
+   "inserters": 34
   }
  },
  "glass": {
@@ -160,32 +164,32 @@
   "recipe": "bob-glass",
   "pairs": [
    [
-    10,
+    11,
     10
    ]
   ],
-  "machines": 20,
+  "machines": 21,
   "bbox": [
    13,
-   30
+   33
   ],
-  "bbox_tiles": 390,
-  "machine_tiles": 180,
-  "tiles_per_machine": 19.5,
-  "crafts_per_s": 25.0,
-  "crafts_needed": 25.0,
-  "product_per_s": 25.0,
-  "belts": 90,
-  "fast_inserters": 40,
+  "bbox_tiles": 429,
+  "machine_tiles": 189,
+  "tiles_per_machine": 20.43,
+  "crafts_per_s": 26.25,
+  "crafts_needed": 26.25,
+  "product_per_s": 26.2,
+  "belts": 99,
+  "fast_inserters": 42,
   "long_inserters": 0,
   "poles": 3,
   "wires": 2,
   "pipes": 0,
   "pipe_to_ground": 0,
-  "machine_mw": 6.0,
+  "machine_mw": 6.3,
   "fluid_in_per_s": {},
   "item_in_per_s": {
-   "bob-quartz": 25.0
+   "bob-quartz": 26.2
   },
   "fluid_feed_errors": [],
   "fluid_ports_checked": 0,
@@ -194,12 +198,12 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
-   "belt_pieces": 90,
+   "belt_pieces": 99,
    "belt_groups": 3,
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 3,
    "pipe_networks_with_machines": 0,
-   "inserters": 40
+   "inserters": 42
   }
  },
  "nitride": {
@@ -207,53 +211,53 @@
   "recipe": "bob-silicon-nitride",
   "pairs": [
    [
-    7,
+    8,
     7
    ],
    [
     7,
-    6
+    7
    ]
   ],
-  "machines": 27,
+  "machines": 29,
   "bbox": [
    26,
-   21
+   24
   ],
-  "bbox_tiles": 546,
-  "machine_tiles": 243,
-  "tiles_per_machine": 20.22,
-  "crafts_per_s": 14.4,
-  "crafts_needed": 14.4,
-  "product_per_s": 14.4,
-  "belts": 168,
-  "fast_inserters": 27,
-  "long_inserters": 27,
-  "poles": 8,
-  "wires": 7,
-  "pipes": 42,
+  "bbox_tiles": 624,
+  "machine_tiles": 261,
+  "tiles_per_machine": 21.52,
+  "crafts_per_s": 15.47,
+  "crafts_needed": 15.12,
+  "product_per_s": 15.5,
+  "belts": 192,
+  "fast_inserters": 29,
+  "long_inserters": 29,
+  "poles": 10,
+  "wires": 9,
+  "pipes": 45,
   "pipe_to_ground": 0,
-  "machine_mw": 8.1,
+  "machine_mw": 8.7,
   "fluid_in_per_s": {
-   "bob-nitrogen": 180.0
+   "bob-nitrogen": 193.3
   },
   "item_in_per_s": {
-   "bob-silicon-powder": 14.4
+   "bob-silicon-powder": 15.5
   },
   "fluid_feed_errors": [],
-  "fluid_ports_checked": 27,
+  "fluid_ports_checked": 29,
   "validate_errors": [],
   "power_errors": [],
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
-   "belt_pieces": 168,
+   "belt_pieces": 192,
    "belt_groups": 8,
    "one_lane_fills": 0,
    "open_belt_ends_out_of_blueprint": 8,
    "pipe_networks_with_machines": 2,
-   "longest_fluid_segment_tiles": 21,
-   "inserters": 54
+   "longest_fluid_segment_tiles": 24,
+   "inserters": 58
   }
  },
  "carbon": {
@@ -266,36 +270,36 @@
    ],
    [
     6,
-    5
+    6
    ]
   ],
-  "machines": 23,
+  "machines": 24,
   "bbox": [
    26,
    18
   ],
   "bbox_tiles": 468,
-  "machine_tiles": 207,
-  "tiles_per_machine": 20.35,
-  "crafts_per_s": 46.0,
-  "crafts_needed": 45.4,
-  "product_per_s": 92.0,
+  "machine_tiles": 216,
+  "tiles_per_machine": 19.5,
+  "crafts_per_s": 48.0,
+  "crafts_needed": 47.67,
+  "product_per_s": 96.0,
   "belts": 144,
-  "fast_inserters": 23,
-  "long_inserters": 23,
+  "fast_inserters": 24,
+  "long_inserters": 24,
   "poles": 8,
   "wires": 7,
   "pipes": 36,
   "pipe_to_ground": 0,
-  "machine_mw": 6.9,
+  "machine_mw": 7.2,
   "fluid_in_per_s": {
-   "water": 230.0
+   "water": 240.0
   },
   "item_in_per_s": {
-   "coal": 46.0
+   "coal": 48.0
   },
   "fluid_feed_errors": [],
-  "fluid_ports_checked": 23,
+  "fluid_ports_checked": 24,
   "validate_errors": [],
   "power_errors": [],
   "connect_errors": [],
@@ -307,20 +311,20 @@
    "open_belt_ends_out_of_blueprint": 8,
    "pipe_networks_with_machines": 2,
    "longest_fluid_segment_tiles": 18,
-   "inserters": 46
+   "inserters": 48
   }
  },
  "_total": {
-  "machines": 155,
-  "bbox_tiles_sum": 3212,
-  "machine_tiles": 1395,
-  "machine_mw": 61.8,
-  "belts": 712,
-  "inserters": 252,
-  "poles": 43,
-  "wires": 41,
-  "whole_pole_networks": "43 poles form 2 separate networks (no wires between them)",
-  "pipes": 332,
+  "machines": 164,
+  "bbox_tiles_sum": 3519,
+  "machine_tiles": 1476,
+  "machine_mw": 65.4,
+  "belts": 777,
+  "inserters": 267,
+  "poles": 45,
+  "wires": 43,
+  "whole_pole_networks": "45 poles form 2 separate networks (no wires between them)",
+  "pipes": 350,
   "whole_errors": {
    "validate": [],
    "power": [],

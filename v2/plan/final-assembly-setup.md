@@ -1,6 +1,6 @@
 # Setting up the final assembly in the v2 world (plan for the session on the PC)
 
-Status: **first run done 2026-12-13** (setup and smoke test passed; whole-chain run 0.696 /s, limited by the resin distributor; results in `v2/measured/final/run.md`). Distributors rebuilt to pass the splitter simulation and the infinity pipe temperature fixed, so the procedure below is now a **rerun** (see "Rerun"). Original status: prepared, not run. It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
+Status: **third run done 2026-12-13 (0.947 /s); fourth run with about 5% spare machines prepared (section "Fourth run")**. Earlier: **first run done 2026-12-13** (setup and smoke test passed; whole-chain run 0.696 /s, limited by the resin distributor; results in `v2/measured/final/run.md`). Distributors rebuilt to pass the splitter simulation and the infinity pipe temperature fixed, so the procedure below is now a **rerun** (see "Rerun"). Original status: prepared, not run. It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
 
 Goal: bring the whole factory (`v2/assembly/final.txt`, one blueprint with the factory, the boundary sources and the 810 MW plant) into the v2 world, prove it was built exactly as designed, start the plant, and run a short smoke test. The 2 game hour whole-chain run is step 3 below and needs its own go-ahead (it can follow straight on if Joseph approves both).
 
@@ -30,6 +30,17 @@ The world now holds the first build (saved as `factorio-testworld-v2-final-assem
 - Step 4: import `v2\assembly\final.txt` as it is: the infinity pipes now carry each fluid's default temperature (25 degrees, water 15), no corrected copy needed. New numbers (after the packer re-rating as well): factory 311 x 442 tiles, 28,719 entities, 1,239 splitters (counts in `final_report.json`).
 - Step 8 and the run: Save as `factorio-testworld-v2-final-assembly-2`. Run unthrottled as before (game speed as high as UPS allows, windows in ticks).
 - Extra in step 3: for each of the 32 distributors, the delivered rate on each output belt against its demand (`v2\handover\handover.json`, `distributors[item].sim.delivered` is what the simulation expects).
+
+## Fourth run: about 5% spare machines (2026-12-13)
+
+Third run: 0.947 /s, with 15 recipes at exactly full load and no single cause left. Joseph chose (card, 2026-12-13) to size every recipe for 1.05 x the need: line sheet `--scale 1.05`, slices, hand-overs and assembly rebuilt. The world holds the third build (`factorio-testworld-v2-final-assembly-3`). Do steps 1 to 8 and step 3 again with these changes:
+- Step 1: Save as `factorio-testworld-v2-before-rerun-4` and a zip copy `backup-<date>-before-rerun-4.zip`.
+- Step 2: the only entities are the third build: remove them all (except characters), count before and after.
+- Step 3: the factory is now **339 x 445** tiles (x 0 to 338, y 0 to 444), whole blueprint x -73 to 338: generate chunks for x -100 to 370, y -30 to 480.
+- Step 4: import `v2\assembly\final.txt` (md5 in the commit message). **29,842 entities**, 1,306 machines (was 1,244), 967 splitters, 70 `ee-infinity-loader`, 33 `infinity-pipe`, 172 substations + 349 medium poles (one network). Robot brains now leave through the 2 `mdrn-ultimate-loader` at (105.5, 403.5) and (116.5, 403.5).
+- Expected per recipe: `v2\assembly\final_kpi.json` `recipes[]` (`crafts_need` is at 1.0 /s; every recipe has at least 5% spare capacity, `crafts_cap`).
+- Step 8 and the run: Save as `factorio-testworld-v2-final-assembly-4`. Unthrottled as before (windows in ticks), warm-up then 2 game hours, same gates, plus the 10-window minimum.
+- Report as in the third run (`v2\measured\final3\` scripts can be reused), into `v2\measured\final4\`. If the rate is below 0.995 /s, trace the shortest recipe back to its cause as in `final2\diag2`.
 
 ## Steps
 
