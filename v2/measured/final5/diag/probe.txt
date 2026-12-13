@@ -1,0 +1,60 @@
+dist_in 129 ctronic_components out1 -> ctronic-components i0 need 57.1 lanes/s [28.57, 28.57] occ [3.16, 3.3]
+dist_in 130 ctronic_components out12 -> ctronic-components i1 need 57.1 lanes/s [28.58, 28.57] occ [3.16, 3.13]
+dist_in 131 ctronic_components out15 -> ctronic-components i2 need 57.1 lanes/s None occ None
+dist_in 132 ctronic_components out26 -> ctronic-components i3 need 57.1 lanes/s [28.54, 28.58] occ [2.96, 3.02]
+dist_in 133 ctronic_components out29 -> ctronic-components i4 need 57.1 lanes/s [28.58, 28.57] occ [2.88, 3.0]
+dist_in 134 ctronic_components out40 -> ctronic-components i5 need 57.1 lanes/s [28.58, 28.58] occ [2.85, 3.02]
+dist_in 135 ctronic_components out43 -> ctronic-components i6 need 51.4 lanes/s [22.87, 28.55] occ [2.29, 2.84]
+dist_in 136 ctronic_components out54 -> ctronic-components i7 need 51.4 lanes/s [28.57, 22.87] occ [3.17, 2.6]
+dist_in 137 ctronic_components out57 -> ctronic-components i8 need 51.4 lanes/s [22.52, 28.54] occ [4.0, 3.45]
+dist_in 138 ctronic_components out68 -> ctronic-components i9 need 51.4 lanes/s [22.51, 22.87] occ [4.0, 2.57]
+dist_in 139 ctronic_components out71 -> ctronic-components i10 need 51.4 lanes/s [17.93, 20.77] occ [4.0, 4.0]
+dist_in 140 ctronic_components out82 -> ctronic-components i11 need 51.4 lanes/s None occ None
+dist_out_at_consumer 141 ctronic-components o0 -> :cp_advanced_board in7 need 67.2 lanes/s [31.2, 30.03] occ [3.3, 3.18]
+dist_out_at_consumer 142 ctronic-components o1 -> :cp_advanced_board in21 need 67.2 lanes/s [31.19, 30.02] occ [3.39, 3.28]
+dist_out_at_consumer 143 ctronic-components o2 -> :cp_advanced_board in35 need 67.2 lanes/s [34.14, 32.45] occ [3.67, 3.45]
+dist_out_at_consumer 144 ctronic-components o3 -> :cp_advanced_board in49 need 67.2 lanes/s [34.13, 32.42] occ [3.74, 3.54]
+dist_out_at_consumer 145 ctronic-components o4 -> p_processing_board in6 need 70.4 lanes/s [34.61, 35.82] occ [3.99, 3.87]
+dist_out_at_consumer 146 ctronic-components o5 -> p_processing_board in20 need 70.4 lanes/s [34.58, 35.81] occ [4.0, 3.79]
+dist_out_at_consumer 147 ctronic-components o6 -> p_processing_board in34 need 64.0 lanes/s [31.4, 32.58] occ [4.0, 4.0]
+dist_out_at_consumer 148 ctronic-components o7 -> p_processing_board in48 need 64.0 lanes/s [22.16, 29.58] occ [4.0, 4.0]
+dist_out_at_consumer 149 ctronic-components o8 -> pack9 Q need 28.35 lanes/s [0.56, 28.19] occ [4.0, 4.0]
+dist_out_at_consumer 150 ctronic-components o9 -> pack9 Q need 28.35 lanes/s [28.13, 0.68] occ [4.0, 4.0]
+dist_out_at_consumer 151 ctronic-components o10 -> pack9 Q need 28.35 lanes/s [0.84, 27.82] occ [4.0, 4.0]
+dist_out_at_consumer 152 ctronic-components o11 -> pack9 Q need 28.35 lanes/s [20.68, 0.35] occ [4.0, 4.0]
+dist_out_at_dist 141 ctronic-components o0 -> :cp_advanced_board in7 need 67.2 lanes/s [31.2, 30.03] occ [3.3, 3.18]
+dist_out_at_dist 142 ctronic-components o1 -> :cp_advanced_board in21 need 67.2 lanes/s [31.2, 30.02] occ [3.32, 3.26]
+dist_out_at_dist 143 ctronic-components o2 -> :cp_advanced_board in35 need 67.2 lanes/s [34.13, 32.41] occ [3.65, 3.54]
+dist_out_at_dist 144 ctronic-components o3 -> :cp_advanced_board in49 need 67.2 lanes/s [34.13, 32.42] occ [3.63, 3.5]
+dist_out_at_dist 145 ctronic-components o4 -> p_processing_board in6 need 70.4 lanes/s [34.61, 35.81] occ [3.98, 3.85]
+dist_out_at_dist 146 ctronic-components o5 -> p_processing_board in20 need 70.4 lanes/s [34.58, 35.8] occ [3.98, 3.88]
+dist_out_at_dist 147 ctronic-components o6 -> p_processing_board in34 need 64.0 lanes/s [31.4, 32.58] occ [4.0, 4.0]
+dist_out_at_dist 148 ctronic-components o7 -> p_processing_board in48 need 64.0 lanes/s [22.16, 29.57] occ [4.0, 4.0]
+dist_out_at_dist 149 ctronic-components o8 -> pack9 Q need 28.35 lanes/s [0.56, 28.19] occ [4.0, 4.0]
+dist_out_at_dist 150 ctronic-components o9 -> pack9 Q need 28.35 lanes/s [28.13, 0.68] occ [4.0, 4.0]
+dist_out_at_dist 151 ctronic-components o10 -> pack9 Q need 28.35 lanes/s [0.84, 27.81] occ [4.0, 4.0]
+dist_out_at_dist 152 ctronic-components o11 -> pack9 Q need 28.35 lanes/s [20.68, 0.35] occ [4.0, 4.0]
+maker_out 129 ctronic_components out1 -> ctronic-components i0 need 57.1 lanes/s [28.58, 28.58] occ [3.16, 3.02]
+maker_out 130 ctronic_components out12 -> ctronic-components i1 need 57.1 lanes/s [28.58, 28.54] occ [3.01, 2.97]
+maker_out 131 ctronic_components out15 -> ctronic-components i2 need 57.1 lanes/s None occ None
+maker_out 132 ctronic_components out26 -> ctronic-components i3 need 57.1 lanes/s [28.58, 28.54] occ [3.16, 2.97]
+maker_out 133 ctronic_components out29 -> ctronic-components i4 need 57.1 lanes/s [28.58, 28.57] occ [3.16, 3.16]
+maker_out 134 ctronic_components out40 -> ctronic-components i5 need 57.1 lanes/s [28.58, 28.58] occ [2.85, 3.02]
+maker_out 135 ctronic_components out43 -> ctronic-components i6 need 51.4 lanes/s [22.86, 28.55] occ [2.28, 2.96]
+maker_out 136 ctronic_components out54 -> ctronic-components i7 need 51.4 lanes/s [28.58, 22.83] occ [3.02, 2.42]
+maker_out 137 ctronic_components out57 -> ctronic-components i8 need 51.4 lanes/s [22.57, 28.58] occ [3.6, 3.02]
+maker_out 138 ctronic_components out68 -> ctronic-components i9 need 51.4 lanes/s [22.51, 22.87] occ [4.0, 2.57]
+maker_out 139 ctronic_components out71 -> ctronic-components i10 need 51.4 lanes/s [17.93, 20.77] occ [4.0, 4.0]
+maker_out 140 ctronic_components out82 -> ctronic-components i11 need 51.4 lanes/s None occ None
+bob-electronic-components 114 machines {'working': 95.2, 'full_output': 4.7, 'item_ingredient_shortage': 0.1}
+   in  fast-inserter {'waiting_for_space_in_destination': 76.1, 'working': 14.3, 'waiting_for_source_items': 9.6}
+   in  long-fast-inserter {'waiting_for_space_in_destination': 76.1, 'waiting_for_source_items': 14.3, 'working': 9.6}
+   out fast-inserter {'working': 44.4, 'waiting_for_source_items': 34.2, 'waiting_for_space_in_destination': 21.4}
+cp-advanced-circuit-board 84 machines {'working': 95.0, 'item_ingredient_shortage': 5.0}
+   in  long-fast-inserter {'waiting_for_space_in_destination': 57.3, 'waiting_for_source_items': 26.3, 'working': 16.4}
+   in  fast-inserter {'waiting_for_space_in_destination': 57.3, 'working': 22.0, 'waiting_for_source_items': 20.7}
+   out fast-inserter {'waiting_for_source_items': 69.3, 'working': 30.7}
+cp-processing-board 42 machines {'working': 95.5, 'full_output': 4.1, 'item_ingredient_shortage': 0.4}
+   in  long-fast-inserter {'waiting_for_space_in_destination': 49.4, 'working': 34.5, 'waiting_for_source_items': 16.2}
+   in  fast-inserter {'waiting_for_space_in_destination': 49.4, 'working': 28.0, 'waiting_for_source_items': 22.6}
+   out fast-inserter {'waiting_for_source_items': 63.9, 'working': 29.4, 'waiting_for_space_in_destination': 6.7}

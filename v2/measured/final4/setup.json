@@ -1,0 +1,119 @@
+{
+ "started": "2026-12-13 16:57:32",
+ "blueprint": "v2/assembly/final.txt as committed (884c49c, md5 270278151e40cdc76579a1aa52abc856)",
+ "backup": "factorio-testworld-v2-before-rerun-4 + backup-2026-12-13-before-rerun-4.zip",
+ "before": {
+  "nauvis": {
+   "bob-substation-4": 155,
+   "pipe": 1724,
+   "bob-steam-turbine-3": 90,
+   "pipe-to-ground": 718,
+   "bob-boiler-5": 90,
+   "infinity-pipe": 31,
+   "fast-inserter": 2490,
+   "bob-ultimate-transport-belt": 14109,
+   "bob-ultimate-underground-belt": 4492,
+   "ee-infinity-loader-chest": 68,
+   "ee-infinity-loader": 68,
+   "assembler-lamp": 1244,
+   "bob-assembling-machine-6": 158,
+   "bob-medium-electric-pole-4": 330,
+   "bob-electronics-machine-3": 918,
+   "bob-express-inserter": 215,
+   "long-bob-express-inserter": 103,
+   "long-fast-inserter": 1461,
+   "bob-copper-tungsten-pipe-to-ground": 156,
+   "bob-ultimate-splitter": 1239,
+   "bob-electric-chemical-mixing-furnace-2": 110,
+   "bob-chemical-plant-4": 58,
+   "mdrn-ultimate-loader": 2,
+   "void-chest": 2
+  }
+ },
+ "tick_start": 3522401,
+ "clear": {
+  "left": {},
+  "failed": {}
+ },
+ "after_chunkgen": {
+  "left": {},
+  "failed": {}
+ },
+ "ground": {
+  "tiles": {
+   "lab-dark-1": 119850,
+   "lab-dark-2": 119850
+  },
+  "water": 0,
+  "cliffs": 0,
+  "resources": 0,
+  "entities": 0
+ },
+ "build_attempts": [
+  {
+   "position": [
+    119.0,
+    194.0
+   ],
+   "ghosts": 29842,
+   "shift": [
+    -14,
+    -28.0
+   ]
+  },
+  {
+   "position": [
+    133.0,
+    222.0
+   ],
+   "ghosts": 29842,
+   "shift": [
+    0,
+    0.0
+   ]
+  }
+ ],
+ "import": {
+  "method": "build_blueprint(forced, raise_built) + revive(raise_revive)",
+  "position": [
+   133.0,
+   222.0
+  ],
+  "shift": [
+   0,
+   0
+  ],
+  "ghosts": 29842,
+  "revived": 29842,
+  "failed": []
+ },
+ "after": {
+  "nauvis": {
+   "bob-substation-4": 172,
+   "pipe": 1799,
+   "bob-steam-turbine-3": 90,
+   "pipe-to-ground": 750,
+   "bob-boiler-5": 90,
+   "infinity-pipe": 33,
+   "fast-inserter": 2603,
+   "bob-ultimate-transport-belt": 14970,
+   "bob-ultimate-underground-belt": 4590,
+   "ee-infinity-loader-chest": 70,
+   "ee-infinity-loader": 70,
+   "assembler-lamp": 1306,
+   "bob-assembling-machine-6": 165,
+   "bob-medium-electric-pole-4": 349,
+   "bob-electronics-machine-3": 964,
+   "bob-express-inserter": 223,
+   "long-bob-express-inserter": 108,
+   "long-fast-inserter": 1540,
+   "bob-copper-tungsten-pipe-to-ground": 178,
+   "bob-ultimate-splitter": 967,
+   "bob-electric-chemical-mixing-furnace-2": 116,
+   "mdrn-ultimate-loader": 2,
+   "void-chest": 2,
+   "bob-chemical-plant-4": 61
+  }
+ },
+ "tick_end": 3522401
+}

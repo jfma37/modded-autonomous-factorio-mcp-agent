@@ -1,0 +1,267 @@
+{
+ "bob-silicon-wafer": {
+  "n": 27360,
+  "short": 30,
+  "miss": {
+   "bob-silicon-plate": 30
+  }
+ },
+ "copper-cable": {
+  "n": 21120,
+  "short": 234,
+  "miss": {
+   "copper-plate": 234
+  }
+ },
+ "bob-tinned-copper-cable": {
+  "n": 8640,
+  "short": 47,
+  "miss": {
+   "bob-tin-plate": 36,
+   "copper-cable": 16
+  }
+ },
+ "bob-basic-electronic-components": {
+  "n": 23040,
+  "short": 60,
+  "miss": {
+   "bob-tinned-copper-cable": 49,
+   "carbon": 39
+  }
+ },
+ "bob-basic-circuit-board": {
+  "n": 6720,
+  "short": 140,
+  "miss": {
+   "copper-cable": 117,
+   "bob-wooden-board": 42
+  }
+ },
+ "cp-electronic-circuit-board": {
+  "n": 6720,
+  "short": 136,
+  "miss": {
+   "bob-basic-electronic-components": 135,
+   "bob-basic-circuit-board": 2,
+   "bob-solder": 1
+  }
+ },
+ "electronic-circuit": {
+  "n": 3360,
+  "short": 103,
+  "miss": {
+   "cp-electronic-circuit-board": 67,
+   "iron-plate": 82
+  }
+ },
+ "advanced-circuit": {
+  "n": 12240,
+  "short": 1145,
+  "miss": {
+   "cp-advanced-circuit-board": 1145
+  }
+ },
+ "bob-silicon-powder": {
+  "n": 5280,
+  "short": 4,
+  "miss": {
+   "bob-silicon-plate": 4
+  }
+ },
+ "bob-solder-alloy": {
+  "n": 10080,
+  "short": 78,
+  "miss": {
+   "copper-plate": 6,
+   "bob-tin-plate": 76,
+   "bob-silver-plate": 12
+  }
+ },
+ "bob-solder": {
+  "n": 8160,
+  "short": 203,
+  "miss": {
+   "bob-solder-alloy": 197,
+   "bob-resin": 10
+  }
+ },
+ "bob-circuit-board": {
+  "n": 20160,
+  "short": 10,
+  "miss": {
+   "bob-phenolic-board": 3,
+   "copper-plate": 7,
+   "bob-tin-plate": 7
+  }
+ },
+ "processing-unit": {
+  "n": 5040,
+  "short": 402,
+  "miss": {
+   "advanced-circuit": 402
+  }
+ },
+ "bob-advanced-processing-unit": {
+  "n": 1920,
+  "short": 203,
+  "miss": {
+   "processing-unit": 203
+  }
+ },
+ "bob-resin-wood": {
+  "n": 6960,
+  "short": 31,
+  "miss": {
+   "wood": 31
+  }
+ },
+ "bob-electronic-components": {
+  "n": 27360,
+  "short": 41,
+  "miss": {
+   "bob-tinned-copper-cable": 29,
+   "bob-silicon-wafer": 19,
+   "plastic-bar": 2
+  }
+ },
+ "bob-superior-circuit-board": {
+  "n": 10080,
+  "short": 4,
+  "miss": {
+   "copper-plate": 4,
+   "bob-silver-plate": 4,
+   "bob-fibreglass-board": 1
+  }
+ },
+ "cp-advanced-circuit-board": {
+  "n": 20160,
+  "short": 1670,
+  "miss": {
+   "bob-electronic-components": 1670
+  }
+ },
+ "bob-robot-brain-4": {
+  "n": 1440,
+  "short": 283,
+  "miss": {
+   "bob-advanced-processing-unit": 283
+  }
+ },
+ "bob-synthetic-wood": {
+  "n": 6480,
+  "short": 0,
+  "miss": {}
+ },
+ "plastic-bar": {
+  "n": 8160,
+  "short": 0,
+  "miss": {}
+ },
+ "bob-wooden-board": {
+  "n": 1680,
+  "short": 55,
+  "miss": {
+   "wood": 55
+  }
+ },
+ "bob-multi-layer-circuit-board": {
+  "n": 5760,
+  "short": 6,
+  "miss": {
+   "copper-plate": 6,
+   "bob-gold-plate": 6,
+   "bob-fibreglass-board": 1
+  }
+ },
+ "bob-module-case": {
+  "n": 720,
+  "short": 0,
+  "miss": {}
+ },
+ "bob-phenolic-board": {
+  "n": 1440,
+  "short": 95,
+  "miss": {
+   "bob-resin": 57,
+   "wood": 38
+  }
+ },
+ "cp-processing-board": {
+  "n": 10080,
+  "short": 487,
+  "miss": {
+   "bob-electronic-components": 477,
+   "bob-basic-electronic-components": 11,
+   "bob-superior-circuit-board": 3,
+   "bob-integrated-electronics": 5,
+   "bob-solder": 1
+  }
+ },
+ "bob-glass": {
+  "n": 5040,
+  "short": 3,
+  "miss": {
+   "bob-quartz": 3
+  }
+ },
+ "bob-silicon-nitride": {
+  "n": 6960,
+  "short": 6,
+  "miss": {
+   "bob-silicon-powder": 6
+  }
+ },
+ "bob-fibreglass-board": {
+  "n": 960,
+  "short": 38,
+  "miss": {
+   "bob-glass": 11,
+   "plastic-bar": 27
+  }
+ },
+ "bob-integrated-electronics": {
+  "n": 21360,
+  "short": 30,
+  "miss": {
+   "bob-tinned-copper-cable": 25,
+   "bob-silicon-wafer": 22,
+   "plastic-bar": 6
+  }
+ },
+ "carbon": {
+  "n": 5760,
+  "short": 47,
+  "miss": {
+   "coal": 47
+  }
+ },
+ "cp-advanced-processing-board": {
+  "n": 5760,
+  "short": 36,
+  "miss": {
+   "bob-solder": 6,
+   "bob-basic-electronic-components": 19,
+   "bob-electronic-components": 19,
+   "bob-integrated-electronics": 19,
+   "bob-processing-electronics": 15,
+   "bob-multi-layer-circuit-board": 2
+  }
+ },
+ "bob-gilded-copper-cable": {
+  "n": 960,
+  "short": 15,
+  "miss": {
+   "bob-gold-plate": 10,
+   "copper-cable": 9
+  }
+ },
+ "bob-processing-electronics": {
+  "n": 6480,
+  "short": 16,
+  "miss": {
+   "bob-gilded-copper-cable": 16,
+   "bob-silicon-wafer": 13,
+   "bob-silicon-nitride": 1
+  }
+ }
+}
