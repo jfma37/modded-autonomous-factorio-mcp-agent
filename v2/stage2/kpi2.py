@@ -144,6 +144,23 @@ def render(out, ents, R, rep, setup, sizes, ext, S=2):
         elif n in ('bob-ultimate-transport-belt', 'bob-ultimate-underground-belt'): d.rectangle(box, fill=(195, 205, 225))
         elif n == 'bob-substation-4': d.rectangle(box, fill=(220, 30, 30))
     import colorsys
+    # the factory's own routed belts and pipes (v2/assembly/final_routes.json), shifted to where the factory sits here
+    FR = json.load(open(os.path.join(V2, 'assembly', 'final_routes.json')))
+    fa = json.load(open(os.path.join(V2, 'assembly', 'final.json')))['blueprint']['entities']
+    key = lambda es: min((e['position']['x'], e['position']['y']) for e in es if e.get('recipe') == 'bob-robot-brain-4')
+    (ax, ay), (bx, by) = key(fa), key(ents); dx, dy = bx - ax, by - ay
+    fx, fy, fw, fh, _ = rep['place']['factory']
+    inside = lambda x, y: fx <= x + dx < fx + fw and fy <= y + dy < fy + fh    # the old wall feeds and plant links outside the box are gone
+    for k, path in FR['belts'].items():
+        col = tuple(int(255 * c) for c in colorsys.hsv_to_rgb((int(k) * 0.618) % 1, 0.85, 0.8))
+        for a, b in zip(path, path[1:]):
+            if inside(a[0], a[1]) and inside(b[0], b[1]):
+                d.line([P(a[0] + dx + .5, a[1] + dy + .5), P(b[0] + dx + .5, b[1] + dy + .5)], fill=col, width=1 if a[3] == 1 else S)
+    for k, pcs in FR['fluids'].items():
+        for (_, a, _), (_, b, _) in zip(pcs, pcs[1:]):
+            if inside(*a) and inside(*b): d.line([P(a[0] + dx + .5, a[1] + dy + .5), P(b[0] + dx + .5, b[1] + dy + .5)], fill=(40, 90, 230), width=1)
+    for bid, (ox, oy) in FR['place'].items():
+        if ':' in bid and not bid.startswith(('dist', 'pack')): d.text(P(ox + dx + 1, oy + dy + 1), bid.split(':')[1][:18], fill=(0, 0, 0))
     for k, path in R['belts'].items():
         col = tuple(int(255 * c) for c in colorsys.hsv_to_rgb((int(k) * 0.618) % 1, 0.85, 0.8))
         pts = [P(x + .5, y + .5) for x, y, dd, kd in path]
