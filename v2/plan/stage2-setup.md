@@ -18,11 +18,11 @@ Goal of the game test: the same factory, but fed from the ground instead of from
 
 ## World preparation (new, before the import)
 
-`v2/stage2/final_s2_setup.json` lists the ground the blueprint expects, in blueprint coordinates. The v2 world is a flat test area; stage 2 reaches about 540 tiles further east and 460 further south, so the terrain must be made first.
+`v2/stage2/final_s2_setup.json` lists the ground the blueprint expects, in blueprint coordinates. The v2 world is the flat Editor Extensions scenario, so only the sources need painting.
 
 1. **State and backup.** v2 server up (`agent\tools\v2-start-server.cmd`), the old world never touched. Plain save, then Save as `factorio-testworld-v2-before-stage2` and a zip copy `backup-<date>-before-stage2.zip`. The world holds `...-final-assembly-5` as the factory reference.
-2. **Chunks.** Generate x -20 to 580, y -20 to 930 (`request_to_generate_chunks` + `force_generate_chunk_requests`).
-3. **Flatten.** In that rectangle: destroy cliffs, trees, rocks and natural resources; set every tile to one buildable tile (`grass-1` or the tile the factory stands on); count water, cliffs and resources afterwards, expected 0 each.
+2. **Chunks.** Generate x -20 to 580, y -20 to 930 (`request_to_generate_chunks` + `force_generate_chunk_requests`). The world is the Editor Extensions scenario, which is already completely flat with no obstructions (Joseph, 2026-12-13), so no flattening is needed.
+3. **Check only.** Count water, cliffs, trees and resources in that rectangle; expected 0 each. Report anything else instead of removing it.
 4. **Clear the surface** of every entity except characters (the factory of run 5 is replaced by the factory inside the stage 2 blueprint). Count entities by name before and after.
 5. **Paint the sources** from `final_s2_setup.json`:
    - 10 ore areas along the north edge (y 3 to 8): one `creative-mod_infinite-*` resource entity per tile, 8,000 per tile (the infinite variants of Editor Extensions). Verify each prototype name exists in the game before painting.
@@ -67,7 +67,7 @@ Expect several rounds: the factory needed five runs.
 | Script | Does |
 |---|---|
 | `common.py` | RCON helpers (copy of final5, port 27016, password file never copied) |
-| `world.py` | Backup check, chunks, flatten, clear, paint ore, oil and water, count |
+| `world.py` | Backup check, chunks, terrain check, clear, paint ore, oil and water, count |
 | `import_bp.py` | Import in pieces, shift check, modules, wire check |
 | `fidelity.py` | Checks against `final_s2.json` |
 | `bootstrap.py` | Coal into the 270 boilers, report |
