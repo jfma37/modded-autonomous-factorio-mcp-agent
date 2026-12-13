@@ -62,7 +62,9 @@ Same as step 3 of `final-assembly-setup.md`: warm up until a 60 s window reaches
 
 Expect several rounds: the factory needed five runs.
 
-## Scripts to write (in `v2/stage2/game/`, copied from `v2/measured/final5/` where possible)
+## Scripts (written, in `v2/stage2/game/`, adapted from `v2/measured/final5/`; not yet run in the game)
+
+Order: `world.py`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py`, then `run.py`. Results go to `v2/measured/stage2/`. Ore areas are half-open `[x0,y0,x1,y1)`; `world.py` stops if the terrain is not clean.
 
 | Script | Does |
 |---|---|
@@ -71,7 +73,7 @@ Expect several rounds: the factory needed five runs.
 | `import_bp.py` | Import in pieces, shift check, modules, wire check |
 | `fidelity.py` | Checks against `final_s2.json` |
 | `bootstrap.py` | Coal into the 270 boilers, report |
-| `smoke.py`, `run.py` | Samplers (ore lane rates, coal, long pipes, power per plant, recipes) |
+| `sampler.py`, `smoke.py`, `run.py` | Samplers (ore lane rates, coal, long pipes, power per plant, recipes) |
 
 ## Rules
 
