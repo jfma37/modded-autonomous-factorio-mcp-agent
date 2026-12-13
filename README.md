@@ -1,198 +1,511 @@
-# Factorio AI Automation: Bob's robot brain 4
+# Factorio Supply Chain Optimisation: Bob's Robot Brain 4 at 1.0 /s
 
-A modded Factorio 2.1 factory used as a small, fully measurable model of a manufacturing supply chain. The target is `bob-robot-brain-4` at 1/s. Step 1, one module at 0.2/s built from the project owner's blueprints, is reached (0.22/s measured). Step 2 is a second, separate test world designed from scratch for 1.0/s; it is an offline design so far ([v2/](v2/README.md)).
+**UNINETTUNO, Management Engineering thesis (Logistics and Economics).** A modded Factorio 2.1 factory is used as a fully observable model of a multi-tier manufacturing supply chain. The aim is to design, validate, deploy and measure a production network that delivers **1.0 `bob-robot-brain-4` per second**. The design is judged on four KPIs: footprint (tiles²), belt and pipe length, power per unit of output (MW per unit/s), and machine idle time.
 
-This page covers both worlds: the status, method and results of the first world follow below, and the [v2 test world](#v2-test-world) has its own section (the same text is in [v2/README.md](v2/README.md), which is what GitHub shows when you open the `v2` folder).
+| Headline KPI | Value | Source |
+|---|---|---|
+| Measured throughput, boundary-fed factory (third production run) | **0.947 /s** (94.7% of target over 2 game hours) | [v2/measured/final3/run.md](v2/measured/final3/run.md) |
+| Factory size (current build, 5% capacity buffer) | 339 x 445 = 150,855 tiles, 1,306 machines, 29,842 entities | [v2/assembly/final_kpi.md](v2/assembly/final_kpi.md) |
+| Factory power, measured | 498 MW at 0.947 /s, about 526 MW per robot brain/s | [v2/measured/final3/run.md](v2/measured/final3/run.md) |
+| Full network from ore, water and oil (offline design) | 553 x 900 = 497,700 tiles, 3,299 production machines, about 1,840 MW, 0 validation errors | [v2/stage2/final_s2_kpi.md](v2/stage2/final_s2_kpi.md) |
+| First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
-## Status
+---
 
-| Stage | State |
-|---|---|
-| Recipe and demand analysis for one 0.2/s module | Done, calculated ([analysis](analysis/upstream-analysis.md)) |
-| Smelting (12) and chemical (28) blueprints | Built and measured, each on its own ([milestones](milestones/TIMELINE.md)) |
-| Connections from the resource arrays to the smelting and chemical blocks | Built (all 34 ore and 5 fluid inputs, see below) |
-| Connections between the smelting and chemical blocks themselves | Built and re-laid as tidy lanes and streets (belts, splitters, pipes and pumps replace the temporary sources; surplus co-products keep a drain, see [plan and layout](analysis/connection-plan.md)) |
-| Real resource extraction (mining, pumping) | Built and measured: 11 ore arrays (792 drills), water (192 pumps) and crude oil (64 pumpjacks) feed all 34 ore and 5 fluid inputs ([milestone 41](milestones/41-resource-gathering/kpi.md), [method](blueprints/resource-gathering/README.md)) |
-| Component blueprints and final assembly | Built, routed and fixed: the 26 component blueprints are placed and linked; 57 defects in the component book (a missing belt, wrong drops, 52 outputs on one lane only, side-loads) were found by the validator and the ratio audit and fixed ([changes](blueprints/components/CHANGELOG-fixed-book.md), [routing](analysis/component-routing-plan.md)) |
-| One module at 0.2/s, end to end | Reached: robot brain 4 at 0.22/s (110%) over two game hours after milestone 93, on a real 810 MW coal plant (523 MW average, no brownouts) ([report](analysis/blueprint-modifications-2026-12-11.md), [milestones](milestones/TIMELINE.md)) |
-| 1.0/s by copying the module | Assessed, not built: 27% of the blocks and 24% of the machines would exist ([assessment](analysis/factory-completion-assessment.md)) |
-| New test world v2, designed from scratch for 1.0/s | Offline design in progress: chain, line sheet, validator, measurements, floorplan and build slices 1a to 4 (480 of 1,240 machines) done and validated; slice 3 (wafers) passed its game test at 615 /s, the other slices are not imported yet ([section below](#v2-test-world)) |
+## 1. Project overview
 
-Raw inputs (ores, water, crude oil) come from real mining and pumping arrays on infinite patches, the intermediate products travel between the blocks, and the component blueprints feed robot brain 4. Surplus co-products still end in void sinks and drains. Since milestone 89 the rates are measured on the connected chain, not only per block.
+### 1.1 Summary
 
-Totals for the 40 upstream blocks (milestone 41): 678 production machines, 1,215 inserters, 3,058 belt entities, 2,638 pipe and pump entities, 22,644 tiles² (sum of each block's bounding box) and 597 MW rated maximum power. Whole factory at 0.2/s (census of 2026-12-11): 79 blocks, 964 production machines, 1,048 extraction machines and 63,857 entities.
+The project treats a factory game as a manufacturing and logistics laboratory:
 
-<!-- v2-readme:start (generated from v2/README.md by v2/tools/sync_readme.py, do not edit between the markers) -->
-## v2 test world
+- **Recipes** are bill-of-materials (BOM) entries.
+- **Machines** are work centres with fixed cycle times.
+- **Belts and pipes** are transport links with hard capacities.
+- **Inserters** are material handling with a measured service rate.
+- **Power** is a shared utility with a hard ceiling.
 
-*A new test world designed from scratch for 1.0 robot brain 4/s*
+Unlike a real plant, the system is deterministic and fully instrumented. Every throughput, utilisation and energy figure can be read directly, so design decisions are tested against measured outcomes rather than estimates.
 
-The first world (milestones 1 to 93) copies the project owner's blueprints and reaches 0.22/s for one module. v2 asks a different question: what is the best layout for 1.0/s when the factory is designed from the recipe table, with plates, wafer inputs and fluids supplied at a boundary wall, and judged on footprint, belt and pipe length, power and idle machines? It runs in its own world, `factorio-testworld-v2`, which never touches the first one. Everything is designed and validated offline first, then tested in the game slice by slice with test harnesses (infinite sources and sinks).
+The work ran in two phases:
 
-Step table and decisions: [plan/new-testworld-foundation.md](v2/plan/new-testworld-foundation.md). Current layout and numbers: [plan/floorplan-reconciled-v3.md](v2/plan/floorplan-reconciled-v3.md).
+1. **Baseline: first test world (`factorio-testworld`).** The project owner's existing blueprints for one 0.2 /s module were built, connected to real mining and pumping, and measured block by block. The module reached 0.22 /s. This phase produced the reference data that the second phase relies on: the item export, measured machine and handling rates, and a catalogue of design defects.
+2. **Greenfield design: second test world (`factorio-testworld-v2`).**
+   - A factory for 1.0 /s was designed from the recipe table.
+   - It was generated as blueprints by code and validated offline with zero errors.
+   - It was then deployed into a separate world and measured.
+   - A second stage replaces the boundary supply with real extraction and primary processing.
 
-### Where it stands
+The governing rules:
 
-| Step | State |
-|---|---|
-| Chain at 1.0/s from the registry | 1,237 machines (913 electronics machine 3, 156 assembling machine 6, 110 mixing furnaces, 58 chemical plants), 6,568 machine tiles, 464 MW machine power, 19 boundary items. [data/](v2/data/) |
-| Line sheet and port budget | Done: machines per recipe, belts and inserters per port. [data/linesheet-v2.md](v2/data/linesheet-v2.md), [data/budget-v2.md](v2/data/budget-v2.md) |
-| Connectivity validator | Done: [agent/tesi/connect.py](agent/tesi/connect.py), [docs](agent/docs/connect-validator.md) |
-| In-game measurements (inserters, loaders, power plant, pipes) | Done on the PC, factual results in [measured/](v2/measured/) |
-| Floorplan and boundary wall | Done offline: 18 blocks in 3 columns, wall in an inner gap, 270 x 233 = 62,910 tiles with every block at its real generated size. Wall: 35 item belts and 12 fluid lines. [floorplan/](v2/floorplan/), [gen/wall_v3.txt](v2/gen/wall_v3.txt) |
-| Build slices, generated and validated (0 errors) | All 8: 1a tinned copper cable, 1b plain and gilded cable, 2 solder, 3 silicon powder and wafers (**tested in the game: 615 wafers /s, [results](v2/measured/slice3/results.md)**), 4 resin, synthetic wood, plastic, glass, silicon nitride, carbon, 5 components (310 machines), 6 boards (353), 7 circuits and processing units (89), 8 robot brain and module case (8). 1,244 machines at 1.0 /s (exact need 1,237; the rest are whole cells and pairs); since 2026-12-13 sized for 1.05 /s (about 5% spare): 1,306 machines. [gen/](v2/gen/) |
-| Hand-overs between slices | Designed offline: 32 splitter distributors (max-flow checked) and 13 kinds of lane packers for the 46 two-item belts. [handover/handover-plan.md](v2/handover/handover-plan.md) |
-| Game tests of every slice | **Passed 2026-12-12**: all 33 recipes of slices 1a to 8 at or above need in ten 60 s windows, robot brain 4 at 1.00 /s, 16,352 entities imported without a difference, about 486 MW. All 26 lane packer lanes pass (packer 5 first failed because one test sink, a loader into a void chest, takes only about 58 /s; with two sinks it gives 30.7 /s per lane). Pipe lines: 320 tiles per axis, then a `bob-pump-4`. [measured/slices/results.md](v2/measured/slices/results.md) |
-| Final assembly | **Done offline 2026-12-12**: all 26 blocks, 32 distributors, 46 lane packers, boundary sources, 810 MW plant and poles in one blueprint, 563 nets routed (534 belts, 29 pipes), 0 collisions, 0 connection errors, one power network. Factory 311 x 442 = 137,462 tiles, 28,719 entities, 1,244 machines, about 534 MW. Whole-chain runs: 0.696 /s (resin distributor), then 0.923 /s after rebuilding the distributors to pass a splitter simulation (lane packer 7 too slow); packers re-rated at 7.5 /s per fast inserter: 0.947 /s. Rebuilt 2026-12-13 with about 5% spare machines (every recipe sized for 1.05 /s): factory 339 x 445 = 150,855 tiles, 29,842 entities, 1,306 machines, 967 splitters, 0 errors; fourth run pending. [assembly/](v2/assembly/), KPI [assembly/final_kpi.md](v2/assembly/final_kpi.md) |
-| Setup in the v2 world, whole-chain run | **First run 2026-12-13**: built exactly (all entities, one power network), smoke test passed, 2 game hours at 1,379 UPS: **0.696 robot brains /s**, limited by the resin distributor. Distributors rebuilt to pass a splitter simulation: **0.923 /s** in the second run, limited by lane packer 7 (fast inserters reach about 8.5 /s belt to belt in the factory); packers re-rated at 7.5 /s: **0.947 /s** in the third run (most recipes at 94 to 95% of need, no single bottleneck left). Results [measured/final3/run.md](v2/measured/final3/run.md). Now rebuilt with about 5% spare machines (every recipe sized for 1.05 /s: 1,306 machines, 339 x 445 tiles, 0 errors); fourth run pending. Stage 2 sizing (extraction from infinite patches): [extraction/size.md](v2/extraction/size.md). [plan/final-assembly-setup.md](v2/plan/final-assembly-setup.md) |
-| Stage 2: supply from ore, water and oil | **Done offline 2026-12-13**: the factory unchanged, its wall sources replaced by 10 infinite ore fields (78 `bob-mining-drill-4`, 8 super speed modules each), 5 `bob-pumpjack-3`, 28 offshore pumps, 1,993 max tier processing machines from a linear program and 3 coal-fired steam plants; ore fields on the north edge, processing bands, factory south, plants west. 553 x 900 = 497,700 tiles, 64,948 entities, about 1,840 MW, 0 errors in every check. Not built in the game yet. [stage2/README.md](v2/stage2/README.md), KPI [stage2/final_s2_kpi.md](v2/stage2/final_s2_kpi.md) |
-| Optimisation, export | Not started |
+- Machines are restricted to the max-tier entities the owner verified.
+- Prototype names and ratios are never guessed: everything is checked against the game's own data export.
+- Every design passes an automated validation gate before it is exported or built.
 
-### Folders
+### 1.2 Real-world applications
 
-| Folder | What is in it |
-|---|---|
-| `data/` | Registry, line sheet and port budget for the chain (JSON and readable tables) |
-| `tools/` | `build_merged.py` (item export to the prototype table the generators read), `linesheet.py`, `budget.py`, `add_wires.py` (adds the copper pole wires to a finished blueprint; a script import does not connect poles) |
-| `plan/` | Step table, floorplan write-ups (v3 is current, `floorplan-blocks-v2.md` is the first estimate, `floorplan-and-wall-v2.md` is the strip floorplan from the measuring session), token plan |
-| `floorplan/` | Block floorplan search (`floorplan.py`), strip construction (`strips.py`), block areas (`areas.py`), pictures and tables |
-| `gen/` | Blueprint generators and their outputs: build slices (`gen_*_slice*.py` for 1 to 4, `gen_slices.py` + `celllib.py` for 5 to 8), test harnesses (`harness.py` + `harnesslib.py`, `*_harness.txt`), boundary wall (`gen_wall.py`), power plant feed (`gen_plant.py`), each with a `.txt` importable string, `.json`, validation report and KPI file; `test_expect.py` writes the expected game test numbers |
-| `assembly/` | Final assembly: placement, belt and pipe router, power, checks, KPI table and picture; the whole factory as `final.json` and `final.txt` |
-| `extraction/` | Stage 2 sizing and the recipe plan by linear program (`lp.py` -> `lp.md`) |
-| `stage2/` | Stage 2 blocks, assembly with the factory, checks, KPI table and picture (`final_s2.*`) |
-| `handover/` | Item flows between slices (`flows.py`), splitter distributors checked by a splitter simulation (`splitsim.py`) and lane packers (`gen_handover.py`, modules in `modules/`), lane packer test harness (`pack_harness.py`) |
-| `measured/` | Measurements taken in the game (inserter and loader rates, power plant, pipe tests), the scripts that took them, and the strip floorplan of the measuring session |
-| `token-tools/` | Small tools and rules to keep the cost of long sessions down |
-
-### Rebuilding
-
-From the repo root, with Python 3 and the repo's `data/all-items.json`:
-
-```
-python v2/tools/build_merged.py data/all-items.json v2/merged.json      # not committed
-cd v2/tools
-python linesheet.py ../data/registry-v2.json ../merged.json --out ../data/linesheet-v2
-python budget.py ../data/linesheet-v2.json ../data/registry-v2.json ../merged.json --out ../data/budget-v2
-cd ../gen
-python gen_wafer_slice.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent --out wafer_slice
-python gen_slices.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent             # slices 5 to 8 + harnesses (--selftest: 9 seeded defects)
-cd ../handover
-python gen_handover.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent
-```
-
-The other generators take the same arguments (their usage line is at the top of each file). The floorplan rebuild commands are in [plan/floorplan-reconciled-v3.md](v2/plan/floorplan-reconciled-v3.md). All generated files in `data/`, `floorplan/` and `gen/` were rebuilt from this layout and came out identical (the `params` field of the data files records the command line; `flows.py` now sorts its items so repeated runs agree).
-
-Notes: `floorplan/floorplan-v2-explained.html` is a frozen picture of the first estimate; `render_explained.py --tag v3` produces the current one and writes the PNG through Playwright. `measured/scripts/` write their scratch files next to themselves and read the RCON password from the repo root, which is not committed.
-<!-- v2-readme:end -->
-
-## How the process works
-
-The blueprint designs and machine ratios are the project owner's. An AI agent (Claude) reads them, calculates, builds and measures them, and records the results.
-
-1. **Data.** The game's own recipes and entity sizes are exported to `data/all-items.json`, so no name or ratio is guessed.
-2. **Read.** Blueprint strings are decoded into JSON: machines, recipes, belts, pipes, inserter pickup and drop vectors.
-3. **Calculate.** Output and input rates per blueprint, then the demand of the whole chain.
-4. **Validate offline.** Python scripts check unknown entities, overlaps, inserter endpoints and loader orientation, and (connectivity validator) belt, pipe and inserter connections, power coverage and inserter capacity against the recipe need ([details](agent/docs/connect-validator.md)).
-5. **Build.** A small bridge mod places the blueprint in one headless test world, controlled over a local connection (RCON).
-6. **Measure and accept.** After 120 s of game time to warm up, finished crafts are counted over a 60 s window. The block is accepted only if it is fully powered, has no validator errors and reaches its target (0.5% tolerance).
-7. **Record.** The world is saved under the blueprint's name, and the blueprint plus its KPIs are committed to `milestones/`.
-
-## The calculations
-
-**Capacity of one block**
-
-```
-rate = machines × crafting speed ÷ recipe time × output per craft × (1 + productivity)
-```
-
-Iron plates: 28 furnaces × 4 ÷ 3.2 s × 1 = **35.0/s**. Measured: 34.99/s.
-
-**Demand through the chain.** An item's total demand is what the components take directly plus what other upstream steps consume. This is a bill-of-materials explosion, as in material requirements planning (MRP). Tin plates are needed at 67.6/s directly, but solder plate production also uses tin, so the real figure is 85.6/s.
-
-**Blocks needed and utilisation**
-
-```
-copies needed = total demand ÷ capacity of one block     (build: rounded up)
-```
-
-For copper plates from ore, one module needs 0.73 of a block, so one block runs at 73%. Five modules need 3.66, so four blocks. Rounding up once for the whole factory can need fewer blocks than rounding up in each module.
-
-**Transport capacity.** A line's output is the smaller of what its machines make and what its belts carry. One Ultimate belt carries 75 items/s:
-
-| Block | Machine capacity | Measured | What it shows |
+| In this project | Supply chain and operations | Operations research | Business intelligence and DevOps |
 |---|---|---|---|
-| Copper plates from ore | 172.5/s | 172.7/s | Output is split over several belts |
-| Solder plates | 75.4/s | 70.8/s | One output belt; the last furnaces wait |
-| Salt | 96.0/s | 74.8/s | One output belt caps the block |
+| Recipe chain and total demand | Material requirements planning (MRP), BOM explosion, sourcing | Input-output (Leontief) models, network flow | Demand drill-down per material, data lineage |
+| Machines per recipe, 5% capacity buffer | Capacity planning, line balancing, takt rate | Integer programming (whole machines) | Utilisation dashboards, planned versus actual |
+| Belt, lane and inserter limits | Conveyor, dock and fleet capacity, material handling | Bottleneck analysis, theory of constraints | Constraint alerts, exception reporting |
+| Splitter distributors, lane packers | Cross-docking, sortation, kitting | Max-flow and discrete flow simulation | Flow monitoring |
+| Stage 2 recipe plan (linear program) | Make-or-buy, product mix, by-product valorisation | Linear programming (HiGHS solver) | Scenario comparison, cost per unit |
+| Floorplan and routing | Facility layout, intralogistics design | Facility layout problem, routing with negotiated congestion | Space and energy KPIs |
+| Offline validation, then game test | Production ramp-up, factory and site acceptance tests (FAT/SAT) | Simulation-based validation | CI quality gates, regression tests |
+| Measured runs in 60 s windows | Overall equipment effectiveness (OEE) style monitoring | Statistical process control | Time-series KPIs, single source of truth |
 
-For these last two, the acceptance target was set to what the design delivers, not to machine capacity. Solder plates still cover the 49.4/s one module needs, and salt is needed at about 0.44 of a block.
+**Limits of the analogy.** The game has none of the following:
 
-## Lessons so far
+- breakdowns or quality losses;
+- demand uncertainty or lead-time variability;
+- inventory holding cost or prices.
 
-- **Capacity on paper is not throughput.** By machine count, salt should make 96/s; the measurement showed 74.8/s. The constraint was transport, not production.
-- **Measure, do not only calculate.** Most blocks matched the calculation within 1%, which is what makes the exceptions informative.
-- **Demand is more than the final recipe.** Intermediate steps consume each other's output, and some by-products feed other processes (cobalt oxide from copper smelting goes into sodium cobaltate), so the chain is a network rather than a tree.
-- **Utilisation differs widely.** For one module it ranges from about 2% (hydrogen peroxide) to 100% (copper from oxide), so copying a whole module five times is simple but not the cheapest plan.
-- **Power and space are real constraints.** Electrolysis blocks use far more power per machine than smelting; water electrolysis alone is rated near 100 MW.
-- **Verified names and data matter.** In-game names differ from internal IDs (Solder plate is `bob-solder-alloy`), and one wrong assumption can send a calculation to the wrong recipe.
-- **Make progress reproducible.** A named save and a committed KPI record per block give a timeline that can be checked later.
-- **Inserters, not machines, set the limit.** In the component area the machines were sized for 0.2/s, but a tinned cable machine needs 24 cable/s and one fast inserter moves about 12/s from a belt. The inserter rates are now measured per type ([v2/measured](v2/measured/measurements-v2.json)) and the validator checks every machine port against them.
-- **Lanes matter.** An output dropped on one lane only caps a belt at half its rate, and two items on one lane of a shared belt can deadlock it. Both were found in the component area.
-- **One wrong setting can starve a chain.** An oxygen drain set to level 50 (read by the game as 5000%) let the tanks fill over hours and stopped nitrogen, ammonia and finally the silicon chain. Only a long measurement found it.
+Test inputs can also be unlimited. The results show the structure of a problem and the relative value of design choices, not figures that transfer directly to a real plant.
 
-## Real-world applications
+### 1.3 Repository structure
 
-| In this project | Supply chain and operations | Operations research | Business intelligence |
-|---|---|---|---|
-| Recipe chain and total demand | MRP, bill of materials, sourcing | Input-output models, network flows | Demand drill-down per material |
-| Copies needed per block | Capacity planning, number of lines or shifts | Integer programming (whole machines) | Utilisation per resource |
-| Belt-limited blocks | Dock, conveyor or fleet constraints | Bottleneck analysis, theory of constraints | Planned versus actual alerts |
-| Ore versus oxide copper routes | Make-or-buy, alternative suppliers | Linear programming over the product mix | Scenario comparison |
-| Footprint, belt length, power | Facility layout, intralogistics, energy cost | Facility layout and multi-objective optimisation | Cost per unit of output |
-| Gate before a milestone | Production ramp-up and acceptance testing | Simulation-based validation | One trusted source of KPIs |
+| Folder | Purpose | Key files |
+|---|---|---|
+| `agent/` | Execution layer: game bridge, MCP server, validators, tests | See the list below this table |
+| `blueprints/` | Owner's source blueprints, original and corrected | Components book, smelting and chemicals books, 810 MW steam plant, resource-gathering arrays, each with a CHANGELOG of fixes |
+| `data/` | Master data | `all-items.json` (complete export of recipes, items and entity prototypes from the modded game), its index, the Factory Planner export |
+| `analysis/` | First-world engineering reports | Upstream demand analysis, connection plan, component routing plan, completion assessment, blueprint modification report |
+| `milestones/` | First-world release records, one folder per accepted block | Blueprint string, JSON and KPI file per block; `TIMELINE.md` |
+| `v2/` | Second world: the greenfield design | Index in [v2/README.md](v2/README.md) |
+| `v2/data/` | Planning data | `registry-v2.json` (chain), `linesheet-v2.*` (machines per recipe), `budget-v2.*` (belts and inserters per port) |
+| `v2/tools/` | Planning tools | `build_merged.py` (prototype table), `linesheet.py`, `budget.py`, `add_wires.py`, `calc_tables.py` (writes section 3 of this page) |
+| `v2/plan/` | Design documents | Step table, floorplans, game test plans, setup procedures, `calculations.md` |
+| `v2/floorplan/` | Block layout search | `floorplan.py`, `strips.py`, `areas.py`, pictures |
+| `v2/gen/` | Blueprint generators (blueprints as code) | Build slices 1 to 8, test harnesses, boundary wall, power plant. Each output comes as a `.txt` importable string, `.json`, validation report and KPI file. |
+| `v2/handover/` | Material flow between slices | `flows.py`, `distlib.py` and `gen_handover.py` (splitter distributors, lane packers), `splitsim.py` + `splitsim.c` (belt and splitter simulator) |
+| `v2/assembly/` | Factory integration | `place.py`, `router.cpp` (A* belt router with negotiated congestion), `assemble.py`, `kpi.py`, `final.json`, `final.txt`, `final_kpi.md` |
+| `v2/extraction/` | Stage 2 sizing | `size.py`, `lp.py` (linear program for the recipe mix), `lp.md` |
+| `v2/stage2/` | Stage 2 integration: extraction and primary processing | `gen_stage2.py`, `extract.py`, `assemble2.py`, `kpi2.py`, `final_s2.*`, [README](v2/stage2/README.md) |
+| `v2/measured/` | Measured data from the game | `measurements-v2.json` (inserter, loader, power plant and pipe tests), slice and production run results, the scripts that took them |
+| `v2/token-tools/` | Cost control for AI sessions | `tok.py` (token-aware file reader), `TOKEN-RULES.md`, deny-rule example |
 
-**Limits of the analogy.** The game is deterministic: no breakdowns, quality losses, demand uncertainty, lead times, inventory cost or prices, and test inputs are unlimited. Results show the structure of a problem, not figures that transfer to a real plant. The formal optimisation (linear or integer programming, layout search) and a BI dashboard are possible next steps and have not been built.
+Key files in `agent/`:
 
-## Architecture
-
-```
-Claude (cloud)              Author's PC
-  reads data, calculates      Remote Control session
-  writes reports      <-->    MCP server (about 10 tools, no movement, mining or crafting)
-                              RCON on localhost
-                              Factorio 2.1.25 headless server + tesi-bridge mod
-                              world: factorio-testworld (Editor Extensions test world)
-```
-
-The second world, `factorio-testworld-v2`, is served the same way by the `v2-*.cmd` tools. Both worlds share one game folder, so only one server can run at a time.
-
-Only two things cross between the halves: blueprint data going to the game and measured numbers coming back. The bridge mod turns a few fixed commands (clear an area, place sources, import a blueprint, read back what was built, measure output, report machine status, place and check power, save) into short JSON replies, so the agent never has to type long game console commands.
-
-Power comes only from infinity substations wired into one network with a single infinity accumulator, so an unpowered machine is visible in the status check and blocks acceptance.
-
-## By-products and sinks
-
-Every by-product has a use or a sink, because a blocked output stops the machines behind it.
-
-- Light oil is a fluid and goes to the flare stacks already in the carbon dioxide oil processing blueprint.
-- Ammonium chloride and sodium cobaltate are items. Their output belt ends in a loader that matches the belt tier (`mdrn-ultimate-loader`, 75 items/s) feeding a Void Chest (`void-chest`).
-- A loader cannot move fluids, so a fluid needs its own sink; `void-pipe` only works when placed by hand, which is why it is not used.
-
-## Repository
-
-| Folder | What is in it |
+| File | What it is |
 |---|---|
-| `blueprints/components/` | Component blueprint book |
-| `blueprints/intermediates/` | Smelting and chemicals blueprint books (original and fixed) |
-| `blueprints/power/` | The 810 MW steam turbine plant (original and fixed copy with coal belts) |
-| `blueprints/resource-gathering/` | Ore drilling blueprint: a realistic resource supply, to be used instead of infinity chests |
-| `data/` | `all-items.json` (recipe and item export), its index, the factory planner export |
-| `analysis/` | Calculation reports, component routing plan, completion assessment at 0.2/s and 1.0/s |
-| `milestones/` | One folder per accepted block (blueprint, KPIs) and `TIMELINE.md` |
-| `agent/` | `tesi-bridge` mod, MCP server, offline validators (`tesi/validate.py` and the [connectivity validator](agent/docs/connect-validator.md)), tools, tests, [workflow notes](agent/docs/workflow.md) |
-| `v2/` | The new test world for 1.0/s: data, generators, floorplan, measurements and plans ([index](v2/README.md)) |
+| `mod/tesi-bridge/` | Factorio mod with a remote interface |
+| `mcp_server/server.py` | MCP server, 14 tools over RCON |
+| `tesi/validate.py` | Collisions, entity names, inserter endpoints |
+| `tesi/connect.py` | Belt, pipe, inserter and power connectivity, with rate checks |
+| `tesi/wires.py` | Pole wiring |
+| `tools/testworld.py` | Server control and milestone recording |
+| `tools/*.cmd` | Start, play, save and stop for both worlds |
+| `tests/` | pytest suite |
 
-## Running it
+---
+
+## 2. Workflow, AI models and human-AI interaction
+
+### 2.1 Operating model
+
+The project runs as a human-in-the-loop engineering pipeline. The project owner is the decision authority. AI agents do the analysis, design, coding, validation and in-game execution.
+
+| Role | Who | Responsibilities |
+|---|---|---|
+| Project owner | Joseph | Goals, constraints (machine tiers, sources, layout rules), approval of every irreversible step: releases to `main`, opening the game, building in a world |
+| Coordinator agent | Claude, project chat | Takes requests, opens one work thread per task, summarises results |
+| Design agent | Claude, cloud work thread | Data analysis, line balancing, generators, routing, validation, KPI reports, commits to a work branch |
+| Execution agent | Claude Code on the owner's PC, started through Remote Control | Runs the game server, imports blueprints, runs measurement scripts, writes results |
+
+### 2.2 Workflow stages
+
+The pipeline follows a design, validate, deploy, measure cycle with explicit quality gates, comparable to a CI/CD release process:
+
+1. **Requirement.** The owner states a target or a rule, for example "max tier drills with 8 super speed modules; ore fields near the factory, never inside it".
+2. **Master data check.** Every prototype name and ratio is looked up in `data/all-items.json`, the game's own export.
+3. **Calculation.** Line-balancing math (section 3) gives machines per recipe, items per second per port, belts and inserters.
+4. **Generation.** Python generators write the blueprint as JSON and as an importable `0e...` string. This is blueprints as code: deterministic, so the same input gives the same file.
+5. **Offline validation gate.** A release is blocked unless all of these checks pass:
+   - collisions (`validate.py`);
+   - belt, pipe, inserter and power connectivity with rate checks (`connect.py`);
+   - pole wiring;
+   - the splitter simulation;
+   - layout-specific checks.
+6. **Change control.** Work is committed to a work branch. `main` is fast-forwarded only after the owner approves.
+7. **Deployment to the test world.** The execution agent then:
+   1. fetches the released commit;
+   2. takes a backup save;
+   3. clears the area;
+   4. imports the blueprint;
+   5. checks fidelity (built entities against the blueprint).
+8. **Measurement and acceptance.** After a warm-up, output is counted in 60-game-second windows. The gates are:
+   - throughput at target;
+   - every recipe at or above need;
+   - no unpowered machine;
+   - power under the plant limit.
+9. **Root cause and iteration.** A failed gate leads to a diagnosis run (status histograms, lane loads, per-machine states), a fix in the generator and a new release.
+
+### 2.3 Models, effort and when they were used
+
+| Phase | Model and setting | Why |
+|---|---|---|
+| Design, analysis, generators, routing, diagnosis (cloud threads) | Claude Opus 5.5. The owner set the reasoning effort (Extra high for the v2 design). | Layout and balance decisions, multi-file code, root-cause work |
+| In-game execution (PC) | Claude Code sessions on the owner's PC, started through Remote Control | Local game server, RCON, measurement scripts, local files |
+| Coordination | Claude in the project chat | Routing requests to threads, short summaries |
+
+Model allocation policy by task type, from [v2/plan/build-plan-models-and-tokens.md](v2/plan/build-plan-models-and-tokens.md):
+
+| Task type | Model tier |
+|---|---|
+| Running scripts, polling measurements, mechanical edits | Haiku 5.5 |
+| Writing and fixing placement, routing and audit scripts, validation, KPI export | Sonnet 5.5 |
+| Layout choices, bottleneck diagnosis, balance math, power sizing, thesis text | Opus 5.5 or Fable 5.2 |
+
+Switches happen at phase boundaries, not every turn, because each switch re-reads the thread.
+
+### 2.4 AI interactions and governance
+
+- **Decision cards.** Choices that change the goal or cannot be undone go to the owner as multiple-choice cards with a recommended option. Examples: a release to `main`, a rerun, adding spare capacity.
+- **Typed approvals.** Opening the game and building in a world need a message the owner typed.
+- **Project memory.** Lasting facts and rules are kept in a project memory, one file per subject: the owner's rules, measured constants, PC sync state. A new thread starts from that memory instead of asking again.
+- **Token governance.** `v2/token-tools/` keeps session cost down:
+  - `tok.py` reads one heading of a document, summarises a blueprint in about 300 tokens instead of 30,000, and caps command output;
+  - the rules forbid whole-file reads of multi-megabyte data;
+  - each thread covers one phase.
+- **Privacy and safety.**
+  - Never committed: secrets (RCON password), saves, the local game copy, personal paths and names.
+  - On the PC nothing is deleted: stale lock files are moved aside.
+- **Reporting.** The result comes first, then the evidence: a KPI table, a picture, a link to the measured file.
+
+---
+
+## 3. Calculations
+
+### 3.1 Formulas and constants
+
+| Quantity | Formula or measured value |
+|---|---|
+| Crafts per second, one machine | `crafting speed / recipe time` |
+| Machines needed (exact) | `crafts needed per s / crafts per machine per s` |
+| Machines built | `ceil(exact)`, rounded up to whole cells or pairs where the layout repeats |
+| Utilisation | `crafts needed / (built x crafts per machine)` |
+| Item rate on a port | `crafts per s x amount per craft` |
+| Total demand of an item (BOM explosion) | Direct need plus every upstream recipe's consumption of it (the chain is a network, not a tree) |
+| Design rate | 1.0 /s x 1.05 = **1.05 /s** (5% capacity buffer, added after the third run showed most recipes at 94 to 95% of need) |
+| Belts | `ceil(rate / 75)` for an Ultimate belt (37.5 /s per lane). Lane load is kept under 80%; at 89.6% the last inserter waits for gaps and loses 12%. |
+| Inserters per port | `ceil(rate / (measured rate x 0.8))` |
+| Inserter rates (measured) | Fast inserter: 12.4 /s pick, 12.5 /s drop. Express inserter: 30.4 /s pick, 26.1 /s drop. Belt to belt inside the factory: about 8.5 /s, rated at 7.5 /s. |
+| Drill output | Mining speed 8 x (1 + 8 x 2.5) = 168 ore/s. The belt lane limits each drill to 37.5 /s, so 2 drills per belt give 75 /s. |
+| Pumpjack output | 675 crude/s with 5 super speed modules on a 100% yield spot |
+| Offshore pump | 1,200 water/s, no power needed |
+| Pipe line | At most 320 tiles per axis per segment, then a `bob-pump-4` (4,800 /s). Measured: a 321-tile segment carries nothing. |
+| Steam plant | 810 MW per plant (90 boilers, 90 turbines), 201.7 coal/s and 5,400 water/s at full load. It collapses at exactly 810 MW, so plan for 805 MW or less. |
+| Machine power | `energy usage x utilisation + drain`. Drain is measured at about 1/30 of energy usage, e.g. 16 kW per assembling machine 6. |
+
+### 3.2 Worked examples
+
+**Robot brain 4 (final assembly).**
+
+- One electronics machine 3 makes 4 / 20 s = 0.20 crafts/s.
+- At 1.05 /s that needs 5.25 machines, so 6 are built, running at about 88% utilisation.
+
+**Copper cable (largest flow in the factory).**
+
+- Demand is 700.6 crafts/s, which is 1,401 cable/s.
+- One electronics machine 3 makes 4 / 0.5 s = 8 crafts/s, or 16 cable/s.
+- That needs 87.6 machines, so 88 are built.
+- Each output port moves about 16 /s, more than one fast inserter handles (12.4 x 0.8 = 9.9 /s), so each port gets two inserters.
+- 1,401 cable/s is the equivalent of 19 Ultimate belts. That is why the cable slices hand cable directly to the consuming machines (direct insertion) instead of belting it.
+
+**Copper plate from ore (stage 2).**
+
+- Demand is 862.8 plates/s.
+- One mixing furnace 2 makes 4 / 3.2 s = 1.25 plates/s, so 690.2 furnaces are needed and 691 are built.
+- They consume 862.8 ore/s: 12 belts at 75 /s, fed by 24 drills.
+
+**Power.**
+
+| Part | MW |
+|---|---|
+| Factory (measured 498 MW at 0.947 /s, scaled to 1.0 /s) | 526 |
+| Stage 2 processing | 1,172 |
+| Stage 2 drills | 86 |
+| Stage 2 inserters | 48 |
+| Stage 2 pumps | 8 |
+| **Total** | **about 1,840** |
+
+That needs 3 plants, each running at about 613 MW.
+
+### 3.3 Full line-balancing tables
+
+These tables cover every recipe, every item and fluid flow, and every machine class of the full network (factory plus stage 2):
+
+<!-- calc-tables:start (generated by v2/tools/calc_tables.py, do not edit between the markers) -->
+Generated by `v2/tools/calc_tables.py` from the line sheet (factory, 34 recipes) and the linear program (stage 2, 38 recipes). Design rate 1.05 robot brains /s (5% capacity buffer over the 1.0 /s target). Utilisation = crafts needed / (built x crafts per machine). Factory counts are the line sheet; the assembled factory has a few more machines (1,306) because some cells repeat in whole pairs.
+
+<details><summary><b>Machine count per class</b></summary>
+
+| Part | Machine | Built |
+|---|---|---|
+| Factory | Assembler 6 | 165 |
+| Factory | Chemical plant 4 | 60 |
+| Factory | Electronics 3 | 962 |
+| Factory | Mixing furnace 2 | 116 |
+| Stage 2 | Air pump 4 | 1 |
+| Stage 2 | Chemical plant 4 | 255 |
+| Stage 2 | Distillery 5 | 10 |
+| Stage 2 | Electrolyser 5 | 172 |
+| Stage 2 | Mixing furnace 2 | 1,443 |
+| Stage 2 | Refinery 4 | 43 |
+| Stage 2 | Void pump | 69 |
+| **Factory total** | | **1,303** |
+| **Stage 2 total** | | **1,993** |
+
+</details>
+
+<details><summary><b>Recipe line balance: all 72 recipes</b></summary>
+
+| Part | Recipe | Machine | Speed | Time (s) | Crafts/s per machine | Crafts/s needed | Machines (exact) | Built | Utilisation | Inputs /s | Outputs /s |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Factory | bob-robot-brain-4 | Electronics 3 | 4 | 20 | 0.20 | 1.05 | 5.25 | 6 | 87% | processing-unit 2.10, bob-solder 5.25, bob-advanced-processing-unit 2.10, bob-module-case 1.05 | bob-robot-brain-4 1.05 |
+| Factory | processing-unit | Electronics 3 | 4 | 10 | 0.40 | 8.40 | 21.00 | 21 | 100% | advanced-circuit 33.6, cp-processing-board 33.6, sulfuric-acid 42.0, bob-titanium-plate 33.6 | processing-unit 8.40 |
+| Factory | advanced-circuit | Electronics 3 | 4 | 6 | 0.67 | 33.6 | 50.40 | 51 | 99% | electronic-circuit 67.2, cp-advanced-circuit-board 67.2, copper-cable 134, bob-aluminium-plate 67.2 | advanced-circuit 33.6 |
+| Factory | electronic-circuit | Electronics 3 | 4 | 0.5 | 8.00 | 109 | 13.65 | 14 | 98% | cp-electronic-circuit-board 109, iron-plate 109 | electronic-circuit 109 |
+| Factory | cp-electronic-circuit-board | Electronics 3 | 4 | 1 | 4.00 | 109 | 27.30 | 28 | 98% | bob-basic-electronic-components 437, bob-solder 109, bob-basic-circuit-board 109 | cp-electronic-circuit-board 109 |
+| Factory | bob-basic-electronic-components | Electronics 3 | 4 | 4 | 1.00 | 95.3 | 95.34 | 96 | 99% | bob-tinned-copper-cable 191, carbon 95.3 | bob-basic-electronic-components 953 |
+| Factory | bob-tinned-copper-cable | Electronics 3 | 4 | 0.5 | 8.00 | 288 | 35.98 | 36 | 100% | copper-cable 864, bob-tin-plate 288 | bob-tinned-copper-cable 864 |
+| Factory | copper-cable | Electronics 3 | 4 | 0.5 | 8.00 | 701 | 87.57 | 88 | 100% | copper-plate 701 | copper-cable 1,401 |
+| Factory | carbon | Mixing furnace 2 | 4 | 2 | 2.00 | 47.7 | 23.84 | 24 | 99% | water 238, coal 47.7 | carbon 95.3 |
+| Factory | bob-solder | Electronics 3 | 4 | 2 | 2.00 | 64.9 | 32.45 | 33 | 98% | bob-solder-alloy 260, bob-resin 64.9 | bob-solder 324 |
+| Factory | bob-solder-alloy | Mixing furnace 2 | 4 | 7 | 0.57 | 23.6 | 41.29 | 42 | 98% | bob-tin-plate 212, copper-plate 23.6, bob-silver-plate 23.6 | bob-solder-alloy 260 |
+| Factory | bob-resin-wood | Assembler 6 | 3.5 | 1 | 3.50 | 98.5 | 28.14 | 29 | 97% | wood 98.5 | bob-resin 98.5 |
+| Factory | bob-synthetic-wood | Chemical plant 4 | 3.5 | 1 | 3.50 | 93.3 | 26.67 | 27 | 99% | heavy-oil 933 | wood 187 |
+| Factory | bob-basic-circuit-board | Electronics 3 | 4 | 1 | 4.00 | 109 | 27.30 | 28 | 98% | bob-wooden-board 109, copper-cable 328 | bob-basic-circuit-board 109 |
+| Factory | bob-wooden-board | Electronics 3 | 4 | 0.5 | 8.00 | 54.6 | 6.83 | 7 | 98% | wood 54.6 | bob-wooden-board 109 |
+| Factory | cp-advanced-circuit-board | Electronics 3 | 4 | 5 | 0.80 | 67.2 | 84.00 | 84 | 100% | bob-circuit-board 67.2, bob-basic-electronic-components 269, bob-electronic-components 269, bob-solder 67.2 | cp-advanced-circuit-board 67.2 |
+| Factory | bob-circuit-board | Electronics 3 | 4 | 5 | 0.80 | 67.2 | 84.00 | 84 | 100% | bob-phenolic-board 67.2, copper-plate 67.2, bob-ferric-chloride-solution 336, bob-tin-plate 67.2 | bob-circuit-board 67.2 |
+| Factory | bob-phenolic-board | Electronics 3 | 4 | 0.5 | 8.00 | 33.6 | 4.20 | 5 | 84% | wood 33.6, bob-resin 33.6 | bob-phenolic-board 67.2 |
+| Factory | bob-electronic-components | Electronics 3 | 4 | 3.5 | 1.14 | 130 | 113.93 | 114 | 100% | plastic-bar 130, bob-tinned-copper-cable 391, bob-silicon-wafer 260 | bob-electronic-components 651 |
+| Factory | plastic-bar | Chemical plant 4 | 3.5 | 1 | 3.50 | 114 | 32.58 | 33 | 99% | petroleum-gas 2,281, bob-chlorine 1,140 | plastic-bar 228 |
+| Factory | bob-silicon-wafer | Assembler 6 | 3.5 | 5 | 0.70 | 79.2 | 113.10 | 114 | 99% | bob-silicon-plate 79.2 | bob-silicon-wafer 633 |
+| Factory | cp-processing-board | Electronics 3 | 4 | 5 | 0.80 | 33.6 | 42.00 | 42 | 100% | bob-superior-circuit-board 33.6, bob-basic-electronic-components 134, bob-electronic-components 269, bob-integrated-electronics 202, bob-solder 67.2 | cp-processing-board 33.6 |
+| Factory | bob-superior-circuit-board | Electronics 3 | 4 | 5 | 0.80 | 33.6 | 42.00 | 42 | 100% | bob-fibreglass-board 33.6, copper-plate 33.6, bob-ferric-chloride-solution 168, bob-silver-plate 33.6 | bob-superior-circuit-board 33.6 |
+| Factory | bob-fibreglass-board | Electronics 3 | 4 | 0.5 | 8.00 | 26.2 | 3.28 | 4 | 82% | plastic-bar 26.2, bob-glass 26.2 | bob-fibreglass-board 52.5 |
+| Factory | bob-glass | Mixing furnace 2 | 4 | 3.2 | 1.25 | 26.2 | 21.00 | 21 | 100% | bob-quartz 26.2 | bob-glass 26.2 |
+| Factory | bob-integrated-electronics | Electronics 3 | 4 | 5 | 0.80 | 70.6 | 88.20 | 89 | 99% | plastic-bar 70.6, sulfuric-acid 353, bob-tinned-copper-cable 282, bob-silicon-wafer 282 | bob-integrated-electronics 353 |
+| Factory | bob-advanced-processing-unit | Electronics 3 | 4 | 15 | 0.27 | 2.10 | 7.88 | 8 | 98% | processing-unit 6.30, electronic-circuit 42.0, cp-advanced-processing-board 18.9, bob-nitric-acid 10.5, bob-gold-plate 21.0 | bob-advanced-processing-unit 2.10 |
+| Factory | cp-advanced-processing-board | Electronics 3 | 4 | 5 | 0.80 | 18.9 | 23.63 | 24 | 98% | bob-multi-layer-circuit-board 18.9, bob-basic-electronic-components 113, bob-electronic-components 113, bob-integrated-electronics 151, bob-processing-electronics 75.6, bob-solder 75.6 | cp-advanced-processing-board 18.9 |
+| Factory | bob-multi-layer-circuit-board | Electronics 3 | 4 | 5 | 0.80 | 18.9 | 23.63 | 24 | 98% | bob-fibreglass-board 18.9, copper-plate 37.8, bob-ferric-chloride-solution 189, bob-gold-plate 37.8 | bob-multi-layer-circuit-board 18.9 |
+| Factory | bob-processing-electronics | Electronics 3 | 4 | 7 | 0.57 | 15.1 | 26.46 | 27 | 98% | sulfuric-acid 151, bob-silicon-wafer 90.7, bob-gilded-copper-cable 75.6, bob-silicon-nitride 15.1 | bob-processing-electronics 75.6 |
+| Factory | bob-gilded-copper-cable | Electronics 3 | 4 | 0.5 | 8.00 | 25.2 | 3.15 | 4 | 79% | copper-cable 75.6, bob-gold-plate 25.2 | bob-gilded-copper-cable 75.6 |
+| Factory | bob-silicon-nitride | Mixing furnace 2 | 4 | 7.5 | 0.53 | 15.1 | 28.35 | 29 | 98% | bob-silicon-powder 15.1, bob-nitrogen 189 | bob-silicon-nitride 15.1 |
+| Factory | bob-silicon-powder | Assembler 6 | 3.5 | 5 | 0.70 | 15.1 | 21.60 | 22 | 98% | bob-silicon-plate 15.1 | bob-silicon-powder 15.1 |
+| Factory | bob-module-case | Electronics 3 | 4 | 10 | 0.40 | 1.05 | 2.62 | 3 | 87% | plastic-bar 1.05, steel-plate 1.05 | bob-module-case 1.05 |
+| Stage 2 | copper-plate | Mixing furnace 2 | 4 | 3.2 | 1.25 | 863 | 690.24 | 691 | 100% | copper-ore 863 | copper-plate 863 |
+| Stage 2 | bob-tin-plate | Mixing furnace 2 | 4 | 3.2 | 1.25 | 567 | 453.90 | 454 | 100% | bob-tin-ore 567 | bob-tin-plate 567 |
+| Stage 2 | iron-plate | Mixing furnace 2 | 4 | 3.2 | 1.25 | 134 | 107.50 | 108 | 100% | iron-ore 134 | iron-plate 134 |
+| Stage 2 | bob-limestone | Chemical plant 4 | 3.5 | 2 | 1.75 | 128 | 73.08 | 74 | 99% | stone 128 | bob-limestone 128, bob-carbon-dioxide 3,197 |
+| Stage 2 | bob-gold-plate | Mixing furnace 2 | 4 | 3.2 | 1.25 | 84.0 | 67.20 | 68 | 99% | bob-gold-ore 84.0, bob-chlorine 252 | bob-gold-plate 84.0 |
+| Stage 2 | bob-brine-electrolysis | Electrolyser 5 | 3.5 | 1.5 | 2.33 | 128 | 54.84 | 55 | 100% | bob-brine 1,280 | bob-sodium-hydroxide 128, bob-chlorine 3,199, bob-hydrogen 1,280 |
+| Stage 2 | bob-silver-plate | Mixing furnace 2 | 4 | 3.2 | 1.25 | 57.2 | 45.76 | 46 | 99% | bob-silver-ore 57.2 | bob-silver-plate 57.2 |
+| Stage 2 | bob-silicon-plate | Electrolyser 5 | 3.5 | 3.2 | 1.09 | 47.1 | 43.10 | 44 | 98% | bob-calcium-chloride 94.3, carbon 47.1, bob-quartz 94.3 | bob-silicon-plate 94.3 |
+| Stage 2 | bob-hydrogen-chloride | Chemical plant 4 | 3.5 | 1 | 3.50 | 145 | 41.29 | 42 | 98% | bob-chlorine 1,807, bob-hydrogen 1,445 | bob-hydrogen-chloride 3,613 |
+| Stage 2 | bob-calcium-chloride | Chemical plant 4 | 3.5 | 1 | 3.50 | 128 | 36.54 | 37 | 99% | bob-hydrogen-chloride 3,197, bob-limestone 128 | bob-calcium-chloride 128, bob-hydrogen 1,279 |
+| Stage 2 | advanced-oil-processing | Refinery 4 | 3.5 | 5 | 0.70 | 24.4 | 34.82 | 35 | 99% | water 1,219, crude-oil 2,437 | heavy-oil 609, light-oil 1,097, bob-sour-gas 1,341 |
+| Stage 2 | bob-alumina | Mixing furnace 2 | 4 | 2 | 2.00 | 67.2 | 33.60 | 34 | 99% | bob-sodium-hydroxide 67.2, bob-bauxite-ore 67.2 | bob-alumina 67.2 |
+| Stage 2 | bob-aluminium-plate | Electrolyser 5 | 3.5 | 3.2 | 1.09 | 33.6 | 30.72 | 31 | 99% | bob-alumina 67.2, carbon 33.6 | bob-aluminium-plate 67.2 |
+| Stage 2 | bob-water-electrolysis | Electrolyser 5 | 3.5 | 2 | 1.75 | 44.8 | 25.60 | 26 | 98% | bob-pure-water 448 | bob-hydrogen 896, bob-oxygen 560 |
+| Stage 2 | light-oil-cracking | Chemical plant 4 | 3.5 | 2 | 1.75 | 43.8 | 25.01 | 26 | 96% | water 1,313, light-oil 1,313 | petroleum-gas 875 |
+| Stage 2 | carbon | Mixing furnace 2 | 4 | 2 | 2.00 | 48.8 | 24.39 | 25 | 98% | water 244, coal 48.8 | carbon 97.5 |
+| Stage 2 | void-steam | Void pump | 5 | 1 | 5.00 | 122 | 24.30 | 25 | 97% | steam 1,215 | - |
+| Stage 2 | void-bob-carbon-dioxide | Void pump | 5 | 1 | 5.00 | 117 | 23.42 | 24 | 98% | bob-carbon-dioxide 2,927 | - |
+| Stage 2 | bob-petroleum-gas-sweetening | Chemical plant 4 | 3.5 | 1 | 3.50 | 73.8 | 21.08 | 22 | 96% | bob-sour-gas 1,476 | petroleum-gas 1,476, bob-hydrogen-sulfide 1,107 |
+| Stage 2 | void-bob-hydrogen | Void pump | 5 | 1 | 5.00 | 98.8 | 19.75 | 20 | 99% | bob-hydrogen 1,975 | - |
+| Stage 2 | bob-brine | Chemical plant 4 | 3.5 | 0.5 | 7.00 | 128 | 18.28 | 19 | 96% | bob-salt 128, bob-pure-water 1,280 | bob-brine 1,280 |
+| Stage 2 | bob-salt | Mixing furnace 2 | 4 | 0.5 | 8.00 | 128 | 15.99 | 16 | 100% | water 3,199 | bob-salt 128 |
+| Stage 2 | bob-titanium-plate | Electrolyser 5 | 3.5 | 3.2 | 1.09 | 16.8 | 15.36 | 16 | 96% | bob-calcium-chloride 33.6, carbon 16.8, bob-rutile-ore 33.6 | bob-titanium-plate 33.6 |
+| Stage 2 | bob-ferric-chloride-solution | Chemical plant 4 | 3.5 | 2.5 | 1.40 | 13.9 | 9.90 | 10 | 99% | iron-ore 13.9, bob-hydrogen-chloride 416 | bob-ferric-chloride-solution 693 |
+| Stage 2 | bob-pure-water | Distillery 5 | 3.5 | 2 | 1.75 | 17.2 | 9.84 | 10 | 98% | water 1,721 | bob-pure-water 1,721 |
+| Stage 2 | bob-carbon-dioxide-oil-processing | Refinery 4 | 3.5 | 5 | 0.70 | 5.40 | 7.72 | 8 | 96% | bob-carbon-dioxide 270, crude-oil 540 | heavy-oil 324, light-oil 216, bob-sour-gas 135 |
+| Stage 2 | sulfuric-acid | Chemical plant 4 | 3.5 | 1 | 3.50 | 23.1 | 6.59 | 7 | 94% | sulfur 115, iron-plate 23.1, water 2,307 | sulfuric-acid 1,154 |
+| Stage 2 | bob-sulfur-3 | Chemical plant 4 | 3.5 | 1 | 3.50 | 22.1 | 6.32 | 7 | 90% | bob-hydrogen-sulfide 1,107, bob-oxygen 553 | sulfur 111 |
+| Stage 2 | bob-nitrogen | Chemical plant 4 | 3.5 | 1 | 3.50 | 9.71 | 2.77 | 3 | 92% | bob-liquid-air 243 | bob-nitrogen 194, bob-oxygen 48.6 |
+| Stage 2 | bob-sodium-hydroxide-sink | Chemical plant 4 | 3.5 | 0.1 | 35.0 | 60.8 | 1.74 | 2 | 87% | bob-sodium-hydroxide 60.8, sulfuric-acid 608, water 304 | steam 1,215 |
+| Stage 2 | steel-plate | Mixing furnace 2 | 4 | 3.2 | 1.25 | 1.05 | 0.84 | 1 | 84% | iron-plate 2.10, bob-oxygen 10.5 | steel-plate 1.05 |
+| Stage 2 | sulfur | Chemical plant 4 | 3.5 | 1 | 3.50 | 2.34 | 0.67 | 1 | 67% | water 70.3, petroleum-gas 70.3 | sulfur 4.68 |
+| Stage 2 | bob-liquid-air | Air pump 4 | 5 | 1 | 5.00 | 2.43 | 0.49 | 1 | 49% | - | bob-liquid-air 243 |
+| Stage 2 | bob-hydrogen-peroxide | Chemical plant 4 | 3.5 | 1 | 3.50 | 1.31 | 0.38 | 1 | 38% | bob-hydrogen 21.0, bob-oxygen 26.2 | bob-hydrogen-peroxide 10.5 |
+| Stage 2 | ammonia | Chemical plant 4 | 3.5 | 1 | 3.50 | 0.53 | 0.15 | 1 | 15% | bob-nitrogen 5.25, bob-hydrogen 12.6 | ammonia 10.5 |
+| Stage 2 | bob-nitric-acid | Chemical plant 4 | 3.5 | 1 | 3.50 | 0.53 | 0.15 | 1 | 15% | bob-nitrogen-dioxide 10.5, bob-hydrogen-peroxide 10.5 | bob-nitric-acid 10.5 |
+| Stage 2 | bob-nitric-oxide | Chemical plant 4 | 3.5 | 1 | 3.50 | 0.53 | 0.15 | 1 | 15% | ammonia 10.5, bob-oxygen 13.1 | bob-nitric-oxide 10.5, bob-pure-water 6.30 |
+| Stage 2 | bob-nitrogen-dioxide | Chemical plant 4 | 3.5 | 1 | 3.50 | 0.53 | 0.15 | 1 | 15% | bob-nitric-oxide 10.5, bob-oxygen 5.25 | bob-nitrogen-dioxide 10.5 |
+
+</details>
+
+<details><summary><b>Material balance: all 83 items and fluids</b></summary>
+
+Coal and water consumption includes the steam plants (2.20 plants of 810 MW at 202.5 coal /s and 5,400 water /s each). Surplus 1.05 for `bob-robot-brain-4` is the finished output. Fluid by-products with no consumer end in `bob-void-pump`s (their recipes are in the table above).
+
+| Item or fluid | Type | Produced /s | Consumed /s | Surplus /s | Transport (Ultimate belt 75 /s, pumped pipe line 4,800 /s) |
+|---|---|---|---|---|---|
+| copper-cable | item | 1,401 | 1,401 | 0 | 19 belts |
+| bob-basic-electronic-components | item | 953 | 953 | 0 | 13 belts |
+| bob-tinned-copper-cable | item | 864 | 864 | 0 | 12 belts |
+| copper-ore (extracted) | item | 863 | 863 | 0 | 12 belts |
+| copper-plate | item | 863 | 863 | 0 | 12 belts |
+| bob-electronic-components | item | 651 | 651 | 0 | 9 belts |
+| bob-silicon-wafer | item | 633 | 633 | 0 | 9 belts |
+| bob-tin-plate | item | 567 | 567 | 0 | 8 belts |
+| bob-tin-ore (extracted) | item | 567 | 567 | 0 | 8 belts |
+| coal (extracted) | item | 541 | 541 | 0 | 8 belts |
+| bob-integrated-electronics | item | 353 | 353 | 0 | 5 belts |
+| bob-solder | item | 324 | 324 | 0 | 5 belts |
+| bob-solder-alloy | item | 260 | 260 | 0 | 4 belts |
+| plastic-bar | item | 228 | 228 | 0 | 4 belts |
+| carbon | item | 193 | 193 | 0 | 3 belts |
+| wood | item | 187 | 187 | 0 | 3 belts |
+| iron-ore (extracted) | item | 148 | 148 | 0 | 2 belts |
+| iron-plate | item | 134 | 134 | 0 | 2 belts |
+| bob-salt | item | 128 | 128 | 0 | 2 belts |
+| bob-sodium-hydroxide | item | 128 | 128 | 0 | 2 belts |
+| bob-calcium-chloride | item | 128 | 128 | 0 | 2 belts |
+| bob-limestone | item | 128 | 128 | 0 | 2 belts |
+| stone (extracted) | item | 128 | 128 | 0 | 2 belts |
+| bob-quartz (extracted) | item | 121 | 121 | 0 | 2 belts |
+| sulfur | item | 115 | 115 | 0 | 2 belts |
+| bob-basic-circuit-board | item | 109 | 109 | 0 | 2 belts |
+| bob-wooden-board | item | 109 | 109 | 0 | 2 belts |
+| cp-electronic-circuit-board | item | 109 | 109 | 0 | 2 belts |
+| electronic-circuit | item | 109 | 109 | 0 | 2 belts |
+| bob-resin | item | 98.5 | 98.5 | 0 | 2 belts |
+| bob-silicon-plate | item | 94.3 | 94.3 | 0 | 2 belts |
+| bob-gold-ore (extracted) | item | 84.0 | 84.0 | 0 | 2 belts |
+| bob-gold-plate | item | 84.0 | 84.0 | 0 | 2 belts |
+| bob-gilded-copper-cable | item | 75.6 | 75.6 | 0 | 2 belts |
+| bob-processing-electronics | item | 75.6 | 75.6 | 0 | 2 belts |
+| bob-alumina | item | 67.2 | 67.2 | 0 | 1 belt(s), 90% of one belt |
+| bob-aluminium-plate | item | 67.2 | 67.2 | 0 | 1 belt(s), 90% of one belt |
+| bob-bauxite-ore (extracted) | item | 67.2 | 67.2 | 0 | 1 belt(s), 90% of one belt |
+| bob-circuit-board | item | 67.2 | 67.2 | 0 | 1 belt(s), 90% of one belt |
+| bob-phenolic-board | item | 67.2 | 67.2 | 0 | 1 belt(s), 90% of one belt |
+| cp-advanced-circuit-board | item | 67.2 | 67.2 | 0 | 1 belt(s), 90% of one belt |
+| bob-silver-ore (extracted) | item | 57.2 | 57.2 | 0 | 1 belt(s), 76% of one belt |
+| bob-silver-plate | item | 57.2 | 57.2 | 0 | 1 belt(s), 76% of one belt |
+| bob-fibreglass-board | item | 52.5 | 52.5 | 0 | 1 belt(s), 70% of one belt |
+| advanced-circuit | item | 33.6 | 33.6 | 0 | 1 belt(s), 45% of one belt |
+| bob-rutile-ore (extracted) | item | 33.6 | 33.6 | 0 | 1 belt(s), 45% of one belt |
+| bob-superior-circuit-board | item | 33.6 | 33.6 | 0 | 1 belt(s), 45% of one belt |
+| bob-titanium-plate | item | 33.6 | 33.6 | 0 | 1 belt(s), 45% of one belt |
+| cp-processing-board | item | 33.6 | 33.6 | 0 | 1 belt(s), 45% of one belt |
+| bob-glass | item | 26.2 | 26.2 | 0 | 1 belt(s), 35% of one belt |
+| bob-multi-layer-circuit-board | item | 18.9 | 18.9 | 0 | 1 belt(s), 25% of one belt |
+| cp-advanced-processing-board | item | 18.9 | 18.9 | 0 | 1 belt(s), 25% of one belt |
+| bob-silicon-nitride | item | 15.1 | 15.1 | 0 | 1 belt(s), 20% of one belt |
+| bob-silicon-powder | item | 15.1 | 15.1 | 0 | 1 belt(s), 20% of one belt |
+| processing-unit | item | 8.40 | 8.40 | 0 | 1 belt(s), 11% of one belt |
+| bob-advanced-processing-unit | item | 2.10 | 2.10 | 0 | 1 belt(s), 3% of one belt |
+| bob-module-case | item | 1.05 | 1.05 | 0 | 1 belt(s), 1% of one belt |
+| bob-robot-brain-4 | item | 1.05 | 0 | 1.05 | 1 belt(s), 1% of one belt |
+| steel-plate | item | 1.05 | 1.05 | 0 | 1 belt(s), 1% of one belt |
+| water (extracted) | fluid | 22,476 | 22,476 | 0 | 5 lines |
+| bob-hydrogen-chloride | fluid | 3,613 | 3,613 | 0 | 1 line(s), 75% of one line |
+| bob-hydrogen | fluid | 3,454 | 3,454 | 0 | 1 line(s), 72% of one line |
+| bob-chlorine | fluid | 3,199 | 3,199 | 0 | 1 line(s), 67% of one line |
+| bob-carbon-dioxide | fluid | 3,197 | 3,197 | 0 | 1 line(s), 67% of one line |
+| crude-oil (extracted) | fluid | 2,978 | 2,978 | 0 | 1 line(s), 62% of one line |
+| petroleum-gas | fluid | 2,351 | 2,351 | 0 | 1 line(s), 49% of one line |
+| bob-pure-water | fluid | 1,727 | 1,727 | 0 | 1 line(s), 36% of one line |
+| bob-sour-gas | fluid | 1,476 | 1,476 | 0 | 1 line(s), 31% of one line |
+| light-oil | fluid | 1,313 | 1,313 | 0 | 1 line(s), 27% of one line |
+| bob-brine | fluid | 1,280 | 1,280 | 0 | 1 line(s), 27% of one line |
+| steam | fluid | 1,215 | 1,215 | 0 | 1 line(s), 25% of one line |
+| sulfuric-acid | fluid | 1,154 | 1,154 | 0 | 1 line(s), 24% of one line |
+| bob-hydrogen-sulfide | fluid | 1,107 | 1,107 | 0 | 1 line(s), 23% of one line |
+| heavy-oil | fluid | 933 | 933 | 0 | 1 line(s), 19% of one line |
+| bob-ferric-chloride-solution | fluid | 693 | 693 | 0 | 1 line(s), 14% of one line |
+| bob-oxygen | fluid | 608 | 608 | 0 | 1 line(s), 13% of one line |
+| bob-liquid-air | fluid | 243 | 243 | 0 | 1 line(s), 5% of one line |
+| bob-nitrogen | fluid | 194 | 194 | 0 | 1 line(s), 4% of one line |
+| ammonia | fluid | 10.5 | 10.5 | 0 | 1 line(s), 0% of one line |
+| bob-hydrogen-peroxide | fluid | 10.5 | 10.5 | 0 | 1 line(s), 0% of one line |
+| bob-nitric-acid | fluid | 10.5 | 10.5 | 0 | 1 line(s), 0% of one line |
+| bob-nitric-oxide | fluid | 10.5 | 10.5 | 0 | 1 line(s), 0% of one line |
+| bob-nitrogen-dioxide | fluid | 10.5 | 10.5 | 0 | 1 line(s), 0% of one line |
+
+</details>
+<!-- calc-tables:end -->
+
+Extraction sized to the material balance (stage 2):
+
+| Raw material | Needed /s | Built | Capacity /s |
+|---|---|---|---|
+| Copper ore | 862.8 | 12 belts, 24 drills | 900 |
+| Tin ore | 567.4 | 8 belts, 16 drills | 600 |
+| Coal (processing and 3 plants) | 541.2 | 8 belts, 16 drills | 600 |
+| Iron ore | 148.2 | 2 belts, 4 drills | 150 |
+| Stone | 127.9 | 2 belts, 4 drills | 150 |
+| Quartz | 120.5 | 2 belts, 4 drills | 150 |
+| Gold ore | 84.0 | 2 belts, 4 drills | 150 |
+| Bauxite ore | 67.2 | 1 belt, 2 drills | 75 |
+| Silver ore | 57.2 | 1 belt, 2 drills | 75 |
+| Rutile ore | 33.6 | 1 belt, 2 drills | 75 |
+| Crude oil | 2,978 | 5 pumpjacks | 3,375 |
+| Water | 22,476 | 28 offshore pumps (10 for processing, 18 at the plants) | 33,600 |
+
+---
+
+## 4. Work environment architecture
+
+### 4.1 Architecture
+
+```
+Cloud (design)                                   Owner's PC (execution)
+  Claude work thread                               Claude Code session (Remote Control)
+    reads data/all-items.json                        git fetch of the released commit
+    generators, router, validators                   Factorio 2.1.25 headless server
+    commits to the work branch  --- GitHub --->        + Bob's mods + Editor Extensions
+    main fast-forward after approval                   + tesi-bridge mod (remote interface)
+                                                     RCON on 127.0.0.1 only
+  Project memory (rules, measured constants)         MCP server (14 tools) or Lua scripts
+                               <--- results ---      measured results (JSON, Markdown) in v2/measured/
+```
+
+Only two things cross between the halves: blueprint data going to the game, and measured numbers coming back. The bridge mod turns a fixed set of actions into short JSON replies, so the agent never types long console commands:
+
+- clear an area;
+- place sources and sinks;
+- import a blueprint;
+- read back what was built;
+- measure output;
+- report machine status;
+- check power;
+- save.
+
+### 4.2 Environment setup
+
+1. **Isolated game copy.** Copy the Steam `Factorio` folder (2.1.25) to `factorio-test/` next to the repo. In the copy only, `config-path.cfg` points to its own `config/` and sets `use-system-read-write-data-directories=false`, so the player's own game and saves are never touched.
+2. **Mods.** Copy into `factorio-test/mods/`:
+   - the owner's 75-mod list (Bob's mods, Editor Extensions 2.7.1, Creative Mod items);
+   - `agent/mod/tesi-bridge`.
+3. **Worlds.** `factorio-testworld` (first world) and `factorio-testworld-v2` (second world) are Editor Extensions test-world scenarios: infinite reach, no walking, mining or crafting. Both share one game folder, so only one server runs at a time.
+4. **RCON.** The server listens on 127.0.0.1 only. The password lives in `.rcon-password` at the repo root and is not committed.
+5. **Python.**
+   - `pip install -r agent/requirements.txt`, then `python -m pytest agent/tests`.
+   - For the v2 generators: `python v2/tools/build_merged.py data/all-items.json v2/merged.json`.
+   - Stage 2 also needs `scipy`.
+   - The router and the splitter simulator compile themselves with `g++` and `gcc` on first use.
+6. **MCP server (optional).** From `agent/`, with `FACTORIO_RCON_PASSWORD` set, run `python -m mcp_server.server`. Register it in Claude Code with `claude mcp add tesi -- python -m mcp_server.server`.
+
+### 4.3 Reproducing the results
+
+1. **Planning data and slices.** Rebuild them with the commands in [v2/README.md](v2/README.md#rebuilding). The generators are deterministic, so the files come out identical.
+2. **Factory.** `cd v2/assembly && python3 assemble.py` writes `final.json` and `final.txt` with 0 errors. Then run `python3 kpi.py`.
+3. **Stage 2.** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` and `kpi2.py`. The full commands are in [v2/stage2/README.md](v2/stage2/README.md).
+4. **Deploy in the game.** Follow [v2/plan/final-assembly-setup.md](v2/plan/final-assembly-setup.md):
+   1. backup save;
+   2. clear the area;
+   3. import with `raise_built`;
+   4. fidelity check;
+   5. pole wires;
+   6. smoke test;
+   7. measured run.
+
+### 4.4 Running it
 
 On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
 
@@ -204,3 +517,137 @@ On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
 > **Steam:** keeping Steam open is preferred, but not required. `play.cmd` joins under one fixed player name taken from `config/player-name.txt` (written into the client's `player-data.json`) and stops the game from relaunching through the Steam install. So joining with Steam closed gives you the same character, inventory and editor mode, and the world is not affected, because it lives in the server's save. If `config/player-name.txt` is missing, `play.cmd` warns and the client joins under whatever name Steam gives it; without Steam running that creates a new, empty character, so in that case keep Steam open.
 
 Record a finished block with `python agent/tools/testworld.py complete-milestone` (see the workflow notes).
+
+### 4.5 Data used and gathered
+
+| Data set | Origin | Use |
+|---|---|---|
+| `data/all-items.json` (3.4 MB) | Exported from the modded game | Single source of truth for recipes, machine speeds, sizes, fluid boxes and inserter vectors |
+| Owner's blueprint books | `blueprints/` | First-world baseline, designs and ratios |
+| Factory Planner export | `data/factory planner tesi 1persec.txt` | Cross-check of machine counts |
+| Measured constants | `v2/measured/measurements-v2.json` | Inserter, loader, belt, pipe and power plant rates used by every generator and validator |
+| Milestone KPIs | `milestones/` | Throughput, power and entity counts per block |
+| Production runs | `v2/measured/final`, `final2`, `final3` | 120 windows of 60 s per run: output per recipe, power, UPS, machine states |
+
+### 4.6 Custom tooling
+
+| Tool | What it does | Efficiency gain |
+|---|---|---|
+| `agent/tesi/connect.py` | Connectivity validator, checking: belts, undergrounds, splitters and loaders; pipes and pipe-to-ground reach; inserter pickup and drop on the right lane; lane load and fluid segment span; power coverage and rates per port | Finds in seconds defects that took hours to find in the game (57 defects in the owner's component book) |
+| `v2/assembly/router.cpp` | A* belt router with negotiated congestion, compiled as a shared library | Routes hundreds of belt nets in about a minute |
+| `v2/handover/splitsim.c` | Belt and splitter simulator with back-pressure | Predicts distributor starvation before deployment (it reproduced the run 1 bottleneck) |
+| `v2/extraction/lp.py` | Linear program (scipy HiGHS) over 121 candidate recipes | Picks the stage 2 recipe mix with no unused by-product |
+| `v2/gen/*`, `v2/stage2/*` | Parametric blueprint generators | Blueprints rebuilt from data in seconds, identical on every run |
+| `v2/tools/calc_tables.py` | Writes the line-balancing tables in section 3 | One command keeps this page in step with the data |
+| `agent/tools/testworld.py` | Server control and milestone recording with gates | A block is recorded only when it is validated, powered and at target |
+| `v2/token-tools/tok.py` | Token-aware reading of large files | A new thread starts at about 5,000 tokens of context instead of 30,000 to 60,000 |
+
+---
+
+## 5. v2 test world, step by step
+
+1. **Chain registry.** All 34 recipes from `bob-robot-brain-4` down to 19 boundary items (plates, wafer inputs, fluids). Machine choice is restricted to verified max tiers. [v2/data/](v2/data/)
+2. **Line sheet and port budget.** Machines per recipe, then belts and inserters per machine port, from measured inserter rates. Ports above one fast inserter's capacity are flagged. [Line sheet](v2/data/linesheet-v2.md), [budget](v2/data/budget-v2.md)
+3. **Connectivity validator.** Built and unit-tested before any layout, so every later design passes the same gate. [Docs](agent/docs/connect-validator.md)
+4. **Measurements.** Inserter, loader, belt, pipe and power plant rates were measured in the v2 world. They replace assumptions in all later math. [v2/measured/](v2/measured/)
+5. **Floorplan and boundary wall.** Block sizes come from the real generated slices. The wall carries 35 item belts and 12 fluid lines, next to the power plant block. [v2/floorplan/](v2/floorplan/)
+6. **Build slices 1 to 8.** All generated and validated with 0 errors. [v2/gen/](v2/gen/)
+
+   | Slice | Products |
+   |---|---|
+   | 1a, 1b | Cables |
+   | 2 | Solder |
+   | 3 | Silicon wafers |
+   | 4 | Resin, wood, plastic, glass, nitride, carbon |
+   | 5 | Components |
+   | 6 | Boards |
+   | 7 | Circuits and processing units |
+   | 8 | Robot brain |
+
+7. **Game test of every slice.** Every slice ran inside test harnesses (infinite sources and sinks). All 33 recipes reached their need in ten 60 s windows, the robot brain ran at 1.00 /s, and 16,352 entities were imported with no difference. [Results](v2/measured/slices/results.md)
+8. **Hand-overs.**
+   - 32 splitter distributors, checked by max-flow and then by simulation.
+   - Lane packers for the 46 belts that carry two items.
+
+   [Plan](v2/handover/handover-plan.md)
+9. **Final assembly.** All blocks, hand-overs, boundary sources, the 810 MW plant and poles go into one blueprint, routed and validated with 0 errors. [v2/assembly/](v2/assembly/)
+10. **Production runs in the v2 world.** Each run lasted 2 game hours. [Run 3 results](v2/measured/final3/run.md)
+
+    | Run | Output | Limited by | Fix that followed |
+    |---|---|---|---|
+    | 1 | 0.696 /s | Resin distributor | Distributors rebuilt to pass the splitter simulation |
+    | 2 | 0.923 /s | Lane packer 7 | Packers re-rated to 7.5 /s per fast inserter |
+    | 3 | 0.947 /s | No single bottleneck; most recipes at 94 to 95% of need | 5% capacity buffer (step 11) |
+
+11. **Capacity buffer.** Every recipe was re-sized for 1.05 /s, about 5% spare machines: 1,306 machines, 339 x 445 tiles, 0 errors. The fourth run is pending.
+12. **Stage 2: supply from ore, water and oil (offline).** [v2/stage2/](v2/stage2/README.md)
+    - **Factory:** the tested factory is kept unchanged.
+    - **Supply:** its 98 boundary sources are replaced by:
+      - 10 infinite ore fields with 78 `bob-mining-drill-4` (8 super speed modules each);
+      - 5 `bob-pumpjack-3`;
+      - 28 offshore pumps;
+      - 1,993 max-tier processing machines chosen by linear program.
+    - **Power:** 3 coal-fired steam plants.
+    - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
+    - **Result:** 553 x 900 tiles, 0 errors in every check.
+13. **Next.**
+    - Fourth production run.
+    - Stage 2 build and test in the game.
+    - Layout optimisation (compaction).
+    - Export.
+
+---
+
+## 6. How the first test world fed v2
+
+The first world built the owner's one-module design (0.2 /s) block by block:
+
+- 40 upstream blocks and 26 component blueprints;
+- 11 ore arrays (792 drills), 192 offshore pumps and 64 pumpjacks;
+- power from a real 810 MW coal plant.
+
+It reached 0.22 /s ([timeline](milestones/TIMELINE.md)). v2 took four things from it:
+
+- **The master data**, verified against what the game actually built.
+- **The defect catalogue** (missing belts, outputs on one lane, side-loads, a drain setting read as 5000%), which became the rule set of the connectivity validator.
+- **The power reality**: 523 MW per 0.2 /s module, and the 810 MW plant limit.
+- **The case for a new design.** Copying the module five times would build only 27% of the blocks that 1.0 /s needs, at utilisations from 2% to 100%, so v2 was designed from the recipe table instead. [Assessment](analysis/factory-completion-assessment.md)
+
+---
+
+## 7. Lessons learnt
+
+**Throughput and capacity**
+
+- **Material handling, not machines, sets the limit.** A tinned cable machine needs 24 cable/s. One fast inserter moves about 12 /s from a belt, and only about 8.5 /s belt to belt inside a dense factory. Handling rates have to be measured in context.
+- **Capacity on paper is not throughput.** The salt block should make 96 /s by machine count but delivered 74.8 /s, capped by one output belt.
+- **Lane load above 80% costs output.** At 89.6% the last inserter on the lane waits for gaps and loses 12%.
+- **Splitters do not steer.** A max-flow check that assumed steerable splitters passed a distributor that starved in the game: 14 of 32 /s. A simulation with even splits and back-pressure predicted it, and is now a release gate.
+- **Plan a capacity buffer.** Without spare capacity every recipe ran at 94 to 95% of need. A 5% buffer is cheaper than chasing each small loss.
+
+**Measurement and validation**
+
+- **Measure, do not only calculate.** Most blocks matched the math within 1%, which is what makes the exceptions informative.
+- **Test equipment can be the bottleneck.** One test sink (a loader into a void chest) takes only about 58 /s, so a lane packer looked short until a second sink was added.
+- **Validate the import, not only the design.**
+  - A script import leaves poles unwired and module slots empty.
+  - Infinity pipes stored the wrong fluid temperature, so 27 of 31 fluid sources were dropped until it was corrected.
+  - Fidelity checks now compare every built entity with the blueprint.
+- **Hidden limits need a test.** A fluid segment stops working past 320 tiles per axis, with no warning: 321 tiles carry nothing.
+- **One wrong setting can starve a chain.** A drain level of 50 was read as 5000%. It filled tanks for hours, then stopped nitrogen, ammonia and silicon. Only a long run found it.
+
+**Process and DevOps**
+
+- **Blueprints as code.** Deterministic generators, a validation gate and version control make every layout reproducible and every change reviewable.
+- **Gated releases.** Each change goes through these steps:
+  1. a work branch first;
+  2. `main` only with the owner's approval;
+  3. a backup save before every in-game change;
+  4. results committed next to the code that produced them.
+- **Verified master data.** In-game names differ from internal IDs, and one instruction named a machine that does not exist. Every name is checked against the export.
+
+**Working with AI agents**
+
+- **Separate design from execution.** Cloud threads design and validate; a session on the PC runs the game. Only data and measured numbers cross between them.
+- **Treat context as a cost.** Large files are read by section or summarised by script, each thread covers one phase, and lasting facts go into project memory.
+- **Keep the human on the decisions.** The owner sets the constraints and approves irreversible steps. The agents do the rest and report results with evidence.
