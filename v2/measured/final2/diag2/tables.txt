@@ -1,0 +1,171 @@
+
+## packed_out (16 belts)
+net30   dvanced_processing_board:0 O>dvanced_processing_board in0 need  28.2 | L  16.8/s d 41% integrated-el         | R   8.4/s d 92% processing-el         | sum  25.2
+net31   vanced_processing_board:13 O>vanced_processing_board in13 need  28.2 | L  17.0/s d 42% integrated-el         | R   8.5/s d 95% processing-el         | sum  25.5
+net32   vanced_processing_board:14 O>vanced_processing_board in14 need  28.2 | L  16.8/s d 41% integrated-el         | R   8.4/s d 97% processing-el         | sum  25.2
+net33   vanced_processing_board:27 O>vanced_processing_board in27 need  28.2 | L  16.8/s d 31% integrated-el         | R   8.4/s d103% processing-el         | sum  25.2
+net34   vanced_processing_board:28 O>vanced_processing_board in28 need  28.2 | L  17.0/s d 34% integrated-el         | R   8.6/s d104% processing-el         | sum  25.7
+net35   vanced_processing_board:41 O>vanced_processing_board in41 need  28.2 | L  17.2/s d 41% integrated-el         | R   8.7/s d 89% processing-el         | sum  25.9
+net36   vanced_processing_board:42 O>vanced_processing_board in42 need  28.2 | L  17.0/s d 51% integrated-el         | R   8.2/s d 96% processing-el         | sum  25.2
+net39   vanced_processing_board:55 O>vanced_processing_board in55 need  18.8 | L  12.8/s d 88% integrated-el         | R   6.4/s d 89% processing-el         | sum  19.2
+net16   k4@6:cp_processing_board:0 O>6:cp_processing_board in0    need  40.0 | L  24.0/s d 88% integrated-el         | R  16.0/s d 99% basic-comp            | sum  40.1
+net17   4@6:cp_processing_board:13 O>6:cp_processing_board in13   need  40.0 | L  24.1/s d 86% integrated-el         | R  16.0/s d 87% basic-comp            | sum  40.1
+net18   4@6:cp_processing_board:14 O>6:cp_processing_board in14   need  40.0 | L  24.0/s d 87% integrated-el         | R  16.0/s d 91% basic-comp            | sum  40.0
+net19   4@6:cp_processing_board:27 O>6:cp_processing_board in27   need  40.0 | L  24.0/s d 78% integrated-el         | R  15.9/s d 88% basic-comp            | sum  39.9
+net20   4@6:cp_processing_board:28 O>6:cp_processing_board in28   need  40.0 | L  24.0/s d 88% integrated-el         | R  16.0/s d 95% basic-comp            | sum  40.0
+net21   4@6:cp_processing_board:41 O>6:cp_processing_board in41   need  40.0 | L  24.0/s d 82% integrated-el         | R  16.0/s d 89% basic-comp            | sum  40.0
+net22   4@6:cp_processing_board:42 O>6:cp_processing_board in42   need  40.0 | L  16.6/s d 91% integrated-el         | R  11.1/s d 91% basic-comp            | sum  27.7
+net23   4@6:cp_processing_board:55 O>6:cp_processing_board in55   need  40.0 | L  14.8/s d 95% integrated-el         | R   9.9/s d 95% basic-comp            | sum  24.7
+TOTAL need 536.0 L 306.9 R 182.6 sum 489.5
+
+## int_dist_out (16 belts)
+net189  dist:integrated-el o15      >vanced_processing_board:55 P need  12.5 | L   7.5/s d 52% integrated-el         | R   2.2/s d 94% integrated-el         | sum   9.7
+net174  dist:integrated-el o0       >k4@6:cp_processing_board:0 P need  24.0 | L  10.8/s d 26% integrated-el         | R  13.2/s d 90% integrated-el         | sum  24.0
+net175  dist:integrated-el o1       >4@6:cp_processing_board:13 P need  24.0 | L  10.8/s d 26% integrated-el         | R  13.3/s d 90% integrated-el         | sum  24.0
+net176  dist:integrated-el o2       >4@6:cp_processing_board:14 P need  24.0 | L  10.8/s d 24% integrated-el         | R  13.2/s d 90% integrated-el         | sum  24.0
+net177  dist:integrated-el o3       >4@6:cp_processing_board:27 P need  24.0 | L  10.8/s d 28% integrated-el         | R  13.2/s d 97% integrated-el         | sum  24.0
+net178  dist:integrated-el o4       >4@6:cp_processing_board:28 P need  24.0 | L  10.8/s d 26% integrated-el         | R  13.3/s d 94% integrated-el         | sum  24.0
+net179  dist:integrated-el o5       >4@6:cp_processing_board:41 P need  24.0 | L  10.8/s d 26% integrated-el         | R  13.2/s d 93% integrated-el         | sum  24.0
+net180  dist:integrated-el o6       >4@6:cp_processing_board:42 P need  24.0 | L  10.7/s d 26% integrated-el         | R   6.0/s d 93% integrated-el         | sum  16.7
+net181  dist:integrated-el o7       >4@6:cp_processing_board:55 P need  24.0 | L  10.7/s d 26% integrated-el         | R   4.1/s d 97% integrated-el         | sum  14.8
+net182  dist:integrated-el o8       >dvanced_processing_board:0 P need  18.8 | L  10.5/s d 24% integrated-el         | R   6.3/s d 91% integrated-el         | sum  16.8
+net183  dist:integrated-el o9       >vanced_processing_board:13 P need  18.8 | L  10.5/s d 23% integrated-el         | R   6.4/s d 91% integrated-el         | sum  16.9
+net184  dist:integrated-el o10      >vanced_processing_board:14 P need  18.8 | L  10.3/s d 23% integrated-el         | R   6.5/s d 91% integrated-el         | sum  16.8
+net185  dist:integrated-el o11      >vanced_processing_board:27 P need  18.8 | L  10.3/s d 26% integrated-el         | R   6.6/s d 97% integrated-el         | sum  16.9
+net186  dist:integrated-el o12      >vanced_processing_board:28 P need  18.8 | L  10.1/s d 23% integrated-el         | R   7.0/s d 91% integrated-el         | sum  17.1
+net187  dist:integrated-el o13      >vanced_processing_board:41 P need  18.8 | L  10.1/s d 22% integrated-el         | R   7.0/s d 90% integrated-el         | sum  17.1
+net188  dist:integrated-el o14      >vanced_processing_board:42 P need  18.8 | L  10.1/s d 25% integrated-el         | R   7.2/s d 96% integrated-el         | sum  17.2
+TOTAL need 336.0 L 165.4 R 138.9 sum 304.3
+
+## proc_dist_out (8 belts)
+net217  dist:processing-el o7       >vanced_processing_board:55 Q need   6.3 | L   2.1/s d 95% processing-el         | R   4.3/s d 15% processing-el         | sum   6.3
+net210  dist:processing-el o0       >dvanced_processing_board:0 Q need   9.4 | L   2.7/s d 91% processing-el         | R   5.7/s d 16% processing-el         | sum   8.4
+net211  dist:processing-el o1       >vanced_processing_board:13 Q need   9.4 | L   3.5/s d 95% processing-el         | R   5.0/s d 12% processing-el         | sum   8.5
+net212  dist:processing-el o2       >vanced_processing_board:14 Q need   9.4 | L   3.4/s d 95% processing-el         | R   5.0/s d 15% processing-el         | sum   8.4
+net213  dist:processing-el o3       >vanced_processing_board:27 Q need   9.4 | L   4.2/s d 95% processing-el         | R   4.3/s d 11% processing-el         | sum   8.5
+net214  dist:processing-el o4       >vanced_processing_board:28 Q need   9.4 | L   4.2/s d 95% processing-el         | R   4.3/s d  9% processing-el         | sum   8.5
+net215  dist:processing-el o5       >vanced_processing_board:41 Q need   9.4 | L   4.3/s d 89% processing-el         | R   4.3/s d  9% processing-el         | sum   8.6
+net216  dist:processing-el o6       >vanced_processing_board:42 Q need   9.4 | L   4.3/s d 96% processing-el         | R   4.3/s d 11% processing-el         | sum   8.6
+TOTAL need 72.0 L 28.6 R 37.2 sum 65.8
+
+## pack_other_in (8 belts)
+net105  dist:basic-comp o11         >k4@6:cp_processing_board:0 Q need  16.0 | L   0.1/s d 92% basic-comp            | R  15.9/s d 89% basic-comp            | sum  16.0
+net106  dist:basic-comp o12         >4@6:cp_processing_board:13 Q need  16.0 | L   0.0/s d 92% basic-comp            | R  16.1/s d 89% basic-comp            | sum  16.1
+net107  dist:basic-comp o13         >4@6:cp_processing_board:14 Q need  16.0 | L   0.0/s d 92% basic-comp            | R  16.0/s d 91% basic-comp            | sum  16.0
+net108  dist:basic-comp o14         >4@6:cp_processing_board:27 Q need  16.0 | L   0.0/s d 84% basic-comp            | R  15.9/s d 84% basic-comp            | sum  15.9
+net109  dist:basic-comp o15         >4@6:cp_processing_board:28 Q need  16.0 | L   0.0/s d 94% basic-comp            | R  16.0/s d 93% basic-comp            | sum  16.0
+net110  dist:basic-comp o16         >4@6:cp_processing_board:41 Q need  16.0 | L   0.1/s d 94% basic-comp            | R  15.9/s d 92% basic-comp            | sum  16.0
+net111  dist:basic-comp o17         >4@6:cp_processing_board:42 Q need  16.0 | L   0.0/s d 97% basic-comp            | R  11.1/s d 96% basic-comp            | sum  11.1
+net112  dist:basic-comp o18         >4@6:cp_processing_board:55 Q need  16.0 | L   0.0/s d 85% basic-comp            | R   9.9/s d 84% basic-comp            | sum   9.9
+TOTAL need 128.0 L 0.2 R 116.8 sum 117.0
+
+## int_maker_out (8 belts)
+net167  integrated_electronics out14>dist:integrated-el i1        need  44.0 | L  24.0/s d 60% integrated-el         | R  20.0/s d 51% integrated-el         | sum  44.0
+net168  integrated_electronics out21>dist:integrated-el i2        need  44.0 | L  20.0/s d 51% integrated-el         | R  24.0/s d 61% integrated-el         | sum  44.0
+net166  :integrated_electronics out3>dist:integrated-el i0        need  44.0 | L  20.0/s d 51% integrated-el         | R  24.0/s d 59% integrated-el         | sum  44.0
+net169  integrated_electronics out32>dist:integrated-el i3        need  44.0 | L  24.0/s d 61% integrated-el         | R  17.9/s d 96% integrated-el         | sum  41.9
+net170  integrated_electronics out39>dist:integrated-el i4        need  40.0 | L  20.0/s d 51% integrated-el         | R  15.2/s d 97% integrated-el         | sum  35.2
+net171  integrated_electronics out50>dist:integrated-el i5        need  40.0 | L  20.0/s d 49% integrated-el         | R  13.5/s d 96% integrated-el         | sum  33.5
+net172  integrated_electronics out57>dist:integrated-el i6        need  40.0 | L  20.0/s d 49% integrated-el         | R  12.6/s d 96% integrated-el         | sum  32.6
+net173  integrated_electronics out68>dist:integrated-el i7        need  40.0 | L  20.0/s d 49% integrated-el         | R  12.1/s d 97% integrated-el         | sum  32.1
+TOTAL need 336.0 L 168.0 R 139.3 sum 307.3
+
+## int_dist_in (8 belts)
+net167  integrated_electronics out14>dist:integrated-el i1        need  44.0 | L  24.0/s d 60% integrated-el         | R  20.0/s d 51% integrated-el         | sum  44.0
+net168  integrated_electronics out21>dist:integrated-el i2        need  44.0 | L  20.0/s d 51% integrated-el         | R  24.0/s d 61% integrated-el         | sum  44.0
+net166  :integrated_electronics out3>dist:integrated-el i0        need  44.0 | L  20.0/s d 51% integrated-el         | R  24.0/s d 59% integrated-el         | sum  44.0
+net169  integrated_electronics out32>dist:integrated-el i3        need  44.0 | L  24.0/s d 61% integrated-el         | R  17.9/s d 96% integrated-el         | sum  41.9
+net170  integrated_electronics out39>dist:integrated-el i4        need  40.0 | L  20.0/s d 51% integrated-el         | R  15.2/s d 97% integrated-el         | sum  35.2
+net171  integrated_electronics out50>dist:integrated-el i5        need  40.0 | L  20.0/s d 49% integrated-el         | R  13.5/s d 96% integrated-el         | sum  33.5
+net172  integrated_electronics out57>dist:integrated-el i6        need  40.0 | L  20.0/s d 49% integrated-el         | R  12.6/s d 96% integrated-el         | sum  32.6
+net173  integrated_electronics out68>dist:integrated-el i7        need  40.0 | L  20.0/s d 49% integrated-el         | R  12.1/s d 97% integrated-el         | sum  32.1
+TOTAL need 336.0 L 168.0 R 139.3 sum 307.3
+
+## proc_maker_out (4 belts)
+net207  processing_electronics out14>dist:processing-el i1        need  19.4 | L   7.6/s d 97% processing-el         | R   8.6/s d 22% processing-el         | sum  16.2
+net208  processing_electronics out21>dist:processing-el i2        need  16.6 | L   8.5/s d 96% processing-el         | R   8.6/s d 21% processing-el         | sum  17.1
+net206  :processing_electronics out3>dist:processing-el i0        need  19.4 | L   6.1/s d 95% processing-el         | R  11.5/s d 27% processing-el         | sum  17.6
+net209  processing_electronics out32>dist:processing-el i3        need  16.6 | L   6.4/s d 89% processing-el         | R   8.6/s d 20% processing-el         | sum  15.0
+TOTAL need 72.0 L 28.6 R 37.2 sum 65.9
+
+## proc_dist_in (4 belts)
+net207  processing_electronics out14>dist:processing-el i1        need  19.4 | L   7.6/s d 97% processing-el         | R   8.6/s d 22% processing-el         | sum  16.2
+net208  processing_electronics out21>dist:processing-el i2        need  16.6 | L   8.5/s d 96% processing-el         | R   8.6/s d 21% processing-el         | sum  17.1
+net206  :processing_electronics out3>dist:processing-el i0        need  19.4 | L   6.1/s d 95% processing-el         | R  11.4/s d 27% processing-el         | sum  17.5
+net209  processing_electronics out32>dist:processing-el i3        need  16.6 | L   6.4/s d 89% processing-el         | R   8.6/s d 20% processing-el         | sum  15.0
+TOTAL need 72.0 L 28.6 R 37.2 sum 65.8
+
+## maker_in (16 belts)
+net445  dist:plastic-bar o12        >5:integrated_electronics in2 need   8.8 | L   8.4/s d 96% plastic-bar           | R   0.5/s d 97% plastic-bar           | sum   8.9
+net446  dist:plastic-bar o13        >:integrated_electronics in15 need   8.8 | L   0.1/s d 97% plastic-bar           | R   8.7/s d 96% plastic-bar           | sum   8.8
+net337  dist:tinned-copper-cable o14>5:integrated_electronics in8 need  70.4 | L  35.2/s d 97% tinned-copper-cable   | R  35.4/s d 90% tinned-copper-cable   | sum  70.5
+net447  dist:plastic-bar o14        >:integrated_electronics in20 need   8.8 | L   8.5/s d 91% plastic-bar           | R   0.1/s d 92% plastic-bar           | sum   8.6
+net338  dist:tinned-copper-cable o15>:integrated_electronics in26 need  70.4 | L  32.6/s d 92% tinned-copper-cable   | R  36.1/s d 91% tinned-copper-cable   | sum  68.7
+net448  dist:plastic-bar o15        >:integrated_electronics in33 need   8.8 | L   0.1/s d 96% plastic-bar           | R   8.2/s d 96% plastic-bar           | sum   8.3
+net339  dist:tinned-copper-cable o16>:integrated_electronics in44 need  64.0 | L  26.7/s d 91% tinned-copper-cable   | R  28.3/s d 92% tinned-copper-cable   | sum  55.0
+net449  dist:plastic-bar o16        >:integrated_electronics in38 need   8.0 | L   6.9/s d 95% plastic-bar           | R   0.0/s d 95% plastic-bar           | sum   6.9
+net340  dist:tinned-copper-cable o17>:integrated_electronics in62 need  64.0 | L  24.5/s d 99% tinned-copper-cable   | R  27.2/s d 84% tinned-copper-cable   | sum  51.7
+net450  dist:plastic-bar o17        >:integrated_electronics in51 need   8.0 | L   0.0/s d 92% plastic-bar           | R   6.7/s d 90% plastic-bar           | sum   6.7
+net451  dist:plastic-bar o18        >:integrated_electronics in56 need   8.0 | L   6.2/s d 91% plastic-bar           | R   0.1/s d 92% plastic-bar           | sum   6.3
+net452  dist:plastic-bar o19        >:integrated_electronics in69 need   8.0 | L   0.2/s d 97% plastic-bar           | R   6.1/s d 93% plastic-bar           | sum   6.3
+net261  dist:silicon-wafer o6       >5:integrated_electronics in9 need  70.4 | L  35.7/s d 95% silicon-wafer         | R  34.8/s d 95% silicon-wafer         | sum  70.4
+net262  dist:silicon-wafer o7       >:integrated_electronics in27 need  70.4 | L  33.8/s d 93% silicon-wafer         | R  34.8/s d 93% silicon-wafer         | sum  68.6
+net263  dist:silicon-wafer o8       >:integrated_electronics in45 need  64.0 | L  28.0/s d 90% silicon-wafer         | R  27.0/s d 90% silicon-wafer         | sum  55.0
+net264  dist:silicon-wafer o9       >:integrated_electronics in63 need  64.0 | L  24.9/s d 88% silicon-wafer         | R  26.8/s d 89% silicon-wafer         | sum  51.7
+TOTAL need 604.8 L 271.8 R 280.7 sum 552.5
+
+## packer inserters
+pack10@advanced_processing_board:55 P working 54% waiting_for_space_in_destination 46%
+pack10@advanced_processing_board:55 Q waiting_for_space_in_destination 51% working 49%
+pack4@processing_board:0 P working 75% waiting_for_space_in_destination 25%
+pack4@processing_board:0 Q working 62% waiting_for_space_in_destination 38%
+pack4@processing_board:13 P working 74% waiting_for_space_in_destination 26%
+pack4@processing_board:13 Q working 62% waiting_for_space_in_destination 38%
+pack4@processing_board:14 P working 76% waiting_for_space_in_destination 24%
+pack4@processing_board:14 Q working 62% waiting_for_space_in_destination 38%
+pack4@processing_board:27 P working 76% waiting_for_space_in_destination 24%
+pack4@processing_board:27 Q working 62% waiting_for_space_in_destination 38%
+pack4@processing_board:28 P working 75% waiting_for_space_in_destination 25%
+pack4@processing_board:28 Q working 63% waiting_for_space_in_destination 37%
+pack4@processing_board:41 P working 75% waiting_for_space_in_destination 25%
+pack4@processing_board:41 Q working 63% waiting_for_space_in_destination 37%
+pack4@processing_board:42 P working 51% waiting_for_space_in_destination 49%
+pack4@processing_board:42 Q waiting_for_space_in_destination 56% working 44%
+pack4@processing_board:55 P waiting_for_space_in_destination 56% working 44%
+pack4@processing_board:55 Q waiting_for_space_in_destination 61% working 39%
+pack7@advanced_processing_board:0 P working 79% waiting_for_space_in_destination 21%
+pack7@advanced_processing_board:0 Q working 65% waiting_for_space_in_destination 35%
+pack7@advanced_processing_board:13 P working 79% waiting_for_space_in_destination 21%
+pack7@advanced_processing_board:13 Q working 68% waiting_for_space_in_destination 32%
+pack7@advanced_processing_board:14 P working 80% waiting_for_space_in_destination 20%
+pack7@advanced_processing_board:14 Q working 68% waiting_for_space_in_destination 32%
+pack7@advanced_processing_board:27 P working 79% waiting_for_space_in_destination 21%
+pack7@advanced_processing_board:27 Q working 68% waiting_for_space_in_destination 32%
+pack7@advanced_processing_board:28 P working 78% waiting_for_space_in_destination 22%
+pack7@advanced_processing_board:28 Q working 68% waiting_for_space_in_destination 32%
+pack7@advanced_processing_board:41 P working 77% waiting_for_space_in_destination 23%
+pack7@advanced_processing_board:41 Q working 71% waiting_for_space_in_destination 29%
+pack7@advanced_processing_board:42 P working 77% waiting_for_space_in_destination 23%
+pack7@advanced_processing_board:42 Q working 72% waiting_for_space_in_destination 28%
+
+## machines
+cp-processing-board 40 working 91% full_output 8% item_ingredient_shortage 0% | mean machines short: {'basic-comp': 0.1, 'electronic-components': 0.0, 'integrated-el': 0.0, 'solder': 0.0}
+   in-inserters: waiting_for_space_in_destination 55% working 30% waiting_for_source_items 14%
+   out-inserters: waiting_for_source_items 62% working 28% waiting_for_space_in_destination 10%
+bob-integrated-electronics 84 working 91% full_output 9% item_ingredient_shortage 0% | mean machines short: {'silicon-wafer': 0.0, 'tinned-copper-cable': 0.0, 'plastic-bar': 0.0}
+   in-inserters: waiting_for_space_in_destination 77% working 11% waiting_for_source_items 11%
+   out-inserters: waiting_for_source_items 52% working 29% waiting_for_space_in_destination 19%
+cp-advanced-processing-board 23 working 90% item_ingredient_shortage 10% | mean machines short: {'integrated-el': 1.6, 'processing-el': 0.9}
+   in-inserters: working 59% waiting_for_source_items 34% waiting_for_space_in_destination 7%
+   out-inserters: waiting_for_source_items 70% working 30%
+bob-processing-electronics 26 working 89% full_output 11% item_ingredient_shortage 0% | mean machines short: {'gilded-copper-cable': 0.0, 'silicon-wafer': 0.0}
+   in-inserters: waiting_for_space_in_destination 82% working 10% waiting_for_source_items 7%
+   out-inserters: waiting_for_source_items 58% working 23% waiting_for_space_in_destination 20%
+
+## cp board machines missing integrated electronics: belt tile at the inserter pickup
+cp-processing-board short integrated-el machines 2 inserter-samples 24 | left lane avg items/tile {'integrated-el': 1.0, 'superior-circuit-board': 1.33, 'electronic-components': 1.33} | right {'basic-comp': 1.08, 'solder': 1.08, 'electronic-components': 1.12} | waiting_for_space_in_destination 87% working 9% waiting_for_source_items 4%
+   short samples by column x: {212: 3, 218: 1}
+cp-advanced-processing-board short integrated-el machines 19 inserter-samples 849 | left lane avg items/tile {'basic-comp': 1.3, 'integrated-el': 0.29, 'multi-layer-circuit-board': 1.33} | right {'electronic-components': 1.29, 'processing-el': 1.3, 'solder': 1.3} | working 60% waiting_for_source_items 36% waiting_for_space_in_destination 4%
+   short samples by column x: {230: 24, 236: 47, 244: 12, 250: 46, 258: 14, 264: 37, 272: 10}
+cp-advanced-processing-board short processing-el machines 12 inserter-samples 471 | left lane avg items/tile {'basic-comp': 1.3, 'integrated-el': 0.39, 'multi-layer-circuit-board': 1.33} | right {'electronic-components': 1.3, 'processing-el': 1.27, 'solder': 1.31} | working 60% waiting_for_source_items 33% waiting_for_space_in_destination 7%
+   short samples by column x: {230: 22, 244: 29, 258: 26, 272: 29}

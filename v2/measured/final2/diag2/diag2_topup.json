@@ -1,0 +1,10444 @@
+{
+ "ticks": 1804,
+ "rate_window_ticks": 1800,
+ "status_names": {
+  "1": "working",
+  "2": "normal",
+  "3": "ghost",
+  "4": "broken",
+  "60": "no_power",
+  "14": "low_power",
+  "59": "no_fuel",
+  "64": "frozen",
+  "61": "disabled_by_control_behavior",
+  "63": "opened_by_circuit_network",
+  "62": "closed_by_circuit_network",
+  "66": "disabled_by_script",
+  "68": "marked_for_deconstruction",
+  "65": "paused",
+  "5": "not_plugged_in_electric_network",
+  "6": "networks_connected",
+  "7": "networks_disconnected",
+  "8": "charging",
+  "9": "discharging",
+  "10": "fully_charged",
+  "15": "out_of_logistic_network",
+  "19": "no_recipe",
+  "18": "no_ingredients",
+  "29": "no_input_fluid",
+  "26": "input_fluid_too_cold",
+  "27": "input_fluid_too_hot",
+  "20": "no_research_in_progress",
+  "21": "no_minable_resources",
+  "23": "hatches_blocked_by_elevated_rail",
+  "24": "not_connected_to_hub_or_pad",
+  "22": "too_far_from_pad_to_unload",
+  "28": "low_input_fluid",
+  "30": "fluid_ingredient_shortage",
+  "32": "full_output",
+  "33": "not_enough_space_in_output",
+  "34": "full_burnt_result_output",
+  "31": "item_ingredient_shortage",
+  "25": "missing_required_fluid",
+  "35": "missing_science_packs",
+  "36": "waiting_for_source_items",
+  "37": "waiting_for_more_items",
+  "38": "waiting_for_space_in_destination",
+  "39": "preparing_rocket_for_launch",
+  "40": "waiting_to_launch_rocket",
+  "41": "waiting_for_space_in_platform_hub",
+  "42": "launching_rocket",
+  "43": "thrust_not_required",
+  "44": "on_the_way",
+  "45": "waiting_in_orbit",
+  "46": "waiting_at_stop",
+  "49": "waiting_for_upgrade",
+  "47": "waiting_for_rockets_to_arrive",
+  "48": "waiting_to_clear_drop_slots",
+  "50": "not_enough_thrust",
+  "51": "destination_stop_full",
+  "52": "no_path",
+  "53": "no_modules_to_transmit",
+  "54": "recharging_after_power_outage",
+  "55": "waiting_for_target_to_be_built",
+  "56": "waiting_for_train",
+  "57": "no_ammo",
+  "58": "low_temperature",
+  "67": "disabled",
+  "11": "turned_off_during_daytime",
+  "13": "not_connected_to_rail",
+  "12": "cant_divide_segments",
+  "70": "no_filter",
+  "17": "no_spot_seedable_by_inputs",
+  "16": "waiting_for_plants_to_grow",
+  "69": "computing_navigation",
+  "71": "pipeline_overextended",
+  "72": "recipe_not_researched",
+  "73": "recipe_is_parameter",
+  "74": "armed"
+ },
+ "probes": [
+  {
+   "key": "packed_out|33",
+   "group": "packed_out",
+   "net": 33,
+   "src": "pack7@6:cp_advanced_processing_board:27",
+   "src_port": "O",
+   "dst": "6:cp_advanced_processing_board",
+   "dst_port": "in27",
+   "items": [
+    "bob-integrated-electronics",
+    "bob-processing-electronics"
+   ],
+   "need": {
+    "bob-integrated-electronics": 18.783,
+    "bob-processing-electronics": 9.391
+   },
+   "at": [
+    253.5,
+    323.5
+   ],
+   "dens_tiles": 10,
+   "rate": [
+    503,
+    252
+   ],
+   "occ": [
+    381,
+    1280
+   ],
+   "names": [
+    {
+     "bob-integrated-electronics": 381
+    },
+    {
+     "bob-processing-electronics": 1280
+    }
+   ],
+   "samples": 31
+  },
+  {
+   "key": "packed_out|34",
+   "group": "packed_out",
+   "net": 34,
+   "src": "pack7@6:cp_advanced_processing_board:28",
+   "src_port": "O",
+   "dst": "6:cp_advanced_processing_board",
+   "dst_port": "in28",
+   "items": [
+    "bob-integrated-electronics",
+    "bob-processing-electronics"
+   ],
+   "need": {
+    "bob-integrated-electronics": 18.783,
+    "bob-processing-electronics": 9.391
+   },
+   "at": [
+    254.5,
+    323.5
+   ],
+   "dens_tiles": 10,
+   "rate": [
+    511,
+    259
+   ],
+   "occ": [
+    418,
+    1290
+   ],
+   "names": [
+    {
+     "bob-integrated-electronics": 418
+    },
+    {
+     "bob-processing-electronics": 1290
+    }
+   ],
+   "samples": 31
+  },
+  {
+   "key": "packed_out|36",
+   "group": "packed_out",
+   "net": 36,
+   "src": "pack7@6:cp_advanced_processing_board:42",
+   "src_port": "O",
+   "dst": "6:cp_advanced_processing_board",
+   "dst_port": "in42",
+   "items": [
+    "bob-integrated-electronics",
+    "bob-processing-electronics"
+   ],
+   "need": {
+    "bob-integrated-electronics": 18.783,
+    "bob-processing-electronics": 9.391
+   },
+   "at": [
+    268.5,
+    323.5
+   ],
+   "dens_tiles": 10,
+   "rate": [
+    510,
+    245
+   ],
+   "occ": [
+    630,
+    1193
+   ],
+   "names": [
+    {
+     "bob-integrated-electronics": 630
+    },
+    {
+     "bob-processing-electronics": 1193
+    }
+   ],
+   "samples": 31
+  },
+  {
+   "key": "int_dist_out|189",
+   "group": "int_dist_out",
+   "net": 189,
+   "src": "dist:bob-integrated-electronics",
+   "src_port": "o15",
+   "dst": "pack10@6:cp_advanced_processing_board:55",
+   "dst_port": "P",
+   "items": [
+    "bob-integrated-electronics"
+   ],
+   "need": 12.52,
+   "at": [
+    302.5,
+    317.5
+   ],
+   "dens_tiles": 5,
+   "rate": [
+    225,
+    67
+   ],
+   "occ": [
+    325,
+    585
+   ],
+   "names": [
+    {
+     "bob-integrated-electronics": 325
+    },
+    {
+     "bob-integrated-electronics": 585
+    }
+   ],
+   "samples": 31
+  }
+ ],
+ "inserters": [
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 317.5,
+   "hist": {
+    "1": 371,
+    "38": 80
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 316.5,
+   "hist": {
+    "1": 382,
+    "38": 69
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "Q",
+   "x": 167.5,
+   "y": 317.5,
+   "hist": {
+    "1": 219,
+    "38": 232
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "Q",
+   "x": 167.5,
+   "y": 316.5,
+   "hist": {
+    "1": 338,
+    "38": 113
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 318.5,
+   "hist": {
+    "1": 291,
+    "38": 160
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 317.5,
+   "hist": {
+    "1": 334,
+    "38": 117
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 316.5,
+   "hist": {
+    "1": 383,
+    "38": 68
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "Q",
+   "x": 180.5,
+   "y": 317.5,
+   "hist": {
+    "1": 253,
+    "38": 198
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "Q",
+   "x": 180.5,
+   "y": 316.5,
+   "hist": {
+    "1": 311,
+    "38": 140
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 318.5,
+   "hist": {
+    "1": 299,
+    "38": 152
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 317.5,
+   "hist": {
+    "1": 367,
+    "38": 84
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 316.5,
+   "hist": {
+    "1": 381,
+    "38": 70
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "Q",
+   "x": 185.5,
+   "y": 317.5,
+   "hist": {
+    "38": 229,
+    "1": 222
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "Q",
+   "x": 185.5,
+   "y": 316.5,
+   "hist": {
+    "38": 110,
+    "1": 341
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 318.5,
+   "hist": {
+    "38": 180,
+    "1": 271
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 317.5,
+   "hist": {
+    "1": 361,
+    "38": 90
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 316.5,
+   "hist": {
+    "1": 383,
+    "38": 68
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "Q",
+   "x": 195.5,
+   "y": 317.5,
+   "hist": {
+    "38": 200,
+    "1": 251
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "Q",
+   "x": 195.5,
+   "y": 316.5,
+   "hist": {
+    "1": 309,
+    "38": 142
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 318.5,
+   "hist": {
+    "38": 163,
+    "1": 288
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 317.5,
+   "hist": {
+    "1": 344,
+    "38": 107
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 316.5,
+   "hist": {
+    "1": 375,
+    "38": 76
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "Q",
+   "x": 200.5,
+   "y": 317.5,
+   "hist": {
+    "38": 227,
+    "1": 224
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "Q",
+   "x": 200.5,
+   "y": 316.5,
+   "hist": {
+    "38": 110,
+    "1": 341
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 318.5,
+   "hist": {
+    "38": 148,
+    "1": 303
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 317.5,
+   "hist": {
+    "1": 372,
+    "38": 79
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 316.5,
+   "hist": {
+    "1": 385,
+    "38": 66
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "Q",
+   "x": 210.5,
+   "y": 317.5,
+   "hist": {
+    "38": 202,
+    "1": 249
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "Q",
+   "x": 210.5,
+   "y": 316.5,
+   "hist": {
+    "38": 118,
+    "1": 333
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 318.5,
+   "hist": {
+    "38": 168,
+    "1": 283
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 317.5,
+   "hist": {
+    "38": 224,
+    "1": 227
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 316.5,
+   "hist": {
+    "1": 347,
+    "38": 104
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "Q",
+   "x": 215.5,
+   "y": 317.5,
+   "hist": {
+    "1": 125,
+    "38": 326
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "Q",
+   "x": 215.5,
+   "y": 316.5,
+   "hist": {
+    "1": 255,
+    "38": 196
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 318.5,
+   "hist": {
+    "38": 345,
+    "1": 106
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 317.5,
+   "hist": {
+    "1": 181,
+    "38": 270
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 316.5,
+   "hist": {
+    "1": 342,
+    "38": 109
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "Q",
+   "x": 225.5,
+   "y": 317.5,
+   "hist": {
+    "38": 328,
+    "1": 123
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "Q",
+   "x": 225.5,
+   "y": 316.5,
+   "hist": {
+    "38": 211,
+    "1": 240
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 318.5,
+   "hist": {
+    "38": 383,
+    "1": 68
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "P",
+   "x": 228.5,
+   "y": 317.5,
+   "hist": {
+    "1": 382,
+    "38": 69
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "Q",
+   "x": 230.5,
+   "y": 317.5,
+   "hist": {
+    "1": 296,
+    "38": 155
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "P",
+   "x": 228.5,
+   "y": 318.5,
+   "hist": {
+    "1": 333,
+    "38": 118
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "P",
+   "x": 243.5,
+   "y": 317.5,
+   "hist": {
+    "38": 70,
+    "1": 381
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "Q",
+   "x": 245.5,
+   "y": 317.5,
+   "hist": {
+    "1": 297,
+    "38": 154
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "P",
+   "x": 243.5,
+   "y": 318.5,
+   "hist": {
+    "38": 119,
+    "1": 332
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "P",
+   "x": 248.5,
+   "y": 317.5,
+   "hist": {
+    "1": 381,
+    "38": 70
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "Q",
+   "x": 250.5,
+   "y": 317.5,
+   "hist": {
+    "1": 310,
+    "38": 141
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "P",
+   "x": 248.5,
+   "y": 318.5,
+   "hist": {
+    "1": 331,
+    "38": 120
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "P",
+   "x": 263.5,
+   "y": 317.5,
+   "hist": {
+    "38": 73,
+    "1": 378
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "Q",
+   "x": 265.5,
+   "y": 317.5,
+   "hist": {
+    "1": 319,
+    "38": 132
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "P",
+   "x": 263.5,
+   "y": 318.5,
+   "hist": {
+    "1": 317,
+    "38": 134
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "P",
+   "x": 268.5,
+   "y": 317.5,
+   "hist": {
+    "1": 376,
+    "38": 75
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "Q",
+   "x": 270.5,
+   "y": 317.5,
+   "hist": {
+    "1": 307,
+    "38": 144
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "P",
+   "x": 268.5,
+   "y": 318.5,
+   "hist": {
+    "38": 135,
+    "1": 316
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "P",
+   "x": 283.5,
+   "y": 317.5,
+   "hist": {
+    "38": 74,
+    "1": 377
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "Q",
+   "x": 285.5,
+   "y": 317.5,
+   "hist": {
+    "1": 312,
+    "38": 139
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "P",
+   "x": 283.5,
+   "y": 318.5,
+   "hist": {
+    "1": 317,
+    "38": 134
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "P",
+   "x": 288.5,
+   "y": 317.5,
+   "hist": {
+    "1": 377,
+    "38": 74
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "Q",
+   "x": 290.5,
+   "y": 317.5,
+   "hist": {
+    "1": 308,
+    "38": 143
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "P",
+   "x": 288.5,
+   "y": 318.5,
+   "hist": {
+    "1": 318,
+    "38": 133
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "side": "P",
+   "x": 303.5,
+   "y": 317.5,
+   "hist": {
+    "1": 324,
+    "38": 127
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "side": "Q",
+   "x": 305.5,
+   "y": 317.5,
+   "hist": {
+    "38": 234,
+    "1": 217
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "side": "P",
+   "x": 303.5,
+   "y": 318.5,
+   "hist": {
+    "38": 286,
+    "1": 165
+   }
+  }
+ ],
+ "machines": [
+  {
+   "x": 170,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 171.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 13,
+      "1": 16,
+      "36": 2
+     }
+    },
+    {
+     "x": 168.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 13,
+      "1": 18
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 13,
+      "1": 5,
+      "36": 13
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 168.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 170,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 171.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 17,
+      "38": 11,
+      "36": 3
+     }
+    },
+    {
+     "x": 168.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 11,
+      "36": 2
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 14,
+      "38": 11,
+      "1": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 168.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 170,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 171.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 17,
+      "36": 1
+     }
+    },
+    {
+     "x": 168.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 17,
+      "36": 1
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 10,
+      "38": 17,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 168.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 24
+     }
+    }
+   ]
+  },
+  {
+   "x": 170,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 168.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 17,
+      "36": 2
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "36": 14,
+      "1": 5
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 12,
+      "36": 3,
+      "1": 16
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 168.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 170,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 168.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 17,
+      "38": 12,
+      "36": 2
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 14,
+      "38": 12,
+      "1": 5
+     }
+    },
+    {
+     "x": 171.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 5,
+      "38": 12,
+      "1": 14
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 168.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 176,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 174.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 18,
+      "36": 8,
+      "1": 5
+     }
+    },
+    {
+     "x": 174.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 18,
+      "1": 10,
+      "36": 3
+     }
+    },
+    {
+     "x": 177.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 18,
+      "1": 12,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 177.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 176,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 174.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 5,
+      "38": 17,
+      "36": 9
+     }
+    },
+    {
+     "x": 174.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 12,
+      "38": 17,
+      "36": 2
+     }
+    },
+    {
+     "x": 177.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 14,
+      "38": 17
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 177.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 24
+     }
+    }
+   ]
+  },
+  {
+   "x": 176,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 174.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 11,
+      "36": 14,
+      "1": 6
+     }
+    },
+    {
+     "x": 174.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 11,
+      "1": 17,
+      "36": 3
+     }
+    },
+    {
+     "x": 177.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 11,
+      "1": 18,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 177.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 176,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 174.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 4,
+      "38": 10,
+      "1": 17
+     }
+    },
+    {
+     "x": 174.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 15,
+      "38": 10,
+      "1": 6
+     }
+    },
+    {
+     "x": 177.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 19,
+      "38": 10,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 177.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 176,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 174.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 17,
+      "36": 3,
+      "1": 11
+     }
+    },
+    {
+     "x": 174.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 17,
+      "36": 9,
+      "1": 5
+     }
+    },
+    {
+     "x": 177.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 17,
+      "1": 13,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 177.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 184,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 185.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 11,
+      "36": 2
+     }
+    },
+    {
+     "x": 182.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 11,
+      "36": 2
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 14,
+      "38": 11,
+      "1": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 182.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 184,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 185.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 10,
+      "36": 3
+     }
+    },
+    {
+     "x": 182.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "1": 18,
+      "38": 10
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 15,
+      "1": 6,
+      "38": 10
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 182.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 184,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 185.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 12,
+      "36": 7
+     }
+    },
+    {
+     "x": 182.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 13,
+      "36": 6
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "36": 14,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 182.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 184,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 182.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 17,
+      "36": 1
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 10,
+      "38": 17,
+      "1": 4
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 11,
+      "38": 17,
+      "36": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 182.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 184,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 182.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 18
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 5,
+      "36": 8,
+      "38": 18
+     }
+    },
+    {
+     "x": 185.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 11,
+      "38": 18,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 182.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 190,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 188.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 10,
+      "38": 16,
+      "1": 5
+     }
+    },
+    {
+     "x": 188.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 16,
+      "1": 12
+     }
+    },
+    {
+     "x": 191.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 14,
+      "38": 16,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 191.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 190,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 188.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 18,
+      "36": 9,
+      "1": 4
+     }
+    },
+    {
+     "x": 188.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 18,
+      "1": 11,
+      "36": 2
+     }
+    },
+    {
+     "x": 191.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 18,
+      "1": 13
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 191.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 190,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 188.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 5,
+      "36": 9,
+      "38": 17
+     }
+    },
+    {
+     "x": 188.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 11,
+      "38": 17,
+      "36": 3
+     }
+    },
+    {
+     "x": 191.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 17,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 191.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 190,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 188.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 8,
+      "38": 9,
+      "1": 14
+     }
+    },
+    {
+     "x": 188.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 17,
+      "38": 9,
+      "1": 5
+     }
+    },
+    {
+     "x": 191.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 9,
+      "36": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 191.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 190,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 188.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 11,
+      "36": 8,
+      "38": 12
+     }
+    },
+    {
+     "x": 188.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 3,
+      "36": 16,
+      "38": 12
+     }
+    },
+    {
+     "x": 191.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 7,
+      "38": 12,
+      "1": 12
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 191.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 24
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 164,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 6,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 167,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 10,
+      "1": 2,
+      "38": 19
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 4,
+      "1": 8,
+      "38": 19
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 8,
+      "36": 4,
+      "38": 19
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 170,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 5,
+      "38": 23,
+      "36": 3
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 1,
+      "38": 23,
+      "36": 7
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 23,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 173,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 176,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 26,
+      "36": 1
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 4,
+      "38": 26,
+      "1": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 1,
+      "38": 26,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 7,
+      "36": 24
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 179,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 5,
+      "1": 2
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 2,
+      "1": 5
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 5,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 6,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 182,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 5,
+      "38": 25,
+      "36": 1
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 1,
+      "38": 25,
+      "36": 5
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 25,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 18,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 185,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 2,
+      "1": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 188,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 2,
+      "38": 22
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 8,
+      "1": 1,
+      "38": 22
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 6,
+      "36": 3,
+      "38": 22
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 191,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 21,
+      "36": 10
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 21,
+      "36": 6,
+      "1": 4
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 21,
+      "36": 7,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 165,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 24,
+      "36": 3
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 24,
+      "1": 4
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 6,
+      "38": 24,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 7,
+      "36": 18,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 168,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 6,
+      "36": 2
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 171,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 20,
+      "36": 7,
+      "1": 4
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 20,
+      "1": 4,
+      "36": 7
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 20,
+      "36": 10,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 174,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 1,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 177,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 2,
+      "38": 22
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 2,
+      "1": 7,
+      "38": 22
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 2,
+      "36": 7,
+      "38": 22
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 7,
+      "1": 12,
+      "36": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 180,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 4,
+      "36": 3
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 3,
+      "1": 4
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 1,
+      "36": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 183,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 4,
+      "36": 2
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 3,
+      "1": 3
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 186,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 7,
+      "36": 2
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 6,
+      "36": 3
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 2,
+      "36": 7
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 189,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 24,
+      "36": 3
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 24,
+      "1": 4
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 6,
+      "38": 24,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 12,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 192,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 3,
+      "36": 1
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 13,
+      "1": 12,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 164,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 217.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 214.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 167,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 214.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 5,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 3,
+      "36": 3
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 2,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 170,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 217.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    },
+    {
+     "x": 214.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 2,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 173,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 214.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 8,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 6,
+      "36": 3
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 3,
+      "1": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 176,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 217.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "38": 22,
+      "36": 2
+     }
+    },
+    {
+     "x": 214.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 8,
+      "38": 22,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 2,
+      "38": 22,
+      "1": 7
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 179,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 214.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 2,
+      "36": 7
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 2,
+      "1": 7
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 2,
+      "1": 7
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 182,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 217.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 2,
+      "1": 3
+     }
+    },
+    {
+     "x": 214.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 185,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 214.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "38": 6,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 188,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 217.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 1,
+      "1": 3
+     }
+    },
+    {
+     "x": 214.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 3,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "38": 6,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 191,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 214.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 1,
+      "38": 25,
+      "36": 5
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 25,
+      "36": 2
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 2,
+      "38": 25,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 12,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 165,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 5,
+      "36": 3
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 6,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 168,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 4,
+      "36": 7,
+      "38": 20
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 7,
+      "38": 20,
+      "1": 4
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 1,
+      "36": 10,
+      "38": 20
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 7,
+      "36": 24
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 171,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 174,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 27
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 27
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 1,
+      "38": 27,
+      "36": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 177,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 5,
+      "36": 1
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 5,
+      "36": 1
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 1,
+      "36": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 180,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 3,
+      "36": 2
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 2,
+      "1": 3
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 183,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 5,
+      "36": 3
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 6,
+      "36": 2
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "38": 6,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 186,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 8,
+      "36": 2,
+      "38": 21
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 6,
+      "1": 4,
+      "38": 21
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 8,
+      "38": 21,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 189,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 3,
+      "36": 1
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 192,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 16,
+    "32": 14,
+    "31": 1
+   },
+   "short": {
+    "bob-tinned-copper-cable": 1,
+    "bob-silicon-wafer": 1,
+    "plastic-bar": 1
+   },
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 3,
+      "38": 28
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-silicon-wafer": 3
+      },
+      {
+       "bob-silicon-wafer": 4
+      }
+     ]
+    },
+    {
+     "x": 220.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 3,
+      "38": 28
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-tinned-copper-cable": 1
+      },
+      {
+       "bob-tinned-copper-cable": 4
+      }
+     ]
+    },
+    {
+     "x": 223.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 2,
+      "38": 28,
+      "1": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "plastic-bar": 4
+      },
+      {
+       "plastic-bar": 1
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 194,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 193.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 4,
+      "36": 2
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 194.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 5,
+      "1": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 194.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 3,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 193.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 195,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 195.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 4,
+      "36": 2
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 194.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 3,
+      "1": 3
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 195.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 5,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 194.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 216,
+   "y": 194,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 217.5,
+     "y": 193.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 8,
+      "38": 21,
+      "36": 2
+     }
+    },
+    {
+     "x": 214.5,
+     "y": 194.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 8,
+      "38": 21,
+      "1": 2
+     }
+    },
+    {
+     "x": 217.5,
+     "y": 194.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "36": 6,
+      "38": 21
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 214.5,
+     "y": 193.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 13,
+      "1": 6,
+      "36": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 222,
+   "y": 195,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 220.5,
+     "y": 195.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 220.5,
+     "y": 194.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 223.5,
+     "y": 195.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 2,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 223.5,
+     "y": 194.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 12,
+      "36": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 16,
+      "38": 12,
+      "36": 3
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 12,
+      "36": 1
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 14,
+      "38": 12,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 17,
+      "38": 13,
+      "36": 1
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 16,
+      "38": 13,
+      "36": 2
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 5,
+      "36": 13,
+      "38": 13
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 199.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 14,
+      "36": 1,
+      "1": 16
+     }
+    },
+    {
+     "x": 196.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 14,
+      "1": 13,
+      "36": 4
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 14,
+      "36": 12,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 9,
+      "36": 4
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 17,
+      "1": 5,
+      "38": 9
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 9,
+      "36": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 198,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 196.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "36": 3,
+      "38": 10
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 15,
+      "38": 10,
+      "1": 6
+     }
+    },
+    {
+     "x": 199.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 8,
+      "1": 13,
+      "38": 10
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 196.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 16,
+      "36": 10,
+      "1": 5
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 16,
+      "1": 13,
+      "36": 2
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 16,
+      "1": 15
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 20,
+      "36": 6,
+      "1": 5
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 20,
+      "1": 10,
+      "36": 1
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 20,
+      "1": 11
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 12,
+      "36": 13,
+      "1": 6
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 17,
+      "36": 2
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 17,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 13,
+      "1": 10,
+      "36": 8
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 13,
+      "36": 15,
+      "1": 3
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 13,
+      "1": 12,
+      "36": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 204,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 202.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 14,
+      "36": 5
+     }
+    },
+    {
+     "x": 202.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 6,
+      "36": 13
+     }
+    },
+    {
+     "x": 205.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 12,
+      "1": 18,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 205.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 212,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 213.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 16,
+      "36": 4,
+      "1": 11
+     }
+    },
+    {
+     "x": 210.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 16,
+      "1": 13,
+      "36": 2
+     }
+    },
+    {
+     "x": 213.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 16,
+      "36": 11,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 210.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 212,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 213.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 11,
+      "38": 17,
+      "36": 3
+     }
+    },
+    {
+     "x": 210.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 17,
+      "36": 1
+     }
+    },
+    {
+     "x": 213.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 10,
+      "38": 17,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 210.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 212,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 213.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 7,
+      "38": 10,
+      "1": 14
+     }
+    },
+    {
+     "x": 210.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 17,
+      "38": 10,
+      "36": 4
+     }
+    },
+    {
+     "x": 213.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 16,
+      "38": 10,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 210.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 212,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "32": 26,
+    "1": 5
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 210.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 2
+     }
+    },
+    {
+     "x": 213.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 29,
+      "36": 1,
+      "1": 1
+     }
+    },
+    {
+     "x": 213.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 210.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    }
+   ]
+  },
+  {
+   "x": 212,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 10,
+    "32": 20,
+    "31": 1
+   },
+   "short": {
+    "bob-electronic-components": 1,
+    "bob-integrated-electronics": 1
+   },
+   "ins": [
+    {
+     "x": 210.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-integrated-electronics": 2
+      },
+      {
+       "bob-basic-electronic-components": 4
+      }
+     ]
+    },
+    {
+     "x": 213.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-superior-circuit-board": 4
+      },
+      {
+       "bob-solder": 4
+      }
+     ]
+    },
+    {
+     "x": 213.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-electronic-components": 4
+      },
+      {
+       "bob-electronic-components": 3
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 210.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 1,
+      "36": 1
+     }
+    }
+   ]
+  },
+  {
+   "x": 218,
+   "y": 324,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 216.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 16,
+      "36": 11,
+      "1": 4
+     }
+    },
+    {
+     "x": 216.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 16,
+      "36": 3,
+      "1": 12
+     }
+    },
+    {
+     "x": 219.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 16,
+      "1": 13,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 219.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 218,
+   "y": 326,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 216.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 9,
+      "36": 16,
+      "1": 6
+     }
+    },
+    {
+     "x": 216.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 9,
+      "1": 12,
+      "36": 10
+     }
+    },
+    {
+     "x": 219.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 9,
+      "1": 13,
+      "36": 9
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 219.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 218,
+   "y": 328,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "32": 26,
+    "1": 5
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 216.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 29,
+      "36": 1,
+      "1": 1
+     }
+    },
+    {
+     "x": 216.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 2
+     }
+    },
+    {
+     "x": 219.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 219.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    }
+   ]
+  },
+  {
+   "x": 218,
+   "y": 331,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 216.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 10,
+      "36": 2
+     }
+    },
+    {
+     "x": 216.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 8,
+      "1": 4
+     }
+    },
+    {
+     "x": 219.5,
+     "y": 331.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 11,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 219.5,
+     "y": 330.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 218,
+   "y": 333,
+   "recipe": "cp-processing-board",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 216.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 216.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 219.5,
+     "y": 333.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 219.5,
+     "y": 332.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 164,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 235.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 6
+     }
+    },
+    {
+     "x": 232.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 5,
+      "1": 1
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 167,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 232.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 3
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 170,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 235.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 232.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 173,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 232.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 3
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 176,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 235.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 3,
+      "1": 3
+     }
+    },
+    {
+     "x": 232.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 5,
+      "1": 1
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 4,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 179,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 232.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 2,
+      "36": 6
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 13,
+      "1": 12,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 182,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 25,
+    "32": 6
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 235.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 4,
+      "36": 2
+     }
+    },
+    {
+     "x": 232.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 1,
+      "36": 5
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 6
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 5,
+      "38": 26
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 185,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 232.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 8,
+      "1": 1
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 7,
+      "36": 2
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 7,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "38": 6,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 188,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 235.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 232.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 234,
+   "y": 191,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 232.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 2,
+      "1": 3
+     }
+    },
+    {
+     "x": 235.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 3,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 232.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 165,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 7,
+      "36": 5
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 6,
+      "1": 6
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 11,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 168,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 4,
+      "38": 20,
+      "1": 7
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 8,
+      "38": 20,
+      "36": 3
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 9,
+      "38": 20,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 171,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 5,
+      "36": 6,
+      "38": 20
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 8,
+      "38": 20,
+      "36": 3
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 9,
+      "38": 20,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 174,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 3,
+      "1": 5
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 5,
+      "36": 3
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "38": 6,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 177,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 7,
+      "36": 5
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 7,
+      "36": 5
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 2,
+      "36": 10
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 180,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 5,
+      "1": 7
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 7,
+      "36": 5
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 11,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "38": 6,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 183,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 6,
+      "36": 1
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 6,
+      "36": 1
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 6,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 186,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 16,
+    "31": 2,
+    "1": 13
+   },
+   "short": {
+    "bob-silicon-wafer": 1,
+    "bob-tinned-copper-cable": 1
+   },
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-silicon-wafer": 5
+      },
+      {
+       "bob-silicon-wafer": 8
+      }
+     ]
+    },
+    {
+     "x": 238.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 2,
+      "36": 1
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-tinned-copper-cable": 6
+      },
+      {
+       "bob-tinned-copper-cable": 8
+      }
+     ]
+    },
+    {
+     "x": 241.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 2,
+      "1": 1
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "plastic-bar": 8
+      },
+      {
+       "plastic-bar": 6
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 2
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 189,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 5,
+      "1": 7
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 7,
+      "36": 5
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 2,
+      "36": 10
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "38": 6,
+      "36": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 240,
+   "y": 192,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 238.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 238.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 241.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 241.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 164,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 253.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 27
+     }
+    },
+    {
+     "x": 250.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 27,
+      "1": 1
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 27
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 167,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 250.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "36": 5,
+      "1": 1
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 4,
+      "36": 2
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 25,
+      "1": 3,
+      "36": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 170,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 253.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 250.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 173,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 250.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 6,
+      "38": 23,
+      "1": 2
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 8,
+      "38": 23
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 8,
+      "38": 23
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 176,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 253.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 7
+     }
+    },
+    {
+     "x": 250.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 7
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 6,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 179,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 250.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 1,
+      "38": 25,
+      "36": 5
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 25,
+      "36": 2
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 2,
+      "38": 25,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 182,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 25,
+    "31": 1,
+    "1": 5
+   },
+   "short": {
+    "bob-silicon-wafer": 1
+   },
+   "ins": [
+    {
+     "x": 253.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-tinned-copper-cable": 4
+      },
+      {
+       "bob-tinned-copper-cable": 3
+      }
+     ]
+    },
+    {
+     "x": 250.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 30,
+      "36": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "plastic-bar": 4
+      },
+      {
+       "plastic-bar": 4
+      }
+     ]
+    },
+    {
+     "x": 253.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-silicon-wafer": 4
+      },
+      {
+       "bob-silicon-wafer": 2
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 29,
+      "1": 2
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 185,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 250.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 11,
+      "1": 1
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 185.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 19,
+      "36": 6,
+      "1": 6
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 19,
+      "1": 7,
+      "36": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 184.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 13,
+      "1": 12,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 188,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 253.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 250.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 188.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 187.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 252,
+   "y": 191,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 250.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 1,
+      "36": 3
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 191.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 1,
+      "1": 3
+     }
+    },
+    {
+     "x": 253.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 1,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 250.5,
+     "y": 190.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 6,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 230,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 26,
+    "31": 5
+   },
+   "short": {
+    "bob-processing-electronics": 4,
+    "bob-integrated-electronics": 1
+   },
+   "ins": [
+    {
+     "x": 231.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 16,
+      "38": 2,
+      "36": 13
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 20
+      },
+      {
+       "bob-electronic-components": 18
+      }
+     ]
+    },
+    {
+     "x": 228.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 27,
+      "38": 2,
+      "36": 2
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 4
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    },
+    {
+     "x": 231.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 7,
+      "38": 2
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 16
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 228.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 26,
+      "1": 5
+     }
+    }
+   ]
+  },
+  {
+   "x": 230,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "31": 5,
+    "1": 26
+   },
+   "short": {
+    "bob-integrated-electronics": 3,
+    "bob-processing-electronics": 2
+   },
+   "ins": [
+    {
+     "x": 231.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 10,
+      "1": 21
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 19
+      },
+      {
+       "bob-electronic-components": 20
+      }
+     ]
+    },
+    {
+     "x": 228.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "1": 28
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 1
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    },
+    {
+     "x": 231.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 20
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 228.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 21,
+      "1": 10
+     }
+    }
+   ]
+  },
+  {
+   "x": 230,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 29,
+    "31": 2
+   },
+   "short": {
+    "bob-processing-electronics": 2
+   },
+   "ins": [
+    {
+     "x": 231.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 19,
+      "36": 5,
+      "38": 7
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 8
+      },
+      {
+       "bob-electronic-components": 8
+      }
+     ]
+    },
+    {
+     "x": 228.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 23,
+      "38": 7,
+      "36": 1
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-integrated-electronics": 6
+      },
+      {
+       "bob-processing-electronics": 8
+      }
+     ]
+    },
+    {
+     "x": 231.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 14,
+      "1": 10,
+      "38": 7
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 8
+      },
+      {
+       "bob-solder": 8
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 228.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 24,
+      "1": 7
+     }
+    }
+   ]
+  },
+  {
+   "x": 236,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 30,
+    "31": 1
+   },
+   "short": {
+    "bob-integrated-electronics": 1
+   },
+   "ins": [
+    {
+     "x": 234.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 10,
+      "36": 21
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 4
+      },
+      {
+       "bob-solder": 4
+      }
+     ]
+    },
+    {
+     "x": 234.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 23,
+      "36": 8
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 4
+      },
+      {
+       "bob-electronic-components": 4
+      }
+     ]
+    },
+    {
+     "x": 237.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 28,
+      "36": 3
+     },
+     "short_n": 1,
+     "lane": [
+      {},
+      {
+       "bob-processing-electronics": 4
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 237.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 12,
+      "36": 19
+     }
+    }
+   ]
+  },
+  {
+   "x": 236,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 24,
+    "31": 7
+   },
+   "short": {
+    "bob-integrated-electronics": 7
+   },
+   "ins": [
+    {
+     "x": 234.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     },
+     "short_n": 7,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 28
+      },
+      {
+       "bob-solder": 28
+      }
+     ]
+    },
+    {
+     "x": 234.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 21,
+      "36": 10
+     },
+     "short_n": 7,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 28
+      },
+      {
+       "bob-electronic-components": 26
+      }
+     ]
+    },
+    {
+     "x": 237.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 28,
+      "36": 3
+     },
+     "short_n": 7,
+     "lane": [
+      {
+       "bob-integrated-electronics": 1
+      },
+      {
+       "bob-processing-electronics": 28
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 237.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 22
+     }
+    }
+   ]
+  },
+  {
+   "x": 236,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 26,
+    "31": 5
+   },
+   "short": {
+    "bob-integrated-electronics": 5
+   },
+   "ins": [
+    {
+     "x": 234.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 21,
+      "38": 1
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 20
+      }
+     ]
+    },
+    {
+     "x": 234.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 19,
+      "36": 11,
+      "38": 1
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 20
+      },
+      {
+       "bob-electronic-components": 20
+      }
+     ]
+    },
+    {
+     "x": 237.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 29,
+      "38": 1,
+      "36": 1
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 1
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 237.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 14,
+      "36": 17
+     }
+    }
+   ]
+  },
+  {
+   "x": 244,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 29,
+    "31": 2
+   },
+   "short": {
+    "bob-processing-electronics": 2
+   },
+   "ins": [
+    {
+     "x": 245.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 18,
+      "36": 7,
+      "38": 6
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 8
+      },
+      {
+       "bob-electronic-components": 8
+      }
+     ]
+    },
+    {
+     "x": 242.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 24,
+      "38": 6,
+      "36": 1
+     },
+     "short_n": 2,
+     "lane": [
+      {},
+      {
+       "bob-processing-electronics": 8
+      }
+     ]
+    },
+    {
+     "x": 245.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 17,
+      "1": 8,
+      "38": 6
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 8
+      },
+      {
+       "bob-solder": 8
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 242.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 26,
+      "1": 5
+     }
+    }
+   ]
+  },
+  {
+   "x": 244,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 27,
+    "31": 4
+   },
+   "short": {
+    "bob-processing-electronics": 2,
+    "bob-integrated-electronics": 2
+   },
+   "ins": [
+    {
+     "x": 245.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 20,
+      "36": 11
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 16
+      },
+      {
+       "bob-electronic-components": 16
+      }
+     ]
+    },
+    {
+     "x": 242.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 4,
+      "1": 27
+     },
+     "short_n": 4,
+     "lane": [
+      {},
+      {
+       "bob-processing-electronics": 16
+      }
+     ]
+    },
+    {
+     "x": 245.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 24,
+      "1": 7
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 16
+      },
+      {
+       "bob-solder": 16
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 242.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 21,
+      "1": 10
+     }
+    }
+   ]
+  },
+  {
+   "x": 244,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 27,
+    "31": 4
+   },
+   "short": {
+    "bob-integrated-electronics": 2,
+    "bob-processing-electronics": 2
+   },
+   "ins": [
+    {
+     "x": 245.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 22,
+      "36": 7,
+      "38": 2
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 16
+      },
+      {
+       "bob-electronic-components": 16
+      }
+     ]
+    },
+    {
+     "x": 242.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 26,
+      "38": 2,
+      "36": 3
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-integrated-electronics": 5
+      },
+      {
+       "bob-processing-electronics": 14
+      }
+     ]
+    },
+    {
+     "x": 245.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 7,
+      "38": 2
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 16
+      },
+      {
+       "bob-solder": 16
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 242.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 18,
+      "1": 13
+     }
+    }
+   ]
+  },
+  {
+   "x": 250,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 248.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "38": 6,
+      "36": 16
+     }
+    },
+    {
+     "x": 248.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 22,
+      "38": 6,
+      "36": 3
+     }
+    },
+    {
+     "x": 251.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 23,
+      "38": 6,
+      "36": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 251.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 7,
+      "36": 24
+     }
+    }
+   ]
+  },
+  {
+   "x": 250,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 26,
+    "31": 5
+   },
+   "short": {
+    "bob-integrated-electronics": 5
+   },
+   "ins": [
+    {
+     "x": 248.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 20
+      }
+     ]
+    },
+    {
+     "x": 248.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "36": 13
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 20
+      },
+      {
+       "bob-electronic-components": 17
+      }
+     ]
+    },
+    {
+     "x": 251.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 29,
+      "36": 2
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 5
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 251.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 24,
+      "1": 7
+     }
+    }
+   ]
+  },
+  {
+   "x": 250,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 26,
+    "31": 5
+   },
+   "short": {
+    "bob-integrated-electronics": 5
+   },
+   "ins": [
+    {
+     "x": 248.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 20
+      }
+     ]
+    },
+    {
+     "x": 248.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 19,
+      "36": 12
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 20
+      },
+      {
+       "bob-electronic-components": 20
+      }
+     ]
+    },
+    {
+     "x": 251.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 27,
+      "36": 4
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 2
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 251.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 165,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 24,
+      "1": 4
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 24,
+      "36": 3
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 6,
+      "38": 24,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 168,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 6,
+      "36": 1
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 2,
+      "1": 5
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 2,
+      "36": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 171,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 7
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 7
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 5,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 174,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 1,
+      "1": 3
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 3,
+      "36": 1
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 6,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 177,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 2,
+      "1": 3
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 180,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 7
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "1": 5,
+      "36": 2
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 24,
+      "36": 5,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 183,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 27
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 4,
+      "38": 27
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "38": 27,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 186,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 186.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 185.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 189,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 189.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 2,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 188.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 192,
+   "recipe": "bob-integrated-electronics",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 256.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 256.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 259.5,
+     "y": 192.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 259.5,
+     "y": 191.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 164,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 275.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 5
+     }
+    },
+    {
+     "x": 272.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 1,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 167,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 272.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 5
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 1,
+      "1": 4
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 170,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 275.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 5
+     }
+    },
+    {
+     "x": 272.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 173,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 272.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 2,
+      "1": 1
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 2,
+      "36": 1
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "38": 4,
+      "1": 2
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 176,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 275.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 28,
+      "1": 3
+     }
+    },
+    {
+     "x": 272.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 3
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 28,
+      "36": 1,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 179,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "32": 26,
+    "1": 5
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 272.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    }
+   ]
+  },
+  {
+   "x": 274,
+   "y": 182,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 275.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "38": 21,
+      "36": 1
+     }
+    },
+    {
+     "x": 272.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 8,
+      "38": 21,
+      "1": 2
+     }
+    },
+    {
+     "x": 275.5,
+     "y": 182.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 6,
+      "38": 21,
+      "36": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 272.5,
+     "y": 181.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 17,
+      "38": 5
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 165,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    },
+    {
+     "x": 278.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 3,
+      "36": 2
+     }
+    },
+    {
+     "x": 281.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 26,
+      "38": 5
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 168,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 2,
+      "1": 7
+     }
+    },
+    {
+     "x": 278.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 7,
+      "36": 2
+     }
+    },
+    {
+     "x": 281.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 8,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 171,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 2,
+      "1": 7
+     }
+    },
+    {
+     "x": 278.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 7,
+      "36": 2
+     }
+    },
+    {
+     "x": 281.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 2,
+      "36": 7
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 18,
+      "38": 5,
+      "1": 8
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 174,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 1,
+      "1": 7
+     }
+    },
+    {
+     "x": 278.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 8
+     }
+    },
+    {
+     "x": 281.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 6,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 177,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 26,
+    "32": 4,
+    "31": 1
+   },
+   "short": {
+    "bob-silicon-wafer": 1
+   },
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-silicon-wafer": 4
+      },
+      {
+       "bob-silicon-wafer": 4
+      }
+     ]
+    },
+    {
+     "x": 278.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-gilded-copper-cable": 4
+      },
+      {
+       "bob-gilded-copper-cable": 4
+      }
+     ]
+    },
+    {
+     "x": 281.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     },
+     "short_n": 1,
+     "lane": [
+      {
+       "bob-silicon-nitride": 4
+      },
+      {
+       "bob-silicon-nitride": 4
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 180,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 2,
+      "36": 2
+     }
+    },
+    {
+     "x": 278.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 1,
+      "1": 3
+     }
+    },
+    {
+     "x": 281.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 280,
+   "y": 183,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "32": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 278.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 278.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    },
+    {
+     "x": 281.5,
+     "y": 183.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 281.5,
+     "y": 182.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 31
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 28,
+    "31": 3
+   },
+   "short": {
+    "bob-processing-electronics": 2,
+    "bob-integrated-electronics": 1
+   },
+   "ins": [
+    {
+     "x": 259.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 8,
+      "1": 22,
+      "38": 1
+     },
+     "short_n": 3,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 12
+      },
+      {
+       "bob-electronic-components": 12
+      }
+     ]
+    },
+    {
+     "x": 256.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 29,
+      "38": 1,
+      "36": 1
+     },
+     "short_n": 3,
+     "lane": [
+      {
+       "bob-integrated-electronics": 1
+      },
+      {
+       "bob-processing-electronics": 12
+      }
+     ]
+    },
+    {
+     "x": 259.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 21,
+      "1": 9,
+      "38": 1
+     },
+     "short_n": 3,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 12
+      },
+      {
+       "bob-solder": 12
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 256.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 26,
+    "31": 5
+   },
+   "short": {
+    "bob-integrated-electronics": 5
+   },
+   "ins": [
+    {
+     "x": 259.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 20,
+      "36": 11
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 17
+      },
+      {
+       "bob-electronic-components": 20
+      }
+     ]
+    },
+    {
+     "x": 256.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 28,
+      "36": 3
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 7
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    },
+    {
+     "x": 259.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 20
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 256.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 20,
+      "1": 11
+     }
+    }
+   ]
+  },
+  {
+   "x": 258,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 29,
+    "31": 2
+   },
+   "short": {
+    "bob-integrated-electronics": 1,
+    "bob-processing-electronics": 1
+   },
+   "ins": [
+    {
+     "x": 259.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 21,
+      "38": 7,
+      "36": 3
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 8
+      },
+      {
+       "bob-electronic-components": 8
+      }
+     ]
+    },
+    {
+     "x": 256.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 24,
+      "38": 7
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-integrated-electronics": 1
+      },
+      {
+       "bob-processing-electronics": 8
+      }
+     ]
+    },
+    {
+     "x": 259.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 15,
+      "1": 9,
+      "38": 7
+     },
+     "short_n": 2,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 8
+      },
+      {
+       "bob-solder": 8
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 256.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     }
+    }
+   ]
+  },
+  {
+   "x": 264,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 262.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 20,
+      "38": 2
+     }
+    },
+    {
+     "x": 262.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 22,
+      "38": 2,
+      "36": 7
+     }
+    },
+    {
+     "x": 265.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 6,
+      "1": 23,
+      "38": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 265.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 24,
+      "1": 7
+     }
+    }
+   ]
+  },
+  {
+   "x": 264,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 27,
+    "31": 4
+   },
+   "short": {
+    "bob-integrated-electronics": 4
+   },
+   "ins": [
+    {
+     "x": 262.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 16
+      },
+      {
+       "bob-solder": 16
+      }
+     ]
+    },
+    {
+     "x": 262.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 20,
+      "36": 11
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 15
+      },
+      {
+       "bob-electronic-components": 16
+      }
+     ]
+    },
+    {
+     "x": 265.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 24,
+      "36": 7
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-integrated-electronics": 5
+      },
+      {
+       "bob-processing-electronics": 16
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 265.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 24,
+      "1": 7
+     }
+    }
+   ]
+  },
+  {
+   "x": 264,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 26,
+    "31": 5
+   },
+   "short": {
+    "bob-integrated-electronics": 5
+   },
+   "ins": [
+    {
+     "x": 262.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 24,
+      "1": 7
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 20
+      },
+      {
+       "bob-solder": 20
+      }
+     ]
+    },
+    {
+     "x": 262.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 12,
+      "1": 19
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 20
+      },
+      {
+       "bob-electronic-components": 20
+      }
+     ]
+    },
+    {
+     "x": 265.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 28,
+      "36": 3
+     },
+     "short_n": 5,
+     "lane": [
+      {
+       "bob-integrated-electronics": 3
+      },
+      {
+       "bob-processing-electronics": 20
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 265.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 272,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 24,
+    "31": 7
+   },
+   "short": {
+    "bob-integrated-electronics": 2,
+    "bob-processing-electronics": 6
+   },
+   "ins": [
+    {
+     "x": 273.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 18,
+      "36": 11,
+      "38": 2
+     },
+     "short_n": 7,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 28
+      },
+      {
+       "bob-electronic-components": 28
+      }
+     ]
+    },
+    {
+     "x": 270.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 28,
+      "36": 1,
+      "38": 2
+     },
+     "short_n": 7,
+     "lane": [
+      {
+       "bob-integrated-electronics": 6
+      },
+      {
+       "bob-processing-electronics": 28
+      }
+     ]
+    },
+    {
+     "x": 273.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 21,
+      "1": 8,
+      "38": 2
+     },
+     "short_n": 7,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 28
+      },
+      {
+       "bob-solder": 27
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 270.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 26,
+      "1": 5
+     }
+    }
+   ]
+  },
+  {
+   "x": 272,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 27,
+    "31": 4
+   },
+   "short": {
+    "bob-processing-electronics": 4
+   },
+   "ins": [
+    {
+     "x": 273.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 20,
+      "36": 9,
+      "38": 2
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-basic-electronic-components": 16
+      },
+      {
+       "bob-electronic-components": 16
+      }
+     ]
+    },
+    {
+     "x": 270.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 29,
+      "38": 2
+     },
+     "short_n": 4,
+     "lane": [
+      {},
+      {
+       "bob-processing-electronics": 12
+      }
+     ]
+    },
+    {
+     "x": 273.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 20,
+      "38": 2
+     },
+     "short_n": 4,
+     "lane": [
+      {
+       "bob-multi-layer-circuit-board": 16
+      },
+      {
+       "bob-solder": 16
+      }
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "x": 270.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 272,
+   "y": 328,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 273.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 19,
+      "36": 2,
+      "38": 10
+     }
+    },
+    {
+     "x": 270.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 19,
+      "38": 10,
+      "36": 2
+     }
+    },
+    {
+     "x": 273.5,
+     "y": 328.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 12,
+      "38": 10
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 270.5,
+     "y": 327.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 25,
+      "1": 6
+     }
+    }
+   ]
+  },
+  {
+   "x": 278,
+   "y": 324,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 276.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "38": 10,
+      "36": 12
+     }
+    },
+    {
+     "x": 276.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 19,
+      "38": 10,
+      "36": 2
+     }
+    },
+    {
+     "x": 279.5,
+     "y": 324.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 18,
+      "38": 10,
+      "36": 3
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 279.5,
+     "y": 323.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 13,
+      "36": 18
+     }
+    }
+   ]
+  },
+  {
+   "x": 278,
+   "y": 326,
+   "recipe": "cp-advanced-processing-board",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 276.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 15,
+      "1": 8,
+      "38": 8
+     }
+    },
+    {
+     "x": 276.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "1": 21,
+      "38": 8,
+      "36": 2
+     }
+    },
+    {
+     "x": 279.5,
+     "y": 326.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "36": 3,
+      "1": 20,
+      "38": 8
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 279.5,
+     "y": 325.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 19,
+      "1": 12
+     }
+    }
+   ]
+  },
+  {
+   "x": 292,
+   "y": 164,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 293.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 8
+     }
+    },
+    {
+     "x": 290.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 1,
+      "36": 7
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 164.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 8
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 290.5,
+     "y": 163.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 292,
+   "y": 167,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 290.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 4
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 167.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 2,
+      "36": 2
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 290.5,
+     "y": 166.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "1": 8
+     }
+    }
+   ]
+  },
+  {
+   "x": 292,
+   "y": 170,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 293.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 26,
+      "1": 4,
+      "36": 1
+     }
+    },
+    {
+     "x": 290.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 4,
+      "1": 1
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 170.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 26,
+      "36": 1,
+      "1": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 290.5,
+     "y": 169.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "38": 5,
+      "1": 4
+     }
+    }
+   ]
+  },
+  {
+   "x": 292,
+   "y": 173,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 290.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 9
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 173.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 1,
+      "1": 8
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 8,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 290.5,
+     "y": 172.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 292,
+   "y": 176,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 293.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 8,
+      "36": 1
+     }
+    },
+    {
+     "x": 290.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 7,
+      "1": 2
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 176.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 1,
+      "1": 8
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 290.5,
+     "y": 175.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 5,
+      "38": 4
+     }
+    }
+   ]
+  },
+  {
+   "x": 292,
+   "y": 179,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 290.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 7,
+      "1": 1
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 179.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 6,
+      "1": 2
+     }
+    },
+    {
+     "x": 293.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 3,
+      "1": 5
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 290.5,
+     "y": 178.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 21,
+      "36": 2,
+      "1": 8
+     }
+    }
+   ]
+  },
+  {
+   "x": 298,
+   "y": 165,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 296.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 8
+     }
+    },
+    {
+     "x": 296.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 23,
+      "1": 7,
+      "36": 1
+     }
+    },
+    {
+     "x": 299.5,
+     "y": 165.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 23,
+      "36": 8
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 299.5,
+     "y": 164.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "38": 5,
+      "1": 4
+     }
+    }
+   ]
+  },
+  {
+   "x": 298,
+   "y": 168,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 296.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 296.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 3,
+      "36": 1
+     }
+    },
+    {
+     "x": 299.5,
+     "y": 168.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 299.5,
+     "y": 167.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 23,
+      "38": 4,
+      "1": 4
+     }
+    }
+   ]
+  },
+  {
+   "x": 298,
+   "y": 171,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 296.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 8,
+      "36": 1
+     }
+    },
+    {
+     "x": 296.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 22,
+      "1": 6,
+      "36": 3
+     }
+    },
+    {
+     "x": 299.5,
+     "y": 171.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 22,
+      "36": 7,
+      "1": 2
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 299.5,
+     "y": 170.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  },
+  {
+   "x": 298,
+   "y": 174,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 296.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 296.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 299.5,
+     "y": 174.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 3,
+      "1": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 299.5,
+     "y": 173.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 9,
+      "36": 22
+     }
+    }
+   ]
+  },
+  {
+   "x": 298,
+   "y": 177,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "32": 26,
+    "1": 5
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 296.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    },
+    {
+     "x": 296.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 30,
+      "1": 1
+     }
+    },
+    {
+     "x": 299.5,
+     "y": 177.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 30,
+      "36": 1
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 299.5,
+     "y": 176.5,
+     "name": "fast-inserter",
+     "hist": {
+      "1": 1,
+      "38": 30
+     }
+    }
+   ]
+  },
+  {
+   "x": 298,
+   "y": 180,
+   "recipe": "bob-processing-electronics",
+   "hist": {
+    "1": 31
+   },
+   "short": {},
+   "ins": [
+    {
+     "x": 296.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 4
+     }
+    },
+    {
+     "x": 296.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "1": 3,
+      "36": 1
+     }
+    },
+    {
+     "x": 299.5,
+     "y": 180.5,
+     "name": "long-fast-inserter",
+     "hist": {
+      "38": 27,
+      "36": 4
+     }
+    }
+   ],
+   "outs": [
+    {
+     "x": 299.5,
+     "y": 179.5,
+     "name": "fast-inserter",
+     "hist": {
+      "36": 22,
+      "1": 9
+     }
+    }
+   ]
+  }
+ ]
+}

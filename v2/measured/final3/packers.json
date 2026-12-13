@@ -1,0 +1,5957 @@
+{
+ "seconds": 120.0,
+ "packers": [
+  {
+   "packer": "pack1@2:solder_slice:8",
+   "type": "pack1",
+   "P": {
+    "item": "copper-plate",
+    "design": 5.618,
+    "packed": 5.6,
+    "ratio": 0.9968,
+    "lanes": [
+     "1"
+    ],
+    "input": 5.6,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.561,
+     "working": 0.439
+    }
+   },
+   "Q": {
+    "item": "bob-silver-plate",
+    "design": 5.618,
+    "packed": 5.633,
+    "ratio": 1.0027,
+    "lanes": [
+     "2"
+    ],
+    "input": 5.6,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.559,
+     "working": 0.441
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:24",
+   "type": "pack1",
+   "P": {
+    "item": "copper-plate",
+    "design": 5.618,
+    "packed": 4.808,
+    "ratio": 0.8558,
+    "lanes": [
+     "1"
+    ],
+    "input": 4.783,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.627,
+     "working": 0.373
+    }
+   },
+   "Q": {
+    "item": "bob-silver-plate",
+    "design": 5.618,
+    "packed": 4.725,
+    "ratio": 0.841,
+    "lanes": [
+     "2"
+    ],
+    "input": 4.725,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.629,
+     "working": 0.371
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:40",
+   "type": "pack1",
+   "P": {
+    "item": "copper-plate",
+    "design": 5.618,
+    "packed": 5.633,
+    "ratio": 1.0027,
+    "lanes": [
+     "1"
+    ],
+    "input": 5.658,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.553,
+     "working": 0.447
+    }
+   },
+   "Q": {
+    "item": "bob-silver-plate",
+    "design": 5.618,
+    "packed": 5.658,
+    "ratio": 1.0071,
+    "lanes": [
+     "2"
+    ],
+    "input": 5.658,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.554,
+     "working": 0.446
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:56",
+   "type": "pack1",
+   "P": {
+    "item": "copper-plate",
+    "design": 5.618,
+    "packed": 5.233,
+    "ratio": 0.9315,
+    "lanes": [
+     "1"
+    ],
+    "input": 5.308,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.579,
+     "working": 0.421
+    }
+   },
+   "Q": {
+    "item": "bob-silver-plate",
+    "design": 5.618,
+    "packed": 5.308,
+    "ratio": 0.9448,
+    "lanes": [
+     "2"
+    ],
+    "input": 5.25,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.586,
+     "working": 0.414
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.325,
+    "ratio": 0.9156,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.242,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.718,
+     "working": 0.282
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.117,
+    "ratio": 0.8896,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.183,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.709,
+     "working": 0.291
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.6,
+    "ratio": 0.95,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.575,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.709,
+     "working": 0.291
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.467,
+    "ratio": 0.9334,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.516,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.697,
+     "working": 0.303
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.467,
+    "ratio": 0.9334,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.417,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.705,
+     "working": 0.295
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.292,
+    "ratio": 0.9115,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.325,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.707,
+     "working": 0.293
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.7,
+    "ratio": 0.9625,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.675,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.697,
+     "working": 0.303
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.7,
+    "ratio": 0.9625,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.65,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.69,
+     "working": 0.31
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.467,
+    "ratio": 0.9334,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.442,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.7,
+     "working": 0.3
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.408,
+    "ratio": 0.926,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.325,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.703,
+     "working": 0.297
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.758,
+    "ratio": 0.9698,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.792,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.694,
+     "working": 0.306
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.7,
+    "ratio": 0.9625,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.717,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.687,
+     "working": 0.313
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.492,
+    "ratio": 0.9365,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.667,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.692,
+     "working": 0.308
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.692,
+    "ratio": 0.9615,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.641,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.69,
+     "working": 0.31
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "type": "pack2",
+   "P": {
+    "item": "bob-circuit-board",
+    "design": 8.0,
+    "packed": 7.875,
+    "ratio": 0.9844,
+    "lanes": [
+     "1"
+    ],
+    "input": 0,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.679,
+     "working": 0.321
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 8.0,
+    "packed": 7.742,
+    "ratio": 0.9677,
+    "lanes": [
+     "2"
+    ],
+    "input": 7.841,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.684,
+     "working": 0.316
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "type": "pack3",
+   "P": {
+    "item": "bob-superior-circuit-board",
+    "design": 8.0,
+    "packed": 7.742,
+    "ratio": 0.9677,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.708,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.696,
+     "working": 0.304
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 16.0,
+    "packed": 15.517,
+    "ratio": 0.9698,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.533,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.553,
+     "working": 0.447
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "type": "pack3",
+   "P": {
+    "item": "bob-superior-circuit-board",
+    "design": 8.0,
+    "packed": 7.875,
+    "ratio": 0.9844,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.908,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.682,
+     "working": 0.318
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 16.0,
+    "packed": 15.692,
+    "ratio": 0.9808,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.666,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.547,
+     "working": 0.453
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "type": "pack3",
+   "P": {
+    "item": "bob-superior-circuit-board",
+    "design": 8.0,
+    "packed": 7.875,
+    "ratio": 0.9844,
+    "lanes": [
+     "1"
+    ],
+    "input": 7.85,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.667,
+     "working": 0.333
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 16.0,
+    "packed": 15.75,
+    "ratio": 0.9844,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.734,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.554,
+     "working": 0.446
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "type": "pack3",
+   "P": {
+    "item": "bob-superior-circuit-board",
+    "design": 8.0,
+    "packed": 6.592,
+    "ratio": 0.824,
+    "lanes": [
+     "1"
+    ],
+    "input": 6.617,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.741,
+     "working": 0.259
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 16.0,
+    "packed": 13.158,
+    "ratio": 0.8224,
+    "lanes": [
+     "2"
+    ],
+    "input": 13.241,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.629,
+     "working": 0.371
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 23.333,
+    "ratio": 0.9722,
+    "lanes": [
+     "1"
+    ],
+    "input": 0,
+    "inserters": 4,
+    "status": {
+     "working": 0.535,
+     "waiting_for_space_in_destination": 0.465
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 15.617,
+    "ratio": 0.9761,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.658,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.595,
+     "working": 0.405
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 23.008,
+    "ratio": 0.9587,
+    "lanes": [
+     "1"
+    ],
+    "input": 23.033,
+    "inserters": 4,
+    "status": {
+     "working": 0.525,
+     "waiting_for_space_in_destination": 0.475
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 15.317,
+    "ratio": 0.9573,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.3,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.601,
+     "working": 0.399
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 23.392,
+    "ratio": 0.9747,
+    "lanes": [
+     "1"
+    ],
+    "input": 23.367,
+    "inserters": 4,
+    "status": {
+     "working": 0.546,
+     "waiting_for_space_in_destination": 0.454
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 15.633,
+    "ratio": 0.9771,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.642,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.594,
+     "working": 0.406
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 23.883,
+    "ratio": 0.9951,
+    "lanes": [
+     "1"
+    ],
+    "input": 23.867,
+    "inserters": 4,
+    "status": {
+     "working": 0.548,
+     "waiting_for_space_in_destination": 0.452
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 16.042,
+    "ratio": 1.0026,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.983,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.587,
+     "working": 0.413
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 23.275,
+    "ratio": 0.9698,
+    "lanes": [
+     "1"
+    ],
+    "input": 23.316,
+    "inserters": 4,
+    "status": {
+     "working": 0.547,
+     "waiting_for_space_in_destination": 0.453
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 15.55,
+    "ratio": 0.9719,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.617,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.595,
+     "working": 0.405
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 23.942,
+    "ratio": 0.9976,
+    "lanes": [
+     "1"
+    ],
+    "input": 23.966,
+    "inserters": 4,
+    "status": {
+     "working": 0.546,
+     "waiting_for_space_in_destination": 0.454
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 15.983,
+    "ratio": 0.9989,
+    "lanes": [
+     "2"
+    ],
+    "input": 16.025,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.579,
+     "working": 0.421
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 21.208,
+    "ratio": 0.8837,
+    "lanes": [
+     "1"
+    ],
+    "input": 21.225,
+    "inserters": 4,
+    "status": {
+     "waiting_for_space_in_destination": 0.504,
+     "working": 0.496
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 14.225,
+    "ratio": 0.8891,
+    "lanes": [
+     "2"
+    ],
+    "input": 14.183,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.631,
+     "working": 0.369
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "type": "pack4",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 24.0,
+    "packed": 18.633,
+    "ratio": 0.7764,
+    "lanes": [
+     "1"
+    ],
+    "input": 18.592,
+    "inserters": 4,
+    "status": {
+     "waiting_for_space_in_destination": 0.568,
+     "working": 0.432
+    }
+   },
+   "Q": {
+    "item": "bob-basic-electronic-components",
+    "design": 16.0,
+    "packed": 12.333,
+    "ratio": 0.7708,
+    "lanes": [
+     "2"
+    ],
+    "input": 12.367,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.678,
+     "working": 0.322
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "type": "pack5",
+   "P": {
+    "item": "bob-basic-electronic-components",
+    "design": 28.174,
+    "packed": 28.792,
+    "ratio": 1.0219,
+    "lanes": [
+     "1"
+    ],
+    "input": 28.867,
+    "inserters": 4,
+    "status": {
+     "working": 0.567,
+     "waiting_for_space_in_destination": 0.433
+    }
+   },
+   "Q": {
+    "item": "bob-electronic-components",
+    "design": 28.174,
+    "packed": 28.842,
+    "ratio": 1.0237,
+    "lanes": [
+     "2"
+    ],
+    "input": 28.834,
+    "inserters": 4,
+    "status": {
+     "working": 0.564,
+     "waiting_for_space_in_destination": 0.436
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "type": "pack5",
+   "P": {
+    "item": "bob-basic-electronic-components",
+    "design": 28.174,
+    "packed": 28.733,
+    "ratio": 1.0198,
+    "lanes": [
+     "1"
+    ],
+    "input": 28.725,
+    "inserters": 4,
+    "status": {
+     "working": 0.558,
+     "waiting_for_space_in_destination": 0.442
+    }
+   },
+   "Q": {
+    "item": "bob-electronic-components",
+    "design": 28.174,
+    "packed": 28.758,
+    "ratio": 1.0207,
+    "lanes": [
+     "2"
+    ],
+    "input": 28.809,
+    "inserters": 4,
+    "status": {
+     "working": 0.562,
+     "waiting_for_space_in_destination": 0.438
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "type": "pack5",
+   "P": {
+    "item": "bob-basic-electronic-components",
+    "design": 28.174,
+    "packed": 28.817,
+    "ratio": 1.0228,
+    "lanes": [
+     "1"
+    ],
+    "input": 28.883,
+    "inserters": 4,
+    "status": {
+     "working": 0.565,
+     "waiting_for_space_in_destination": 0.435
+    }
+   },
+   "Q": {
+    "item": "bob-electronic-components",
+    "design": 28.174,
+    "packed": 28.817,
+    "ratio": 1.0228,
+    "lanes": [
+     "2"
+    ],
+    "input": 28.85,
+    "inserters": 4,
+    "status": {
+     "working": 0.564,
+     "waiting_for_space_in_destination": 0.436
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "type": "pack6",
+   "P": {
+    "item": "bob-multi-layer-circuit-board",
+    "design": 4.696,
+    "packed": 4.783,
+    "ratio": 1.0185,
+    "lanes": [
+     "1"
+    ],
+    "input": 4.8,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.636,
+     "working": 0.364
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 18.783,
+    "packed": 19.183,
+    "ratio": 1.0213,
+    "lanes": [
+     "2"
+    ],
+    "input": 19.2,
+    "inserters": 3,
+    "status": {
+     "working": 0.544,
+     "waiting_for_space_in_destination": 0.456
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "type": "pack6",
+   "P": {
+    "item": "bob-multi-layer-circuit-board",
+    "design": 4.696,
+    "packed": 4.842,
+    "ratio": 1.0311,
+    "lanes": [
+     "1"
+    ],
+    "input": 4.8,
+    "inserters": 1,
+    "status": {
+     "working": 0.92,
+     "waiting_for_space_in_destination": 0.08
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 18.783,
+    "packed": 19.192,
+    "ratio": 1.0218,
+    "lanes": [
+     "2"
+    ],
+    "input": 19.15,
+    "inserters": 3,
+    "status": {
+     "working": 0.544,
+     "waiting_for_space_in_destination": 0.456
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "type": "pack6",
+   "P": {
+    "item": "bob-multi-layer-circuit-board",
+    "design": 4.696,
+    "packed": 4.783,
+    "ratio": 1.0185,
+    "lanes": [
+     "1"
+    ],
+    "input": 4.817,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.638,
+     "working": 0.362
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 18.783,
+    "packed": 19.242,
+    "ratio": 1.0244,
+    "lanes": [
+     "2"
+    ],
+    "input": 19.233,
+    "inserters": 3,
+    "status": {
+     "working": 0.535,
+     "waiting_for_space_in_destination": 0.465
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 19.192,
+    "ratio": 1.0218,
+    "lanes": [
+     "1"
+    ],
+    "input": 19.234,
+    "inserters": 3,
+    "status": {
+     "working": 0.602,
+     "waiting_for_space_in_destination": 0.398
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 9.567,
+    "ratio": 1.0187,
+    "lanes": [
+     "2"
+    ],
+    "input": 9.558,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.643,
+     "working": 0.358
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 19.225,
+    "ratio": 1.0235,
+    "lanes": [
+     "1"
+    ],
+    "input": 19.225,
+    "inserters": 3,
+    "status": {
+     "working": 0.61,
+     "waiting_for_space_in_destination": 0.39
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 9.567,
+    "ratio": 1.0187,
+    "lanes": [
+     "2"
+    ],
+    "input": 9.666,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.614,
+     "working": 0.386
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 19.25,
+    "ratio": 1.0249,
+    "lanes": [
+     "1"
+    ],
+    "input": 19.2,
+    "inserters": 3,
+    "status": {
+     "working": 0.599,
+     "waiting_for_space_in_destination": 0.401
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 9.625,
+    "ratio": 1.0249,
+    "lanes": [
+     "2"
+    ],
+    "input": 9.625,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.602,
+     "working": 0.398
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 19.192,
+    "ratio": 1.0218,
+    "lanes": [
+     "1"
+    ],
+    "input": 19.209,
+    "inserters": 3,
+    "status": {
+     "working": 0.583,
+     "waiting_for_space_in_destination": 0.417
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 9.625,
+    "ratio": 1.0249,
+    "lanes": [
+     "2"
+    ],
+    "input": 9.633,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.603,
+     "working": 0.397
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 19.25,
+    "ratio": 1.0249,
+    "lanes": [
+     "1"
+    ],
+    "input": 19.241,
+    "inserters": 3,
+    "status": {
+     "working": 0.601,
+     "waiting_for_space_in_destination": 0.399
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 9.625,
+    "ratio": 1.0249,
+    "lanes": [
+     "2"
+    ],
+    "input": 9.575,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.621,
+     "working": 0.379
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 19.2,
+    "ratio": 1.0222,
+    "lanes": [
+     "1"
+    ],
+    "input": 19.192,
+    "inserters": 3,
+    "status": {
+     "working": 0.589,
+     "waiting_for_space_in_destination": 0.411
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 9.567,
+    "ratio": 1.0187,
+    "lanes": [
+     "2"
+    ],
+    "input": 9.533,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.638,
+     "working": 0.362
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "type": "pack7",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 18.783,
+    "packed": 10.208,
+    "ratio": 0.5435,
+    "lanes": [
+     "1"
+    ],
+    "input": 10.266,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.731,
+     "working": 0.269
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 9.391,
+    "packed": 5.133,
+    "ratio": 0.5466,
+    "lanes": [
+     "2"
+    ],
+    "input": 5.142,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.8,
+     "working": 0.2
+    }
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "type": "pack8",
+   "P": {
+    "item": "bob-basic-electronic-components",
+    "design": 23.478,
+    "packed": 15.225,
+    "ratio": 0.6485,
+    "lanes": [
+     "1"
+    ],
+    "input": 15.267,
+    "inserters": 4,
+    "status": {
+     "waiting_for_space_in_destination": 0.704,
+     "working": 0.296
+    }
+   },
+   "Q": {
+    "item": "bob-electronic-components",
+    "design": 23.478,
+    "packed": 15.275,
+    "ratio": 0.6506,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.292,
+    "inserters": 4,
+    "status": {
+     "waiting_for_space_in_destination": 0.704,
+     "working": 0.296
+    }
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "type": "pack9",
+   "P": {
+    "item": "bob-multi-layer-circuit-board",
+    "design": 3.913,
+    "packed": 2.05,
+    "ratio": 0.5239,
+    "lanes": [
+     "1"
+    ],
+    "input": 0,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.804,
+     "working": 0.196
+    }
+   },
+   "Q": {
+    "item": "bob-solder",
+    "design": 15.652,
+    "packed": 8.142,
+    "ratio": 0.5202,
+    "lanes": [
+     "2"
+    ],
+    "input": 10.15,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.736,
+     "working": 0.264
+    }
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "type": "pack10",
+   "P": {
+    "item": "bob-integrated-electronics",
+    "design": 12.522,
+    "packed": 10.192,
+    "ratio": 0.8139,
+    "lanes": [
+     "1"
+    ],
+    "input": 10.266,
+    "inserters": 2,
+    "status": {
+     "waiting_for_space_in_destination": 0.594,
+     "working": 0.406
+    }
+   },
+   "Q": {
+    "item": "bob-processing-electronics",
+    "design": 6.261,
+    "packed": 5.017,
+    "ratio": 0.8013,
+    "lanes": [
+     "2"
+    ],
+    "input": 5.058,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.606,
+     "working": 0.394
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "type": "pack11",
+   "P": {
+    "item": "cp-advanced-circuit-board",
+    "design": 16.0,
+    "packed": 12.367,
+    "ratio": 0.7729,
+    "lanes": [
+     "1"
+    ],
+    "input": 12.383,
+    "inserters": 3,
+    "status": {
+     "working": 0.729,
+     "waiting_for_source_items": 0.188,
+     "waiting_for_space_in_destination": 0.083
+    }
+   },
+   "Q": {
+    "item": "bob-aluminium-plate",
+    "design": 16.0,
+    "packed": 12.358,
+    "ratio": 0.7724,
+    "lanes": [
+     "2"
+    ],
+    "input": 12.308,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.68,
+     "working": 0.32
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "type": "pack11",
+   "P": {
+    "item": "cp-advanced-circuit-board",
+    "design": 16.0,
+    "packed": 15.967,
+    "ratio": 0.9979,
+    "lanes": [
+     "1"
+    ],
+    "input": 16.05,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.531,
+     "working": 0.469
+    }
+   },
+   "Q": {
+    "item": "bob-aluminium-plate",
+    "design": 16.0,
+    "packed": 16.042,
+    "ratio": 1.0026,
+    "lanes": [
+     "2"
+    ],
+    "input": 16.042,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.582,
+     "working": 0.418
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "type": "pack11",
+   "P": {
+    "item": "cp-advanced-circuit-board",
+    "design": 16.0,
+    "packed": 16.1,
+    "ratio": 1.0063,
+    "lanes": [
+     "1"
+    ],
+    "input": 16.025,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.534,
+     "working": 0.466
+    }
+   },
+   "Q": {
+    "item": "bob-aluminium-plate",
+    "design": 16.0,
+    "packed": 16.083,
+    "ratio": 1.0052,
+    "lanes": [
+     "2"
+    ],
+    "input": 15.992,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.584,
+     "working": 0.416
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "type": "pack11",
+   "P": {
+    "item": "cp-advanced-circuit-board",
+    "design": 16.0,
+    "packed": 15.983,
+    "ratio": 0.9989,
+    "lanes": [
+     "1"
+    ],
+    "input": 16.0,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.535,
+     "working": 0.465
+    }
+   },
+   "Q": {
+    "item": "bob-aluminium-plate",
+    "design": 16.0,
+    "packed": 16.025,
+    "ratio": 1.0016,
+    "lanes": [
+     "2"
+    ],
+    "input": 16.042,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.587,
+     "working": 0.413
+    }
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "type": "pack12",
+   "P": {
+    "item": "cp-advanced-processing-board",
+    "design": 18.0,
+    "packed": 16.742,
+    "ratio": 0.9301,
+    "lanes": [
+     "1"
+    ],
+    "input": 16.8,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.512,
+     "working": 0.488
+    }
+   },
+   "Q": {
+    "item": "bob-gold-plate",
+    "design": 20.0,
+    "packed": 18.567,
+    "ratio": 0.9284,
+    "lanes": [
+     "2"
+    ],
+    "input": 18.667,
+    "inserters": 3,
+    "status": {
+     "waiting_for_space_in_destination": 0.515,
+     "working": 0.485
+    }
+   }
+  },
+  {
+   "packer": "pack13@8:robot_brain_4:7",
+   "type": "pack13",
+   "P": {
+    "item": "processing-unit",
+    "design": 2.0,
+    "packed": 1.867,
+    "ratio": 0.9335,
+    "lanes": [
+     "1"
+    ],
+    "input": 0,
+    "inserters": 1,
+    "status": {
+     "waiting_for_space_in_destination": 0.866,
+     "working": 0.134
+    }
+   },
+   "Q": {
+    "item": "bob-advanced-processing-unit",
+    "design": 2.0,
+    "packed": 1.9,
+    "ratio": 0.95,
+    "lanes": [
+     "2"
+    ],
+    "input": 1.883,
+    "inserters": 1,
+    "status": {
+     "working": 0.911,
+     "waiting_for_source_items": 0.072,
+     "waiting_for_space_in_destination": 0.017
+    }
+   }
+  }
+ ],
+ "probes": [
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "kind": "in",
+   "side": "Q",
+   "net": 469,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-aluminium-plate": 0.058
+    },
+    "2": {
+     "bob-aluminium-plate": 12.25
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "kind": "in",
+   "side": "Q",
+   "net": 470,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-aluminium-plate": 0.192
+    },
+    "2": {
+     "bob-aluminium-plate": 15.85
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "kind": "in",
+   "side": "Q",
+   "net": 471,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-aluminium-plate": 0.092
+    },
+    "2": {
+     "bob-aluminium-plate": 15.9
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "kind": "in",
+   "side": "Q",
+   "net": 472,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-aluminium-plate": 0.092
+    },
+    "2": {
+     "bob-aluminium-plate": 15.95
+    }
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "kind": "in",
+   "side": "Q",
+   "net": 475,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-gold-plate": 0.3
+    },
+    "2": {
+     "bob-gold-plate": 18.367
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:8",
+   "kind": "in",
+   "side": "Q",
+   "net": 483,
+   "found": true,
+   "rate": {
+    "1": {},
+    "2": {
+     "bob-silver-plate": 5.6
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:24",
+   "kind": "in",
+   "side": "Q",
+   "net": 484,
+   "found": true,
+   "rate": {
+    "1": {},
+    "2": {
+     "bob-silver-plate": 4.725
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:40",
+   "kind": "in",
+   "side": "Q",
+   "net": 485,
+   "found": true,
+   "rate": {
+    "1": {},
+    "2": {
+     "bob-silver-plate": 5.658
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:56",
+   "kind": "in",
+   "side": "Q",
+   "net": 486,
+   "found": true,
+   "rate": {
+    "1": {},
+    "2": {
+     "bob-silver-plate": 5.25
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:8",
+   "kind": "in",
+   "side": "P",
+   "net": 523,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 5.6
+    },
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:24",
+   "kind": "in",
+   "side": "P",
+   "net": 524,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 4.783
+    },
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:40",
+   "kind": "in",
+   "side": "P",
+   "net": 525,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 5.658
+    },
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:56",
+   "kind": "in",
+   "side": "P",
+   "net": 526,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 5.308
+    },
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "kind": "out",
+   "side": "O",
+   "net": 40,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 12.367
+    },
+    "2": {
+     "bob-aluminium-plate": 12.358
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "kind": "out",
+   "side": "O",
+   "net": 41,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 15.967
+    },
+    "2": {
+     "bob-aluminium-plate": 16.042
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "kind": "out",
+   "side": "O",
+   "net": 42,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 16.1
+    },
+    "2": {
+     "bob-aluminium-plate": 16.083
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "kind": "out",
+   "side": "O",
+   "net": 43,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 15.983
+    },
+    "2": {
+     "bob-aluminium-plate": 16.025
+    }
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "kind": "out",
+   "side": "O",
+   "net": 44,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-processing-board": 16.742
+    },
+    "2": {
+     "bob-gold-plate": 18.567
+    }
+   }
+  },
+  {
+   "packer": "pack13@8:robot_brain_4:7",
+   "kind": "out",
+   "side": "O",
+   "net": 45,
+   "found": true,
+   "rate": {
+    "1": {
+     "processing-unit": 1.867
+    },
+    "2": {
+     "bob-advanced-processing-unit": 1.9
+    }
+   }
+  },
+  {
+   "packer": "pack13@8:robot_brain_4:7",
+   "kind": "in",
+   "side": "Q",
+   "net": 53,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-advanced-processing-unit": 0.933
+    },
+    "2": {
+     "bob-advanced-processing-unit": 0.95
+    }
+   }
+  },
+  {
+   "packer": "pack13@8:robot_brain_4:7",
+   "kind": "in",
+   "side": "P",
+   "net": 459,
+   "found": false,
+   "rate": {
+    "1": {},
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "kind": "in",
+   "side": "P",
+   "net": 384,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 3.9
+    },
+    "2": {
+     "cp-advanced-circuit-board": 8.483
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "kind": "in",
+   "side": "P",
+   "net": 385,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 7.433
+    },
+    "2": {
+     "cp-advanced-circuit-board": 8.617
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "kind": "in",
+   "side": "P",
+   "net": 386,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 7.433
+    },
+    "2": {
+     "cp-advanced-circuit-board": 8.592
+    }
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "kind": "in",
+   "side": "P",
+   "net": 387,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-circuit-board": 10.967
+    },
+    "2": {
+     "cp-advanced-circuit-board": 5.033
+    }
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "kind": "in",
+   "side": "P",
+   "net": 396,
+   "found": true,
+   "rate": {
+    "1": {
+     "cp-advanced-processing-board": 8.8
+    },
+    "2": {
+     "cp-advanced-processing-board": 8.0
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "kind": "out",
+   "side": "O",
+   "net": 4,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.325
+    },
+    "2": {
+     "bob-solder": 7.117
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "kind": "out",
+   "side": "O",
+   "net": 5,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.6
+    },
+    "2": {
+     "bob-solder": 7.467
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "kind": "out",
+   "side": "O",
+   "net": 6,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.467
+    },
+    "2": {
+     "bob-solder": 7.292
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "kind": "out",
+   "side": "O",
+   "net": 7,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.7
+    },
+    "2": {
+     "bob-solder": 7.7
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "kind": "out",
+   "side": "O",
+   "net": 8,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.467
+    },
+    "2": {
+     "bob-solder": 7.408
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "kind": "out",
+   "side": "O",
+   "net": 9,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.758
+    },
+    "2": {
+     "bob-solder": 7.7
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "kind": "out",
+   "side": "O",
+   "net": 10,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.492
+    },
+    "2": {
+     "bob-solder": 7.692
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "kind": "out",
+   "side": "O",
+   "net": 11,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 7.875
+    },
+    "2": {
+     "bob-solder": 7.742
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "kind": "out",
+   "side": "O",
+   "net": 12,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 7.742
+    },
+    "2": {
+     "bob-solder": 15.517
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "kind": "out",
+   "side": "O",
+   "net": 13,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 7.875
+    },
+    "2": {
+     "bob-solder": 15.692
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "kind": "out",
+   "side": "O",
+   "net": 14,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 7.875
+    },
+    "2": {
+     "bob-solder": 15.75
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "kind": "out",
+   "side": "O",
+   "net": 15,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 6.592
+    },
+    "2": {
+     "bob-solder": 13.158
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "kind": "out",
+   "side": "O",
+   "net": 16,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 23.333
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.617
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "kind": "out",
+   "side": "O",
+   "net": 17,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 23.008
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.317
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "kind": "out",
+   "side": "O",
+   "net": 18,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 23.392
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.633
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "kind": "out",
+   "side": "O",
+   "net": 19,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 23.883
+    },
+    "2": {
+     "bob-basic-electronic-components": 16.042
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "kind": "out",
+   "side": "O",
+   "net": 20,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 23.275
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.55
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "kind": "out",
+   "side": "O",
+   "net": 21,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 23.942
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.983
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "kind": "out",
+   "side": "O",
+   "net": 22,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 21.208
+    },
+    "2": {
+     "bob-basic-electronic-components": 14.225
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "kind": "out",
+   "side": "O",
+   "net": 23,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 18.633
+    },
+    "2": {
+     "bob-basic-electronic-components": 12.333
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "kind": "out",
+   "side": "O",
+   "net": 24,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 28.792
+    },
+    "2": {
+     "bob-electronic-components": 28.842
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "kind": "out",
+   "side": "O",
+   "net": 25,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 28.733
+    },
+    "2": {
+     "bob-electronic-components": 28.758
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "kind": "out",
+   "side": "O",
+   "net": 26,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 28.817
+    },
+    "2": {
+     "bob-electronic-components": 28.817
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "kind": "out",
+   "side": "O",
+   "net": 27,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 4.783
+    },
+    "2": {
+     "bob-solder": 19.183
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "kind": "out",
+   "side": "O",
+   "net": 28,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 4.842
+    },
+    "2": {
+     "bob-solder": 19.192
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "kind": "out",
+   "side": "O",
+   "net": 29,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 4.783
+    },
+    "2": {
+     "bob-solder": 19.242
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "kind": "out",
+   "side": "O",
+   "net": 30,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 19.192
+    },
+    "2": {
+     "bob-processing-electronics": 9.567
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "kind": "out",
+   "side": "O",
+   "net": 31,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 19.225
+    },
+    "2": {
+     "bob-processing-electronics": 9.567
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "kind": "out",
+   "side": "O",
+   "net": 32,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 19.25
+    },
+    "2": {
+     "bob-processing-electronics": 9.625
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "kind": "out",
+   "side": "O",
+   "net": 33,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 19.192
+    },
+    "2": {
+     "bob-processing-electronics": 9.625
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "kind": "out",
+   "side": "O",
+   "net": 34,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 19.25
+    },
+    "2": {
+     "bob-processing-electronics": 9.625
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "kind": "out",
+   "side": "O",
+   "net": 35,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 19.2
+    },
+    "2": {
+     "bob-processing-electronics": 9.567
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "kind": "out",
+   "side": "O",
+   "net": 36,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.208
+    },
+    "2": {
+     "bob-processing-electronics": 5.133
+    }
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "kind": "out",
+   "side": "O",
+   "net": 37,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 15.225
+    },
+    "2": {
+     "bob-electronic-components": 15.275
+    }
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "kind": "out",
+   "side": "O",
+   "net": 38,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 2.05
+    },
+    "2": {
+     "bob-solder": 8.142
+    }
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "kind": "out",
+   "side": "O",
+   "net": 39,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.192
+    },
+    "2": {
+     "bob-processing-electronics": 5.017
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "kind": "in",
+   "side": "P",
+   "net": 121,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.242
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "kind": "in",
+   "side": "P",
+   "net": 122,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.575
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "kind": "in",
+   "side": "P",
+   "net": 123,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.417
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "kind": "in",
+   "side": "P",
+   "net": 124,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.675
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "kind": "in",
+   "side": "P",
+   "net": 125,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.442
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "kind": "in",
+   "side": "P",
+   "net": 126,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.792
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "kind": "in",
+   "side": "P",
+   "net": 127,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-circuit-board": 4.0
+    },
+    "2": {
+     "bob-circuit-board": 3.667
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "kind": "in",
+   "side": "P",
+   "net": 128,
+   "found": false,
+   "rate": {
+    "1": {},
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "kind": "in",
+   "side": "P",
+   "net": 189,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.058
+    },
+    "2": {
+     "bob-integrated-electronics": 0.208
+    }
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "kind": "in",
+   "side": "Q",
+   "net": 217,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 0.808
+    },
+    "2": {
+     "bob-processing-electronics": 4.25
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "kind": "in",
+   "side": "Q",
+   "net": 282,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 2.2
+    },
+    "2": {
+     "bob-solder": 4.983
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "kind": "in",
+   "side": "Q",
+   "net": 283,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 2.533
+    },
+    "2": {
+     "bob-solder": 4.983
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "kind": "in",
+   "side": "Q",
+   "net": 284,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 2.333
+    },
+    "2": {
+     "bob-solder": 4.992
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "kind": "in",
+   "side": "Q",
+   "net": 285,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 2.658
+    },
+    "2": {
+     "bob-solder": 4.992
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "kind": "in",
+   "side": "Q",
+   "net": 286,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 2.358
+    },
+    "2": {
+     "bob-solder": 4.967
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "kind": "in",
+   "side": "Q",
+   "net": 287,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 2.75
+    },
+    "2": {
+     "bob-solder": 4.967
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "kind": "in",
+   "side": "Q",
+   "net": 288,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 1.533
+    },
+    "2": {
+     "bob-solder": 6.108
+    }
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "kind": "in",
+   "side": "Q",
+   "net": 289,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 1.733
+    },
+    "2": {
+     "bob-solder": 6.108
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "kind": "in",
+   "side": "P",
+   "net": 182,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.492
+    },
+    "2": {
+     "bob-integrated-electronics": 8.742
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "kind": "in",
+   "side": "P",
+   "net": 183,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.492
+    },
+    "2": {
+     "bob-integrated-electronics": 8.733
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "kind": "in",
+   "side": "P",
+   "net": 184,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.292
+    },
+    "2": {
+     "bob-integrated-electronics": 8.908
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "kind": "in",
+   "side": "P",
+   "net": 185,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.292
+    },
+    "2": {
+     "bob-integrated-electronics": 8.917
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "kind": "in",
+   "side": "P",
+   "net": 186,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.133
+    },
+    "2": {
+     "bob-integrated-electronics": 9.108
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "kind": "in",
+   "side": "P",
+   "net": 187,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.142
+    },
+    "2": {
+     "bob-integrated-electronics": 9.05
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "kind": "in",
+   "side": "P",
+   "net": 188,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.058
+    },
+    "2": {
+     "bob-integrated-electronics": 0.208
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "kind": "in",
+   "side": "P",
+   "net": 196,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 2.4
+    },
+    "2": {
+     "bob-multi-layer-circuit-board": 2.4
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "kind": "in",
+   "side": "P",
+   "net": 197,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 2.4
+    },
+    "2": {
+     "bob-multi-layer-circuit-board": 2.4
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "kind": "in",
+   "side": "P",
+   "net": 198,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-multi-layer-circuit-board": 2.4
+    },
+    "2": {
+     "bob-multi-layer-circuit-board": 2.417
+    }
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "kind": "in",
+   "side": "P",
+   "net": 199,
+   "found": false,
+   "rate": {
+    "1": {},
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "kind": "in",
+   "side": "Q",
+   "net": 210,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 3.858
+    },
+    "2": {
+     "bob-processing-electronics": 5.7
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "kind": "in",
+   "side": "Q",
+   "net": 211,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 4.658
+    },
+    "2": {
+     "bob-processing-electronics": 5.008
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "kind": "in",
+   "side": "Q",
+   "net": 212,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 4.633
+    },
+    "2": {
+     "bob-processing-electronics": 4.992
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "kind": "in",
+   "side": "Q",
+   "net": 213,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 5.333
+    },
+    "2": {
+     "bob-processing-electronics": 4.3
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "kind": "in",
+   "side": "Q",
+   "net": 214,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 5.283
+    },
+    "2": {
+     "bob-processing-electronics": 4.292
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "kind": "in",
+   "side": "Q",
+   "net": 215,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 5.258
+    },
+    "2": {
+     "bob-processing-electronics": 4.275
+    }
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "kind": "in",
+   "side": "Q",
+   "net": 216,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-processing-electronics": 0.867
+    },
+    "2": {
+     "bob-processing-electronics": 4.275
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "kind": "in",
+   "side": "Q",
+   "net": 290,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 8.233
+    },
+    "2": {
+     "bob-solder": 7.3
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "kind": "in",
+   "side": "Q",
+   "net": 291,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 8.383
+    },
+    "2": {
+     "bob-solder": 7.283
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "kind": "in",
+   "side": "Q",
+   "net": 292,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 9.742
+    },
+    "2": {
+     "bob-solder": 5.992
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "kind": "in",
+   "side": "Q",
+   "net": 293,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 7.233
+    },
+    "2": {
+     "bob-solder": 6.008
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "kind": "in",
+   "side": "Q",
+   "net": 294,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 13.325
+    },
+    "2": {
+     "bob-solder": 5.875
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "kind": "in",
+   "side": "Q",
+   "net": 295,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 13.275
+    },
+    "2": {
+     "bob-solder": 5.875
+    }
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "kind": "in",
+   "side": "Q",
+   "net": 296,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 5.35
+    },
+    "2": {
+     "bob-solder": 13.883
+    }
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "kind": "in",
+   "side": "Q",
+   "net": 297,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-solder": 0.017
+    },
+    "2": {
+     "bob-solder": 10.133
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "kind": "in",
+   "side": "P",
+   "net": 301,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 4.0
+    },
+    "2": {
+     "bob-superior-circuit-board": 3.708
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "kind": "in",
+   "side": "P",
+   "net": 302,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 4.0
+    },
+    "2": {
+     "bob-superior-circuit-board": 3.908
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "kind": "in",
+   "side": "P",
+   "net": 303,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 4.0
+    },
+    "2": {
+     "bob-superior-circuit-board": 3.85
+    }
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "kind": "in",
+   "side": "P",
+   "net": 304,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-superior-circuit-board": 4.0
+    },
+    "2": {
+     "bob-superior-circuit-board": 2.617
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "kind": "in",
+   "side": "Q",
+   "net": 105,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.05
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.608
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "kind": "in",
+   "side": "Q",
+   "net": 106,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.217
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.083
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "kind": "in",
+   "side": "Q",
+   "net": 107,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.142
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.5
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "kind": "in",
+   "side": "Q",
+   "net": 108,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.208
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.775
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "kind": "in",
+   "side": "Q",
+   "net": 109,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.117
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.5
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "kind": "in",
+   "side": "Q",
+   "net": 110,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.35
+    },
+    "2": {
+     "bob-basic-electronic-components": 15.675
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "kind": "in",
+   "side": "Q",
+   "net": 111,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.133
+    },
+    "2": {
+     "bob-basic-electronic-components": 14.05
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "kind": "in",
+   "side": "Q",
+   "net": 112,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 0.042
+    },
+    "2": {
+     "bob-basic-electronic-components": 12.325
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "kind": "in",
+   "side": "P",
+   "net": 113,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 28.242
+    },
+    "2": {
+     "bob-basic-electronic-components": 0.625
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "kind": "in",
+   "side": "P",
+   "net": 114,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 28.025
+    },
+    "2": {
+     "bob-basic-electronic-components": 0.7
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "kind": "in",
+   "side": "P",
+   "net": 115,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 28.275
+    },
+    "2": {
+     "bob-basic-electronic-components": 0.608
+    }
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "kind": "in",
+   "side": "P",
+   "net": 116,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-basic-electronic-components": 15.175
+    },
+    "2": {
+     "bob-basic-electronic-components": 0.092
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "kind": "in",
+   "side": "Q",
+   "net": 149,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-electronic-components": 0.717
+    },
+    "2": {
+     "bob-electronic-components": 28.117
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "kind": "in",
+   "side": "Q",
+   "net": 150,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-electronic-components": 0.717
+    },
+    "2": {
+     "bob-electronic-components": 28.092
+    }
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "kind": "in",
+   "side": "Q",
+   "net": 151,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-electronic-components": 0.475
+    },
+    "2": {
+     "bob-electronic-components": 28.375
+    }
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "kind": "in",
+   "side": "Q",
+   "net": 152,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-electronic-components": 0.092
+    },
+    "2": {
+     "bob-electronic-components": 15.2
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "kind": "in",
+   "side": "P",
+   "net": 174,
+   "found": false,
+   "rate": {
+    "1": {},
+    "2": {}
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "kind": "in",
+   "side": "P",
+   "net": 175,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.775
+    },
+    "2": {
+     "bob-integrated-electronics": 12.258
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "kind": "in",
+   "side": "P",
+   "net": 176,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.8
+    },
+    "2": {
+     "bob-integrated-electronics": 12.567
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "kind": "in",
+   "side": "P",
+   "net": 177,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.792
+    },
+    "2": {
+     "bob-integrated-electronics": 13.075
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "kind": "in",
+   "side": "P",
+   "net": 178,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.783
+    },
+    "2": {
+     "bob-integrated-electronics": 12.533
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "kind": "in",
+   "side": "P",
+   "net": 179,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.783
+    },
+    "2": {
+     "bob-integrated-electronics": 13.183
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "kind": "in",
+   "side": "P",
+   "net": 180,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.683
+    },
+    "2": {
+     "bob-integrated-electronics": 10.542
+    }
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "kind": "in",
+   "side": "P",
+   "net": 181,
+   "found": true,
+   "rate": {
+    "1": {
+     "bob-integrated-electronics": 10.675
+    },
+    "2": {
+     "bob-integrated-electronics": 7.917
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:8",
+   "kind": "out",
+   "side": "O",
+   "net": 0,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 5.6
+    },
+    "2": {
+     "bob-silver-plate": 5.633
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:24",
+   "kind": "out",
+   "side": "O",
+   "net": 1,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 4.808
+    },
+    "2": {
+     "bob-silver-plate": 4.725
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:40",
+   "kind": "out",
+   "side": "O",
+   "net": 2,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 5.633
+    },
+    "2": {
+     "bob-silver-plate": 5.658
+    }
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:56",
+   "kind": "out",
+   "side": "O",
+   "net": 3,
+   "found": true,
+   "rate": {
+    "1": {
+     "copper-plate": 5.233
+    },
+    "2": {
+     "bob-silver-plate": 5.308
+    }
+   }
+  }
+ ],
+ "inserters": [
+  {
+   "packer": "pack1@2:solder_slice:8",
+   "side": "P",
+   "x": 95.5,
+   "y": 62.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5606,
+    "working": 0.4394
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:8",
+   "side": "Q",
+   "x": 97.5,
+   "y": 62.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5594,
+    "working": 0.4406
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:24",
+   "side": "P",
+   "x": 111.5,
+   "y": 62.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6272,
+    "working": 0.3728
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:24",
+   "side": "Q",
+   "x": 113.5,
+   "y": 62.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6289,
+    "working": 0.3711
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:40",
+   "side": "P",
+   "x": 127.5,
+   "y": 62.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5528,
+    "working": 0.4472
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:40",
+   "side": "Q",
+   "x": 129.5,
+   "y": 62.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5544,
+    "working": 0.4456
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:56",
+   "side": "P",
+   "x": 143.5,
+   "y": 62.5,
+   "hist": {
+    "working": 0.4206,
+    "waiting_for_space_in_destination": 0.5794
+   }
+  },
+  {
+   "packer": "pack1@2:solder_slice:56",
+   "side": "Q",
+   "x": 145.5,
+   "y": 62.5,
+   "hist": {
+    "working": 0.4144,
+    "waiting_for_space_in_destination": 0.5856
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "side": "P",
+   "x": 105.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8722,
+    "working": 0.1278
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "side": "P",
+   "x": 105.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4367,
+    "waiting_for_space_in_destination": 0.5633
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "side": "Q",
+   "x": 107.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.1233,
+    "waiting_for_space_in_destination": 0.8767
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:0",
+   "side": "Q",
+   "x": 107.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4594,
+    "waiting_for_space_in_destination": 0.5406
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "side": "P",
+   "x": 118.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8167,
+    "working": 0.1833
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "side": "P",
+   "x": 118.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.3978,
+    "waiting_for_space_in_destination": 0.6022
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "side": "Q",
+   "x": 120.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.1489,
+    "waiting_for_space_in_destination": 0.8511
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:13",
+   "side": "Q",
+   "x": 120.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5428,
+    "working": 0.4572
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "side": "P",
+   "x": 123.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7878,
+    "working": 0.2122
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "side": "P",
+   "x": 123.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6222,
+    "working": 0.3778
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "side": "Q",
+   "x": 125.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.82,
+    "working": 0.18
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:14",
+   "side": "Q",
+   "x": 125.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5944,
+    "working": 0.4056
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "side": "P",
+   "x": 132.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8644,
+    "working": 0.1356
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "side": "P",
+   "x": 132.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.53,
+    "working": 0.47
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "side": "Q",
+   "x": 134.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8456,
+    "working": 0.1544
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:27",
+   "side": "Q",
+   "x": 134.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.535,
+    "working": 0.465
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "side": "P",
+   "x": 137.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8478,
+    "working": 0.1522
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "side": "P",
+   "x": 137.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5522,
+    "working": 0.4478
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "side": "Q",
+   "x": 139.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8089,
+    "working": 0.1911
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:28",
+   "side": "Q",
+   "x": 139.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4022,
+    "waiting_for_space_in_destination": 0.5978
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "side": "P",
+   "x": 146.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7367,
+    "working": 0.2633
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "side": "P",
+   "x": 146.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6511,
+    "working": 0.3489
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "side": "Q",
+   "x": 148.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7594,
+    "working": 0.2406
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:41",
+   "side": "Q",
+   "x": 148.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6139,
+    "working": 0.3861
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "side": "P",
+   "x": 151.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8017,
+    "working": 0.1983
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "side": "P",
+   "x": 151.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4178,
+    "waiting_for_space_in_destination": 0.5822
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "side": "Q",
+   "x": 153.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.1917,
+    "waiting_for_space_in_destination": 0.8083
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:42",
+   "side": "Q",
+   "x": 153.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4278,
+    "waiting_for_space_in_destination": 0.5722
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "side": "P",
+   "x": 160.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8739,
+    "working": 0.1261
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "side": "P",
+   "x": 160.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.515,
+    "waiting_for_space_in_destination": 0.485
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "side": "Q",
+   "x": 162.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.1106,
+    "waiting_for_space_in_destination": 0.8894
+   }
+  },
+  {
+   "packer": "pack2@6:cp_advanced_board:55",
+   "side": "Q",
+   "x": 162.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5206,
+    "waiting_for_space_in_destination": 0.4794
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "side": "P",
+   "x": 172.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.4322,
+    "waiting_for_space_in_destination": 0.5678
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "side": "Q",
+   "x": 174.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6983,
+    "waiting_for_space_in_destination": 0.3017
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "side": "P",
+   "x": 172.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.825,
+    "working": 0.175
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "side": "Q",
+   "x": 174.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7783,
+    "working": 0.2217
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:7",
+   "side": "Q",
+   "x": 174.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.58,
+    "working": 0.42
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "side": "P",
+   "x": 188.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5422,
+    "working": 0.4578
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "side": "Q",
+   "x": 190.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3394,
+    "working": 0.6606
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "side": "P",
+   "x": 188.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8222,
+    "working": 0.1778
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "side": "Q",
+   "x": 190.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7567,
+    "working": 0.2433
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:21",
+   "side": "Q",
+   "x": 190.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.545,
+    "working": 0.455
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "side": "P",
+   "x": 203.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4317,
+    "working": 0.5683
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "side": "Q",
+   "x": 205.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.2861,
+    "working": 0.7139
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "side": "P",
+   "x": 203.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9017,
+    "working": 0.0983
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "side": "Q",
+   "x": 205.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7578,
+    "working": 0.2422
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:35",
+   "side": "Q",
+   "x": 205.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.3828,
+    "waiting_for_space_in_destination": 0.6172
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "side": "P",
+   "x": 218.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.4306,
+    "waiting_for_space_in_destination": 0.5694
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "side": "Q",
+   "x": 220.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4122,
+    "working": 0.5878
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "side": "P",
+   "x": 218.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9128,
+    "working": 0.0872
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "side": "Q",
+   "x": 220.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8061,
+    "working": 0.1939
+   }
+  },
+  {
+   "packer": "pack3@6:cp_processing_board:49",
+   "side": "Q",
+   "x": 220.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6694,
+    "working": 0.3306
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7067,
+    "waiting_for_space_in_destination": 0.2933
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.8178,
+    "waiting_for_space_in_destination": 0.1822
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "Q",
+   "x": 167.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.3689,
+    "waiting_for_space_in_destination": 0.6311
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "Q",
+   "x": 167.5,
+   "y": 316.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3061,
+    "working": 0.6939
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8211,
+    "working": 0.1789
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "P",
+   "x": 165.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4361,
+    "waiting_for_space_in_destination": 0.5639
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:0",
+   "side": "Q",
+   "x": 167.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.1528,
+    "waiting_for_space_in_destination": 0.8472
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3522,
+    "working": 0.6478
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.8172,
+    "waiting_for_space_in_destination": 0.1828
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "Q",
+   "x": 180.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6517,
+    "working": 0.3483
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "Q",
+   "x": 180.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.6706,
+    "waiting_for_space_in_destination": 0.3294
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.245,
+    "waiting_for_space_in_destination": 0.755
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "P",
+   "x": 178.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6089,
+    "working": 0.3911
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:13",
+   "side": "Q",
+   "x": 180.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8206,
+    "working": 0.1794
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.2478,
+    "working": 0.7522
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.8306,
+    "waiting_for_space_in_destination": 0.1694
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "Q",
+   "x": 185.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5911,
+    "working": 0.4089
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "Q",
+   "x": 185.5,
+   "y": 316.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3228,
+    "working": 0.6772
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8117,
+    "working": 0.1883
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "P",
+   "x": 183.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4144,
+    "waiting_for_space_in_destination": 0.5856
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:14",
+   "side": "Q",
+   "x": 185.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8672,
+    "working": 0.1328
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6633,
+    "waiting_for_space_in_destination": 0.3367
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 316.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.1806,
+    "working": 0.8194
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "Q",
+   "x": 195.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6367,
+    "working": 0.3633
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "Q",
+   "x": 195.5,
+   "y": 316.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.2983,
+    "working": 0.7017
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.2261,
+    "waiting_for_space_in_destination": 0.7739
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "P",
+   "x": 193.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4839,
+    "waiting_for_space_in_destination": 0.5161
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:27",
+   "side": "Q",
+   "x": 195.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8256,
+    "working": 0.1744
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7278,
+    "waiting_for_space_in_destination": 0.2722
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.8272,
+    "waiting_for_space_in_destination": 0.1728
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "Q",
+   "x": 200.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5978,
+    "working": 0.4022
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "Q",
+   "x": 200.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7056,
+    "waiting_for_space_in_destination": 0.2944
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8278,
+    "working": 0.1722
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "P",
+   "x": 198.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5394,
+    "working": 0.4606
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:28",
+   "side": "Q",
+   "x": 200.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8928,
+    "working": 0.1072
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6928,
+    "waiting_for_space_in_destination": 0.3072
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.8144,
+    "waiting_for_space_in_destination": 0.1856
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "Q",
+   "x": 210.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6856,
+    "working": 0.3144
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "Q",
+   "x": 210.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.6961,
+    "waiting_for_space_in_destination": 0.3039
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7728,
+    "working": 0.2272
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "P",
+   "x": 208.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4478,
+    "waiting_for_space_in_destination": 0.5522
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:41",
+   "side": "Q",
+   "x": 210.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7478,
+    "working": 0.2522
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6533,
+    "waiting_for_space_in_destination": 0.3467
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.8122,
+    "waiting_for_space_in_destination": 0.1878
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "Q",
+   "x": 215.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6917,
+    "working": 0.3083
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "Q",
+   "x": 215.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.6556,
+    "waiting_for_space_in_destination": 0.3444
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8567,
+    "working": 0.1433
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "P",
+   "x": 213.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.3739,
+    "waiting_for_space_in_destination": 0.6261
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:42",
+   "side": "Q",
+   "x": 215.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8578,
+    "working": 0.1422
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4522,
+    "working": 0.5478
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.785,
+    "waiting_for_space_in_destination": 0.215
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "Q",
+   "x": 225.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7244,
+    "working": 0.2756
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "Q",
+   "x": 225.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.62,
+    "waiting_for_space_in_destination": 0.38
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9122,
+    "working": 0.0878
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "P",
+   "x": 223.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6917,
+    "working": 0.3083
+   }
+  },
+  {
+   "packer": "pack4@6:cp_processing_board:55",
+   "side": "Q",
+   "x": 225.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9294,
+    "working": 0.0706
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "P",
+   "x": 233.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.2639,
+    "working": 0.7361
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "P",
+   "x": 233.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7794,
+    "waiting_for_space_in_destination": 0.2206
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "Q",
+   "x": 235.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3061,
+    "working": 0.6939
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "Q",
+   "x": 235.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7917,
+    "waiting_for_space_in_destination": 0.2083
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "P",
+   "x": 233.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.1872,
+    "waiting_for_space_in_destination": 0.8128
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "P",
+   "x": 233.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5639,
+    "waiting_for_space_in_destination": 0.4361
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "Q",
+   "x": 235.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.2656,
+    "waiting_for_space_in_destination": 0.7344
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:6",
+   "side": "Q",
+   "x": 235.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5028,
+    "waiting_for_space_in_destination": 0.4972
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "P",
+   "x": 253.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6878,
+    "waiting_for_space_in_destination": 0.3122
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "P",
+   "x": 253.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7989,
+    "waiting_for_space_in_destination": 0.2011
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "Q",
+   "x": 255.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.2783,
+    "working": 0.7217
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "Q",
+   "x": 255.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7872,
+    "waiting_for_space_in_destination": 0.2128
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "P",
+   "x": 253.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7828,
+    "working": 0.2172
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "P",
+   "x": 253.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5283,
+    "waiting_for_space_in_destination": 0.4717
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "Q",
+   "x": 255.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7533,
+    "working": 0.2467
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:20",
+   "side": "Q",
+   "x": 255.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.4906,
+    "waiting_for_space_in_destination": 0.5094
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "P",
+   "x": 273.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7128,
+    "waiting_for_space_in_destination": 0.2872
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "P",
+   "x": 273.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7928,
+    "waiting_for_space_in_destination": 0.2072
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "Q",
+   "x": 275.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.73,
+    "waiting_for_space_in_destination": 0.27
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "Q",
+   "x": 275.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.7967,
+    "waiting_for_space_in_destination": 0.2033
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "P",
+   "x": 273.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.785,
+    "working": 0.215
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "P",
+   "x": 273.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5406,
+    "waiting_for_space_in_destination": 0.4594
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "Q",
+   "x": 275.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7094,
+    "working": 0.2906
+   }
+  },
+  {
+   "packer": "pack5@6:cp_advanced_processing_board:34",
+   "side": "Q",
+   "x": 275.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5628,
+    "working": 0.4372
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "side": "P",
+   "x": 238.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.3639,
+    "waiting_for_space_in_destination": 0.6361
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "side": "Q",
+   "x": 240.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7861,
+    "waiting_for_space_in_destination": 0.2139
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "side": "Q",
+   "x": 240.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6889,
+    "working": 0.3111
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:7",
+   "side": "Q",
+   "x": 240.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5361,
+    "waiting_for_space_in_destination": 0.4639
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "side": "P",
+   "x": 258.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.92,
+    "waiting_for_space_in_destination": 0.08
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "side": "Q",
+   "x": 260.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7794,
+    "waiting_for_space_in_destination": 0.2206
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "side": "Q",
+   "x": 260.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7106,
+    "working": 0.2894
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:21",
+   "side": "Q",
+   "x": 260.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4372,
+    "working": 0.5628
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "side": "P",
+   "x": 278.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.3617,
+    "waiting_for_space_in_destination": 0.6383
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "side": "Q",
+   "x": 280.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7711,
+    "waiting_for_space_in_destination": 0.2289
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "side": "Q",
+   "x": 280.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6861,
+    "working": 0.3139
+   }
+  },
+  {
+   "packer": "pack6@6:cp_advanced_processing_board:35",
+   "side": "Q",
+   "x": 280.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4811,
+    "working": 0.5189
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "P",
+   "x": 228.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7994,
+    "waiting_for_space_in_destination": 0.2006
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "Q",
+   "x": 230.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4578,
+    "working": 0.5422
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "P",
+   "x": 228.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6589,
+    "working": 0.3411
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "P",
+   "x": 228.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.6644,
+    "waiting_for_space_in_destination": 0.3356
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:0",
+   "side": "Q",
+   "x": 230.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8272,
+    "working": 0.1728
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "P",
+   "x": 243.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.1844,
+    "working": 0.8156
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "Q",
+   "x": 245.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6144,
+    "waiting_for_space_in_destination": 0.3856
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "P",
+   "x": 243.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.3167,
+    "waiting_for_space_in_destination": 0.6833
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "P",
+   "x": 243.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.6978,
+    "waiting_for_space_in_destination": 0.3022
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:13",
+   "side": "Q",
+   "x": 245.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8428,
+    "working": 0.1572
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "P",
+   "x": 248.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.815,
+    "waiting_for_space_in_destination": 0.185
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "Q",
+   "x": 250.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.5878,
+    "waiting_for_space_in_destination": 0.4122
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "P",
+   "x": 248.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6717,
+    "working": 0.3283
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "P",
+   "x": 248.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3472,
+    "working": 0.6528
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:14",
+   "side": "Q",
+   "x": 250.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7922,
+    "working": 0.2078
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "P",
+   "x": 263.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.7894,
+    "waiting_for_space_in_destination": 0.2106
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "Q",
+   "x": 265.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.6067,
+    "waiting_for_space_in_destination": 0.3933
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "P",
+   "x": 263.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.4178,
+    "waiting_for_space_in_destination": 0.5822
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "P",
+   "x": 263.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5406,
+    "waiting_for_space_in_destination": 0.4594
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:27",
+   "side": "Q",
+   "x": 265.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8133,
+    "working": 0.1867
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "P",
+   "x": 268.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.8161,
+    "waiting_for_space_in_destination": 0.1839
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "Q",
+   "x": 270.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.5267,
+    "waiting_for_space_in_destination": 0.4733
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "P",
+   "x": 268.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6322,
+    "working": 0.3678
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "P",
+   "x": 268.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.6183,
+    "waiting_for_space_in_destination": 0.3817
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:28",
+   "side": "Q",
+   "x": 270.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7683,
+    "working": 0.2317
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "P",
+   "x": 283.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.8089,
+    "waiting_for_space_in_destination": 0.1911
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "Q",
+   "x": 285.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.5772,
+    "waiting_for_space_in_destination": 0.4228
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "P",
+   "x": 283.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6633,
+    "working": 0.3367
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "P",
+   "x": 283.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.3789,
+    "working": 0.6211
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:41",
+   "side": "Q",
+   "x": 285.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8533,
+    "working": 0.1467
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "P",
+   "x": 288.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.5667,
+    "waiting_for_space_in_destination": 0.4333
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "Q",
+   "x": 290.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.6667,
+    "working": 0.3333
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "P",
+   "x": 288.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9728,
+    "working": 0.0272
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "P",
+   "x": 288.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7861,
+    "working": 0.2139
+   }
+  },
+  {
+   "packer": "pack7@6:cp_advanced_processing_board:42",
+   "side": "Q",
+   "x": 290.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9333,
+    "working": 0.0667
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "P",
+   "x": 293.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.3356,
+    "waiting_for_space_in_destination": 0.6644
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "P",
+   "x": 293.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.6894,
+    "waiting_for_space_in_destination": 0.3106
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "Q",
+   "x": 295.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.3628,
+    "waiting_for_space_in_destination": 0.6372
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "Q",
+   "x": 295.5,
+   "y": 316.5,
+   "hist": {
+    "working": 0.6644,
+    "waiting_for_space_in_destination": 0.3356
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "P",
+   "x": 293.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9906,
+    "working": 0.0094
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "P",
+   "x": 293.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.15,
+    "waiting_for_space_in_destination": 0.85
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "Q",
+   "x": 295.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9822,
+    "working": 0.0178
+   }
+  },
+  {
+   "packer": "pack8@6:cp_advanced_processing_board:48",
+   "side": "Q",
+   "x": 295.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8611,
+    "working": 0.1389
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "side": "P",
+   "x": 298.5,
+   "y": 317.5,
+   "hist": {
+    "working": 0.1956,
+    "waiting_for_space_in_destination": 0.8044
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "side": "Q",
+   "x": 300.5,
+   "y": 317.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.4817,
+    "working": 0.5183
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "side": "Q",
+   "x": 300.5,
+   "y": 319.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9561,
+    "working": 0.0439
+   }
+  },
+  {
+   "packer": "pack9@6:cp_advanced_processing_board:49",
+   "side": "Q",
+   "x": 300.5,
+   "y": 318.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7694,
+    "working": 0.2306
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "side": "P",
+   "x": 303.5,
+   "y": 319.5,
+   "hist": {
+    "working": 0.2278,
+    "waiting_for_space_in_destination": 0.7722
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "side": "P",
+   "x": 303.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.5839,
+    "waiting_for_space_in_destination": 0.4161
+   }
+  },
+  {
+   "packer": "pack10@6:cp_advanced_processing_board:55",
+   "side": "Q",
+   "x": 305.5,
+   "y": 318.5,
+   "hist": {
+    "working": 0.3939,
+    "waiting_for_space_in_destination": 0.6061
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "side": "P",
+   "x": 31.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.8622,
+    "waiting_for_space_in_destination": 0.125,
+    "waiting_for_source_items": 0.0128
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "side": "Q",
+   "x": 33.5,
+   "y": 389.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.375,
+    "working": 0.625
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "side": "P",
+   "x": 31.5,
+   "y": 391.5,
+   "hist": {
+    "working": 0.4533,
+    "waiting_for_space_in_destination": 0.0489,
+    "waiting_for_source_items": 0.4978
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "side": "P",
+   "x": 31.5,
+   "y": 390.5,
+   "hist": {
+    "working": 0.8706,
+    "waiting_for_source_items": 0.0533,
+    "waiting_for_space_in_destination": 0.0761
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "side": "Q",
+   "x": 33.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.9367,
+    "working": 0.0633
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:0",
+   "side": "Q",
+   "x": 33.5,
+   "y": 390.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7283,
+    "working": 0.2717
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "side": "P",
+   "x": 44.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.7183,
+    "waiting_for_space_in_destination": 0.2817
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "side": "Q",
+   "x": 46.5,
+   "y": 389.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.375,
+    "working": 0.625
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "side": "P",
+   "x": 44.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.775,
+    "working": 0.225
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "side": "P",
+   "x": 44.5,
+   "y": 390.5,
+   "hist": {
+    "working": 0.4644,
+    "waiting_for_space_in_destination": 0.5356
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "side": "Q",
+   "x": 46.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7889,
+    "working": 0.2111
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:13",
+   "side": "Q",
+   "x": 46.5,
+   "y": 390.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5817,
+    "working": 0.4183
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "side": "P",
+   "x": 49.5,
+   "y": 389.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.31,
+    "working": 0.69
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "side": "Q",
+   "x": 51.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.6767,
+    "waiting_for_space_in_destination": 0.3233
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "side": "P",
+   "x": 49.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.75,
+    "working": 0.25
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "side": "P",
+   "x": 49.5,
+   "y": 390.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5433,
+    "working": 0.4567
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "side": "Q",
+   "x": 51.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8544,
+    "working": 0.1456
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:14",
+   "side": "Q",
+   "x": 51.5,
+   "y": 390.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5756,
+    "working": 0.4244
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "side": "P",
+   "x": 58.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.7389,
+    "waiting_for_space_in_destination": 0.2611
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "side": "Q",
+   "x": 60.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.6844,
+    "waiting_for_space_in_destination": 0.3156
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "side": "P",
+   "x": 58.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.8022,
+    "working": 0.1978
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "side": "P",
+   "x": 58.5,
+   "y": 390.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5406,
+    "working": 0.4594
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "side": "Q",
+   "x": 60.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7956,
+    "working": 0.2044
+   }
+  },
+  {
+   "packer": "pack11@7:advanced_circuit:27",
+   "side": "Q",
+   "x": 60.5,
+   "y": 390.5,
+   "hist": {
+    "working": 0.3494,
+    "waiting_for_space_in_destination": 0.6506
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "side": "P",
+   "x": 94.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.755,
+    "waiting_for_space_in_destination": 0.245
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "side": "Q",
+   "x": 96.5,
+   "y": 389.5,
+   "hist": {
+    "working": 0.7039,
+    "waiting_for_space_in_destination": 0.2961
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "side": "P",
+   "x": 94.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7683,
+    "working": 0.2317
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "side": "P",
+   "x": 94.5,
+   "y": 390.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.5222,
+    "working": 0.4778
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "side": "Q",
+   "x": 96.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_space_in_destination": 0.7089,
+    "working": 0.2911
+   }
+  },
+  {
+   "packer": "pack12@7:advanced_processing_unit:9",
+   "side": "Q",
+   "x": 96.5,
+   "y": 390.5,
+   "hist": {
+    "working": 0.4589,
+    "waiting_for_space_in_destination": 0.5411
+   }
+  },
+  {
+   "packer": "pack13@8:robot_brain_4:7",
+   "side": "P",
+   "x": 114.5,
+   "y": 391.5,
+   "hist": {
+    "working": 0.1339,
+    "waiting_for_space_in_destination": 0.8661
+   }
+  },
+  {
+   "packer": "pack13@8:robot_brain_4:7",
+   "side": "Q",
+   "x": 116.5,
+   "y": 391.5,
+   "hist": {
+    "waiting_for_source_items": 0.0722,
+    "working": 0.9111,
+    "waiting_for_space_in_destination": 0.0167
+   }
+  }
+ ]
+}
