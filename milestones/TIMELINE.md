@@ -133,6 +133,18 @@ The three board blueprints were first placed as milestones 53-55 at 13:48, befor
 - 92 | 2026-12-11 16:19 | 810 MW coal power plant (fixed copy of Joseph's blueprint: 90 fast inserters, 3 coal belts) north of the coal array with a painted 12-pump water block, the infinity accumulator made the backup (tertiary output), copper cable: a second output inserter on the right lane for the last machine of each cable row, rows -14/-8 outputs to express, a second plate belt into rows -14/-8, an advanced circuit cable overflow merged into the basic circuit board trunk, the CO2 drain at the bicarbonate block raised from 20% to 60% | 1112 entities | `factorio-testworld-810 MW coal power plant and copper cable fixes` | commit ebb5b32
 - 93 | 2026-12-11 22:52 | limestone CO2 piped into the soda CO2 network (bicarbonate 50-60% -> 100%), a second tinned cable feed from row C into the electronic components rows 24/32 (all 28 machines 100%), a circuit-controlled overflow for surplus cobalt oxide, both lanes on the oxide and bicarbonate output belts, second output inserters for gilded wires, module case, phenolic, fibreglass and steel, the old sodium hydroxide stub removed, fixed copies of the smelting and chemicals books | 252 entities | `factorio-testworld-lane fixes second tinned feed and CO2 link-2` (the silver/glass lane change reverted: it deadlocked the shared belt) | commit f14d021
 
+## v2 test world (`factorio-testworld-v2`): game tests and production runs
+
+Times are Rome time; "~" marks a time taken from the session notes, not from a save. Saves are in the local game copy, not in git.
+
+- V1 | ~2026-12-12 03:07 | slice 3 (silicon powder and wafers) game test passed: wafers 615.0/s (gate 603.2, design 616), powder 14.70/s, 1,041 of 1,041 entities built, 0 differences | `factorio-testworld-v2-slice 3 wafers` | commit 863ab53
+- V2 | ~2026-12-12 14:00 | all slices (1a, 1b, 2, 4 to 8) and 26 lane packer lanes in test harnesses: all 33 recipes at or above need in ten 60 s windows, robot brain 4 at 1.00/s, 16,352 entities imported with 0 differences, about 486 MW; pipe limit measured (320 tiles per axis, then a pump) | `factorio-testworld-v2-slices test` | commit 55f8e02
+- V3 | ~2026-12-12 14:50 | lane packer 5 follow-up: the shortfall was the test sink (one loader into a void chest takes about 58/s); with two sinks 30.73/30.73 per lane, pass, design kept | backups only | commits b1700e9, 9c9671c
+- V4 | ~2026-12-13 00:07-00:25 | final assembly built in the v2 world (27,789 entities, one power network, smoke test passed) and first 2 game hour run: robot brain 4 0.696/s, 368 MW, limited by the resin distributor | `factorio-testworld-v2-final-assembly` (backup before: `factorio-testworld-v2-before final assembly`) | build commit 388d426, results b758f37
+- V5 | ~2026-12-13 00:55 | second run after the distributor fix (splitter simulation): 0.923/s, 493 MW, idle 7.2%, limited by lane packer 7 | results commit b758f37
+- V6 | ~2026-12-13 01:30 | third run after re-rating the packers (7.5/s per fast inserter): 0.947/s (lowest window 0.883), 498 MW, idle 6.3%, most recipes at 94 to 95% of need | `factorio-testworld-v2-final-assembly-3` (backup before: `...-before-rerun-3`) | results commit 60120ef
+- Not run yet: run 4 of the factory sized for 1.05/s (commit e1378b0) and the stage 2 build fed from ore, water and oil (commit 36da0a9, offline design, 0 errors)
+
 ## Other commits (tools, documentation, fixes)
 
 - 2026-12-06 20:02 | Initial commit | cdd9cb4
@@ -166,3 +178,32 @@ The three board blueprints were first placed as milestones 53-55 at 13:48, befor
 - 2026-12-11 | Factory completion assessment at 0.2/s and 1.0/s (analysis/factory-completion-assessment.md, agent/tools/assessment/) and the commit ids of milestones 90 and 91 | 05b4543
 - 2026-12-11 23:59 | Milestone 93 correction: the silver/glass lane change reverted (it deadlocked the shared belt), save `...CO2 link-2` | c6db205
 - 2026-12-11 23:59 | 2 game hour measurement after milestone 93: robot brain 4 0.22/s (110 percent), margins per link, 523 MW, no brownouts (analysis/blueprint-modifications-2026-12-11.md) | 9aa8732
+- 2026-12-11 23:19 | TIMELINE: correction and measurement commits | 457645f
+- 2026-12-12 02:33 | Add the v2 test world design in v2/, connectivity validator and v2 world tools; README status | d8915ef
+- 2026-12-12 02:34 | Ignore the local STATE.md hand-off note and say so in the token rules | ec5cb07
+- 2026-12-12 02:34 | Token rules: number the STATE.md note | a7980e3
+- 2026-12-12 02:41 | Show the v2 README on the repo home page | 5f3e848
+- 2026-12-12 02:47 | Add the slice 3 game test: harness generator, harness blueprint and test plan | acfd86e
+- 2026-12-12 03:02 | Add slice 4: resin, synthetic wood, plastic, glass, silicon nitride, carbon (155 machines) | c54c93c
+- 2026-12-12 03:08 | Slice 4: pole wires in the blueprints, duplicate entity numbers fixed, wire tools | c2c47d4
+- 2026-12-12 03:13 | Add the slice 3 game test results | 863ab53
+- 2026-12-12 13:26 | Slices 5 to 8, test harnesses, hand-overs between slices, validator and slice 1 fixes | 2573500
+- 2026-12-12 13:38 | Validator: fluid segment extent (overextended) check; pump rule in floorplan and test plan | c02c266
+- 2026-12-12 13:48 | Lane packers: one more inserter on lanes above 70% (game test: pack 5 lane at 75% short by 10.8%) | f128fd0
+- 2026-12-12 14:01 | Add the game test results of slices 1a, 1b, 2, 4 to 8, lane packers and pipe limits | 55f8e02
+- 2026-12-12 14:50 | Packer 5 stays as designed: the shortfall was the test sink; packer experiment harnesses | b1700e9
+- 2026-12-12 14:56 | Add the packer 5 follow-up results (retest, three variant rounds, lane diagnosis) | 9c9671c
+- 2026-12-13 00:03 | Final assembly of v2: all blocks, hand-overs, plant and poles in one validated blueprint | 388d426
+- 2026-12-13 00:49 | Distributors pass a splitter simulation; infinity pipes at each fluid's default temperature | 3934f23
+- 2026-12-13 01:07 | Add the results of both whole-chain runs (0.696 /s first build, 0.923 /s after the distributor fix) | b758f37
+- 2026-12-13 01:21 | Lane packers rated at 7.5 /s per fast inserter (measured 8.5 in the factory); rebuild | 541ea3f
+- 2026-12-13 01:25 | Stage 2 sizing: boundary inputs from raw resources (offline estimate) | ac65be0
+- 2026-12-13 01:39 | Stage 2 sizing: infinite resources, max tier drills and pumpjacks with super speed modules (Joseph's rule) | ff6b7be
+- 2026-12-13 01:41 | Stage 2 sizing: on a machine speed tie take the smaller machine (pure water in bob-distillery-5) | 2394f27
+- 2026-12-13 01:41 | Stage 2 sizing: machine tiles from the rounded-up collision box (3x3, not 2x2) | ca8f976
+- 2026-12-13 01:42 | Stage 2 sizing: water from offshore pumps (Joseph's choice) | 9b178ed
+- 2026-12-13 01:48 | Add the third whole-chain run (0.947 /s) and the lane diagnosis of the second run | 60120ef
+- 2026-12-13 11:52 | Size every recipe for 1.05 robot brains/s (about 5% spare machines) | e1378b0
+- 2026-12-13 12:00 | Stage 2: recipe plan by linear program (1,993 machines, 2.2 plants) and layout plan | 62cb03b
+- 2026-12-13 13:27 | Stage 2: final assembly fed from infinite ore, crude oil and water | 36da0a9
+- 2026-12-13 13:54 | Rewrite the README as a professional project report | cd71937
