@@ -10,6 +10,11 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | Full network from ore, water and oil (offline design) | 553 x 900 = 497,700 tiles, 3,299 production machines, about 1,840 MW, 0 validation errors | [v2/stage2/final_s2_kpi.md](v2/stage2/final_s2_kpi.md) |
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
+**Status and limits.**
+- The 1.000 /s result is measured in the game for the boundary-fed factory only (run 5).
+- Stage 2 (ore, water and oil extraction, 553 x 900 tiles, about 1,840 MW) is designed and validated offline with 0 errors. It has **not been built or run in the game**, so its throughput and power are design values, not measurements.
+- The factory is sized for 1.05 /s but delivers 1.000 /s. The 0.05 /s gap has **not been traced**; no gate depends on it.
+
 ---
 
 ## 1. Project overview
@@ -494,9 +499,10 @@ Only two things cross between the halves: blueprint data going to the game, and 
 
 ### 4.3 Reproducing the results
 
+0. **Prerequisites.** Python 3 with `numpy`, and `g++` (the router and splitter simulation are compiled on first use). From the repo root, build the merged recipe file, which is not committed: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json`.
 1. **Planning data and slices.** Rebuild them with the commands in [v2/README.md](v2/README.md#rebuilding). The generators are deterministic, so the files come out identical.
-2. **Factory.** `cd v2/assembly && python3 assemble.py` writes `final.json` and `final.txt` with 0 errors. Then run `python3 kpi.py`.
-3. **Stage 2.** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` and `kpi2.py`. The full commands are in [v2/stage2/README.md](v2/stage2/README.md).
+2. **Factory.** `cd v2/assembly && python3 assemble.py` (about 10 s) writes `final.json` and `final.txt` with 0 errors, then `python3 kpi.py`. Checked on 2026-12-13: the rebuilt `final.json` is byte-identical to the committed one.
+3. **Stage 2 (offline only).** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` (about 1 minute) and `kpi2.py`. The full commands are in [v2/stage2/README.md](v2/stage2/README.md). Checked on 2026-12-13: 38 blocks, 1,993 machines, 0 errors, `final_s2.json` byte-identical to the committed one.
 4. **Deploy in the game.** Follow [v2/plan/final-assembly-setup.md](v2/plan/final-assembly-setup.md):
    1. backup save;
    2. clear the area;
@@ -528,7 +534,7 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
 | Factory Planner export | `data/factory planner tesi 1persec.txt` | Cross-check of machine counts |
 | Measured constants | `v2/measured/measurements-v2.json` | Inserter, loader, belt, pipe and power plant rates used by every generator and validator |
 | Milestone KPIs | `milestones/` | Throughput, power and entity counts per block |
-| Production runs | `v2/measured/final`, `final2`, `final3` | 120 windows of 60 s per run: output per recipe, power, UPS, machine states |
+| Production runs | `v2/measured/final` to `final5` (runs 1 to 5) | 120 windows of 60 s per run: output per recipe, power, UPS, machine states |
 
 ### 4.6 Custom tooling
 

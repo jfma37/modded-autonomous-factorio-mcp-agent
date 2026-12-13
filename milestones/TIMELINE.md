@@ -217,4 +217,7 @@ Times are Rome time; "~" marks a time taken from the session notes, not from a s
 - 2026-12-13 14:11 | Stage 2 picture: draw the factory's own routed belts and pipes in colour | 25074ad
 - 2026-12-13 14:14 | Result pictures uploaded on GitHub (Joseph) | a587146
 - 2026-12-13 14:16 | README: images for the final results (Joseph) | 884c49c
-- 2026-12-13 17:20 | Mirror every second lane packer copy so both lanes of each input are used | 9a4e323
+- 2026-12-13 16:20 | Mirror every second lane packer copy so both lanes of each input are used | 9a4e323
+- 2026-12-13 16:34 | Docs: runs 4 and 5 (0.963 /s, then 1.000 /s with mirrored lane packers) | 6df815e
+- 2026-12-13 16:55 | Stage 2 rebuilt on the run 5 factory | 0ded64f
+- 2026-12-13 17:36 | Add the run 4 (0.963 /s) and run 5 (1.000 /s) results | fddd16a
