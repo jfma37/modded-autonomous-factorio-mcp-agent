@@ -565,6 +565,8 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
    | 7 | Circuits and processing units |
    | 8 | Robot brain |
 
+![final1](final.png)
+
 7. **Game test of every slice.** Every slice ran inside test harnesses (infinite sources and sinks). All 33 recipes reached their need in ten 60 s windows, the robot brain ran at 1.00 /s, and 16,352 entities were imported with no difference. [Results](v2/measured/slices/results.md)
 8. **Hand-overs.**
    - 32 splitter distributors, checked by max-flow and then by simulation.
@@ -596,6 +598,8 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
     - Stage 2 build and test in the game.
     - Layout optimisation (compaction).
     - Export.
+
+![final2](final_s2.png)
 
 ---
 
