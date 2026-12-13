@@ -1,0 +1,78 @@
+# Stage 2 in the game: setup procedure (plan for the session on the PC)
+
+Status: **prepared, not run.** It needs Joseph's typed go before any game run. Stage 2 is the offline design in `v2/stage2/` (main at 0ded64f): ore fields, waterworks, oilfield, 38 processing blocks and 3 coal steam plants around the factory that made 1.000 robot brain 4 /s in run 5.
+
+Goal of the game test: the same factory, but fed from the ground instead of from boundary loaders, still delivers at least 0.995 /s. Everything is built from one blueprint, `v2/stage2/final_s2.txt`.
+
+## What is imported
+
+| | |
+|---|---|
+| Blueprint | `v2/stage2/final_s2.txt` (JSON: `final_s2.json`, 64,961 entities) |
+| Extent | x 4.5 to 556, y 4.5 to 902.5 (553 x 900 tiles), blueprint coordinates = world coordinates (factory top left tile as in the earlier runs) |
+| Sources | 78 `bob-mining-drill-4`, 5 `bob-pumpjack-3`, 28 `offshore-pump` (10 waterworks, 6 per plant) |
+| Machines | 1,993 stage 2 processing machines plus the 1,306 of the factory |
+| Pipes | 98 `bob-pump-4` in long pipe runs, 69 `bob-void-pump` for unused byproducts |
+| Power | 3 plants of 90 `bob-boiler-5` and 90 `bob-steam-turbine-3` (810 MW each), design load about 1,840 MW (factory 525 measured, stage 2 about 1,315 estimated) |
+| Not in it | no `ee-infinity-loader`, no `infinity-pipe`, no void chests at the boundary (the factory output still goes into 2 void chests as in run 5) |
+
+## World preparation (new, before the import)
+
+`v2/stage2/final_s2_setup.json` lists the ground the blueprint expects, in blueprint coordinates. The v2 world is a flat test area; stage 2 reaches about 540 tiles further east and 460 further south, so the terrain must be made first.
+
+1. **State and backup.** v2 server up (`agent\tools\v2-start-server.cmd`), the old world never touched. Plain save, then Save as `factorio-testworld-v2-before-stage2` and a zip copy `backup-<date>-before-stage2.zip`. The world holds `...-final-assembly-5` as the factory reference.
+2. **Chunks.** Generate x -20 to 580, y -20 to 930 (`request_to_generate_chunks` + `force_generate_chunk_requests`).
+3. **Flatten.** In that rectangle: destroy cliffs, trees, rocks and natural resources; set every tile to one buildable tile (`grass-1` or the tile the factory stands on); count water, cliffs and resources afterwards, expected 0 each.
+4. **Clear the surface** of every entity except characters (the factory of run 5 is replaced by the factory inside the stage 2 blueprint). Count entities by name before and after.
+5. **Paint the sources** from `final_s2_setup.json`:
+   - 10 ore areas along the north edge (y 3 to 8): one `creative-mod_infinite-*` resource entity per tile, 8,000 per tile (the infinite variants of Editor Extensions). Verify each prototype name exists in the game before painting.
+   - 5 crude oil spots at y 345.5, x 5.5 to 17.5, 300,000 each (100% yield).
+   - 7 water strips (1 waterworks, 6 at the plants): `set_tiles` to `water` over each listed area. Check that every offshore pump of the blueprint touches water after the import.
+
+## Import
+
+Same method as run 5: string into a blueprint item through RCON in pieces, `build_blueprint` with force and `raise_built`, then revive every ghost (`ee-infinity-loader` is not needed here, but power poles and wires must come out right). Aim for shift (0, 0); if the build is shifted, note it and use it in every check. 64,961 ghosts is about 2.2 times run 5, so expect a longer import; do it in the paused game and report the time.
+
+After the import:
+1. **Modules.** A script import does not fill module requests. Insert 8 `ee-super-speed-module` into every `bob-mining-drill-4` and 5 into every `bob-pumpjack-3`, then read the module inventories back (78 and 5 entities, all full).
+2. **Wires.** Pole wires were lost after script import in slice 3. Check that all poles of the three plants and the factory are one network (expected 1, as in `connect.py` and the wire check). If not, restore the wires from the blueprint with `v2/tools/add_wires.py` logic.
+3. **Fidelity** against `final_s2.json`: counts per entity name, positions and directions of all machines, recipes of all machines, module counts, `pipe-to-ground` and underground belt directions, custom inserter vectors on a sample of at least 200 inserters, electric networks: expected 1. List every difference.
+
+## Bootstrap (the one thing that differs from run 5)
+
+In run 5 the plant was fed by an infinity loader. Here the coal comes from drills that need power that needs coal.
+
+1. Put 20 coal into the fuel slot of each of the 270 boilers (cold start kick). 270 boilers x 20 coal gives the drills power for a few minutes.
+2. Start the game. Coal reaches the boilers by belt from the coal field (8 belts, 2 drills each). Watch the lowest boiler fuel; if it falls to 0 before the belt delivers, put 50 more into the boilers of that plant.
+3. Offshore pumps need no power. `bob-pump-4`, drills and processing machines start once the grid has power; do not tune anything by hand.
+
+## Smoke test, 10 game minutes, sampled every 60 s
+
+Same sampler as run 5 (`v2/measured/final5/smoke.py`), plus:
+- per ore field: items per second on each ore belt, both lanes (**one drill should fill one lane, 37.5 /s**; this is the first open point);
+- coal: fuel of the lowest boiler per plant, coal belt rate into each plant (about 202 /s per plant at full load, less in practice);
+- fluids: for every pipe run longer than 200 tiles, the fluid amount at the far end and the `bob-pump-4` flows (320 tile per axis limit; a pipe flagged "overextended" gets a `bob-pump-4`, report where);
+- power: MW produced and demanded per plant, expected total below 2,430 MW (3 x 810).
+
+Gate: one electric network, no machine in `no_power` after the first 3 minutes, no machine in `other`, every fluid network filled after 5 minutes, first robot brains delivered. The rate does not have to be 1.0 yet.
+
+## Whole chain run (separate go)
+
+Same as step 3 of `final-assembly-setup.md`: warm up until a 60 s window reaches 0.98 /s (at most 30 game minutes, report the time), then 2 game hours as 120 windows of 60 s; gates 0.995 /s mean, no 10-window block below 0.98 /s, every recipe at or above its need (factory `final_kpi.json` and the 38 stage 2 recipes of `v2/extraction/lp.md`), no `no_power`, power below 2,430 MW. Report idle time per machine type and recipe, and which stage 2 recipe falls short first.
+
+Expect several rounds: the factory needed five runs.
+
+## Scripts to write (in `v2/stage2/game/`, copied from `v2/measured/final5/` where possible)
+
+| Script | Does |
+|---|---|
+| `common.py` | RCON helpers (copy of final5, port 27016, password file never copied) |
+| `world.py` | Backup check, chunks, flatten, clear, paint ore, oil and water, count |
+| `import_bp.py` | Import in pieces, shift check, modules, wire check |
+| `fidelity.py` | Checks against `final_s2.json` |
+| `bootstrap.py` | Coal into the 270 boilers, report |
+| `smoke.py`, `run.py` | Samplers (ore lane rates, coal, long pipes, power per plant, recipes) |
+
+## Rules
+
+Work only inside `C:\projects\modded-bobs-automation-test` and the v2 world, never touch the old world's save, `.git` or the unrelated local blueprint book change. Never write the RCON password into any file or message. Results go to `v2\measured\stage2\` and are not committed or pushed unless Joseph asks. Saves: `factorio-testworld-v2-before-stage2` and `factorio-testworld-v2-stage2-1` (then -2, ...).
