@@ -1,0 +1,241 @@
+{
+ "fluid_temperatures": {
+  "bob-chlorine": [
+   25,
+   25
+  ],
+  "bob-ferric-chloride-solution": [
+   25,
+   25
+  ],
+  "bob-nitric-acid": [
+   25,
+   25
+  ],
+  "bob-nitrogen": [
+   25,
+   25
+  ],
+  "heavy-oil": [
+   25,
+   25
+  ],
+  "petroleum-gas": [
+   25,
+   25
+  ],
+  "sulfuric-acid": [
+   25,
+   25
+  ],
+  "water": [
+   15,
+   100
+  ]
+ },
+ "changed": [
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 174.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 172.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 170.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 122.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 168.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 166.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 120.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 176.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 118.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-ferric-chloride-solution",
+   "x": 0.5,
+   "y": 181.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 116.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 114.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 63.5,
+   "y": 387.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 82.5,
+   "y": 387.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-nitric-acid",
+   "x": 85.5,
+   "y": 387.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-nitric-acid",
+   "x": 104.5,
+   "y": 387.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 112.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 110.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "heavy-oil",
+   "x": 119.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "heavy-oil",
+   "x": 130.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-nitrogen",
+   "x": 193.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-nitrogen",
+   "x": 206.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "petroleum-gas",
+   "x": 143.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-chlorine",
+   "x": 147.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "petroleum-gas",
+   "x": 159.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "bob-chlorine",
+   "x": 163.5,
+   "y": 0.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "sulfuric-acid",
+   "x": 310.5,
+   "y": 124.5,
+   "was": 15,
+   "now": 25
+  },
+  {
+   "fluid": "water",
+   "x": -63.5,
+   "y": 166.5,
+   "was": null,
+   "now": 15
+  },
+  {
+   "fluid": "water",
+   "x": -15.5,
+   "y": 166.5,
+   "was": null,
+   "now": 15
+  }
+ ]
+}

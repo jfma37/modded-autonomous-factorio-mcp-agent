@@ -1,0 +1,113 @@
+{
+ "started": "2026-12-13 00:12:33",
+ "before": {
+  "nauvis": {
+   "bob-substation-4": 80,
+   "pipe": 5972,
+   "bob-steam-turbine-3": 90,
+   "ee-super-radar": 2,
+   "pipe-to-ground": 718,
+   "bob-boiler-5": 90,
+   "infinity-pipe": 57,
+   "fast-inserter": 2375,
+   "bob-ultimate-transport-belt": 9315,
+   "bob-ultimate-underground-belt": 6,
+   "ee-infinity-loader-chest": 308,
+   "ee-infinity-loader": 308,
+   "bob-assembling-machine-6": 158,
+   "assembler-lamp": 1244,
+   "bob-medium-electric-pole-4": 452,
+   "void-chest": 216,
+   "mdrn-ultimate-loader": 216,
+   "bob-electronics-machine-3": 918,
+   "long-fast-inserter": 1461,
+   "bob-electric-chemical-mixing-furnace-2": 110,
+   "bob-express-inserter": 220,
+   "bob-copper-tungsten-pipe-to-ground": 144,
+   "long-bob-express-inserter": 103,
+   "bob-pump-4": 27,
+   "storage-tank": 21,
+   "bob-ultimate-splitter": 2,
+   "bob-chemical-plant-4": 58
+  }
+ },
+ "tick_start": 1082984,
+ "clear": {
+  "left": {},
+  "failed": {}
+ },
+ "after_chunkgen": {
+  "left": {},
+  "failed": {}
+ },
+ "ground": {
+  "tiles": {
+   "lab-dark-1": 99000,
+   "lab-dark-2": 99000
+  },
+  "water": 0,
+  "cliffs": 0,
+  "resources": 0,
+  "entities": 0
+ },
+ "build_attempts": [
+  {
+   "position": [
+    119.0,
+    194.0
+   ],
+   "ghosts": 27789,
+   "shift": [
+    0,
+    0.0
+   ]
+  }
+ ],
+ "import": {
+  "method": "build_blueprint(forced, raise_built) + revive(raise_revive)",
+  "position": [
+   119.0,
+   194.0
+  ],
+  "shift": [
+   0,
+   0
+  ],
+  "ghosts": 27789,
+  "revived": 27789,
+  "failed": []
+ },
+ "after": {
+  "nauvis": {
+   "bob-substation-4": 133,
+   "pipe": 1724,
+   "bob-steam-turbine-3": 90,
+   "pipe-to-ground": 718,
+   "bob-boiler-5": 90,
+   "infinity-pipe": 31,
+   "fast-inserter": 2415,
+   "bob-ultimate-transport-belt": 14259,
+   "bob-ultimate-underground-belt": 4166,
+   "ee-infinity-loader-chest": 68,
+   "ee-infinity-loader": 68,
+   "assembler-lamp": 1244,
+   "bob-assembling-machine-6": 158,
+   "bob-medium-electric-pole-4": 330,
+   "bob-electronics-machine-3": 918,
+   "bob-express-inserter": 215,
+   "long-bob-express-inserter": 103,
+   "long-fast-inserter": 1461,
+   "bob-copper-tungsten-pipe-to-ground": 156,
+   "bob-ultimate-splitter": 582,
+   "bob-electric-chemical-mixing-furnace-2": 110,
+   "bob-chemical-plant-4": 58,
+   "mdrn-ultimate-loader": 2,
+   "void-chest": 2
+  }
+ },
+ "tick_end": 1082984,
+ "before_source": "read from backup-2026-12-13-before-final-assembly.zip after the run",
+ "notes": [
+  "The first clear removed everything; the import then stopped on import_stack = -1 (infinity pipe temperatures, see fix_bp.py) before anything was built. The recorded clear is the second, on the already empty surface."
+ ]
+}

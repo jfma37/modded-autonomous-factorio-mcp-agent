@@ -1,0 +1,54 @@
+{
+ "entities_design": 28513,
+ "entities_world": 28513,
+ "shift": [
+  0,
+  0
+ ],
+ "count_differences": {},
+ "hidden_mod_entities_not_counted": [
+  "ee-infinity-loader-chest",
+  "assembler-lamp"
+ ],
+ "checked": {
+  "position": 28513,
+  "direction": 28513,
+  "recipe": 1244,
+  "inserter pickup_position": 572,
+  "inserter drop_position": 572,
+  "infinity pipe fluid": 31,
+  "loader type": 70,
+  "loader filters": 68,
+  "underground belt type": 4490
+ },
+ "differences": {
+  "infinity pipe temperature (expected, see import_fix.json)": {
+   "n": 2,
+   "items": [
+    {
+     "name": "infinity-pipe",
+     "x": -63.5,
+     "y": 192.5,
+     "want": null,
+     "got": 15
+    },
+    {
+     "name": "infinity-pipe",
+     "x": -15.5,
+     "y": 192.5,
+     "want": null,
+     "got": 15
+    }
+   ]
+  }
+ },
+ "extra_in_world": [],
+ "electric": {
+  "poles": 485,
+  "networks": {
+   "1403": 485
+  },
+  "wires": 489
+ },
+ "design_wires": 489
+}

@@ -1,0 +1,243 @@
+{
+ "entities_design": 27789,
+ "entities_world": 27789,
+ "shift": [
+  0,
+  0
+ ],
+ "count_differences": {},
+ "hidden_mod_entities_not_counted": [
+  "ee-infinity-loader-chest",
+  "assembler-lamp"
+ ],
+ "checked": {
+  "position": 27789,
+  "direction": 27789,
+  "recipe": 1244,
+  "inserter pickup_position": 572,
+  "inserter drop_position": 572,
+  "infinity pipe fluid": 31,
+  "loader type": 70,
+  "loader filters": 68,
+  "underground belt type": 4166
+ },
+ "differences": {
+  "infinity pipe temperature (expected, see import_fix.json)": {
+   "n": 29,
+   "items": [
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 174.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 172.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 170.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 122.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 168.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 166.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 120.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 176.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 118.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 0.5,
+     "y": 181.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 116.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 114.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 63.5,
+     "y": 387.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 82.5,
+     "y": 387.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 85.5,
+     "y": 387.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 104.5,
+     "y": 387.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 112.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 110.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 119.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 130.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 193.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 206.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 143.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 147.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 159.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 163.5,
+     "y": 0.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": 310.5,
+     "y": 124.5,
+     "want": 15,
+     "got": 25
+    },
+    {
+     "name": "infinity-pipe",
+     "x": -63.5,
+     "y": 166.5,
+     "want": null,
+     "got": 15
+    },
+    {
+     "name": "infinity-pipe",
+     "x": -15.5,
+     "y": 166.5,
+     "want": null,
+     "got": 15
+    }
+   ]
+  }
+ },
+ "extra_in_world": [],
+ "electric": {
+  "poles": 463,
+  "networks": {
+   "771": 463
+  },
+  "wires": 467
+ },
+ "design_wires": 467
+}

@@ -1,0 +1,426 @@
+[
+ {
+  "recipe": "cp-advanced-processing-board",
+  "missing": "bob-integrated-electronics",
+  "block": "6:cp_advanced_processing_board",
+  "machine_samples": 103,
+  "machines": 16,
+  "mean_short_machines": 1.72
+ },
+ {
+  "recipe": "bob-advanced-processing-unit",
+  "missing": "cp-advanced-processing-board",
+  "block": "7:advanced_processing_unit",
+  "machine_samples": 70,
+  "machines": 2,
+  "mean_short_machines": 1.17
+ },
+ {
+  "recipe": "cp-advanced-processing-board",
+  "missing": "bob-processing-electronics",
+  "block": "6:cp_advanced_processing_board",
+  "machine_samples": 52,
+  "machines": 12,
+  "mean_short_machines": 0.87
+ },
+ {
+  "recipe": "cp-advanced-circuit-board",
+  "missing": "bob-electronic-components",
+  "block": "6:cp_advanced_board",
+  "machine_samples": 44,
+  "machines": 6,
+  "mean_short_machines": 0.73
+ },
+ {
+  "recipe": "copper-cable",
+  "missing": "copper-plate",
+  "block": "1a:cable_slice_slice",
+  "machine_samples": 34,
+  "machines": 12,
+  "mean_short_machines": 0.57
+ },
+ {
+  "recipe": "copper-cable",
+  "missing": "copper-plate",
+  "block": "1b:cable_slice_1b",
+  "machine_samples": 33,
+  "machines": 10,
+  "mean_short_machines": 0.55
+ },
+ {
+  "recipe": "bob-robot-brain-4",
+  "missing": "bob-advanced-processing-unit",
+  "block": "8:robot_brain_4",
+  "machine_samples": 28,
+  "machines": 1,
+  "mean_short_machines": 0.47
+ },
+ {
+  "recipe": "bob-solder-alloy",
+  "missing": "bob-tin-plate",
+  "block": "2:solder_slice",
+  "machine_samples": 27,
+  "machines": 13,
+  "mean_short_machines": 0.45
+ },
+ {
+  "recipe": "bob-solder",
+  "missing": "bob-solder-alloy",
+  "block": "2:solder_slice",
+  "machine_samples": 25,
+  "machines": 7,
+  "mean_short_machines": 0.42
+ },
+ {
+  "recipe": "bob-basic-electronic-components",
+  "missing": "bob-tinned-copper-cable",
+  "block": "5:basic_components",
+  "machine_samples": 19,
+  "machines": 10,
+  "mean_short_machines": 0.32
+ },
+ {
+  "recipe": "bob-basic-circuit-board",
+  "missing": "copper-cable",
+  "block": "6:basic_circuit_board",
+  "machine_samples": 18,
+  "machines": 5,
+  "mean_short_machines": 0.3
+ },
+ {
+  "recipe": "bob-wooden-board",
+  "missing": "wood",
+  "block": "6:wooden_board",
+  "machine_samples": 17,
+  "machines": 5,
+  "mean_short_machines": 0.28
+ },
+ {
+  "recipe": "bob-fibreglass-board",
+  "missing": "bob-glass",
+  "block": "6:fibreglass_board",
+  "machine_samples": 15,
+  "machines": 3,
+  "mean_short_machines": 0.25
+ },
+ {
+  "recipe": "bob-basic-electronic-components",
+  "missing": "carbon",
+  "block": "5:basic_components",
+  "machine_samples": 14,
+  "machines": 7,
+  "mean_short_machines": 0.23
+ },
+ {
+  "recipe": "carbon",
+  "missing": "coal",
+  "block": "4:slice4",
+  "machine_samples": 12,
+  "machines": 5,
+  "mean_short_machines": 0.2
+ },
+ {
+  "recipe": "bob-tinned-copper-cable",
+  "missing": "bob-tin-plate",
+  "block": "1a:cable_slice_slice",
+  "machine_samples": 12,
+  "machines": 6,
+  "mean_short_machines": 0.2
+ },
+ {
+  "recipe": "bob-basic-circuit-board",
+  "missing": "bob-wooden-board",
+  "block": "6:basic_circuit_board",
+  "machine_samples": 10,
+  "machines": 2,
+  "mean_short_machines": 0.17
+ },
+ {
+  "recipe": "bob-solder-alloy",
+  "missing": "bob-silver-plate",
+  "block": "2:solder_slice",
+  "machine_samples": 9,
+  "machines": 7,
+  "mean_short_machines": 0.15
+ },
+ {
+  "recipe": "bob-silicon-wafer",
+  "missing": "bob-silicon-plate",
+  "block": "3:wafer_slice",
+  "machine_samples": 8,
+  "machines": 6,
+  "mean_short_machines": 0.13
+ },
+ {
+  "recipe": "bob-resin-wood",
+  "missing": "wood",
+  "block": "4:slice4",
+  "machine_samples": 8,
+  "machines": 3,
+  "mean_short_machines": 0.13
+ },
+ {
+  "recipe": "bob-electronic-components",
+  "missing": "bob-silicon-wafer",
+  "block": "5:electronic_components",
+  "machine_samples": 7,
+  "machines": 6,
+  "mean_short_machines": 0.12
+ },
+ {
+  "recipe": "cp-electronic-circuit-board",
+  "missing": "bob-basic-electronic-components",
+  "block": "6:cp_electronic_board",
+  "machine_samples": 7,
+  "machines": 2,
+  "mean_short_machines": 0.12
+ },
+ {
+  "recipe": "bob-integrated-electronics",
+  "missing": "bob-silicon-wafer",
+  "block": "5:integrated_electronics",
+  "machine_samples": 6,
+  "machines": 3,
+  "mean_short_machines": 0.1
+ },
+ {
+  "recipe": "bob-integrated-electronics",
+  "missing": "bob-tinned-copper-cable",
+  "block": "5:integrated_electronics",
+  "machine_samples": 6,
+  "machines": 4,
+  "mean_short_machines": 0.1
+ },
+ {
+  "recipe": "cp-electronic-circuit-board",
+  "missing": "bob-basic-circuit-board",
+  "block": "6:cp_electronic_board",
+  "machine_samples": 4,
+  "machines": 2,
+  "mean_short_machines": 0.07
+ },
+ {
+  "recipe": "bob-tinned-copper-cable",
+  "missing": "copper-cable",
+  "block": "1a:cable_slice_slice",
+  "machine_samples": 4,
+  "machines": 3,
+  "mean_short_machines": 0.07
+ },
+ {
+  "recipe": "bob-gilded-copper-cable",
+  "missing": "copper-cable",
+  "block": "1b:cable_slice_1b",
+  "machine_samples": 3,
+  "machines": 1,
+  "mean_short_machines": 0.05
+ },
+ {
+  "recipe": "bob-electronic-components",
+  "missing": "plastic-bar",
+  "block": "5:electronic_components",
+  "machine_samples": 3,
+  "machines": 2,
+  "mean_short_machines": 0.05
+ },
+ {
+  "recipe": "bob-solder-alloy",
+  "missing": "copper-plate",
+  "block": "2:solder_slice",
+  "machine_samples": 3,
+  "machines": 3,
+  "mean_short_machines": 0.05
+ },
+ {
+  "recipe": "bob-electronic-components",
+  "missing": "bob-tinned-copper-cable",
+  "block": "5:electronic_components",
+  "machine_samples": 2,
+  "machines": 1,
+  "mean_short_machines": 0.03
+ },
+ {
+  "recipe": "bob-phenolic-board",
+  "missing": "bob-resin",
+  "block": "6:phenolic_board",
+  "machine_samples": 2,
+  "machines": 1,
+  "mean_short_machines": 0.03
+ },
+ {
+  "recipe": "bob-glass",
+  "missing": "bob-quartz",
+  "block": "4:slice4",
+  "machine_samples": 2,
+  "machines": 2,
+  "mean_short_machines": 0.03
+ },
+ {
+  "recipe": "electronic-circuit",
+  "missing": "cp-electronic-circuit-board",
+  "block": "7:electronic_circuit",
+  "machine_samples": 2,
+  "machines": 1,
+  "mean_short_machines": 0.03
+ },
+ {
+  "recipe": "advanced-circuit",
+  "missing": "copper-cable",
+  "block": "7:advanced_circuit",
+  "machine_samples": 2,
+  "machines": 2,
+  "mean_short_machines": 0.03
+ },
+ {
+  "recipe": "bob-module-case",
+  "missing": "plastic-bar",
+  "block": "8:module_case",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-multi-layer-circuit-board",
+  "missing": "bob-fibreglass-board",
+  "block": "6:multi_layer_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "cp-processing-board",
+  "missing": "bob-solder",
+  "block": "6:cp_processing_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "cp-processing-board",
+  "missing": "bob-electronic-components",
+  "block": "6:cp_processing_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "cp-processing-board",
+  "missing": "bob-integrated-electronics",
+  "block": "6:cp_processing_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "cp-processing-board",
+  "missing": "bob-superior-circuit-board",
+  "block": "6:cp_processing_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-processing-electronics",
+  "missing": "bob-silicon-wafer",
+  "block": "5:processing_electronics",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-circuit-board",
+  "missing": "bob-phenolic-board",
+  "block": "6:circuit_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-processing-electronics",
+  "missing": "bob-gilded-copper-cable",
+  "block": "5:processing_electronics",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "electronic-circuit",
+  "missing": "iron-plate",
+  "block": "7:electronic_circuit",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-silicon-powder",
+  "missing": "bob-silicon-plate",
+  "block": "3:wafer_slice",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-fibreglass-board",
+  "missing": "plastic-bar",
+  "block": "6:fibreglass_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "advanced-circuit",
+  "missing": "cp-advanced-circuit-board",
+  "block": "7:advanced_circuit",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-multi-layer-circuit-board",
+  "missing": "copper-plate",
+  "block": "6:multi_layer_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-multi-layer-circuit-board",
+  "missing": "bob-gold-plate",
+  "block": "6:multi_layer_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "cp-processing-board",
+  "missing": "bob-basic-electronic-components",
+  "block": "6:cp_processing_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "bob-superior-circuit-board",
+  "missing": "bob-fibreglass-board",
+  "block": "6:superior_board",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "processing-unit",
+  "missing": "cp-processing-board",
+  "block": "7:processing_unit",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ },
+ {
+  "recipe": "processing-unit",
+  "missing": "bob-titanium-plate",
+  "block": "7:processing_unit",
+  "machine_samples": 1,
+  "machines": 1,
+  "mean_short_machines": 0.02
+ }
+]

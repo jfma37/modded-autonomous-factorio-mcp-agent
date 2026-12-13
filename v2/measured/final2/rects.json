@@ -1,0 +1,626 @@
+{
+ "1a:cable_slice_slice": [
+  4,
+  67,
+  80,
+  30
+ ],
+ "1b:cable_slice_1b": [
+  245,
+  4,
+  52,
+  24
+ ],
+ "2:solder_slice": [
+  88,
+  67,
+  64,
+  31
+ ],
+ "3:wafer_slice": [
+  4,
+  4,
+  78,
+  33
+ ],
+ "4:slice4": [
+  86,
+  4,
+  155,
+  30
+ ],
+ "5:basic_components": [
+  4,
+  163,
+  96,
+  12
+ ],
+ "5:electronic_components": [
+  104,
+  163,
+  84,
+  22
+ ],
+ "5:integrated_electronics": [
+  192,
+  163,
+  72,
+  33
+ ],
+ "5:processing_electronics": [
+  268,
+  163,
+  36,
+  21
+ ],
+ "6:wooden_board": [
+  156,
+  67,
+  22,
+  4
+ ],
+ "6:phenolic_board": [
+  182,
+  67,
+  12,
+  4
+ ],
+ "6:fibreglass_board": [
+  198,
+  67,
+  12,
+  4
+ ],
+ "6:basic_circuit_board": [
+  4,
+  228,
+  60,
+  6
+ ],
+ "6:circuit_board": [
+  68,
+  228,
+  36,
+  60
+ ],
+ "6:superior_board": [
+  108,
+  228,
+  18,
+  60
+ ],
+ "6:multi_layer_board": [
+  130,
+  228,
+  18,
+  36
+ ],
+ "6:cp_electronic_board": [
+  4,
+  323,
+  98,
+  5
+ ],
+ "6:cp_advanced_board": [
+  106,
+  323,
+  56,
+  22
+ ],
+ "6:cp_processing_board": [
+  166,
+  323,
+  56,
+  11
+ ],
+ "6:cp_advanced_processing_board": [
+  226,
+  323,
+  56,
+  7
+ ],
+ "7:electronic_circuit": [
+  4,
+  395,
+  24,
+  8
+ ],
+ "7:advanced_circuit": [
+  32,
+  395,
+  28,
+  26
+ ],
+ "7:processing_unit": [
+  64,
+  395,
+  18,
+  30
+ ],
+ "7:advanced_processing_unit": [
+  86,
+  395,
+  18,
+  12
+ ],
+ "8:robot_brain_4": [
+  108,
+  395,
+  14,
+  7
+ ],
+ "8:module_case": [
+  152,
+  228,
+  12,
+  4
+ ],
+ "pack1@2:solder_slice:8": [
+  94,
+  62,
+  5,
+  2
+ ],
+ "pack1@2:solder_slice:24": [
+  110,
+  62,
+  5,
+  2
+ ],
+ "pack1@2:solder_slice:40": [
+  126,
+  62,
+  5,
+  2
+ ],
+ "pack1@2:solder_slice:56": [
+  142,
+  62,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:0": [
+  104,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:13": [
+  117,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:14": [
+  122,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:27": [
+  131,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:28": [
+  136,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:41": [
+  145,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:42": [
+  150,
+  318,
+  5,
+  2
+ ],
+ "pack2@6:cp_advanced_board:55": [
+  159,
+  318,
+  5,
+  2
+ ],
+ "pack3@6:cp_processing_board:7": [
+  171,
+  317,
+  5,
+  3
+ ],
+ "pack3@6:cp_processing_board:21": [
+  187,
+  317,
+  5,
+  3
+ ],
+ "pack3@6:cp_processing_board:35": [
+  202,
+  317,
+  5,
+  3
+ ],
+ "pack3@6:cp_processing_board:49": [
+  217,
+  317,
+  5,
+  3
+ ],
+ "pack4@6:cp_processing_board:0": [
+  164,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:13": [
+  177,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:14": [
+  182,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:27": [
+  192,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:28": [
+  197,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:41": [
+  207,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:42": [
+  212,
+  316,
+  5,
+  4
+ ],
+ "pack4@6:cp_processing_board:55": [
+  222,
+  316,
+  5,
+  4
+ ],
+ "pack5@6:cp_advanced_processing_board:6": [
+  232,
+  316,
+  5,
+  4
+ ],
+ "pack5@6:cp_advanced_processing_board:20": [
+  252,
+  316,
+  5,
+  4
+ ],
+ "pack5@6:cp_advanced_processing_board:34": [
+  272,
+  316,
+  5,
+  4
+ ],
+ "pack6@6:cp_advanced_processing_board:7": [
+  237,
+  317,
+  5,
+  3
+ ],
+ "pack6@6:cp_advanced_processing_board:21": [
+  257,
+  317,
+  5,
+  3
+ ],
+ "pack6@6:cp_advanced_processing_board:35": [
+  277,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:0": [
+  227,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:13": [
+  242,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:14": [
+  247,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:27": [
+  262,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:28": [
+  267,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:41": [
+  282,
+  317,
+  5,
+  3
+ ],
+ "pack7@6:cp_advanced_processing_board:42": [
+  287,
+  317,
+  5,
+  3
+ ],
+ "pack8@6:cp_advanced_processing_board:48": [
+  292,
+  316,
+  5,
+  4
+ ],
+ "pack9@6:cp_advanced_processing_board:49": [
+  297,
+  317,
+  5,
+  3
+ ],
+ "pack10@6:cp_advanced_processing_board:55": [
+  302,
+  317,
+  5,
+  3
+ ],
+ "pack11@7:advanced_circuit:0": [
+  30,
+  389,
+  5,
+  3
+ ],
+ "pack11@7:advanced_circuit:13": [
+  43,
+  389,
+  5,
+  3
+ ],
+ "pack11@7:advanced_circuit:14": [
+  48,
+  389,
+  5,
+  3
+ ],
+ "pack11@7:advanced_circuit:27": [
+  57,
+  389,
+  5,
+  3
+ ],
+ "pack12@7:advanced_processing_unit:9": [
+  93,
+  388,
+  5,
+  4
+ ],
+ "pack13@8:robot_brain_4:7": [
+  113,
+  390,
+  5,
+  2
+ ],
+ "dist:advanced-circuit": [
+  44,
+  426,
+  4,
+  11
+ ],
+ "dist:bob-advanced-processing-unit": [
+  94,
+  411,
+  2,
+  5
+ ],
+ "dist:bob-basic-circuit-board": [
+  26,
+  242,
+  14,
+  5
+ ],
+ "dist:bob-basic-electronic-components": [
+  40,
+  186,
+  23,
+  16
+ ],
+ "dist:bob-circuit-board": [
+  82,
+  293,
+  8,
+  3
+ ],
+ "dist:bob-electronic-components": [
+  140,
+  194,
+  12,
+  24
+ ],
+ "dist:bob-fibreglass-board": [
+  202,
+  75,
+  4,
+  3
+ ],
+ "dist:bob-gilded-copper-cable": [
+  269,
+  32,
+  2,
+  3
+ ],
+ "dist:bob-glass": [
+  161,
+  38,
+  2,
+  5
+ ],
+ "dist:bob-integrated-electronics": [
+  220,
+  203,
+  16,
+  17
+ ],
+ "dist:bob-module-case": [
+  156,
+  236,
+  2,
+  2
+ ],
+ "dist:bob-multi-layer-circuit-board": [
+  136,
+  268,
+  4,
+  3
+ ],
+ "dist:bob-phenolic-board": [
+  186,
+  75,
+  4,
+  3
+ ],
+ "dist:bob-processing-electronics": [
+  282,
+  189,
+  8,
+  4
+ ],
+ "dist:bob-resin": [
+  164,
+  39,
+  9,
+  6
+ ],
+ "dist:bob-silicon-nitride": [
+  174,
+  39,
+  4,
+  5
+ ],
+ "dist:bob-silicon-powder": [
+  40,
+  41,
+  4,
+  3
+ ],
+ "dist:bob-silicon-wafer": [
+  45,
+  45,
+  12,
+  9
+ ],
+ "dist:bob-solder": [
+  108,
+  105,
+  24,
+  6
+ ],
+ "dist:bob-superior-circuit-board": [
+  114,
+  292,
+  4,
+  3
+ ],
+ "dist:bob-tinned-copper-cable": [
+  32,
+  109,
+  18,
+  46
+ ],
+ "dist:bob-wooden-board": [
+  164,
+  76,
+  5,
+  4
+ ],
+ "dist:carbon": [
+  179,
+  39,
+  8,
+  3
+ ],
+ "dist:copper-cable": [
+  272,
+  35,
+  7,
+  10
+ ],
+ "dist:cp-advanced-circuit-board": [
+  130,
+  352,
+  8,
+  14
+ ],
+ "dist:cp-advanced-processing-board": [
+  250,
+  337,
+  8,
+  23
+ ],
+ "dist:cp-electronic-circuit-board": [
+  46,
+  338,
+  14,
+  38
+ ],
+ "dist:cp-processing-board": [
+  190,
+  341,
+  8,
+  23
+ ],
+ "dist:electronic-circuit": [
+  14,
+  408,
+  4,
+  5
+ ],
+ "dist:plastic-bar": [
+  188,
+  39,
+  22,
+  12
+ ],
+ "dist:processing-unit": [
+  71,
+  429,
+  3,
+  5
+ ],
+ "dist:wood": [
+  211,
+  39,
+  5,
+  7
+ ]
+}
