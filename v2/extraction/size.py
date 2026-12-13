@@ -46,8 +46,10 @@ def machines_for(cat):
     for sec in ('vanilla', 'modified_vanilla', 'added'):
         for kind in ('assembling-machine', 'furnace'):
             for n, p in items.get(sec, {}).get(kind, {}).items():
-                if cat in (p.get('crafting_categories') or []) and (best is None or p['crafting_speed'] > best[1]):
-                    best = (n, p['crafting_speed'], p.get('energy_usage'), p.get('collision_box'))
+                if cat in (p.get('crafting_categories') or []):
+                    (ax, ay), (bx, by) = p['collision_box']; key = (p['crafting_speed'], -round(bx - ax) * round(by - ay), -kw(p.get('energy_usage')))
+                    if best is None or key > best[4]:                  # fastest; on a tie the smaller, then the less power-hungry machine
+                        best = (n, p['crafting_speed'], p.get('energy_usage'), p.get('collision_box'), key)
     return best
 
 

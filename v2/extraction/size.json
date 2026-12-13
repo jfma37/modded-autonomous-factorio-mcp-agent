@@ -167,12 +167,12 @@
   },
   {
    "recipe": "bob-pure-water",
-   "machine": "bob-chemical-plant-4",
+   "machine": "bob-distillery-5",
    "crafts_s": 14.255999995615209,
    "exact": 8.14628571178012,
    "n": 9,
-   "tiles": 36,
-   "mw": 4.0542171416544575
+   "tiles": 9,
+   "mw": 2.280497142180632
   },
   {
    "recipe": "bob-salt",
@@ -302,18 +302,18 @@
   }
  ],
  "raw": {
-  "water": 8073.649998291802,
-  "bob-bauxite-ore": 63.99999999998886,
   "coal": 91.83999999999192,
-  "bob-quartz": 114.79999999999967,
+  "water": 8073.649998291802,
   "bob-silver-ore": 54.479999999999805,
-  "crude-oil": 3556.0000000001373,
-  "stone": 121.7999999994907,
-  "bob-rutile-ore": 31.999999999999886,
-  "bob-gold-ore": 79.99999999999972,
-  "iron-ore": 129.59999999999744,
   "copper-ore": 821.6399999999971,
-  "bob-tin-ore": 540.3799999999981
+  "bob-bauxite-ore": 63.99999999998886,
+  "crude-oil": 3556.0000000001373,
+  "bob-gold-ore": 79.99999999999972,
+  "bob-tin-ore": 540.3799999999981,
+  "iron-ore": 129.59999999999744,
+  "bob-quartz": 114.79999999999967,
+  "bob-rutile-ore": 31.999999999999886,
+  "stone": 121.7999999994907
  },
  "extraction": [
   {
@@ -492,8 +492,8 @@
  },
  "totals": {
   "machines": 1801,
-  "machine_tiles": 7813,
-  "machine_mw": 1125.9,
+  "machine_tiles": 7786,
+  "machine_mw": 1124.1,
   "extractors": 81,
   "extractor_tiles": 729,
   "extractor_mw": 70.9
