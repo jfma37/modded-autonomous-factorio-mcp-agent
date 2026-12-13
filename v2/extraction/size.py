@@ -113,10 +113,9 @@ def main():
     BELT, LANE = 75.0, 37.5
     ext = []
     for i, v in sorted(raw.items(), key=lambda t: -t[1]):
-        if i == 'water':
-            per = wm_speed * 10                                       # bob-ground-water: 10 per cycle at 100% yield (amount 400,000 = normal)
-            ext.append(dict(raw=i, per_s=v, source='bob-ground-water (infinite)', entity='bob-water-miner-4 + 4 super speed', each=per, cap=None,
-                            n=math.ceil(v / per - 1e-9), tiles=9, mw_each=0.18, note='alternative: offshore-pump 1,200 /s on water tiles, ' + str(math.ceil(v / 1200 - 1e-9)) + ' pumps'))
+        if i == 'water':                                              # Joseph 2026-12-13: offshore pumps on water tiles (1,200 /s each, no module slots)
+            ext.append(dict(raw=i, per_s=v, source='water tiles (infinite)', entity='offshore-pump', each=1200, cap=None,
+                            n=math.ceil(v / 1200 - 1e-9), tiles=2, mw_each=0.06, note='alternative: bob-water-miner-4 + 4 super speed on bob-ground-water, 550 /s, ' + str(math.ceil(v / (wm_speed * 10) - 1e-9)) + ' miners'))
         elif i == 'crude-oil':
             per = pj_speed * 10                                       # 10 crude per cycle at 100% yield (amount 300,000 = normal)
             ext.append(dict(raw=i, per_s=v, source='crude-oil (infinite by default)', entity='bob-pumpjack-3 + 5 super speed', each=per, cap=None,

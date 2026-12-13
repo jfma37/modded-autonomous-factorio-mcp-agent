@@ -302,32 +302,32 @@
   }
  ],
  "raw": {
-  "stone": 121.7999999994907,
-  "iron-ore": 129.59999999999744,
+  "copper-ore": 821.6399999999971,
   "bob-bauxite-ore": 63.99999999998886,
-  "crude-oil": 3556.0000000001373,
-  "bob-tin-ore": 540.3799999999981,
-  "water": 8073.649998291802,
-  "coal": 91.83999999999192,
   "bob-rutile-ore": 31.999999999999886,
   "bob-quartz": 114.79999999999967,
   "bob-gold-ore": 79.99999999999972,
-  "bob-silver-ore": 54.479999999999805,
-  "copper-ore": 821.6399999999971
+  "coal": 91.83999999999192,
+  "crude-oil": 3556.0000000001373,
+  "iron-ore": 129.59999999999744,
+  "water": 8073.649998291802,
+  "stone": 121.7999999994907,
+  "bob-tin-ore": 540.3799999999981,
+  "bob-silver-ore": 54.479999999999805
  },
  "extraction": [
   {
    "raw": "water",
    "per_s": 8073.649998291802,
-   "source": "bob-ground-water (infinite)",
-   "entity": "bob-water-miner-4 + 4 super speed",
-   "each": 550.0,
+   "source": "water tiles (infinite)",
+   "entity": "offshore-pump",
+   "each": 1200,
    "cap": null,
-   "n": 15,
-   "tiles": 135,
-   "mw_each": 0.18,
-   "note": "alternative: offshore-pump 1,200 /s on water tiles, 7 pumps",
-   "mw": 2.6999999999999997
+   "n": 7,
+   "tiles": 14,
+   "mw_each": 0.06,
+   "note": "alternative: bob-water-miner-4 + 4 super speed on bob-ground-water, 550 /s, 15 miners",
+   "mw": 0.42
   },
   {
    "raw": "crude-oil",
@@ -494,8 +494,8 @@
   "machines": 1801,
   "machine_tiles": 16975,
   "machine_mw": 1124.1,
-  "extractors": 81,
-  "extractor_tiles": 729,
-  "extractor_mw": 70.9
+  "extractors": 73,
+  "extractor_tiles": 608,
+  "extractor_mw": 68.6
  }
 }

@@ -69,7 +69,7 @@ Infinite resources only; drills and pumpjacks at the highest tier with every mod
 
 | raw | /s | resource | extractor | mines /s | delivers /s | count | MW | note |
 |---|---|---|---|---|---|---|---|---|
-| water | 8,073.6 | bob-ground-water (infinite) | bob-water-miner-4 + 4 super speed | 550 | - | 15 | 2.7 | alternative: offshore-pump 1,200 /s on water tiles, 7 pumps |
+| water | 8,073.6 | water tiles (infinite) | offshore-pump | 1,200 | - | 7 | 0.4 | alternative: bob-water-miner-4 + 4 super speed on bob-ground-water, 550 /s, 15 miners |
 | crude-oil | 3,556.0 | crude-oil (infinite by default) | bob-pumpjack-3 + 5 super speed | 675 | - | 6 | 2.2 | 100% yield assumed (patch amount 300,000) |
 | copper-ore | 821.6 | creative-mod_infinite-copper-ore | bob-mining-drill-4 + 8 super speed | 168 | 37.5 | 22 (11 with chest + loader) | 24.2 | items per cycle not in the prototype dump (taken as 1): measure |
 | bob-tin-ore | 540.4 | creative-mod_infinite-bob-tin-ore | bob-mining-drill-4 + 8 super speed | 2,100 | 37.5 | 15 (8 with chest + loader) | 16.5 |  |
@@ -81,7 +81,7 @@ Infinite resources only; drills and pumpjacks at the highest tier with every mod
 | bob-bauxite-ore | 64.0 | creative-mod_infinite-bob-bauxite-ore | bob-mining-drill-4 + 8 super speed | 1,120 | 37.5 | 2 (1 with chest + loader) | 2.2 |  |
 | bob-silver-ore | 54.5 | creative-mod_infinite-bob-silver-ore | bob-mining-drill-4 + 8 super speed | 2,688 | 37.5 | 2 (1 with chest + loader) | 2.2 |  |
 | bob-rutile-ore | 32.0 | creative-mod_infinite-bob-rutile-ore | bob-mining-drill-4 + 8 super speed | 611 | 37.5 | 1 (1 with chest + loader) | 1.1 |  |
-| **total** | | | | | | **81** | **70.9** | |
+| **total** | | | | | | **73** | **68.6** | |
 
 ## Surplus (made as byproduct, not used)
 
@@ -93,4 +93,4 @@ Infinite resources only; drills and pumpjacks at the highest tier with every mod
 | bob-hydrogen-sulfide | 946.9 |
 | bob-sodium-hydroxide | 57.9 |
 
-Power for stage 2: about 1,195 MW on top of the factory's measured 493 MW.
+Power for stage 2: about 1,193 MW on top of the factory's measured 493 MW.
