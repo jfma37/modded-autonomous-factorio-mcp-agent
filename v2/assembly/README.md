@@ -2,7 +2,7 @@
 
 Puts every tested piece together into one blueprint: the 26 blocks of slices 1a to 8, the 32 splitter distributors and 46 lane packers of `v2/handover/`, the boundary sources, the 810 MW plant and the power poles, then routes every belt and pipe between them and validates the result. Offline only; the setup in the world is [../plan/final-assembly-setup.md](../plan/final-assembly-setup.md).
 
-**Result (2026-12-13, after the distributor fix):** factory 311 x 441 = 137,151 tiles (plant 67 x 56 to the west), 28,513 entities, 1,244 machines, 563 nets all routed (534 belt, 29 fluid), 0 collisions, 0 connection errors, 0 underground pairing errors, one power network with every consumer covered. KPI table: [final_kpi.md](final_kpi.md). Picture: [final.png](final.png).
+**Result (2026-12-13, after the distributor fix):** factory 311 x 442 = 137,462 tiles (plant 67 x 56 to the west), 28,719 entities, 1,244 machines, 563 nets all routed (534 belt, 29 fluid), 0 collisions, 0 connection errors, 0 underground pairing errors, one power network with every consumer covered. KPI table: [final_kpi.md](final_kpi.md). Picture: [final.png](final.png).
 
 ## Files
 

@@ -2,8 +2,8 @@
  "params": {
   "linesheet": "../data/linesheet-v2.json",
   "belt_cap": 75.0,
-  "fast_per_lane_inserter": 9.920000000000002,
-  "express": 20.880000000000003
+  "fast_per_lane_inserter": 7.5,
+  "express": 18.27
  },
  "utilization": {
   "copper-cable": 0.9586,
@@ -6997,18 +6997,20 @@
    "rate_Q": 8.0,
    "inserters_P": [
     "fast-inserter",
-    1
+    2
    ],
    "inserters_Q": [
     "fast-inserter",
-    1
+    2
    ],
-   "height": 2,
-   "entities": 9,
+   "height": 3,
+   "entities": 14,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#7 moves belt to belt",
-    "inserter fast-inserter#8 moves belt to belt"
+    "inserter fast-inserter#10 moves belt to belt",
+    "inserter fast-inserter#11 moves belt to belt",
+    "inserter fast-inserter#12 moves belt to belt",
+    "inserter fast-inserter#13 moves belt to belt"
    ],
    "id": 2,
    "file": "modules/pack_2.txt",
@@ -7030,19 +7032,21 @@
    "rate_Q": 16.0,
    "inserters_P": [
     "fast-inserter",
-    1
+    2
    ],
    "inserters_Q": [
     "fast-inserter",
-    2
+    3
    ],
-   "height": 3,
-   "entities": 13,
+   "height": 4,
+   "entities": 18,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#10 moves belt to belt",
-    "inserter fast-inserter#11 moves belt to belt",
-    "inserter fast-inserter#12 moves belt to belt"
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt"
    ],
    "id": 3,
    "file": "modules/pack_3.txt",
@@ -7060,21 +7064,23 @@
    "rate_Q": 16.0,
    "inserters_P": [
     "fast-inserter",
-    3
+    4
    ],
    "inserters_Q": [
     "fast-inserter",
-    2
+    3
    ],
-   "height": 4,
-   "entities": 18,
+   "height": 5,
+   "entities": 23,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#13 moves belt to belt",
-    "inserter fast-inserter#14 moves belt to belt",
-    "inserter fast-inserter#15 moves belt to belt",
     "inserter fast-inserter#16 moves belt to belt",
-    "inserter fast-inserter#17 moves belt to belt"
+    "inserter fast-inserter#17 moves belt to belt",
+    "inserter fast-inserter#18 moves belt to belt",
+    "inserter fast-inserter#19 moves belt to belt",
+    "inserter fast-inserter#20 moves belt to belt",
+    "inserter fast-inserter#21 moves belt to belt",
+    "inserter fast-inserter#22 moves belt to belt"
    ],
    "id": 4,
    "file": "modules/pack_4.txt",
@@ -7096,22 +7102,24 @@
    "rate_Q": 28.174,
    "inserters_P": [
     "fast-inserter",
-    3
+    4
    ],
    "inserters_Q": [
     "fast-inserter",
-    3
+    4
    ],
-   "height": 4,
-   "entities": 19,
+   "height": 5,
+   "entities": 24,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#13 moves belt to belt",
-    "inserter fast-inserter#14 moves belt to belt",
-    "inserter fast-inserter#15 moves belt to belt",
     "inserter fast-inserter#16 moves belt to belt",
     "inserter fast-inserter#17 moves belt to belt",
-    "inserter fast-inserter#18 moves belt to belt"
+    "inserter fast-inserter#18 moves belt to belt",
+    "inserter fast-inserter#19 moves belt to belt",
+    "inserter fast-inserter#20 moves belt to belt",
+    "inserter fast-inserter#21 moves belt to belt",
+    "inserter fast-inserter#22 moves belt to belt",
+    "inserter fast-inserter#23 moves belt to belt"
    ],
    "id": 5,
    "file": "modules/pack_5.txt",
@@ -7132,15 +7140,16 @@
    ],
    "inserters_Q": [
     "fast-inserter",
-    2
+    3
    ],
-   "height": 3,
-   "entities": 13,
+   "height": 4,
+   "entities": 17,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#10 moves belt to belt",
-    "inserter fast-inserter#11 moves belt to belt",
-    "inserter fast-inserter#12 moves belt to belt"
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt"
    ],
    "id": 6,
    "file": "modules/pack_6.txt",
@@ -7157,19 +7166,21 @@
    "rate_Q": 9.391,
    "inserters_P": [
     "fast-inserter",
-    2
+    3
    ],
    "inserters_Q": [
     "fast-inserter",
-    1
+    2
    ],
-   "height": 3,
-   "entities": 13,
+   "height": 4,
+   "entities": 18,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#10 moves belt to belt",
-    "inserter fast-inserter#11 moves belt to belt",
-    "inserter fast-inserter#12 moves belt to belt"
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt"
    ],
    "id": 7,
    "file": "modules/pack_7.txt",
@@ -7190,22 +7201,24 @@
    "rate_Q": 23.478,
    "inserters_P": [
     "fast-inserter",
-    3
+    4
    ],
    "inserters_Q": [
     "fast-inserter",
-    3
+    4
    ],
-   "height": 4,
-   "entities": 19,
+   "height": 5,
+   "entities": 24,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#13 moves belt to belt",
-    "inserter fast-inserter#14 moves belt to belt",
-    "inserter fast-inserter#15 moves belt to belt",
     "inserter fast-inserter#16 moves belt to belt",
     "inserter fast-inserter#17 moves belt to belt",
-    "inserter fast-inserter#18 moves belt to belt"
+    "inserter fast-inserter#18 moves belt to belt",
+    "inserter fast-inserter#19 moves belt to belt",
+    "inserter fast-inserter#20 moves belt to belt",
+    "inserter fast-inserter#21 moves belt to belt",
+    "inserter fast-inserter#22 moves belt to belt",
+    "inserter fast-inserter#23 moves belt to belt"
    ],
    "id": 8,
    "file": "modules/pack_8.txt",
@@ -7224,15 +7237,16 @@
    ],
    "inserters_Q": [
     "fast-inserter",
-    2
+    3
    ],
-   "height": 3,
-   "entities": 13,
+   "height": 4,
+   "entities": 17,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#10 moves belt to belt",
-    "inserter fast-inserter#11 moves belt to belt",
-    "inserter fast-inserter#12 moves belt to belt"
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt"
    ],
    "id": 9,
    "file": "modules/pack_9.txt",
@@ -7274,20 +7288,22 @@
    "rate_Q": 16.0,
    "inserters_P": [
     "fast-inserter",
-    2
+    3
    ],
    "inserters_Q": [
     "fast-inserter",
-    2
+    3
    ],
-   "height": 3,
-   "entities": 14,
+   "height": 4,
+   "entities": 19,
    "errors": [],
    "warnings": [
-    "inserter fast-inserter#10 moves belt to belt",
-    "inserter fast-inserter#11 moves belt to belt",
-    "inserter fast-inserter#12 moves belt to belt",
-    "inserter fast-inserter#13 moves belt to belt"
+    "inserter fast-inserter#13 moves belt to belt",
+    "inserter fast-inserter#14 moves belt to belt",
+    "inserter fast-inserter#15 moves belt to belt",
+    "inserter fast-inserter#16 moves belt to belt",
+    "inserter fast-inserter#17 moves belt to belt",
+    "inserter fast-inserter#18 moves belt to belt"
    ],
    "id": 11,
    "file": "modules/pack_11.txt",
@@ -7305,21 +7321,22 @@
    "rate_Q": 20.0,
    "inserters_P": [
     "fast-inserter",
-    2
+    3
    ],
    "inserters_Q": [
     "fast-inserter",
     3
    ],
    "height": 4,
-   "entities": 18,
+   "entities": 19,
    "errors": [],
    "warnings": [
     "inserter fast-inserter#13 moves belt to belt",
     "inserter fast-inserter#14 moves belt to belt",
     "inserter fast-inserter#15 moves belt to belt",
     "inserter fast-inserter#16 moves belt to belt",
-    "inserter fast-inserter#17 moves belt to belt"
+    "inserter fast-inserter#17 moves belt to belt",
+    "inserter fast-inserter#18 moves belt to belt"
    ],
    "id": 12,
    "file": "modules/pack_12.txt",

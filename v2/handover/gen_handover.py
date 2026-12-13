@@ -26,7 +26,10 @@ import splitsim as SIM
 SIM_TOL = 0.995                                                          # every output gets at least 99.5% of its demand
 BELT, SPLIT, POLE, FAST, EXP = 'bob-ultimate-transport-belt', 'bob-ultimate-splitter', 'bob-medium-electric-pole-4', 'fast-inserter', 'bob-express-inserter'
 S, E, W = 8, 4, 12
-CAP, PER_FAST, PER_EXP = 75.0, 0.8 * 12.4, 0.8 * 26.1
+# Per inserter design rates of a lane packer (belt to belt). The whole-chain rerun of 2026-12-13 (v2/measured/final2/diag2) saw packer 7's fast
+# inserters top out at about 8.5 /s each in the factory (never short of items, 21% waiting for room on the packed belt), below the 10.25 /s of the
+# harness test: the design rate is now 7.5 /s (88% of 8.5); express scaled the same way (0.7 x 26.1).
+CAP, PER_FAST, PER_EXP = 75.0, 7.5, 0.7 * 26.1
 sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items); reach = load_wire_reach(a.all_items)
 F.SIZES = sizes
 need = {r['recipe']: r['crafts_per_s'] for r in json.load(open(a.linesheet))['recipes']}

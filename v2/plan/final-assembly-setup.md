@@ -11,8 +11,8 @@ Not part of this: optimisation (compaction), export of a thesis version, the old
 | | |
 |---|---|
 | Blueprint | `v2\assembly\final.txt` (0eN string, 240,933 characters); the same content as JSON in `final.json` (positions of every entity, for checks) |
-| Entities | 28,513 after the distributor fix (first build: 27,789; counts per name in `final_report.json`, `counts`) |
-| Factory box | 311 x 441 tiles after the distributor fix (first build 311 x 388), blueprint tiles from (0, 0) |
+| Entities | 28,719 after the distributor fix (first build: 27,789; counts per name in `final_report.json`, `counts`) |
+| Factory box | 311 x 442 tiles after the distributor fix (first build 311 x 388), blueprint tiles from (0, 0) |
 | Plant | 67 x 56 tiles west of the factory (x -73 to -7): 90 `bob-boiler-5`, 90 `bob-steam-turbine-3`, 3 coal `ee-infinity-loader`, 2 water `infinity-pipe`, 12 substations |
 | Whole blueprint | 384 x 388 tiles, x -73 to 310 |
 | Boundary | 65 `ee-infinity-loader` (type output, both lane filters set) and 29 `infinity-pipe` (at-least 100%, fluid name set) on the factory edge |
@@ -27,7 +27,7 @@ Expected power at full rate: about **534 MW** (measured slice test 555.7 MW minu
 The world now holds the first build (saved as `factorio-testworld-v2-final-assembly`). Do steps 1 to 8 and step 3 again with these changes:
 - Step 1: Save as `factorio-testworld-v2-before-rerun` and a zip copy `backup-<date>-before-rerun.zip`.
 - Step 2: the only entities are the first build: remove them all (except characters), count before and after.
-- Step 4: import `v2\assembly\final.txt` as it is: the infinity pipes now carry each fluid's default temperature (25 degrees, water 15), no corrected copy needed. New numbers: factory 311 x 441 tiles, 28,513 entities, 1,239 splitters (counts in `final_report.json`).
+- Step 4: import `v2\assembly\final.txt` as it is: the infinity pipes now carry each fluid's default temperature (25 degrees, water 15), no corrected copy needed. New numbers (after the packer re-rating as well): factory 311 x 442 tiles, 28,719 entities, 1,239 splitters (counts in `final_report.json`).
 - Step 8 and the run: Save as `factorio-testworld-v2-final-assembly-2`. Run unthrottled as before (game speed as high as UPS allows, windows in ticks).
 - Extra in step 3: for each of the 32 distributors, the delivered rate on each output belt against its demand (`v2\handover\handover.json`, `distributors[item].sim.delivered` is what the simulation expects).
 

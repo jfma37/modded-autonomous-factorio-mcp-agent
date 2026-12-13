@@ -89,20 +89,20 @@ Supply = what the producer belts carry with every producing machine at full spee
 | # | East lane (P) /s | West lane (Q) /s | Inserters P | Inserters Q | Used by | Errors |
 |---|---|---|---|---|---|---|
 | [1](modules/pack_1.txt) | copper-plate 5.618 | silver-plate 5.618 | 1 fast-inserter | 1 fast-inserter | 4 belts | 0 |
-| [2](modules/pack_2.txt) | circuit-board 8 | solder 8 | 1 fast-inserter | 1 fast-inserter | 8 belts | 0 |
-| [3](modules/pack_3.txt) | superior-circuit-board 8 | solder 16 | 1 fast-inserter | 2 fast-inserter | 4 belts | 0 |
-| [4](modules/pack_4.txt) | integrated-electronics 24 | basic-electronic-components 16 | 3 fast-inserter | 2 fast-inserter | 8 belts | 0 |
-| [5](modules/pack_5.txt) | basic-electronic-components 28.174 | electronic-components 28.174 | 3 fast-inserter | 3 fast-inserter | 3 belts | 0 |
-| [6](modules/pack_6.txt) | multi-layer-circuit-board 4.696 | solder 18.783 | 1 fast-inserter | 2 fast-inserter | 3 belts | 0 |
-| [7](modules/pack_7.txt) | integrated-electronics 18.783 | processing-electronics 9.391 | 2 fast-inserter | 1 fast-inserter | 7 belts | 0 |
-| [8](modules/pack_8.txt) | basic-electronic-components 23.478 | electronic-components 23.478 | 3 fast-inserter | 3 fast-inserter | 1 belts | 0 |
-| [9](modules/pack_9.txt) | multi-layer-circuit-board 3.913 | solder 15.652 | 1 fast-inserter | 2 fast-inserter | 1 belts | 0 |
+| [2](modules/pack_2.txt) | circuit-board 8 | solder 8 | 2 fast-inserter | 2 fast-inserter | 8 belts | 0 |
+| [3](modules/pack_3.txt) | superior-circuit-board 8 | solder 16 | 2 fast-inserter | 3 fast-inserter | 4 belts | 0 |
+| [4](modules/pack_4.txt) | integrated-electronics 24 | basic-electronic-components 16 | 4 fast-inserter | 3 fast-inserter | 8 belts | 0 |
+| [5](modules/pack_5.txt) | basic-electronic-components 28.174 | electronic-components 28.174 | 4 fast-inserter | 4 fast-inserter | 3 belts | 0 |
+| [6](modules/pack_6.txt) | multi-layer-circuit-board 4.696 | solder 18.783 | 1 fast-inserter | 3 fast-inserter | 3 belts | 0 |
+| [7](modules/pack_7.txt) | integrated-electronics 18.783 | processing-electronics 9.391 | 3 fast-inserter | 2 fast-inserter | 7 belts | 0 |
+| [8](modules/pack_8.txt) | basic-electronic-components 23.478 | electronic-components 23.478 | 4 fast-inserter | 4 fast-inserter | 1 belts | 0 |
+| [9](modules/pack_9.txt) | multi-layer-circuit-board 3.913 | solder 15.652 | 1 fast-inserter | 3 fast-inserter | 1 belts | 0 |
 | [10](modules/pack_10.txt) | integrated-electronics 12.522 | processing-electronics 6.261 | 2 fast-inserter | 1 fast-inserter | 1 belts | 0 |
-| [11](modules/pack_11.txt) | cp-advanced-circuit-board 16 | aluminium-plate 16 | 2 fast-inserter | 2 fast-inserter | 4 belts | 0 |
-| [12](modules/pack_12.txt) | cp-advanced-processing-board 18 | gold-plate 20 | 2 fast-inserter | 3 fast-inserter | 1 belts | 0 |
+| [11](modules/pack_11.txt) | cp-advanced-circuit-board 16 | aluminium-plate 16 | 3 fast-inserter | 3 fast-inserter | 4 belts | 0 |
+| [12](modules/pack_12.txt) | cp-advanced-processing-board 18 | gold-plate 20 | 3 fast-inserter | 3 fast-inserter | 1 belts | 0 |
 | [13](modules/pack_13.txt) | processing-unit 2 | advanced-processing-unit 2 | 1 fast-inserter | 1 fast-inserter | 1 belts | 0 |
 
-46 packed belts of 13 kinds, 159 inserters in all.
+46 packed belts of 13 kinds, 234 inserters in all.
 
 ## Boundary items (from the wall)
 

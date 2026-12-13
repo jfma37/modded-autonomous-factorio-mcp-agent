@@ -2,8 +2,8 @@
  "area": {
   "factory": [
    311,
-   441,
-   137151
+   442,
+   137462
   ],
   "plant": [
    67,
@@ -12,15 +12,15 @@
   ],
   "with_plant": [
    384,
-   441,
-   169344
+   442,
+   169728
   ],
   "blocks": {
    "block": 27972,
-   "packer": 690,
+   "packer": 885,
    "distributor": 3802
   },
-  "occupied_tiles": 34760,
+  "occupied_tiles": 34966,
   "machine_tiles": 6606
  },
  "machines": {
@@ -338,11 +338,11 @@
   }
  ],
  "robot_brain_capacity": 1.0,
- "entities": 28513,
+ "entities": 28719,
  "counts": {
-  "bob-ultimate-transport-belt": 13980,
-  "bob-ultimate-underground-belt": 4490,
-  "fast-inserter": 2415,
+  "bob-ultimate-transport-belt": 14109,
+  "bob-ultimate-underground-belt": 4492,
+  "fast-inserter": 2490,
   "pipe": 1724,
   "long-fast-inserter": 1461,
   "bob-ultimate-splitter": 1239,
@@ -365,23 +365,23 @@
  },
  "routed": {
   "ee-infinity-loader": 65,
-  "bob-ultimate-transport-belt": 3708,
-  "bob-ultimate-underground-belt": 4484,
+  "bob-ultimate-transport-belt": 3720,
+  "bob-ultimate-underground-belt": 4486,
   "infinity-pipe": 29,
   "bob-copper-tungsten-pipe-to-ground": 156,
   "pipe": 48
  },
- "routed_belt_tiles": 8192,
- "routed_ug_span_tiles": 42491,
+ "routed_belt_tiles": 8206,
+ "routed_ug_span_tiles": 42541,
  "routed_pipe_tiles": 233,
  "routed_ptg_span_tiles": 1423,
  "inserters": {
-  "fast-inserter": 2415,
+  "fast-inserter": 2490,
   "long-fast-inserter": 1461,
   "bob-express-inserter": 215,
   "long-bob-express-inserter": 103
  },
- "packer_inserters": 159,
+ "packer_inserters": 234,
  "power": {
   "machines_mw": {
    "bob-electronics-machine-3": 326.4,
@@ -391,8 +391,8 @@
   },
   "drain_mw": 15.6,
   "machines_total": 476.2,
-  "inserters_full_duty": 123.0,
-  "measured_based": 534.4
+  "inserters_full_duty": 124.9,
+  "measured_based": 536.2
  },
  "nets": {
   "total": 563,
@@ -404,7 +404,7 @@
  "checks": {
   "validate": 0,
   "connect_errors": 0,
-  "connect_warnings": 316,
+  "connect_warnings": 390,
   "wires": 0,
   "unpowered": 0,
   "foreign_feeds": 0,
