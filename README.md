@@ -1,6 +1,6 @@
 # Factorio Supply Chain Optimisation: Bob's Robot Brain 4 at 1.0 /s
 
-**UNINETTUNO, Management Engineering thesis (Logistics and Economics).** A modded Factorio 2.1 factory is used as a fully observable model of a multi-tier manufacturing supply chain. The aim is to design, validate, deploy and measure a production network that delivers **1.0 `bob-robot-brain-4` per second**. The design is judged on four KPIs: footprint (tiles²), belt and pipe length, power per unit of output (MW per unit/s), and machine idle time.
+A modded Factorio 2.1 factory is used as a fully observable model of a multi-tier manufacturing supply chain. The aim is to design, validate, deploy and measure a production network that delivers **1.0 `bob-robot-brain-4` per second**. The design is judged on four KPIs: footprint (tiles²), belt and pipe length, power per unit of output (MW per unit/s), and machine idle time.
 
 | Headline KPI | Value | Source |
 |---|---|---|
