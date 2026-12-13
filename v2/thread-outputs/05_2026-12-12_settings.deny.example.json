@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./data/all-items.json)",
+      "Read(./data/all-items-index.json)",
+      "Read(./milestones/**/routes.json)",
+      "Read(./milestones/**/blueprint.json)",
+      "Read(./agent/tools/ratio_audit/facts*.json)",
+      "Read(./factorio-test/**)",
+      "Read(./archive/**)"
+    ]
+  }
+}

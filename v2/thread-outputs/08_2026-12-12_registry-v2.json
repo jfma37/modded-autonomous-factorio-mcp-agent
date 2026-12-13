@@ -1,0 +1,3611 @@
+{
+ "meta": {
+  "target": "bob-robot-brain-4",
+  "rate_per_s": 1.0,
+  "source_dump": "merged.json",
+  "flag_method": "prefix ['bob-'] ('vanilla?' = unverified)",
+  "belt_note": "items_per_s_per_lane_x2 = speed*480 = total items/s on a full belt (both lanes)"
+ },
+ "boundary_flows_per_s": {
+  "bob-aluminium-plate": 64.0,
+  "bob-chlorine": 1086.0,
+  "bob-ferric-chloride-solution": 660.0,
+  "bob-gold-plate": 80.0,
+  "bob-nitric-acid": 10.0,
+  "bob-nitrogen": 180.0,
+  "bob-quartz": 25.0,
+  "bob-silicon-plate": 89.8,
+  "bob-silver-plate": 54.472727,
+  "bob-tin-plate": 540.387879,
+  "bob-titanium-plate": 32.0,
+  "coal": 45.4,
+  "copper-plate": 821.672727,
+  "heavy-oil": 889.0,
+  "iron-plate": 104.0,
+  "petroleum-gas": 2172.0,
+  "steel-plate": 1.0,
+  "sulfuric-acid": 520.0,
+  "water": 227.0
+ },
+ "recipes": {
+  "bob-robot-brain-4": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 20,
+   "in": [
+    {
+     "type": "item",
+     "name": "processing-unit",
+     "amount": 2
+    },
+    {
+     "type": "item",
+     "name": "bob-solder",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-advanced-processing-unit",
+     "amount": 2
+    },
+    {
+     "type": "item",
+     "name": "bob-module-case",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-robot-brain-4",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 1.0,
+   "machines": {
+    "bob-assembling-machine-6": 5.7143,
+    "bob-electronics-machine-3": 5.0
+   }
+  },
+  "processing-unit": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 10,
+   "in": [
+    {
+     "type": "item",
+     "name": "advanced-circuit",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "cp-processing-board",
+     "amount": 4
+    },
+    {
+     "type": "fluid",
+     "name": "sulfuric-acid",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-titanium-plate",
+     "amount": 4
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "processing-unit",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 8.0,
+   "machines": {
+    "bob-assembling-machine-6": 22.8571,
+    "bob-electronics-machine-3": 20.0
+   }
+  },
+  "advanced-circuit": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 6,
+   "in": [
+    {
+     "type": "item",
+     "name": "electronic-circuit",
+     "amount": 2
+    },
+    {
+     "type": "item",
+     "name": "cp-advanced-circuit-board",
+     "amount": 2
+    },
+    {
+     "type": "item",
+     "name": "copper-cable",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-aluminium-plate",
+     "amount": 2
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "advanced-circuit",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 32.0,
+   "machines": {
+    "bob-assembling-machine-6": 54.8571,
+    "bob-electronics-machine-3": 48.0
+   }
+  },
+  "electronic-circuit": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "cp-electronic-circuit-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "iron-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "electronic-circuit",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 104.0,
+   "machines": {
+    "bob-assembling-machine-6": 14.8571,
+    "bob-electronics-machine-3": 13.0
+   }
+  },
+  "cp-electronic-circuit-board": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 1,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-basic-electronic-components",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-solder",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-basic-circuit-board",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "cp-electronic-circuit-board",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 104.0,
+   "machines": {
+    "bob-assembling-machine-6": 29.7143,
+    "bob-electronics-machine-3": 26.0
+   }
+  },
+  "bob-basic-electronic-components": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 4,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-tinned-copper-cable",
+     "amount": 2
+    },
+    {
+     "type": "item",
+     "name": "carbon",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-basic-electronic-components",
+     "amount": 10
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 90.8,
+   "machines": {
+    "bob-assembling-machine-6": 103.7714,
+    "bob-electronics-machine-3": 90.8
+   }
+  },
+  "bob-tinned-copper-cable": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "copper-cable",
+     "amount": 3
+    },
+    {
+     "type": "item",
+     "name": "bob-tin-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-tinned-copper-cable",
+     "amount": 3
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 274.133333,
+   "machines": {
+    "bob-assembling-machine-6": 39.1619,
+    "bob-electronics-machine-3": 34.2667
+   }
+  },
+  "copper-cable": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "copper-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "copper-cable",
+     "amount": 2
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 667.2,
+   "machines": {
+    "bob-assembling-machine-6": 95.3143,
+    "bob-electronics-machine-3": 83.4
+   }
+  },
+  "carbon": {
+   "category": [
+    "bob-chemical-furnace"
+   ],
+   "time": 2,
+   "in": [
+    {
+     "type": "fluid",
+     "name": "water",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "coal",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "carbon",
+     "amount": 2
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 45.4,
+   "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 22.7
+   }
+  },
+  "bob-solder": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 2,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-solder-alloy",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-resin",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-solder",
+     "amount": 5
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 61.8,
+   "machines": {
+    "bob-assembling-machine-6": 35.3143,
+    "bob-electronics-machine-3": 30.9
+   }
+  },
+  "bob-solder-alloy": {
+   "category": [
+    "bob-mixing-furnace"
+   ],
+   "time": 7,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-tin-plate",
+     "amount": 9
+    },
+    {
+     "type": "item",
+     "name": "copper-plate",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-silver-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-solder-alloy",
+     "amount": 11
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 22.472727,
+   "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 39.3273
+   }
+  },
+  "bob-resin-wood": {
+   "category": [
+    "advanced-crafting"
+   ],
+   "time": 1,
+   "in": [
+    {
+     "type": "item",
+     "name": "wood",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-resin",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 93.8,
+   "machines": {
+    "bob-assembling-machine-6": 26.8
+   }
+  },
+  "bob-synthetic-wood": {
+   "category": [
+    "chemistry"
+   ],
+   "time": 1,
+   "in": [
+    {
+     "type": "fluid",
+     "name": "heavy-oil",
+     "amount": 10
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "wood",
+     "amount": 2
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 88.9,
+   "machines": {
+    "bob-chemical-plant-4": 25.4
+   }
+  },
+  "bob-basic-circuit-board": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 1,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-wooden-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "copper-cable",
+     "amount": 3
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-basic-circuit-board",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 104.0,
+   "machines": {
+    "bob-assembling-machine-6": 29.7143,
+    "bob-electronics-machine-3": 26.0
+   }
+  },
+  "bob-wooden-board": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "wood",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-wooden-board",
+     "amount": 2
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 52.0,
+   "machines": {
+    "bob-assembling-machine-6": 7.4286,
+    "bob-electronics-machine-3": 6.5
+   }
+  },
+  "cp-advanced-circuit-board": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-circuit-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-basic-electronic-components",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-electronic-components",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-solder",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "cp-advanced-circuit-board",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 64.0,
+   "machines": {
+    "bob-assembling-machine-6": 91.4286,
+    "bob-electronics-machine-3": 80.0
+   }
+  },
+  "bob-circuit-board": {
+   "category": [
+    "crafting-with-fluid",
+    "electronics-with-fluid"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-phenolic-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "copper-plate",
+     "amount": 1
+    },
+    {
+     "type": "fluid",
+     "name": "bob-ferric-chloride-solution",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-tin-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-circuit-board",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 64.0,
+   "machines": {
+    "bob-assembling-machine-6": 91.4286,
+    "bob-electronics-machine-3": 80.0
+   }
+  },
+  "bob-phenolic-board": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "wood",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-resin",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-phenolic-board",
+     "amount": 2
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 32.0,
+   "machines": {
+    "bob-assembling-machine-6": 4.5714,
+    "bob-electronics-machine-3": 4.0
+   }
+  },
+  "bob-electronic-components": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 3.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "plastic-bar",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-tinned-copper-cable",
+     "amount": 3
+    },
+    {
+     "type": "item",
+     "name": "bob-silicon-wafer",
+     "amount": 2
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-electronic-components",
+     "amount": 5
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 124.0,
+   "machines": {
+    "bob-assembling-machine-6": 124.0,
+    "bob-electronics-machine-3": 108.5
+   }
+  },
+  "plastic-bar": {
+   "category": [
+    "chemistry"
+   ],
+   "time": 1,
+   "in": [
+    {
+     "type": "fluid",
+     "name": "petroleum-gas",
+     "amount": 20
+    },
+    {
+     "type": "fluid",
+     "name": "bob-chlorine",
+     "amount": 10
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "plastic-bar",
+     "amount": 2
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 108.6,
+   "machines": {
+    "bob-chemical-plant-4": 31.0286
+   }
+  },
+  "bob-silicon-wafer": {
+   "category": [
+    "advanced-crafting"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-silicon-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-silicon-wafer",
+     "amount": 8
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 75.4,
+   "machines": {
+    "bob-assembling-machine-6": 107.7143
+   }
+  },
+  "cp-processing-board": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-superior-circuit-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-basic-electronic-components",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-electronic-components",
+     "amount": 8
+    },
+    {
+     "type": "item",
+     "name": "bob-integrated-electronics",
+     "amount": 6
+    },
+    {
+     "type": "item",
+     "name": "bob-solder",
+     "amount": 2
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "cp-processing-board",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 32.0,
+   "machines": {
+    "bob-assembling-machine-6": 45.7143,
+    "bob-electronics-machine-3": 40.0
+   }
+  },
+  "bob-superior-circuit-board": {
+   "category": [
+    "crafting-with-fluid",
+    "electronics-with-fluid"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-fibreglass-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "copper-plate",
+     "amount": 1
+    },
+    {
+     "type": "fluid",
+     "name": "bob-ferric-chloride-solution",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-silver-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-superior-circuit-board",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 32.0,
+   "machines": {
+    "bob-assembling-machine-6": 45.7143,
+    "bob-electronics-machine-3": 40.0
+   }
+  },
+  "bob-fibreglass-board": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "plastic-bar",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-glass",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-fibreglass-board",
+     "amount": 2
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 25.0,
+   "machines": {
+    "bob-assembling-machine-6": 3.5714,
+    "bob-electronics-machine-3": 3.125
+   }
+  },
+  "bob-glass": {
+   "category": [
+    "smelting"
+   ],
+   "time": 3.2,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-quartz",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-glass",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 25.0,
+   "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 20.0
+   }
+  },
+  "bob-integrated-electronics": {
+   "category": [
+    "crafting-with-fluid",
+    "electronics-with-fluid"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "plastic-bar",
+     "amount": 1
+    },
+    {
+     "type": "fluid",
+     "name": "sulfuric-acid",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-tinned-copper-cable",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-silicon-wafer",
+     "amount": 4
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-integrated-electronics",
+     "amount": 5
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 67.2,
+   "machines": {
+    "bob-assembling-machine-6": 96.0,
+    "bob-electronics-machine-3": 84.0
+   }
+  },
+  "bob-advanced-processing-unit": {
+   "category": [
+    "crafting-with-fluid",
+    "electronics-with-fluid"
+   ],
+   "time": 15,
+   "in": [
+    {
+     "type": "item",
+     "name": "processing-unit",
+     "amount": 3
+    },
+    {
+     "type": "item",
+     "name": "electronic-circuit",
+     "amount": 20
+    },
+    {
+     "type": "item",
+     "name": "cp-advanced-processing-board",
+     "amount": 9
+    },
+    {
+     "type": "fluid",
+     "name": "bob-nitric-acid",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-gold-plate",
+     "amount": 10
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-advanced-processing-unit",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 2.0,
+   "machines": {
+    "bob-assembling-machine-6": 8.5714,
+    "bob-electronics-machine-3": 7.5
+   }
+  },
+  "cp-advanced-processing-board": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-multi-layer-circuit-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "bob-basic-electronic-components",
+     "amount": 6
+    },
+    {
+     "type": "item",
+     "name": "bob-electronic-components",
+     "amount": 6
+    },
+    {
+     "type": "item",
+     "name": "bob-integrated-electronics",
+     "amount": 8
+    },
+    {
+     "type": "item",
+     "name": "bob-processing-electronics",
+     "amount": 4
+    },
+    {
+     "type": "item",
+     "name": "bob-solder",
+     "amount": 4
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "cp-advanced-processing-board",
+     "amount": 1
+    }
+   ],
+   "flag": "vanilla?",
+   "crafts_per_s": 18.0,
+   "machines": {
+    "bob-assembling-machine-6": 25.7143,
+    "bob-electronics-machine-3": 22.5
+   }
+  },
+  "bob-multi-layer-circuit-board": {
+   "category": [
+    "crafting-with-fluid",
+    "electronics-with-fluid"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-fibreglass-board",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "copper-plate",
+     "amount": 2
+    },
+    {
+     "type": "fluid",
+     "name": "bob-ferric-chloride-solution",
+     "amount": 10
+    },
+    {
+     "type": "item",
+     "name": "bob-gold-plate",
+     "amount": 2
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-multi-layer-circuit-board",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 18.0,
+   "machines": {
+    "bob-assembling-machine-6": 25.7143,
+    "bob-electronics-machine-3": 22.5
+   }
+  },
+  "bob-processing-electronics": {
+   "category": [
+    "crafting-with-fluid",
+    "electronics-with-fluid"
+   ],
+   "time": 7,
+   "in": [
+    {
+     "type": "fluid",
+     "name": "sulfuric-acid",
+     "amount": 10
+    },
+    {
+     "type": "item",
+     "name": "bob-silicon-wafer",
+     "amount": 6
+    },
+    {
+     "type": "item",
+     "name": "bob-gilded-copper-cable",
+     "amount": 5
+    },
+    {
+     "type": "item",
+     "name": "bob-silicon-nitride",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-processing-electronics",
+     "amount": 5
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 14.4,
+   "machines": {
+    "bob-assembling-machine-6": 28.8,
+    "bob-electronics-machine-3": 25.2
+   }
+  },
+  "bob-gilded-copper-cable": {
+   "category": [
+    "advanced-crafting",
+    "electronics"
+   ],
+   "time": 0.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "copper-cable",
+     "amount": 3
+    },
+    {
+     "type": "item",
+     "name": "bob-gold-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-gilded-copper-cable",
+     "amount": 3
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 24.0,
+   "machines": {
+    "bob-assembling-machine-6": 3.4286,
+    "bob-electronics-machine-3": 3.0
+   }
+  },
+  "bob-silicon-nitride": {
+   "category": [
+    "bob-chemical-furnace"
+   ],
+   "time": 7.5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-silicon-powder",
+     "amount": 1
+    },
+    {
+     "type": "fluid",
+     "name": "bob-nitrogen",
+     "amount": 12.5
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-silicon-nitride",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 14.4,
+   "machines": {
+    "bob-electric-chemical-mixing-furnace-2": 27.0
+   }
+  },
+  "bob-silicon-powder": {
+   "category": [
+    "advanced-crafting"
+   ],
+   "time": 5,
+   "in": [
+    {
+     "type": "item",
+     "name": "bob-silicon-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-silicon-powder",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 14.4,
+   "machines": {
+    "bob-assembling-machine-6": 20.5714
+   }
+  },
+  "bob-module-case": {
+   "category": [
+    "crafting",
+    "electronics"
+   ],
+   "time": 10,
+   "in": [
+    {
+     "type": "item",
+     "name": "plastic-bar",
+     "amount": 1
+    },
+    {
+     "type": "item",
+     "name": "steel-plate",
+     "amount": 1
+    }
+   ],
+   "out": [
+    {
+     "type": "item",
+     "name": "bob-module-case",
+     "amount": 1
+    }
+   ],
+   "flag": "modded",
+   "crafts_per_s": 1.0,
+   "machines": {
+    "bob-assembling-machine-6": 2.8571,
+    "bob-electronics-machine-3": 2.5
+   }
+  }
+ },
+ "recipes_without_allowed_machine": [],
+ "alternative_recipes_not_expanded": {
+  "carbon": [
+   "bob-carbon-from-wood"
+  ],
+  "bob-solder-alloy": [
+   "bob-solder-alloy-lead"
+  ],
+  "bob-resin": [
+   "bob-resin-oil"
+  ],
+  "wood": [
+   "bob-basic-greenhouse-cycle",
+   "bob-advanced-greenhouse-cycle"
+  ]
+ },
+ "items": {
+  "advanced-circuit": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "bob-advanced-processing-unit": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-aluminium-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-basic-circuit-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-basic-electronic-components": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-chlorine": {
+   "kind": "fluid",
+   "flag": "modded",
+   "temp": 25
+  },
+  "bob-circuit-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-electronic-components": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-ferric-chloride-solution": {
+   "kind": "fluid",
+   "flag": "modded",
+   "temp": 25
+  },
+  "bob-fibreglass-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-gilded-copper-cable": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-glass": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "modded"
+  },
+  "bob-gold-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-integrated-electronics": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-module-case": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "modded"
+  },
+  "bob-multi-layer-circuit-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-nitric-acid": {
+   "kind": "fluid",
+   "flag": "modded",
+   "temp": 25
+  },
+  "bob-nitrogen": {
+   "kind": "fluid",
+   "flag": "modded",
+   "temp": 25
+  },
+  "bob-phenolic-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-processing-electronics": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-quartz": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-resin": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "modded"
+  },
+  "bob-robot-brain-4": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "modded"
+  },
+  "bob-silicon-nitride": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "modded"
+  },
+  "bob-silicon-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-silicon-powder": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "modded"
+  },
+  "bob-silicon-wafer": {
+   "kind": "item",
+   "type": "item",
+   "stack": 500,
+   "flag": "modded"
+  },
+  "bob-silver-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-solder": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-solder-alloy": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-superior-circuit-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-tin-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-tinned-copper-cable": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-titanium-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "bob-wooden-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "modded"
+  },
+  "carbon": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "coal": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "copper-cable": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "copper-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "cp-advanced-circuit-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "cp-advanced-processing-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "cp-electronic-circuit-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "cp-processing-board": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "electronic-circuit": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "heavy-oil": {
+   "kind": "fluid",
+   "flag": "vanilla?",
+   "temp": 25
+  },
+  "iron-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "petroleum-gas": {
+   "kind": "fluid",
+   "flag": "vanilla?",
+   "temp": 25
+  },
+  "plastic-bar": {
+   "kind": "item",
+   "type": "item",
+   "stack": 100,
+   "flag": "vanilla?"
+  },
+  "processing-unit": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "steel-plate": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  },
+  "sulfuric-acid": {
+   "kind": "fluid",
+   "flag": "vanilla?",
+   "temp": 25
+  },
+  "water": {
+   "kind": "fluid",
+   "flag": "vanilla?",
+   "temp": 15
+  },
+  "wood": {
+   "kind": "item",
+   "type": "item",
+   "stack": 200,
+   "flag": "vanilla?"
+  }
+ },
+ "machines": {
+  "assembling-machine-1": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 0.5,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 100.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting"
+   ]
+  },
+  "assembling-machine-2": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 0.75,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 135.0,
+   "drain_kw": null,
+   "module_slots": 2,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting",
+    "crafting-with-fluid"
+   ]
+  },
+  "assembling-machine-3": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 1.25,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 210.0,
+   "drain_kw": null,
+   "module_slots": 3,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting",
+    "crafting-with-fluid"
+   ]
+  },
+  "chemical-plant": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 1,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 160.0,
+   "drain_kw": null,
+   "module_slots": 3,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "chemistry"
+   ]
+  },
+  "bob-stone-chemical-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 1,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-chemical-furnace"
+   ]
+  },
+  "bob-steel-chemical-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-chemical-furnace"
+   ]
+  },
+  "bob-electric-chemical-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 180.0,
+   "drain_kw": null,
+   "module_slots": 2,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-chemical-furnace"
+   ]
+  },
+  "bob-stone-mixing-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 1,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-mixing-furnace",
+    "smelting"
+   ]
+  },
+  "bob-steel-mixing-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-mixing-furnace",
+    "smelting"
+   ]
+  },
+  "bob-electric-mixing-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 180.0,
+   "drain_kw": null,
+   "module_slots": 2,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-mixing-furnace",
+    "smelting"
+   ]
+  },
+  "bob-assembling-machine-4": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 300.0,
+   "drain_kw": null,
+   "module_slots": 4,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting",
+    "crafting-with-fluid"
+   ]
+  },
+  "bob-assembling-machine-5": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2.75,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 390.0,
+   "drain_kw": null,
+   "module_slots": 5,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting",
+    "crafting-with-fluid"
+   ]
+  },
+  "bob-assembling-machine-6": {
+   "type": "assembling-machine",
+   "allowed": true,
+   "flag": "modded",
+   "speed": 3.5,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 480.0,
+   "drain_kw": null,
+   "module_slots": 6,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting",
+    "crafting-with-fluid"
+   ]
+  },
+  "bob-electronics-machine-1": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 1,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 100.0,
+   "drain_kw": null,
+   "module_slots": 2,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "electronics",
+    "electronics-with-fluid"
+   ]
+  },
+  "bob-electronics-machine-2": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2.25,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 213.75,
+   "drain_kw": null,
+   "module_slots": 4,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "electronics",
+    "electronics-with-fluid"
+   ]
+  },
+  "bob-electronics-machine-3": {
+   "type": "assembling-machine",
+   "allowed": true,
+   "flag": "modded",
+   "speed": 4,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 360.0,
+   "drain_kw": null,
+   "module_slots": 6,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "electronics",
+    "electronics-with-fluid"
+   ]
+  },
+  "bob-burner-assembling-machine": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 0.25,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 60.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting"
+   ]
+  },
+  "bob-steam-assembling-machine": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 300.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "advanced-crafting",
+    "crafting",
+    "crafting-with-fluid"
+   ]
+  },
+  "bob-chemical-plant-2": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 1.75,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 260.0,
+   "drain_kw": null,
+   "module_slots": 4,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "chemistry"
+   ]
+  },
+  "bob-chemical-plant-3": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2.75,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 390.0,
+   "drain_kw": null,
+   "module_slots": 5,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "chemistry"
+   ]
+  },
+  "bob-chemical-plant-4": {
+   "type": "assembling-machine",
+   "allowed": true,
+   "flag": "modded",
+   "speed": 3.5,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 480.0,
+   "drain_kw": null,
+   "module_slots": 6,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "chemistry"
+   ]
+  },
+  "bob-electric-chemical-mixing-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 3,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 250.0,
+   "drain_kw": null,
+   "module_slots": 4,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-chemical-furnace",
+    "bob-mixing-furnace",
+    "smelting"
+   ]
+  },
+  "bob-electric-chemical-mixing-furnace-2": {
+   "type": "assembling-machine",
+   "allowed": true,
+   "flag": "modded",
+   "speed": 4,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 300.0,
+   "drain_kw": null,
+   "module_slots": 6,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-chemical-furnace",
+    "bob-mixing-furnace",
+    "smelting"
+   ]
+  },
+  "bob-fluid-mixing-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-mixing-furnace",
+    "smelting"
+   ]
+  },
+  "bob-fluid-chemical-furnace": {
+   "type": "assembling-machine",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "bob-chemical-furnace"
+   ]
+  },
+  "stone-furnace": {
+   "type": "furnace",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 1,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "smelting"
+   ]
+  },
+  "electric-furnace": {
+   "type": "furnace",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 2,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 180.0,
+   "drain_kw": null,
+   "module_slots": 2,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "smelting"
+   ]
+  },
+  "steel-furnace": {
+   "type": "furnace",
+   "allowed": false,
+   "flag": "vanilla?",
+   "speed": 2,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "smelting"
+   ]
+  },
+  "bob-electric-furnace-2": {
+   "type": "furnace",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 3,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 250.0,
+   "drain_kw": null,
+   "module_slots": 4,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "smelting"
+   ]
+  },
+  "bob-electric-furnace-3": {
+   "type": "furnace",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 4,
+   "size": [
+    3,
+    3
+   ],
+   "power_kw": 300.0,
+   "drain_kw": null,
+   "module_slots": 6,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "smelting"
+   ]
+  },
+  "bob-fluid-furnace": {
+   "type": "furnace",
+   "allowed": false,
+   "flag": "modded",
+   "speed": 2,
+   "size": [
+    2,
+    2
+   ],
+   "power_kw": 90.0,
+   "drain_kw": null,
+   "module_slots": 0,
+   "max_ingredients": null,
+   "categories_needed_supported": [
+    "smelting"
+   ]
+  }
+ },
+ "logistics": {
+  "transport-belt": {
+   "type": "transport-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.03125,
+   "items_per_s_per_lane_x2": 15.0
+  },
+  "fast-transport-belt": {
+   "type": "transport-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.0625,
+   "items_per_s_per_lane_x2": 30.0
+  },
+  "express-transport-belt": {
+   "type": "transport-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.09375,
+   "items_per_s_per_lane_x2": 45.0
+  },
+  "turbo-transport-belt": {
+   "type": "transport-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.125,
+   "items_per_s_per_lane_x2": 60.0
+  },
+  "bob-basic-transport-belt": {
+   "type": "transport-belt",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.015625,
+   "items_per_s_per_lane_x2": 7.5
+  },
+  "bob-ultimate-transport-belt": {
+   "type": "transport-belt",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.15625,
+   "items_per_s_per_lane_x2": 75.0
+  },
+  "underground-belt": {
+   "type": "underground-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.03125,
+   "items_per_s_per_lane_x2": 15.0
+  },
+  "fast-underground-belt": {
+   "type": "underground-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.0625,
+   "items_per_s_per_lane_x2": 30.0
+  },
+  "express-underground-belt": {
+   "type": "underground-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.09375,
+   "items_per_s_per_lane_x2": 45.0
+  },
+  "turbo-underground-belt": {
+   "type": "underground-belt",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.125,
+   "items_per_s_per_lane_x2": 60.0
+  },
+  "bob-basic-underground-belt": {
+   "type": "underground-belt",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.015625,
+   "items_per_s_per_lane_x2": 7.5
+  },
+  "bob-ultimate-underground-belt": {
+   "type": "underground-belt",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "speed_tiles_tick": 0.15625,
+   "items_per_s_per_lane_x2": 75.0
+  },
+  "splitter": {
+   "type": "splitter",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    1
+   ],
+   "speed_tiles_tick": 0.03125,
+   "items_per_s_per_lane_x2": 15.0
+  },
+  "fast-splitter": {
+   "type": "splitter",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    1
+   ],
+   "speed_tiles_tick": 0.0625,
+   "items_per_s_per_lane_x2": 30.0
+  },
+  "express-splitter": {
+   "type": "splitter",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    1
+   ],
+   "speed_tiles_tick": 0.09375,
+   "items_per_s_per_lane_x2": 45.0
+  },
+  "turbo-splitter": {
+   "type": "splitter",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    1
+   ],
+   "speed_tiles_tick": 0.125,
+   "items_per_s_per_lane_x2": 60.0
+  },
+  "bob-basic-splitter": {
+   "type": "splitter",
+   "flag": "modded",
+   "size": [
+    2,
+    1
+   ],
+   "speed_tiles_tick": 0.015625,
+   "items_per_s_per_lane_x2": 7.5
+  },
+  "bob-ultimate-splitter": {
+   "type": "splitter",
+   "flag": "modded",
+   "size": [
+    2,
+    1
+   ],
+   "speed_tiles_tick": 0.15625,
+   "items_per_s_per_lane_x2": 75.0
+  },
+  "inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.014000000000000002,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "fast-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.04,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "long-handed-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.02,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "burner-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.013000000000000001,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "bulk-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.04,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "creative-mod_item-source": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    0.8
+   ],
+   "insert_position": [
+    0,
+    1
+   ],
+   "stack_bonus": null,
+   "filter": 2
+  },
+  "creative-mod_duplicator": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    0.8
+   ],
+   "insert_position": [
+    0,
+    1
+   ],
+   "stack_bonus": null,
+   "filter": 1
+  },
+  "creative-mod_item-void": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    -0.9
+   ],
+   "stack_bonus": null,
+   "filter": 1
+  },
+  "creative-mod_random-item-source": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    0.8
+   ],
+   "insert_position": [
+    0,
+    1
+   ],
+   "stack_bonus": null,
+   "filter": 0
+  },
+  "ee-super-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.5,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "bob-steam-inserter": {
+   "type": "inserter",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.05,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "bob-express-inserter": {
+   "type": "inserter",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.1,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "bob-express-bulk-inserter": {
+   "type": "inserter",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.1,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -1
+   ],
+   "insert_position": [
+    0,
+    1.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "burner-long-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.013000000000000001,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "long-fast-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.04,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "long-bulk-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.04,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "long-bob-steam-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.05,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "long-bob-express-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.1,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "long-bob-express-bulk-inserter": {
+   "type": "inserter",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "rotation_speed": 0.1,
+   "power_kw": null,
+   "pickup_position": [
+    0,
+    -2
+   ],
+   "insert_position": [
+    0,
+    2.2
+   ],
+   "stack_bonus": null,
+   "filter": 5
+  },
+  "pipe": {
+   "type": "pipe",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "void-pipe": {
+   "type": "pipe",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-copper-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-steel-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-plastic-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-bronze-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-aluminium-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-brass-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-titanium-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-tungsten-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-copper-tungsten-pipe": {
+   "type": "pipe",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "4-to-4-pipe": {
+   "type": "pipe",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "duct-underground": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "fluid_capacity": 800
+  },
+  "bob-copper-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-steel-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-plastic-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-bronze-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-aluminium-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-brass-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-titanium-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-tungsten-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "bob-copper-tungsten-pipe-to-ground": {
+   "type": "pipe-to-ground",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-i-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-i-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-i-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-L-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-L-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-L-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-t-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-t-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-t-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-cross-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-cross-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "underground-cross-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-forward-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-forward-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-forward-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-left-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-left-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-left-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-reverse-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-reverse-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-reverse-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-right-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-right-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-one-right-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-perpendicular-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-perpendicular-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-perpendicular-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-parallel-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-parallel-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-parallel-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-perpendicular-secondary-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-perpendicular-secondary-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-perpendicular-secondary-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-parallel-secondary-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-parallel-secondary-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-parallel-secondary-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-FL-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-FL-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-FL-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-FR-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-FR-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-FR-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-RR-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-RR-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-RR-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-RL-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-RL-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-two-L-RL-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-forward-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-forward-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-forward-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-left-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-left-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-left-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-reverse-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-reverse-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-reverse-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-right-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-right-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-three-right-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-four-t3-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-four-t2-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "one-to-four-pipe": {
+   "type": "pipe-to-ground",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "fluid_capacity": 100
+  },
+  "small-electric-pole": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "wire_reach": 7.5,
+   "supply_area": 2.5
+  },
+  "medium-electric-pole": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    1,
+    1
+   ],
+   "wire_reach": 9,
+   "supply_area": 3.5
+  },
+  "substation": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 18,
+   "supply_area": 9
+  },
+  "big-electric-pole": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 32,
+   "supply_area": 2
+  },
+  "creative-mod_super-electric-pole": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 64,
+   "supply_area": 2
+  },
+  "creative-mod_super-substation": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 64,
+   "supply_area": 64
+  },
+  "ee-super-electric-pole": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 64,
+   "supply_area": 2
+  },
+  "ee-super-substation": {
+   "type": "electric-pole",
+   "flag": "vanilla?",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 64,
+   "supply_area": 64
+  },
+  "bob-medium-electric-pole-2": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "wire_reach": 11,
+   "supply_area": 4.5
+  },
+  "bob-medium-electric-pole-3": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "wire_reach": 13,
+   "supply_area": 5.5
+  },
+  "bob-medium-electric-pole-4": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    1,
+    1
+   ],
+   "wire_reach": 15,
+   "supply_area": 6.5
+  },
+  "bob-big-electric-pole-2": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 40,
+   "supply_area": 2
+  },
+  "bob-big-electric-pole-3": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 50,
+   "supply_area": 2
+  },
+  "bob-big-electric-pole-4": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 64,
+   "supply_area": 2
+  },
+  "bob-substation-2": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 24,
+   "supply_area": 12
+  },
+  "bob-substation-3": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 30,
+   "supply_area": 15
+  },
+  "bob-substation-4": {
+   "type": "electric-pole",
+   "flag": "modded",
+   "size": [
+    2,
+    2
+   ],
+   "wire_reach": 36,
+   "supply_area": 18
+  }
+ },
+ "warnings": []
+}

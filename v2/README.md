@@ -35,6 +35,7 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | `stage2/` | Stage 2 blocks, assembly with the factory, checks, KPI table and picture (`final_s2.*`) |
 | `handover/` | Item flows between slices (`flows.py`), splitter distributors checked by a splitter simulation (`splitsim.py`) and lane packers (`gen_handover.py`, modules in `modules/`), lane packer test harness (`pack_harness.py`) |
 | `measured/` | Measurements taken in the game (inserter and loader rates, power plant, pipe tests), the scripts that took them, and the strip floorplan of the measuring session |
+| `thread-outputs/` | Every file delivered in the v2 work thread, numbered in delivery order with its date, each with a link to its current version ([index](thread-outputs/README.md)) |
 | `token-tools/` | Small tools and rules to keep the cost of long sessions down |
 
 ## Rebuilding

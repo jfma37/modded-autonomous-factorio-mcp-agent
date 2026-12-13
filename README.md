@@ -82,6 +82,7 @@ Test inputs can also be unlimited. The results show the structure of a problem a
 | `v2/extraction/` | Stage 2 sizing | `size.py`, `lp.py` (linear program for the recipe mix), `lp.md` |
 | `v2/stage2/` | Stage 2 integration: extraction and primary processing | `gen_stage2.py`, `extract.py`, `assemble2.py`, `kpi2.py`, `final_s2.*`, [README](v2/stage2/README.md) |
 | `v2/measured/` | Measured data from the game | `measurements-v2.json` (inserter, loader, power plant and pipe tests), slice and production run results, the scripts that took them |
+| `v2/thread-outputs/` | Delivery timeline of the v2 work thread | Every delivered file as `NN_date_name`, [index](v2/thread-outputs/README.md) |
 | `v2/token-tools/` | Cost control for AI sessions | `tok.py` (token-aware file reader), `TOKEN-RULES.md`, deny-rule example |
 
 Key files in `agent/`:
