@@ -1,0 +1,4854 @@
+{
+ "copper-plate": {
+  "recipe": "copper-plate",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 691,
+  "cols": [
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   23,
+   23,
+   23,
+   23,
+   23
+  ],
+  "mode": "pairs",
+  "crafts_per_s": 863.75,
+  "crafts_needed": 862.8,
+  "bbox": [
+   190,
+   72
+  ],
+  "bbox_tiles": 13680,
+  "counts": {
+   "bob-ultimate-transport-belt": 3168,
+   "bob-electric-chemical-mixing-furnace-2": 691,
+   "fast-inserter": 1382,
+   "bob-medium-electric-pole-4": 210
+  },
+  "ports": [
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 13,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 19,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 25,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 32,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 38,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 39,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 45,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 51,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 52,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 58,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 64,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 65,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 71,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 77,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 78,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 84,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 90,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 91,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 97,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 103,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 104,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 110,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 116,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 117,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 123,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 129,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 130,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 136,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 142,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 143,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 149,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 48,
+    "rate": {
+     "copper-ore": 59.934
+    },
+    "cap": {
+     "copper-ore": 60.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 155,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 24,
+    "rate": {
+     "copper-plate": 29.967
+    },
+    "cap": {
+     "copper-plate": 30.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 156,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "copper-plate": 28.718
+    },
+    "cap": {
+     "copper-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 162,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "copper-ore": 57.437
+    },
+    "cap": {
+     "copper-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 168,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "copper-plate": 28.718
+    },
+    "cap": {
+     "copper-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 169,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "copper-plate": 28.718
+    },
+    "cap": {
+     "copper-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 175,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "copper-ore": 57.437
+    },
+    "cap": {
+     "copper-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 181,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "copper-plate": 28.718
+    },
+    "cap": {
+     "copper-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 182,
+    "y": 71,
+    "items": [
+     "copper-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "copper-plate": 28.718
+    },
+    "cap": {
+     "copper-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 188,
+    "y": 0,
+    "items": [
+     "copper-ore"
+    ],
+    "machines": 23,
+    "rate": {
+     "copper-ore": 28.718
+    },
+    "cap": {
+     "copper-ore": 28.75
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-tin-plate": {
+  "recipe": "bob-tin-plate",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 454,
+  "cols": [
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22
+  ],
+  "mode": "pairs",
+  "crafts_per_s": 567.5,
+  "crafts_needed": 567.37,
+  "bbox": [
+   130,
+   69
+  ],
+  "bbox_tiles": 8970,
+  "counts": {
+   "bob-ultimate-transport-belt": 2070,
+   "bob-electric-chemical-mixing-furnace-2": 454,
+   "fast-inserter": 908,
+   "bob-medium-electric-pole-4": 140
+  },
+  "ports": [
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 13,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 19,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 25,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 32,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 38,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 39,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 45,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 51,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 52,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 58,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 64,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 65,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 71,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 77,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 78,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 84,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-tin-ore": 57.487
+    },
+    "cap": {
+     "bob-tin-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 90,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-tin-plate": 28.743
+    },
+    "cap": {
+     "bob-tin-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 91,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-tin-plate": 27.494
+    },
+    "cap": {
+     "bob-tin-plate": 27.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 97,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 44,
+    "rate": {
+     "bob-tin-ore": 54.987
+    },
+    "cap": {
+     "bob-tin-ore": 55.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 103,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-tin-plate": 27.494
+    },
+    "cap": {
+     "bob-tin-plate": 27.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 104,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-tin-plate": 27.494
+    },
+    "cap": {
+     "bob-tin-plate": 27.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 110,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 44,
+    "rate": {
+     "bob-tin-ore": 54.987
+    },
+    "cap": {
+     "bob-tin-ore": 55.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 116,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-tin-plate": 27.494
+    },
+    "cap": {
+     "bob-tin-plate": 27.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 117,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-tin-plate": 27.494
+    },
+    "cap": {
+     "bob-tin-plate": 27.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 123,
+    "y": 0,
+    "items": [
+     "bob-tin-ore"
+    ],
+    "machines": 44,
+    "rate": {
+     "bob-tin-ore": 54.987
+    },
+    "cap": {
+     "bob-tin-ore": 55.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 129,
+    "y": 68,
+    "items": [
+     "bob-tin-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-tin-plate": 27.494
+    },
+    "cap": {
+     "bob-tin-plate": 27.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "iron-plate": {
+  "recipe": "iron-plate",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 108,
+  "cols": [
+   18,
+   18,
+   18,
+   18,
+   18,
+   18
+  ],
+  "mode": "pairs",
+  "crafts_per_s": 135.0,
+  "crafts_needed": 134.371,
+  "bbox": [
+   39,
+   54
+  ],
+  "bbox_tiles": 2106,
+  "counts": {
+   "bob-ultimate-transport-belt": 486,
+   "bob-electric-chemical-mixing-furnace-2": 108,
+   "fast-inserter": 216,
+   "bob-medium-electric-pole-4": 30
+  },
+  "ports": [
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 53,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 18,
+    "rate": {
+     "iron-plate": 22.395
+    },
+    "cap": {
+     "iron-plate": 22.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "iron-ore"
+    ],
+    "machines": 36,
+    "rate": {
+     "iron-ore": 44.79
+    },
+    "cap": {
+     "iron-ore": 45.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 53,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 18,
+    "rate": {
+     "iron-plate": 22.395
+    },
+    "cap": {
+     "iron-plate": 22.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 13,
+    "y": 53,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 18,
+    "rate": {
+     "iron-plate": 22.395
+    },
+    "cap": {
+     "iron-plate": 22.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 19,
+    "y": 0,
+    "items": [
+     "iron-ore"
+    ],
+    "machines": 36,
+    "rate": {
+     "iron-ore": 44.79
+    },
+    "cap": {
+     "iron-ore": 45.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 25,
+    "y": 53,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 18,
+    "rate": {
+     "iron-plate": 22.395
+    },
+    "cap": {
+     "iron-plate": 22.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 53,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 18,
+    "rate": {
+     "iron-plate": 22.395
+    },
+    "cap": {
+     "iron-plate": 22.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 32,
+    "y": 0,
+    "items": [
+     "iron-ore"
+    ],
+    "machines": 36,
+    "rate": {
+     "iron-ore": 44.79
+    },
+    "cap": {
+     "iron-ore": 45.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 38,
+    "y": 53,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 18,
+    "rate": {
+     "iron-plate": 22.395
+    },
+    "cap": {
+     "iron-plate": 22.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-limestone": {
+  "recipe": "bob-limestone",
+  "machine": "bob-chemical-plant-4",
+  "machines": 74,
+  "cols": [
+   19,
+   19,
+   18,
+   18
+  ],
+  "mode": "columns",
+  "crafts_per_s": 129.5,
+  "crafts_needed": 127.89,
+  "bbox": [
+   40,
+   60
+  ],
+  "bbox_tiles": 2400,
+  "counts": {
+   "bob-chemical-plant-4": 74,
+   "pipe": 264,
+   "pipe-to-ground": 148,
+   "bob-ultimate-transport-belt": 450,
+   "fast-inserter": 148,
+   "bob-ultimate-underground-belt": 8,
+   "bob-medium-electric-pole-4": 24
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "stone"
+    ],
+    "machines": 19,
+    "rate": {
+     "stone": 32.837
+    },
+    "cap": {
+     "stone": 33.25
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 18,
+    "y": 0,
+    "items": [
+     "stone"
+    ],
+    "machines": 19,
+    "rate": {
+     "stone": 32.837
+    },
+    "cap": {
+     "stone": 33.25
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 28,
+    "y": 0,
+    "items": [
+     "stone"
+    ],
+    "machines": 18,
+    "rate": {
+     "stone": 31.108
+    },
+    "cap": {
+     "stone": 31.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 38,
+    "y": 0,
+    "items": [
+     "stone"
+    ],
+    "machines": 18,
+    "rate": {
+     "stone": 31.108
+    },
+    "cap": {
+     "stone": 31.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 20,
+    "y": 59,
+    "items": [
+     "bob-carbon-dioxide"
+    ],
+    "machines": 74,
+    "rate": {
+     "bob-carbon-dioxide": 3197.25
+    },
+    "cap": {
+     "bob-carbon-dioxide": 3237.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 2,
+    "y": 59,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 19,
+    "rate": {
+     "bob-limestone": 32.837
+    },
+    "cap": {
+     "bob-limestone": 33.25
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 59,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 19,
+    "rate": {
+     "bob-limestone": 32.837
+    },
+    "cap": {
+     "bob-limestone": 33.25
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 22,
+    "y": 59,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 18,
+    "rate": {
+     "bob-limestone": 31.108
+    },
+    "cap": {
+     "bob-limestone": 31.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 32,
+    "y": 59,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 18,
+    "rate": {
+     "bob-limestone": 31.108
+    },
+    "cap": {
+     "bob-limestone": 31.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [
+   "belt bob-ultimate-transport-belt#247 dead end at (8, 57) without pickup",
+   "belt bob-ultimate-transport-belt#513 dead end at (18, 57) without pickup",
+   "belt bob-ultimate-transport-belt#766 dead end at (28, 54) without pickup",
+   "belt bob-ultimate-transport-belt#1024 dead end at (38, 54) without pickup"
+  ],
+  "fluid_errors": [],
+  "fluid_ports": 74,
+  "slot_errors": []
+ },
+ "bob-gold-plate": {
+  "recipe": "bob-gold-plate",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 68,
+  "cols": [
+   23,
+   23,
+   22
+  ],
+  "mode": "columns",
+  "crafts_per_s": 85.0,
+  "crafts_needed": 84.0,
+  "bbox": [
+   29,
+   72
+  ],
+  "bbox_tiles": 2088,
+  "counts": {
+   "bob-electric-chemical-mixing-furnace-2": 68,
+   "bob-ultimate-transport-belt": 411,
+   "fast-inserter": 136,
+   "pipe": 229,
+   "pipe-to-ground": 136,
+   "bob-ultimate-underground-belt": 6,
+   "bob-medium-electric-pole-4": 24
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": -3,
+    "items": [
+     "bob-chlorine"
+    ],
+    "machines": 68,
+    "rate": {
+     "bob-chlorine": 252.0
+    },
+    "cap": {
+     "bob-chlorine": 255.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": -3,
+    "items": [
+     "bob-gold-ore"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-gold-ore": 28.412
+    },
+    "cap": {
+     "bob-gold-ore": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 16,
+    "y": -3,
+    "items": [
+     "bob-gold-ore"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-gold-ore": 28.412
+    },
+    "cap": {
+     "bob-gold-ore": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 26,
+    "y": -3,
+    "items": [
+     "bob-gold-ore"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-gold-ore": 27.176
+    },
+    "cap": {
+     "bob-gold-ore": 27.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 68,
+    "items": [
+     "bob-gold-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-gold-plate": 28.412
+    },
+    "cap": {
+     "bob-gold-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 10,
+    "y": 68,
+    "items": [
+     "bob-gold-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-gold-plate": 28.412
+    },
+    "cap": {
+     "bob-gold-plate": 28.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 20,
+    "y": 68,
+    "items": [
+     "bob-gold-plate"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-gold-plate": 27.176
+    },
+    "cap": {
+     "bob-gold-plate": 27.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [
+   "belt bob-ultimate-transport-belt#930 dead end at (26, 66) without pickup"
+  ],
+  "fluid_errors": [],
+  "fluid_ports": 68,
+  "slot_errors": []
+ },
+ "bob-brine-electrolysis": {
+  "recipe": "bob-brine-electrolysis",
+  "machine": "bob-electrolyser-5",
+  "machines": 55,
+  "cols": [
+   19,
+   18,
+   18
+  ],
+  "mode": "columns",
+  "crafts_per_s": 128.333,
+  "crafts_needed": 127.953,
+  "bbox": [
+   33,
+   65
+  ],
+  "bbox_tiles": 2145,
+  "counts": {
+   "bob-electrolyser-5": 55,
+   "pipe": 584,
+   "pipe-to-ground": 228,
+   "bob-ultimate-transport-belt": 171,
+   "fast-inserter": 55,
+   "bob-ultimate-underground-belt": 6,
+   "bob-medium-electric-pole-4": 18
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 20,
+    "y": -3,
+    "items": [
+     "bob-brine"
+    ],
+    "machines": 55,
+    "rate": {
+     "bob-brine": 1279.53
+    },
+    "cap": {
+     "bob-brine": 1283.333
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 10,
+    "y": 61,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 55,
+    "rate": {
+     "bob-hydrogen": 1279.53
+    },
+    "cap": {
+     "bob-hydrogen": 1283.333
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 13,
+    "y": 61,
+    "items": [
+     "bob-chlorine"
+    ],
+    "machines": 55,
+    "rate": {
+     "bob-chlorine": 3198.825
+    },
+    "cap": {
+     "bob-chlorine": 3208.333
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 4,
+    "y": 61,
+    "items": [
+     "bob-sodium-hydroxide"
+    ],
+    "machines": 19,
+    "rate": {
+     "bob-sodium-hydroxide": 44.202
+    },
+    "cap": {
+     "bob-sodium-hydroxide": 44.333
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 15,
+    "y": 61,
+    "items": [
+     "bob-sodium-hydroxide"
+    ],
+    "machines": 18,
+    "rate": {
+     "bob-sodium-hydroxide": 41.876
+    },
+    "cap": {
+     "bob-sodium-hydroxide": 42.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 61,
+    "items": [
+     "bob-sodium-hydroxide"
+    ],
+    "machines": 18,
+    "rate": {
+     "bob-sodium-hydroxide": 41.876
+    },
+    "cap": {
+     "bob-sodium-hydroxide": 42.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 165,
+  "slot_errors": []
+ },
+ "bob-silver-plate": {
+  "recipe": "bob-silver-plate",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 46,
+  "cols": [
+   23,
+   23
+  ],
+  "mode": "pairs",
+  "crafts_per_s": 57.5,
+  "crafts_needed": 57.2,
+  "bbox": [
+   13,
+   69
+  ],
+  "bbox_tiles": 897,
+  "counts": {
+   "bob-ultimate-transport-belt": 207,
+   "bob-electric-chemical-mixing-furnace-2": 46,
+   "fast-inserter": 92,
+   "bob-medium-electric-pole-4": 14
+  },
+  "ports": [
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 68,
+    "items": [
+     "bob-silver-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-silver-plate": 28.6
+    },
+    "cap": {
+     "bob-silver-plate": 28.75
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-silver-ore"
+    ],
+    "machines": 46,
+    "rate": {
+     "bob-silver-ore": 57.2
+    },
+    "cap": {
+     "bob-silver-ore": 57.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 68,
+    "items": [
+     "bob-silver-plate"
+    ],
+    "machines": 23,
+    "rate": {
+     "bob-silver-plate": 28.6
+    },
+    "cap": {
+     "bob-silver-plate": 28.75
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-silicon-plate": {
+  "recipe": "bob-silicon-plate",
+  "machine": "bob-electrolyser-5",
+  "machines": 44,
+  "cols": [
+   15,
+   15,
+   14
+  ],
+  "mode": "columns",
+  "crafts_per_s": 48.125,
+  "crafts_needed": 47.145,
+  "bbox": [
+   27,
+   45
+  ],
+  "bbox_tiles": 1215,
+  "counts": {
+   "bob-electrolyser-5": 44,
+   "bob-ultimate-transport-belt": 399,
+   "fast-inserter": 88,
+   "long-fast-inserter": 44,
+   "bob-medium-electric-pole-4": 17
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-calcium-chloride",
+     "bob-quartz"
+    ],
+    "machines": 15,
+    "rate": {
+     "bob-calcium-chloride": 32.144,
+     "bob-quartz": 32.144
+    },
+    "cap": {
+     "bob-calcium-chloride": 32.812,
+     "bob-quartz": 32.812
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "machines": 15,
+    "rate": {
+     "carbon": 16.072
+    },
+    "cap": {
+     "carbon": 16.406
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 15,
+    "y": 0,
+    "items": [
+     "bob-calcium-chloride",
+     "bob-quartz"
+    ],
+    "machines": 15,
+    "rate": {
+     "bob-calcium-chloride": 32.144,
+     "bob-quartz": 32.144
+    },
+    "cap": {
+     "bob-calcium-chloride": 32.812,
+     "bob-quartz": 32.812
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 16,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "machines": 15,
+    "rate": {
+     "carbon": 16.072
+    },
+    "cap": {
+     "carbon": 16.406
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 24,
+    "y": 0,
+    "items": [
+     "bob-calcium-chloride",
+     "bob-quartz"
+    ],
+    "machines": 14,
+    "rate": {
+     "bob-calcium-chloride": 30.001,
+     "bob-quartz": 30.001
+    },
+    "cap": {
+     "bob-calcium-chloride": 30.625,
+     "bob-quartz": 30.625
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 25,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "machines": 14,
+    "rate": {
+     "carbon": 15.001
+    },
+    "cap": {
+     "carbon": 15.312
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 44,
+    "items": [
+     "bob-silicon-plate"
+    ],
+    "machines": 15,
+    "rate": {
+     "bob-silicon-plate": 32.144
+    },
+    "cap": {
+     "bob-silicon-plate": 32.812
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 9,
+    "y": 44,
+    "items": [
+     "bob-silicon-plate"
+    ],
+    "machines": 15,
+    "rate": {
+     "bob-silicon-plate": 32.144
+    },
+    "cap": {
+     "bob-silicon-plate": 32.812
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 18,
+    "y": 44,
+    "items": [
+     "bob-silicon-plate"
+    ],
+    "machines": 14,
+    "rate": {
+     "bob-silicon-plate": 30.001
+    },
+    "cap": {
+     "bob-silicon-plate": 30.625
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [
+   "belt bob-ultimate-transport-belt#502 dead end at (24, 42) without pickup"
+  ],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-hydrogen-chloride": {
+  "recipe": "bob-hydrogen-chloride",
+  "machine": "bob-chemical-plant-4",
+  "machines": 42,
+  "cols": [
+   21,
+   21
+  ],
+  "mode": "columns",
+  "crafts_per_s": 147.0,
+  "crafts_needed": 144.522,
+  "bbox": [
+   19,
+   71
+  ],
+  "bbox_tiles": 1349,
+  "counts": {
+   "bob-chemical-plant-4": 42,
+   "pipe": 417,
+   "pipe-to-ground": 174,
+   "bob-medium-electric-pole-4": 12
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 11,
+    "y": -5,
+    "items": [
+     "bob-chlorine"
+    ],
+    "machines": 42,
+    "rate": {
+     "bob-chlorine": 1806.525
+    },
+    "cap": {
+     "bob-chlorine": 1837.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": -5,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 42,
+    "rate": {
+     "bob-hydrogen": 1445.22
+    },
+    "cap": {
+     "bob-hydrogen": 1470.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 10,
+    "y": 65,
+    "items": [
+     "bob-hydrogen-chloride"
+    ],
+    "machines": 42,
+    "rate": {
+     "bob-hydrogen-chloride": 3613.05
+    },
+    "cap": {
+     "bob-hydrogen-chloride": 3675.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 126,
+  "slot_errors": []
+ },
+ "bob-calcium-chloride": {
+  "recipe": "bob-calcium-chloride",
+  "machine": "bob-chemical-plant-4",
+  "machines": 37,
+  "cols": [
+   13,
+   12,
+   12
+  ],
+  "mode": "columns",
+  "crafts_per_s": 129.5,
+  "crafts_needed": 127.89,
+  "bbox": [
+   36,
+   45
+  ],
+  "bbox_tiles": 1620,
+  "counts": {
+   "bob-chemical-plant-4": 37,
+   "pipe": 286,
+   "pipe-to-ground": 148,
+   "bob-ultimate-transport-belt": 228,
+   "fast-inserter": 74,
+   "bob-ultimate-underground-belt": 12,
+   "bob-medium-electric-pole-4": 16
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 22,
+    "y": -3,
+    "items": [
+     "bob-hydrogen-chloride"
+    ],
+    "machines": 37,
+    "rate": {
+     "bob-hydrogen-chloride": 3197.25
+    },
+    "cap": {
+     "bob-hydrogen-chloride": 3237.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 8,
+    "y": -3,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 13,
+    "rate": {
+     "bob-limestone": 44.934
+    },
+    "cap": {
+     "bob-limestone": 45.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 20,
+    "y": -3,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 12,
+    "rate": {
+     "bob-limestone": 41.478
+    },
+    "cap": {
+     "bob-limestone": 42.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 32,
+    "y": -3,
+    "items": [
+     "bob-limestone"
+    ],
+    "machines": 12,
+    "rate": {
+     "bob-limestone": 41.478
+    },
+    "cap": {
+     "bob-limestone": 42.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 12,
+    "y": 41,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 37,
+    "rate": {
+     "bob-hydrogen": 1278.9
+    },
+    "cap": {
+     "bob-hydrogen": 1295.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 2,
+    "y": 41,
+    "items": [
+     "bob-calcium-chloride"
+    ],
+    "machines": 13,
+    "rate": {
+     "bob-calcium-chloride": 44.934
+    },
+    "cap": {
+     "bob-calcium-chloride": 45.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 14,
+    "y": 41,
+    "items": [
+     "bob-calcium-chloride"
+    ],
+    "machines": 12,
+    "rate": {
+     "bob-calcium-chloride": 41.478
+    },
+    "cap": {
+     "bob-calcium-chloride": 42.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 26,
+    "y": 41,
+    "items": [
+     "bob-calcium-chloride"
+    ],
+    "machines": 12,
+    "rate": {
+     "bob-calcium-chloride": 41.478
+    },
+    "cap": {
+     "bob-calcium-chloride": 42.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 74,
+  "slot_errors": []
+ },
+ "advanced-oil-processing": {
+  "recipe": "advanced-oil-processing",
+  "machine": "bob-oil-refinery-4",
+  "machines": 35,
+  "cols": [
+   12,
+   12,
+   11
+  ],
+  "mode": "columns",
+  "crafts_per_s": 24.5,
+  "crafts_needed": 24.374,
+  "bbox": [
+   53,
+   72
+  ],
+  "bbox_tiles": 3816,
+  "counts": {
+   "bob-oil-refinery-4": 35,
+   "pipe": 1083,
+   "pipe-to-ground": 374,
+   "bob-medium-electric-pole-4": 20
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 17,
+    "y": -5,
+    "items": [
+     "crude-oil"
+    ],
+    "machines": 35,
+    "rate": {
+     "crude-oil": 2437.361
+    },
+    "cap": {
+     "crude-oil": 2450.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 20,
+    "y": -5,
+    "items": [
+     "water"
+    ],
+    "machines": 35,
+    "rate": {
+     "water": 1218.681
+    },
+    "cap": {
+     "water": 1225.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 29,
+    "y": 66,
+    "items": [
+     "heavy-oil"
+    ],
+    "machines": 35,
+    "rate": {
+     "heavy-oil": 609.34
+    },
+    "cap": {
+     "heavy-oil": 612.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 31,
+    "y": 66,
+    "items": [
+     "light-oil"
+    ],
+    "machines": 35,
+    "rate": {
+     "light-oil": 1096.812
+    },
+    "cap": {
+     "light-oil": 1102.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 34,
+    "y": 66,
+    "items": [
+     "bob-sour-gas"
+    ],
+    "machines": 35,
+    "rate": {
+     "bob-sour-gas": 1340.549
+    },
+    "cap": {
+     "bob-sour-gas": 1347.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 175,
+  "slot_errors": []
+ },
+ "bob-alumina": {
+  "recipe": "bob-alumina",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 34,
+  "cols": [
+   17,
+   17
+  ],
+  "mode": "pairs",
+  "crafts_per_s": 68.0,
+  "crafts_needed": 67.2,
+  "bbox": [
+   13,
+   51
+  ],
+  "bbox_tiles": 663,
+  "counts": {
+   "bob-ultimate-transport-belt": 153,
+   "bob-electric-chemical-mixing-furnace-2": 34,
+   "fast-inserter": 68,
+   "bob-medium-electric-pole-4": 10
+  },
+  "ports": [
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 50,
+    "items": [
+     "bob-alumina"
+    ],
+    "machines": 17,
+    "rate": {
+     "bob-alumina": 33.6
+    },
+    "cap": {
+     "bob-alumina": 34.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-sodium-hydroxide",
+     "bob-bauxite-ore"
+    ],
+    "machines": 34,
+    "rate": {
+     "bob-sodium-hydroxide": 67.2,
+     "bob-bauxite-ore": 67.2
+    },
+    "cap": {
+     "bob-sodium-hydroxide": 68.0,
+     "bob-bauxite-ore": 68.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 12,
+    "y": 50,
+    "items": [
+     "bob-alumina"
+    ],
+    "machines": 17,
+    "rate": {
+     "bob-alumina": 33.6
+    },
+    "cap": {
+     "bob-alumina": 34.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-aluminium-plate": {
+  "recipe": "bob-aluminium-plate",
+  "machine": "bob-electrolyser-5",
+  "machines": 31,
+  "cols": [
+   16,
+   15
+  ],
+  "mode": "columns",
+  "crafts_per_s": 33.906,
+  "crafts_needed": 33.6,
+  "bbox": [
+   16,
+   48
+  ],
+  "bbox_tiles": 768,
+  "counts": {
+   "bob-electrolyser-5": 31,
+   "bob-ultimate-transport-belt": 189,
+   "fast-inserter": 93,
+   "bob-medium-electric-pole-4": 10
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-alumina",
+     "carbon"
+    ],
+    "machines": 16,
+    "rate": {
+     "bob-alumina": 34.684,
+     "carbon": 17.342
+    },
+    "cap": {
+     "bob-alumina": 35.0,
+     "carbon": 17.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 14,
+    "y": 0,
+    "items": [
+     "bob-alumina",
+     "carbon"
+    ],
+    "machines": 15,
+    "rate": {
+     "bob-alumina": 32.516,
+     "carbon": 16.258
+    },
+    "cap": {
+     "bob-alumina": 32.812,
+     "carbon": 16.406
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 47,
+    "items": [
+     "bob-aluminium-plate"
+    ],
+    "machines": 16,
+    "rate": {
+     "bob-aluminium-plate": 34.684
+    },
+    "cap": {
+     "bob-aluminium-plate": 35.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 8,
+    "y": 47,
+    "items": [
+     "bob-aluminium-plate"
+    ],
+    "machines": 15,
+    "rate": {
+     "bob-aluminium-plate": 32.516
+    },
+    "cap": {
+     "bob-aluminium-plate": 32.812
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-water-electrolysis": {
+  "recipe": "bob-water-electrolysis",
+  "machine": "bob-electrolyser-5",
+  "machines": 26,
+  "cols": [
+   13,
+   13
+  ],
+  "mode": "columns",
+  "crafts_per_s": 45.5,
+  "crafts_needed": 44.793,
+  "bbox": [
+   20,
+   47
+  ],
+  "bbox_tiles": 940,
+  "counts": {
+   "bob-electrolyser-5": 26,
+   "pipe": 273,
+   "pipe-to-ground": 110,
+   "bob-medium-electric-pole-4": 8
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": -3,
+    "items": [
+     "bob-pure-water"
+    ],
+    "machines": 26,
+    "rate": {
+     "bob-pure-water": 447.928
+    },
+    "cap": {
+     "bob-pure-water": 455.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 5,
+    "y": 43,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 26,
+    "rate": {
+     "bob-oxygen": 559.91
+    },
+    "cap": {
+     "bob-oxygen": 568.75
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 12,
+    "y": 43,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 26,
+    "rate": {
+     "bob-hydrogen": 895.857
+    },
+    "cap": {
+     "bob-hydrogen": 910.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 78,
+  "slot_errors": []
+ },
+ "light-oil-cracking": {
+  "recipe": "light-oil-cracking",
+  "machine": "bob-chemical-plant-4",
+  "machines": 26,
+  "cols": [
+   13,
+   13
+  ],
+  "mode": "columns",
+  "crafts_per_s": 45.5,
+  "crafts_needed": 43.763,
+  "bbox": [
+   19,
+   47
+  ],
+  "bbox_tiles": 893,
+  "counts": {
+   "bob-chemical-plant-4": 26,
+   "pipe": 273,
+   "pipe-to-ground": 110,
+   "bob-medium-electric-pole-4": 8
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 11,
+    "y": -5,
+    "items": [
+     "water"
+    ],
+    "machines": 26,
+    "rate": {
+     "water": 1312.886
+    },
+    "cap": {
+     "water": 1365.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": -5,
+    "items": [
+     "light-oil"
+    ],
+    "machines": 26,
+    "rate": {
+     "light-oil": 1312.886
+    },
+    "cap": {
+     "light-oil": 1365.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 10,
+    "y": 41,
+    "items": [
+     "petroleum-gas"
+    ],
+    "machines": 26,
+    "rate": {
+     "petroleum-gas": 875.257
+    },
+    "cap": {
+     "petroleum-gas": 910.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 78,
+  "slot_errors": []
+ },
+ "carbon": {
+  "recipe": "carbon",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 25,
+  "cols": [
+   13,
+   12
+  ],
+  "mode": "columns",
+  "crafts_per_s": 50.0,
+  "crafts_needed": 48.773,
+  "bbox": [
+   19,
+   42
+  ],
+  "bbox_tiles": 798,
+  "counts": {
+   "bob-electric-chemical-mixing-furnace-2": 25,
+   "bob-ultimate-transport-belt": 153,
+   "fast-inserter": 50,
+   "pipe": 89,
+   "pipe-to-ground": 50,
+   "bob-ultimate-underground-belt": 4,
+   "bob-medium-electric-pole-4": 10
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 18,
+    "y": -3,
+    "items": [
+     "water"
+    ],
+    "machines": 25,
+    "rate": {
+     "water": 243.863
+    },
+    "cap": {
+     "water": 250.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": -3,
+    "items": [
+     "coal"
+    ],
+    "machines": 13,
+    "rate": {
+     "coal": 25.362
+    },
+    "cap": {
+     "coal": 26.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 16,
+    "y": -3,
+    "items": [
+     "coal"
+    ],
+    "machines": 12,
+    "rate": {
+     "coal": 23.411
+    },
+    "cap": {
+     "coal": 24.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 38,
+    "items": [
+     "carbon"
+    ],
+    "machines": 13,
+    "rate": {
+     "carbon": 50.723
+    },
+    "cap": {
+     "carbon": 52.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 10,
+    "y": 38,
+    "items": [
+     "carbon"
+    ],
+    "machines": 12,
+    "rate": {
+     "carbon": 46.822
+    },
+    "cap": {
+     "carbon": 48.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [
+   "belt bob-ultimate-transport-belt#338 dead end at (16, 36) without pickup"
+  ],
+  "fluid_errors": [],
+  "fluid_ports": 25,
+  "slot_errors": []
+ },
+ "void-steam": {
+  "recipe": "void-steam",
+  "machine": "bob-void-pump",
+  "machines": 25,
+  "cols": [
+   25
+  ],
+  "mode": "columns",
+  "crafts_per_s": 125.0,
+  "crafts_needed": 121.506,
+  "bbox": [
+   3,
+   25
+  ],
+  "bbox_tiles": 75,
+  "counts": {
+   "bob-void-pump": 25,
+   "pipe": 25,
+   "bob-medium-electric-pole-4": 3
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "steam"
+    ],
+    "machines": 25,
+    "rate": {
+     "steam": 1215.06
+    },
+    "cap": {
+     "steam": 1250.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 25,
+  "slot_errors": []
+ },
+ "void-bob-carbon-dioxide": {
+  "recipe": "void-bob-carbon-dioxide",
+  "machine": "bob-void-pump",
+  "machines": 24,
+  "cols": [
+   24
+  ],
+  "mode": "columns",
+  "crafts_per_s": 120.0,
+  "crafts_needed": 117.086,
+  "bbox": [
+   3,
+   24
+  ],
+  "bbox_tiles": 72,
+  "counts": {
+   "bob-void-pump": 24,
+   "pipe": 24,
+   "bob-medium-electric-pole-4": 3
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "bob-carbon-dioxide"
+    ],
+    "machines": 24,
+    "rate": {
+     "bob-carbon-dioxide": 2927.159
+    },
+    "cap": {
+     "bob-carbon-dioxide": 3000.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 24,
+  "slot_errors": []
+ },
+ "bob-petroleum-gas-sweetening": {
+  "recipe": "bob-petroleum-gas-sweetening",
+  "machine": "bob-chemical-plant-4",
+  "machines": 22,
+  "cols": [
+   22
+  ],
+  "mode": "columns",
+  "crafts_per_s": 77.0,
+  "crafts_needed": 73.78,
+  "bbox": [
+   10,
+   66
+  ],
+  "bbox_tiles": 660,
+  "counts": {
+   "bob-chemical-plant-4": 22,
+   "pipe": 198,
+   "pipe-to-ground": 88,
+   "bob-medium-electric-pole-4": 6
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-sour-gas"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-sour-gas": 1475.594
+    },
+    "cap": {
+     "bob-sour-gas": 1540.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 2,
+    "y": 65,
+    "items": [
+     "petroleum-gas"
+    ],
+    "machines": 22,
+    "rate": {
+     "petroleum-gas": 1475.594
+    },
+    "cap": {
+     "petroleum-gas": 1540.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 65,
+    "items": [
+     "bob-hydrogen-sulfide"
+    ],
+    "machines": 22,
+    "rate": {
+     "bob-hydrogen-sulfide": 1106.696
+    },
+    "cap": {
+     "bob-hydrogen-sulfide": 1155.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 66,
+  "slot_errors": []
+ },
+ "void-bob-hydrogen": {
+  "recipe": "void-bob-hydrogen",
+  "machine": "bob-void-pump",
+  "machines": 20,
+  "cols": [
+   20
+  ],
+  "mode": "columns",
+  "crafts_per_s": 100.0,
+  "crafts_needed": 98.773,
+  "bbox": [
+   3,
+   20
+  ],
+  "bbox_tiles": 60,
+  "counts": {
+   "bob-void-pump": 20,
+   "pipe": 20,
+   "bob-medium-electric-pole-4": 2
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 20,
+    "rate": {
+     "bob-hydrogen": 1975.467
+    },
+    "cap": {
+     "bob-hydrogen": 2000.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 20,
+  "slot_errors": []
+ },
+ "bob-brine": {
+  "recipe": "bob-brine",
+  "machine": "bob-chemical-plant-4",
+  "machines": 19,
+  "cols": [
+   10,
+   9
+  ],
+  "mode": "columns",
+  "crafts_per_s": 133.0,
+  "crafts_needed": 127.953,
+  "bbox": [
+   18,
+   36
+  ],
+  "bbox_tiles": 648,
+  "counts": {
+   "bob-chemical-plant-4": 19,
+   "pipe": 143,
+   "pipe-to-ground": 38,
+   "bob-ultimate-transport-belt": 57,
+   "fast-inserter": 19,
+   "bob-ultimate-underground-belt": 4,
+   "bob-medium-electric-pole-4": 7
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 16,
+    "y": -3,
+    "items": [
+     "bob-pure-water"
+    ],
+    "machines": 19,
+    "rate": {
+     "bob-pure-water": 1279.53
+    },
+    "cap": {
+     "bob-pure-water": 1330.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 5,
+    "y": -3,
+    "items": [
+     "bob-salt"
+    ],
+    "machines": 10,
+    "rate": {
+     "bob-salt": 67.344
+    },
+    "cap": {
+     "bob-salt": 70.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 14,
+    "y": -3,
+    "items": [
+     "bob-salt"
+    ],
+    "machines": 9,
+    "rate": {
+     "bob-salt": 60.609
+    },
+    "cap": {
+     "bob-salt": 63.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 9,
+    "y": 32,
+    "items": [
+     "bob-brine"
+    ],
+    "machines": 19,
+    "rate": {
+     "bob-brine": 1279.53
+    },
+    "cap": {
+     "bob-brine": 1330.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 38,
+  "slot_errors": []
+ },
+ "bob-salt": {
+  "recipe": "bob-salt",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 16,
+  "cols": [
+   6,
+   5,
+   5
+  ],
+  "mode": "columns",
+  "crafts_per_s": 128.0,
+  "crafts_needed": 127.953,
+  "bbox": [
+   20,
+   21
+  ],
+  "bbox_tiles": 420,
+  "counts": {
+   "bob-electric-chemical-mixing-furnace-2": 16,
+   "bob-ultimate-transport-belt": 54,
+   "fast-inserter": 16,
+   "pipe": 67,
+   "bob-medium-electric-pole-4": 6
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 12,
+    "y": -3,
+    "items": [
+     "water"
+    ],
+    "machines": 16,
+    "rate": {
+     "water": 3198.825
+    },
+    "cap": {
+     "water": 3200.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 17,
+    "items": [
+     "bob-salt"
+    ],
+    "machines": 6,
+    "rate": {
+     "bob-salt": 47.982
+    },
+    "cap": {
+     "bob-salt": 48.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 7,
+    "y": 17,
+    "items": [
+     "bob-salt"
+    ],
+    "machines": 5,
+    "rate": {
+     "bob-salt": 39.985
+    },
+    "cap": {
+     "bob-salt": 40.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 14,
+    "y": 17,
+    "items": [
+     "bob-salt"
+    ],
+    "machines": 5,
+    "rate": {
+     "bob-salt": 39.985
+    },
+    "cap": {
+     "bob-salt": 40.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 16,
+  "slot_errors": []
+ },
+ "bob-titanium-plate": {
+  "recipe": "bob-titanium-plate",
+  "machine": "bob-electrolyser-5",
+  "machines": 16,
+  "cols": [
+   16
+  ],
+  "mode": "columns",
+  "crafts_per_s": 17.5,
+  "crafts_needed": 16.8,
+  "bbox": [
+   9,
+   48
+  ],
+  "bbox_tiles": 432,
+  "counts": {
+   "bob-electrolyser-5": 16,
+   "bob-ultimate-transport-belt": 144,
+   "fast-inserter": 32,
+   "long-fast-inserter": 16,
+   "bob-medium-electric-pole-4": 7
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-calcium-chloride",
+     "bob-rutile-ore"
+    ],
+    "machines": 16,
+    "rate": {
+     "bob-calcium-chloride": 33.6,
+     "bob-rutile-ore": 33.6
+    },
+    "cap": {
+     "bob-calcium-chloride": 35.0,
+     "bob-rutile-ore": 35.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "carbon"
+    ],
+    "machines": 16,
+    "rate": {
+     "carbon": 16.8
+    },
+    "cap": {
+     "carbon": 17.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 47,
+    "items": [
+     "bob-titanium-plate"
+    ],
+    "machines": 16,
+    "rate": {
+     "bob-titanium-plate": 33.6
+    },
+    "cap": {
+     "bob-titanium-plate": 35.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 0,
+  "slot_errors": []
+ },
+ "bob-ferric-chloride-solution": {
+  "recipe": "bob-ferric-chloride-solution",
+  "machine": "bob-chemical-plant-4",
+  "machines": 10,
+  "cols": [
+   10
+  ],
+  "mode": "columns",
+  "crafts_per_s": 14.0,
+  "crafts_needed": 13.86,
+  "bbox": [
+   9,
+   30
+  ],
+  "bbox_tiles": 270,
+  "counts": {
+   "bob-chemical-plant-4": 10,
+   "pipe": 60,
+   "pipe-to-ground": 20,
+   "bob-ultimate-transport-belt": 30,
+   "fast-inserter": 10,
+   "bob-medium-electric-pole-4": 3
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "bob-hydrogen-chloride"
+    ],
+    "machines": 10,
+    "rate": {
+     "bob-hydrogen-chloride": 415.8
+    },
+    "cap": {
+     "bob-hydrogen-chloride": 420.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 5,
+    "y": 0,
+    "items": [
+     "iron-ore"
+    ],
+    "machines": 10,
+    "rate": {
+     "iron-ore": 13.86
+    },
+    "cap": {
+     "iron-ore": 14.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 29,
+    "items": [
+     "bob-ferric-chloride-solution"
+    ],
+    "machines": 10,
+    "rate": {
+     "bob-ferric-chloride-solution": 693.0
+    },
+    "cap": {
+     "bob-ferric-chloride-solution": 700.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 20,
+  "slot_errors": []
+ },
+ "bob-pure-water": {
+  "recipe": "bob-pure-water",
+  "machine": "bob-distillery-5",
+  "machines": 10,
+  "cols": [
+   10
+  ],
+  "mode": "columns",
+  "crafts_per_s": 17.5,
+  "crafts_needed": 17.212,
+  "bbox": [
+   5,
+   20
+  ],
+  "bbox_tiles": 100,
+  "counts": {
+   "bob-distillery-5": 10,
+   "pipe": 40,
+   "bob-medium-electric-pole-4": 2
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "water"
+    ],
+    "machines": 10,
+    "rate": {
+     "water": 1721.158
+    },
+    "cap": {
+     "water": 1750.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 3,
+    "y": 19,
+    "items": [
+     "bob-pure-water"
+    ],
+    "machines": 10,
+    "rate": {
+     "bob-pure-water": 1721.158
+    },
+    "cap": {
+     "bob-pure-water": 1750.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 20,
+  "slot_errors": []
+ },
+ "bob-carbon-dioxide-oil-processing": {
+  "recipe": "bob-carbon-dioxide-oil-processing",
+  "machine": "bob-oil-refinery-4",
+  "machines": 8,
+  "cols": [
+   8
+  ],
+  "mode": "columns",
+  "crafts_per_s": 5.6,
+  "crafts_needed": 5.402,
+  "bbox": [
+   17,
+   40
+  ],
+  "bbox_tiles": 680,
+  "counts": {
+   "bob-oil-refinery-4": 8,
+   "pipe": 200,
+   "pipe-to-ground": 80,
+   "bob-medium-electric-pole-4": 4
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 2,
+    "y": 0,
+    "items": [
+     "bob-carbon-dioxide"
+    ],
+    "machines": 8,
+    "rate": {
+     "bob-carbon-dioxide": 270.091
+    },
+    "cap": {
+     "bob-carbon-dioxide": 280.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 0,
+    "y": 0,
+    "items": [
+     "crude-oil"
+    ],
+    "machines": 8,
+    "rate": {
+     "crude-oil": 540.183
+    },
+    "cap": {
+     "crude-oil": 560.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 12,
+    "y": 39,
+    "items": [
+     "heavy-oil"
+    ],
+    "machines": 8,
+    "rate": {
+     "heavy-oil": 324.11
+    },
+    "cap": {
+     "heavy-oil": 336.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 14,
+    "y": 39,
+    "items": [
+     "light-oil"
+    ],
+    "machines": 8,
+    "rate": {
+     "light-oil": 216.073
+    },
+    "cap": {
+     "light-oil": 224.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 16,
+    "y": 39,
+    "items": [
+     "bob-sour-gas"
+    ],
+    "machines": 8,
+    "rate": {
+     "bob-sour-gas": 135.046
+    },
+    "cap": {
+     "bob-sour-gas": 140.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 40,
+  "slot_errors": []
+ },
+ "sulfuric-acid": {
+  "recipe": "sulfuric-acid",
+  "machine": "bob-chemical-plant-4",
+  "machines": 7,
+  "cols": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 24.5,
+  "crafts_needed": 23.071,
+  "bbox": [
+   35,
+   12
+  ],
+  "bbox_tiles": 420,
+  "counts": {
+   "bob-chemical-plant-4": 7,
+   "pipe": 111,
+   "pipe-to-ground": 14,
+   "bob-ultimate-transport-belt": 21,
+   "bob-express-inserter": 14,
+   "bob-ultimate-underground-belt": 8,
+   "bob-medium-electric-pole-4": 6
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 25,
+    "y": -3,
+    "items": [
+     "water"
+    ],
+    "machines": 7,
+    "rate": {
+     "water": 2307.06
+    },
+    "cap": {
+     "water": 2450.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 5,
+    "y": -3,
+    "items": [
+     "sulfur",
+     "iron-plate"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfur": 32.958,
+     "iron-plate": 6.592
+    },
+    "cap": {
+     "sulfur": 35.0,
+     "iron-plate": 7.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 14,
+    "y": -3,
+    "items": [
+     "sulfur",
+     "iron-plate"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfur": 32.958,
+     "iron-plate": 6.592
+    },
+    "cap": {
+     "sulfur": 35.0,
+     "iron-plate": 7.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 23,
+    "y": -3,
+    "items": [
+     "sulfur",
+     "iron-plate"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfur": 32.958,
+     "iron-plate": 6.592
+    },
+    "cap": {
+     "sulfur": 35.0,
+     "iron-plate": 7.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 32,
+    "y": -3,
+    "items": [
+     "sulfur",
+     "iron-plate"
+    ],
+    "machines": 1,
+    "rate": {
+     "sulfur": 16.479,
+     "iron-plate": 3.296
+    },
+    "cap": {
+     "sulfur": 17.5,
+     "iron-plate": 3.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 18,
+    "y": 8,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "machines": 7,
+    "rate": {
+     "sulfuric-acid": 1153.53
+    },
+    "cap": {
+     "sulfuric-acid": 1225.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 14,
+  "slot_errors": []
+ },
+ "bob-sulfur-3": {
+  "recipe": "bob-sulfur-3",
+  "machine": "bob-chemical-plant-4",
+  "machines": 7,
+  "cols": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 24.5,
+  "crafts_needed": 22.134,
+  "bbox": [
+   43,
+   11
+  ],
+  "bbox_tiles": 473,
+  "counts": {
+   "bob-chemical-plant-4": 7,
+   "bob-ultimate-transport-belt": 24,
+   "bob-express-inserter": 7,
+   "pipe": 115,
+   "pipe-to-ground": 38,
+   "bob-medium-electric-pole-4": 4
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 23,
+    "y": -5,
+    "items": [
+     "bob-hydrogen-sulfide"
+    ],
+    "machines": 7,
+    "rate": {
+     "bob-hydrogen-sulfide": 1106.696
+    },
+    "cap": {
+     "bob-hydrogen-sulfide": 1225.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 31,
+    "y": -5,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 7,
+    "rate": {
+     "bob-oxygen": 553.348
+    },
+    "cap": {
+     "bob-oxygen": 612.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 5,
+    "items": [
+     "sulfur"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfur": 31.62
+    },
+    "cap": {
+     "sulfur": 35.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 11,
+    "y": 5,
+    "items": [
+     "sulfur"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfur": 31.62
+    },
+    "cap": {
+     "sulfur": 35.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 22,
+    "y": 5,
+    "items": [
+     "sulfur"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfur": 31.62
+    },
+    "cap": {
+     "sulfur": 35.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 33,
+    "y": 5,
+    "items": [
+     "sulfur"
+    ],
+    "machines": 1,
+    "rate": {
+     "sulfur": 15.81
+    },
+    "cap": {
+     "sulfur": 17.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 14,
+  "slot_errors": []
+ },
+ "bob-nitrogen": {
+  "recipe": "bob-nitrogen",
+  "machine": "bob-chemical-plant-4",
+  "machines": 3,
+  "cols": [
+   3
+  ],
+  "mode": "columns",
+  "crafts_per_s": 10.5,
+  "crafts_needed": 9.713,
+  "bbox": [
+   9,
+   9
+  ],
+  "bbox_tiles": 81,
+  "counts": {
+   "bob-chemical-plant-4": 3,
+   "pipe": 27,
+   "pipe-to-ground": 12,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-liquid-air"
+    ],
+    "machines": 3,
+    "rate": {
+     "bob-liquid-air": 242.812
+    },
+    "cap": {
+     "bob-liquid-air": 262.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 2,
+    "y": 8,
+    "items": [
+     "bob-nitrogen"
+    ],
+    "machines": 3,
+    "rate": {
+     "bob-nitrogen": 194.25
+    },
+    "cap": {
+     "bob-nitrogen": 210.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 8,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 3,
+    "rate": {
+     "bob-oxygen": 48.562
+    },
+    "cap": {
+     "bob-oxygen": 52.5
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 9,
+  "slot_errors": []
+ },
+ "bob-sodium-hydroxide-sink": {
+  "recipe": "bob-sodium-hydroxide-sink",
+  "machine": "bob-chemical-plant-4",
+  "machines": 2,
+  "cols": [
+   2
+  ],
+  "mode": "columns",
+  "crafts_per_s": 70.0,
+  "crafts_needed": 60.753,
+  "bbox": [
+   12,
+   6
+  ],
+  "bbox_tiles": 72,
+  "counts": {
+   "bob-chemical-plant-4": 2,
+   "pipe": 18,
+   "pipe-to-ground": 12,
+   "bob-ultimate-transport-belt": 6,
+   "bob-express-inserter": 4,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 2,
+    "y": 0,
+    "items": [
+     "bob-sodium-hydroxide"
+    ],
+    "machines": 2,
+    "rate": {
+     "bob-sodium-hydroxide": 60.753
+    },
+    "cap": {
+     "bob-sodium-hydroxide": 70.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 9,
+    "y": 0,
+    "items": [
+     "sulfuric-acid"
+    ],
+    "machines": 2,
+    "rate": {
+     "sulfuric-acid": 607.53
+    },
+    "cap": {
+     "sulfuric-acid": 700.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 11,
+    "y": 0,
+    "items": [
+     "water"
+    ],
+    "machines": 2,
+    "rate": {
+     "water": 303.765
+    },
+    "cap": {
+     "water": 350.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 5,
+    "items": [
+     "steam"
+    ],
+    "machines": 2,
+    "rate": {
+     "steam": 1215.06
+    },
+    "cap": {
+     "steam": 1400.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 6,
+  "slot_errors": []
+ },
+ "steel-plate": {
+  "recipe": "steel-plate",
+  "machine": "bob-electric-chemical-mixing-furnace-2",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 1.25,
+  "crafts_needed": 1.05,
+  "bbox": [
+   9,
+   3
+  ],
+  "bbox_tiles": 27,
+  "counts": {
+   "bob-electric-chemical-mixing-furnace-2": 1,
+   "bob-ultimate-transport-belt": 6,
+   "fast-inserter": 2,
+   "pipe": 3,
+   "pipe-to-ground": 2,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-oxygen": 10.5
+    },
+    "cap": {
+     "bob-oxygen": 12.5
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "iron-plate"
+    ],
+    "machines": 1,
+    "rate": {
+     "iron-plate": 2.1
+    },
+    "cap": {
+     "iron-plate": 2.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "steel-plate"
+    ],
+    "machines": 1,
+    "rate": {
+     "steel-plate": 1.05
+    },
+    "cap": {
+     "steel-plate": 1.25
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 1,
+  "slot_errors": []
+ },
+ "sulfur": {
+  "recipe": "sulfur",
+  "machine": "bob-chemical-plant-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 3.5,
+  "crafts_needed": 2.342,
+  "bbox": [
+   10,
+   3
+  ],
+  "bbox_tiles": 30,
+  "counts": {
+   "bob-chemical-plant-4": 1,
+   "bob-ultimate-transport-belt": 3,
+   "fast-inserter": 1,
+   "pipe": 6,
+   "pipe-to-ground": 4,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "water"
+    ],
+    "machines": 1,
+    "rate": {
+     "water": 70.251
+    },
+    "cap": {
+     "water": 105.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 9,
+    "y": 0,
+    "items": [
+     "petroleum-gas"
+    ],
+    "machines": 1,
+    "rate": {
+     "petroleum-gas": 70.251
+    },
+    "cap": {
+     "petroleum-gas": 105.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "belt",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "sulfur"
+    ],
+    "machines": 1,
+    "rate": {
+     "sulfur": 4.683
+    },
+    "cap": {
+     "sulfur": 7.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 2,
+  "slot_errors": []
+ },
+ "bob-liquid-air": {
+  "recipe": "bob-liquid-air",
+  "machine": "bob-air-pump-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 5.0,
+  "crafts_needed": 2.428,
+  "bbox": [
+   4,
+   2
+  ],
+  "bbox_tiles": 8,
+  "counts": {
+   "bob-air-pump-4": 1,
+   "pipe": 2,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 2,
+    "y": 1,
+    "items": [
+     "bob-liquid-air"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-liquid-air": 242.812
+    },
+    "cap": {
+     "bob-liquid-air": 500.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 1,
+  "slot_errors": []
+ },
+ "bob-hydrogen-peroxide": {
+  "recipe": "bob-hydrogen-peroxide",
+  "machine": "bob-chemical-plant-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 3.5,
+  "crafts_needed": 1.312,
+  "bbox": [
+   9,
+   3
+  ],
+  "bbox_tiles": 27,
+  "counts": {
+   "bob-chemical-plant-4": 1,
+   "pipe": 9,
+   "pipe-to-ground": 4,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-hydrogen": 21.0
+    },
+    "cap": {
+     "bob-hydrogen": 56.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-oxygen": 26.25
+    },
+    "cap": {
+     "bob-oxygen": 70.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "bob-hydrogen-peroxide"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-hydrogen-peroxide": 10.5
+    },
+    "cap": {
+     "bob-hydrogen-peroxide": 28.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 3,
+  "slot_errors": []
+ },
+ "ammonia": {
+  "recipe": "ammonia",
+  "machine": "bob-chemical-plant-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 3.5,
+  "crafts_needed": 0.525,
+  "bbox": [
+   9,
+   3
+  ],
+  "bbox_tiles": 27,
+  "counts": {
+   "bob-chemical-plant-4": 1,
+   "pipe": 9,
+   "pipe-to-ground": 4,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-nitrogen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-nitrogen": 5.25
+    },
+    "cap": {
+     "bob-nitrogen": 35.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-hydrogen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-hydrogen": 12.6
+    },
+    "cap": {
+     "bob-hydrogen": 84.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "ammonia"
+    ],
+    "machines": 1,
+    "rate": {
+     "ammonia": 10.5
+    },
+    "cap": {
+     "ammonia": 70.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 3,
+  "slot_errors": []
+ },
+ "bob-nitric-acid": {
+  "recipe": "bob-nitric-acid",
+  "machine": "bob-chemical-plant-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 3.5,
+  "crafts_needed": 0.525,
+  "bbox": [
+   9,
+   3
+  ],
+  "bbox_tiles": 27,
+  "counts": {
+   "bob-chemical-plant-4": 1,
+   "pipe": 9,
+   "pipe-to-ground": 4,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-nitrogen-dioxide"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-nitrogen-dioxide": 10.5
+    },
+    "cap": {
+     "bob-nitrogen-dioxide": 70.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-hydrogen-peroxide"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-hydrogen-peroxide": 10.5
+    },
+    "cap": {
+     "bob-hydrogen-peroxide": 70.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "bob-nitric-acid"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-nitric-acid": 10.5
+    },
+    "cap": {
+     "bob-nitric-acid": 70.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 3,
+  "slot_errors": []
+ },
+ "bob-nitric-oxide": {
+  "recipe": "bob-nitric-oxide",
+  "machine": "bob-chemical-plant-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 3.5,
+  "crafts_needed": 0.525,
+  "bbox": [
+   13,
+   3
+  ],
+  "bbox_tiles": 39,
+  "counts": {
+   "bob-chemical-plant-4": 1,
+   "pipe": 12,
+   "pipe-to-ground": 8,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 10,
+    "y": 0,
+    "items": [
+     "ammonia"
+    ],
+    "machines": 1,
+    "rate": {
+     "ammonia": 10.5
+    },
+    "cap": {
+     "ammonia": 70.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 12,
+    "y": 0,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-oxygen": 13.125
+    },
+    "cap": {
+     "bob-oxygen": 87.5
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 2,
+    "y": 2,
+    "items": [
+     "bob-nitric-oxide"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-nitric-oxide": 10.5
+    },
+    "cap": {
+     "bob-nitric-oxide": 70.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "bob-pure-water"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-pure-water": 6.3
+    },
+    "cap": {
+     "bob-pure-water": 42.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 4,
+  "slot_errors": []
+ },
+ "bob-nitrogen-dioxide": {
+  "recipe": "bob-nitrogen-dioxide",
+  "machine": "bob-chemical-plant-4",
+  "machines": 1,
+  "cols": [
+   1
+  ],
+  "mode": "columns",
+  "crafts_per_s": 3.5,
+  "crafts_needed": 0.525,
+  "bbox": [
+   9,
+   3
+  ],
+  "bbox_tiles": 27,
+  "counts": {
+   "bob-chemical-plant-4": 1,
+   "pipe": 9,
+   "pipe-to-ground": 4,
+   "bob-medium-electric-pole-4": 1
+  },
+  "ports": [
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 6,
+    "y": 0,
+    "items": [
+     "bob-nitric-oxide"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-nitric-oxide": 10.5
+    },
+    "cap": {
+     "bob-nitric-oxide": 70.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "pipe",
+    "x": 8,
+    "y": 0,
+    "items": [
+     "bob-oxygen"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-oxygen": 5.25
+    },
+    "cap": {
+     "bob-oxygen": 35.0
+    }
+   },
+   {
+    "dir": "out",
+    "kind": "pipe",
+    "x": 0,
+    "y": 2,
+    "items": [
+     "bob-nitrogen-dioxide"
+    ],
+    "machines": 1,
+    "rate": {
+     "bob-nitrogen-dioxide": 10.5
+    },
+    "cap": {
+     "bob-nitrogen-dioxide": 70.0
+    }
+   }
+  ],
+  "validate_errors": [],
+  "power_errors": [],
+  "connect_errors": [],
+  "connect_warnings": [],
+  "fluid_errors": [],
+  "fluid_ports": 3,
+  "slot_errors": []
+ }
+}

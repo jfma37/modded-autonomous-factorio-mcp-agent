@@ -327,7 +327,9 @@ def slot_check(ents, ports, protos, recipes, cps, sizes=None):
             load = sum(need.get(i, 0) / max(1, sum(1 for _, _, o, _ in fs if i in (o or []))) for i in (its or []))
             lim = DERATE * (PICK[kind] if src == 'belt' else {'fast': 17.8, 'express': 52.9}[kind])
             if load > lim + 1e-6: errs.append(f"{ins['name']} at {ins['position']}: carries {load:.1f}/s > 80% of its measured rate")
-        out = [r for r in rc['results'] if r.get('type', 'item') == 'item'][0]; orate = out.get('amount', 1) * c
+        outl = [r for r in (rc.get('results') or []) if r.get('type', 'item') == 'item']
+        if not outl: continue                                            # fluid-only results (stage 2): nothing to put on a belt
+        out = outl[0]; orate = out.get('amount', 1) * c
         os_ = outs.get(id(e), [])
         if not os_: errs.append(f"{e['recipe']} machine at {e['position']}: no output inserter")
         nb = sum(1 for o in os_ if o[2] == 'belt')

@@ -1,0 +1,222 @@
+{
+ "note": "Blueprint coordinates. Create these before the import, then fill every drill with 8 and every pumpjack with 5 ee-super-speed-module (a script import does not fill module requests).",
+ "resources": [
+  {
+   "name": "creative-mod_infinite-bob-quartz",
+   "area": [
+    177,
+    3,
+    194,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:bob-quartz"
+  },
+  {
+   "name": "creative-mod_infinite-coal",
+   "area": [
+    483,
+    3,
+    548,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:coal"
+  },
+  {
+   "name": "creative-mod_infinite-copper-ore",
+   "area": [
+    52,
+    3,
+    149,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:copper-ore"
+  },
+  {
+   "name": "creative-mod_infinite-bob-tin-ore",
+   "area": [
+    240,
+    3,
+    305,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:bob-tin-ore"
+  },
+  {
+   "name": "creative-mod_infinite-iron-ore",
+   "area": [
+    328,
+    3,
+    345,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:iron-ore"
+  },
+  {
+   "name": "creative-mod_infinite-stone",
+   "area": [
+    459,
+    3,
+    476,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:stone"
+  },
+  {
+   "name": "creative-mod_infinite-bob-gold-ore",
+   "area": [
+    415,
+    3,
+    432,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:bob-gold-ore"
+  },
+  {
+   "name": "creative-mod_infinite-bob-silver-ore",
+   "area": [
+    388,
+    3,
+    397,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:bob-silver-ore"
+  },
+  {
+   "name": "creative-mod_infinite-bob-bauxite-ore",
+   "area": [
+    224,
+    3,
+    233,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:bob-bauxite-ore"
+  },
+  {
+   "name": "creative-mod_infinite-bob-rutile-ore",
+   "area": [
+    207,
+    3,
+    216,
+    8
+   ],
+   "amount": 8000,
+   "block": "mine:bob-rutile-ore"
+  }
+ ],
+ "crude_oil": [
+  {
+   "position": [
+    5.5,
+    345.5
+   ],
+   "amount": 300000,
+   "block": "oilfield"
+  },
+  {
+   "position": [
+    8.5,
+    345.5
+   ],
+   "amount": 300000,
+   "block": "oilfield"
+  },
+  {
+   "position": [
+    11.5,
+    345.5
+   ],
+   "amount": 300000,
+   "block": "oilfield"
+  },
+  {
+   "position": [
+    14.5,
+    345.5
+   ],
+   "amount": 300000,
+   "block": "oilfield"
+  },
+  {
+   "position": [
+    17.5,
+    345.5
+   ],
+   "amount": 300000,
+   "block": "oilfield"
+  }
+ ],
+ "water": [
+  {
+   "area": [
+    14,
+    456,
+    19,
+    458
+   ],
+   "block": "plant0"
+  },
+  {
+   "area": [
+    62,
+    456,
+    67,
+    458
+   ],
+   "block": "plant0"
+  },
+  {
+   "area": [
+    14,
+    537,
+    19,
+    539
+   ],
+   "block": "plant1"
+  },
+  {
+   "area": [
+    62,
+    537,
+    67,
+    539
+   ],
+   "block": "plant1"
+  },
+  {
+   "area": [
+    14,
+    618,
+    19,
+    620
+   ],
+   "block": "plant2"
+  },
+  {
+   "area": [
+    62,
+    618,
+    67,
+    620
+   ],
+   "block": "plant2"
+  },
+  {
+   "area": [
+    4,
+    237,
+    16,
+    239
+   ],
+   "block": "waterworks"
+  }
+ ]
+}

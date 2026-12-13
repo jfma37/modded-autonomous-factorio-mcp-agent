@@ -29,23 +29,28 @@ class Block:
     """A blueprint chunk in its own coordinates, shifted so that its occupied tiles start at (0, 0). ports: list of dicts
     dir ('in'/'out'), kind ('belt'/'pipe'), x, y (the port tile: head of an input belt, tail of an output belt, top pipe of a fluid feed),
     items, rate {item: items/s at need}, key (unique within the block)."""
-    def __init__(self, bid, kind, ents, ports, sizes, label='', wires=None):
+    def __init__(self, bid, kind, ents, ports, sizes, label='', wires=None, reserve=None):
         self.id, self.kind, self.label = bid, kind, label
         self.wires = [list(w) for w in (wires or [])]              # [a, connector, b, connector] by the blueprint's own entity_number
-        tiles = [t for e in ents for t in ent_tiles(e, sizes)]
+        res = [(x, y) for (x0, y0, x1, y1) in (reserve or []) for x in range(x0, x1) for y in range(y0, y1)]   # tiles kept empty (water)
+        tiles = [t for e in ents for t in ent_tiles(e, sizes)] + res
         mx, my = min(t[0] for t in tiles), min(t[1] for t in tiles)
+        self.reserve = [(x - mx, y - my) for x, y in res]; self.mx, self.my = mx, my     # shift from the blueprint's own coordinates
         self.ents = copy.deepcopy(ents)
         for e in self.ents: e['position'] = dict(x=e['position']['x'] - mx, y=e['position']['y'] - my)
         self.w, self.h = max(t[0] for t in tiles) - mx + 1, max(t[1] for t in tiles) - my + 1
         self.ports = []
         for p in ports:
-            q = dict(p); q['x'] = math.floor(p['x']) - mx; q['y'] = math.floor(p['y']) - my; self.ports.append(q)
+            q = dict(p); q['x'] = math.floor(p['x']) - mx; q['y'] = math.floor(p['y']) - my
+            if 'acc' in p: q['acc'] = (p['acc'][0] - mx, p['acc'][1] - my, p['acc'][2])       # access tile and direction other than the top/bottom default
+            self.ports.append(q)
         self.ox = self.oy = None                                   # placement (top left tile)
 
     def port(self, key): return next(p for p in self.ports if p['key'] == key)
 
     def access(self, p):
         """(tile next to the port in global coordinates, direction items move there)."""
+        if 'acc' in p: return ((self.ox + p['acc'][0], self.oy + p['acc'][1]), p['acc'][2])
         x, y = self.ox + p['x'], self.oy + p['y']
         return ((x, y - 1), S_) if p['dir'] == 'in' else ((x, y + 1), S_)
 

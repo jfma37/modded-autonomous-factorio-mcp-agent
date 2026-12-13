@@ -1,0 +1,1412 @@
+{
+ "W": 557,
+ "H": 927,
+ "rows": [
+  {
+   "band": "ore fields",
+   "top": 0,
+   "bottom": 22,
+   "width": 543,
+   "packers": 0,
+   "handovers": 7
+  },
+  {
+   "band": "s2:copper-plate",
+   "top": 36,
+   "bottom": 211,
+   "width": 549,
+   "packers": 0,
+   "handovers": 10
+  },
+  {
+   "band": "waterworks",
+   "top": 225,
+   "bottom": 318,
+   "width": 345,
+   "packers": 7,
+   "handovers": 12
+  },
+  {
+   "band": "oilfield",
+   "top": 332,
+   "bottom": 426,
+   "width": 400,
+   "packers": 4,
+   "handovers": 7
+  }
+ ],
+ "entities": 64948,
+ "counts": [
+  [
+   "bob-ultimate-transport-belt",
+   26467
+  ],
+  [
+   "bob-ultimate-underground-belt",
+   9640
+  ],
+  [
+   "pipe",
+   7887
+  ],
+  [
+   "fast-inserter",
+   6186
+  ],
+  [
+   "pipe-to-ground",
+   2744
+  ],
+  [
+   "bob-ultimate-splitter",
+   2296
+  ],
+  [
+   "bob-copper-tungsten-pipe-to-ground",
+   2278
+  ],
+  [
+   "long-fast-inserter",
+   1600
+  ],
+  [
+   "bob-electric-chemical-mixing-furnace-2",
+   1559
+  ],
+  [
+   "bob-medium-electric-pole-4",
+   1055
+  ],
+  [
+   "bob-electronics-machine-3",
+   964
+  ],
+  [
+   "bob-substation-4",
+   364
+  ],
+  [
+   "bob-chemical-plant-4",
+   316
+  ],
+  [
+   "bob-express-inserter",
+   282
+  ],
+  [
+   "bob-steam-turbine-3",
+   270
+  ],
+  [
+   "bob-boiler-5",
+   270
+  ],
+  [
+   "bob-electrolyser-5",
+   172
+  ],
+  [
+   "bob-assembling-machine-6",
+   165
+  ],
+  [
+   "long-bob-express-inserter",
+   108
+  ],
+  [
+   "bob-pump-4",
+   87
+  ],
+  [
+   "bob-mining-drill-4",
+   78
+  ],
+  [
+   "bob-void-pump",
+   69
+  ],
+  [
+   "bob-oil-refinery-4",
+   43
+  ],
+  [
+   "offshore-pump",
+   28
+  ],
+  [
+   "bob-distillery-5",
+   10
+  ],
+  [
+   "bob-pumpjack-3",
+   5
+  ],
+  [
+   "mdrn-ultimate-loader",
+   2
+  ],
+  [
+   "void-chest",
+   2
+  ],
+  [
+   "bob-air-pump-4",
+   1
+  ]
+ ],
+ "validate_errors": [],
+ "connect_errors": [],
+ "connect_warnings": [
+  "inserter fast-inserter#17424 moves belt to belt",
+  "inserter fast-inserter#17425 moves belt to belt",
+  "inserter fast-inserter#17433 moves belt to belt",
+  "inserter fast-inserter#17434 moves belt to belt",
+  "inserter fast-inserter#17442 moves belt to belt",
+  "inserter fast-inserter#17443 moves belt to belt",
+  "inserter fast-inserter#17451 moves belt to belt",
+  "inserter fast-inserter#17452 moves belt to belt",
+  "inserter fast-inserter#17463 moves belt to belt",
+  "inserter fast-inserter#17464 moves belt to belt",
+  "inserter fast-inserter#17465 moves belt to belt",
+  "inserter fast-inserter#17466 moves belt to belt",
+  "inserter fast-inserter#17477 moves belt to belt",
+  "inserter fast-inserter#17478 moves belt to belt",
+  "inserter fast-inserter#17479 moves belt to belt",
+  "inserter fast-inserter#17480 moves belt to belt",
+  "inserter fast-inserter#17491 moves belt to belt",
+  "inserter fast-inserter#17492 moves belt to belt",
+  "inserter fast-inserter#17493 moves belt to belt",
+  "inserter fast-inserter#17494 moves belt to belt",
+  "inserter fast-inserter#17505 moves belt to belt",
+  "inserter fast-inserter#17506 moves belt to belt",
+  "inserter fast-inserter#17507 moves belt to belt",
+  "inserter fast-inserter#17508 moves belt to belt",
+  "inserter fast-inserter#17519 moves belt to belt",
+  "inserter fast-inserter#17520 moves belt to belt",
+  "inserter fast-inserter#17521 moves belt to belt",
+  "inserter fast-inserter#17522 moves belt to belt",
+  "inserter fast-inserter#17533 moves belt to belt",
+  "inserter fast-inserter#17534 moves belt to belt",
+  "inserter fast-inserter#17535 moves belt to belt",
+  "inserter fast-inserter#17536 moves belt to belt",
+  "inserter fast-inserter#17547 moves belt to belt",
+  "inserter fast-inserter#17548 moves belt to belt",
+  "inserter fast-inserter#17549 moves belt to belt",
+  "inserter fast-inserter#17550 moves belt to belt",
+  "inserter fast-inserter#17561 moves belt to belt",
+  "inserter fast-inserter#17562 moves belt to belt",
+  "inserter fast-inserter#17563 moves belt to belt",
+  "inserter fast-inserter#17564 moves belt to belt",
+  "inserter fast-inserter#17578 moves belt to belt",
+  "inserter fast-inserter#17579 moves belt to belt",
+  "inserter fast-inserter#17580 moves belt to belt",
+  "inserter fast-inserter#17581 moves belt to belt",
+  "inserter fast-inserter#17582 moves belt to belt",
+  "inserter fast-inserter#17596 moves belt to belt",
+  "inserter fast-inserter#17597 moves belt to belt",
+  "inserter fast-inserter#17598 moves belt to belt",
+  "inserter fast-inserter#17599 moves belt to belt",
+  "inserter fast-inserter#17600 moves belt to belt",
+  "inserter fast-inserter#17617 moves belt to belt",
+  "inserter fast-inserter#17618 moves belt to belt",
+  "inserter fast-inserter#17619 moves belt to belt",
+  "inserter fast-inserter#17620 moves belt to belt",
+  "inserter fast-inserter#17621 moves belt to belt",
+  "inserter fast-inserter#17622 moves belt to belt",
+  "inserter fast-inserter#17623 moves belt to belt",
+  "inserter fast-inserter#17640 moves belt to belt",
+  "inserter fast-inserter#17641 moves belt to belt",
+  "inserter fast-inserter#17642 moves belt to belt",
+  "inserter fast-inserter#17643 moves belt to belt",
+  "inserter fast-inserter#17644 moves belt to belt",
+  "inserter fast-inserter#17645 moves belt to belt",
+  "inserter fast-inserter#17646 moves belt to belt",
+  "inserter fast-inserter#17663 moves belt to belt",
+  "inserter fast-inserter#17664 moves belt to belt",
+  "inserter fast-inserter#17665 moves belt to belt",
+  "inserter fast-inserter#17666 moves belt to belt",
+  "inserter fast-inserter#17667 moves belt to belt",
+  "inserter fast-inserter#17668 moves belt to belt",
+  "inserter fast-inserter#17669 moves belt to belt",
+  "inserter fast-inserter#17686 moves belt to belt",
+  "inserter fast-inserter#17687 moves belt to belt",
+  "inserter fast-inserter#17688 moves belt to belt",
+  "inserter fast-inserter#17689 moves belt to belt",
+  "inserter fast-inserter#17690 moves belt to belt",
+  "inserter fast-inserter#17691 moves belt to belt",
+  "inserter fast-inserter#17692 moves belt to belt",
+  "inserter fast-inserter#17709 moves belt to belt",
+  "inserter fast-inserter#17710 moves belt to belt",
+  "inserter fast-inserter#17711 moves belt to belt",
+  "inserter fast-inserter#17712 moves belt to belt",
+  "inserter fast-inserter#17713 moves belt to belt",
+  "inserter fast-inserter#17714 moves belt to belt",
+  "inserter fast-inserter#17715 moves belt to belt",
+  "inserter fast-inserter#17732 moves belt to belt",
+  "inserter fast-inserter#17733 moves belt to belt",
+  "inserter fast-inserter#17734 moves belt to belt",
+  "inserter fast-inserter#17735 moves belt to belt",
+  "inserter fast-inserter#17736 moves belt to belt",
+  "inserter fast-inserter#17737 moves belt to belt",
+  "inserter fast-inserter#17738 moves belt to belt",
+  "inserter fast-inserter#17755 moves belt to belt",
+  "inserter fast-inserter#17756 moves belt to belt",
+  "inserter fast-inserter#17757 moves belt to belt",
+  "inserter fast-inserter#17758 moves belt to belt",
+  "inserter fast-inserter#17759 moves belt to belt",
+  "inserter fast-inserter#17760 moves belt to belt",
+  "inserter fast-inserter#17761 moves belt to belt",
+  "inserter fast-inserter#17778 moves belt to belt",
+  "inserter fast-inserter#17779 moves belt to belt",
+  "inserter fast-inserter#17780 moves belt to belt",
+  "inserter fast-inserter#17781 moves belt to belt",
+  "inserter fast-inserter#17782 moves belt to belt",
+  "inserter fast-inserter#17783 moves belt to belt",
+  "inserter fast-inserter#17784 moves belt to belt",
+  "inserter fast-inserter#17798 moves belt to belt",
+  "inserter fast-inserter#17799 moves belt to belt",
+  "inserter fast-inserter#17800 moves belt to belt",
+  "inserter fast-inserter#17801 moves belt to belt",
+  "inserter fast-inserter#17802 moves belt to belt",
+  "inserter fast-inserter#17816 moves belt to belt",
+  "inserter fast-inserter#17817 moves belt to belt",
+  "inserter fast-inserter#17818 moves belt to belt",
+  "inserter fast-inserter#17819 moves belt to belt",
+  "inserter fast-inserter#17820 moves belt to belt",
+  "inserter fast-inserter#17837 moves belt to belt",
+  "inserter fast-inserter#17838 moves belt to belt",
+  "inserter fast-inserter#17839 moves belt to belt",
+  "inserter fast-inserter#17840 moves belt to belt",
+  "inserter fast-inserter#17841 moves belt to belt",
+  "inserter fast-inserter#17842 moves belt to belt",
+  "inserter fast-inserter#17843 moves belt to belt",
+  "inserter fast-inserter#17844 moves belt to belt",
+  "inserter fast-inserter#17861 moves belt to belt",
+  "inserter fast-inserter#17862 moves belt to belt",
+  "inserter fast-inserter#17863 moves belt to belt",
+  "inserter fast-inserter#17864 moves belt to belt",
+  "inserter fast-inserter#17865 moves belt to belt",
+  "inserter fast-inserter#17866 moves belt to belt",
+  "inserter fast-inserter#17867 moves belt to belt",
+  "inserter fast-inserter#17868 moves belt to belt",
+  "inserter fast-inserter#17885 moves belt to belt",
+  "inserter fast-inserter#17886 moves belt to belt",
+  "inserter fast-inserter#17887 moves belt to belt",
+  "inserter fast-inserter#17888 moves belt to belt",
+  "inserter fast-inserter#17889 moves belt to belt",
+  "inserter fast-inserter#17890 moves belt to belt",
+  "inserter fast-inserter#17891 moves belt to belt",
+  "inserter fast-inserter#17892 moves belt to belt",
+  "inserter fast-inserter#17909 moves belt to belt",
+  "inserter fast-inserter#17910 moves belt to belt",
+  "inserter fast-inserter#17911 moves belt to belt",
+  "inserter fast-inserter#17912 moves belt to belt",
+  "inserter fast-inserter#17913 moves belt to belt",
+  "inserter fast-inserter#17914 moves belt to belt",
+  "inserter fast-inserter#17915 moves belt to belt",
+  "inserter fast-inserter#17916 moves belt to belt",
+  "inserter fast-inserter#17930 moves belt to belt",
+  "inserter fast-inserter#17931 moves belt to belt",
+  "inserter fast-inserter#17932 moves belt to belt",
+  "inserter fast-inserter#17933 moves belt to belt",
+  "inserter fast-inserter#17947 moves belt to belt",
+  "inserter fast-inserter#17948 moves belt to belt",
+  "inserter fast-inserter#17949 moves belt to belt",
+  "inserter fast-inserter#17950 moves belt to belt",
+  "inserter fast-inserter#17964 moves belt to belt",
+  "inserter fast-inserter#17965 moves belt to belt",
+  "inserter fast-inserter#17966 moves belt to belt",
+  "inserter fast-inserter#17967 moves belt to belt",
+  "inserter fast-inserter#17981 moves belt to belt",
+  "inserter fast-inserter#17982 moves belt to belt",
+  "inserter fast-inserter#17983 moves belt to belt",
+  "inserter fast-inserter#17984 moves belt to belt",
+  "inserter fast-inserter#17998 moves belt to belt",
+  "inserter fast-inserter#17999 moves belt to belt",
+  "inserter fast-inserter#18000 moves belt to belt",
+  "inserter fast-inserter#18001 moves belt to belt",
+  "inserter fast-inserter#18002 moves belt to belt",
+  "inserter fast-inserter#18016 moves belt to belt",
+  "inserter fast-inserter#18017 moves belt to belt",
+  "inserter fast-inserter#18018 moves belt to belt",
+  "inserter fast-inserter#18019 moves belt to belt",
+  "inserter fast-inserter#18020 moves belt to belt",
+  "inserter fast-inserter#18034 moves belt to belt",
+  "inserter fast-inserter#18035 moves belt to belt",
+  "inserter fast-inserter#18036 moves belt to belt",
+  "inserter fast-inserter#18037 moves belt to belt",
+  "inserter fast-inserter#18038 moves belt to belt",
+  "inserter fast-inserter#18052 moves belt to belt",
+  "inserter fast-inserter#18053 moves belt to belt",
+  "inserter fast-inserter#18054 moves belt to belt",
+  "inserter fast-inserter#18055 moves belt to belt",
+  "inserter fast-inserter#18056 moves belt to belt",
+  "inserter fast-inserter#18070 moves belt to belt",
+  "inserter fast-inserter#18071 moves belt to belt",
+  "inserter fast-inserter#18072 moves belt to belt",
+  "inserter fast-inserter#18073 moves belt to belt",
+  "inserter fast-inserter#18074 moves belt to belt",
+  "inserter fast-inserter#18088 moves belt to belt",
+  "inserter fast-inserter#18089 moves belt to belt",
+  "inserter fast-inserter#18090 moves belt to belt",
+  "inserter fast-inserter#18091 moves belt to belt",
+  "inserter fast-inserter#18092 moves belt to belt",
+  "inserter fast-inserter#18106 moves belt to belt",
+  "inserter fast-inserter#18107 moves belt to belt",
+  "inserter fast-inserter#18108 moves belt to belt",
+  "inserter fast-inserter#18109 moves belt to belt",
+  "inserter fast-inserter#18110 moves belt to belt",
+  "inserter fast-inserter#18124 moves belt to belt",
+  "inserter fast-inserter#18125 moves belt to belt",
+  "inserter fast-inserter#18126 moves belt to belt",
+  "inserter fast-inserter#18127 moves belt to belt",
+  "inserter fast-inserter#18128 moves belt to belt",
+  "inserter fast-inserter#18142 moves belt to belt",
+  "inserter fast-inserter#18143 moves belt to belt",
+  "inserter fast-inserter#18144 moves belt to belt",
+  "inserter fast-inserter#18145 moves belt to belt",
+  "inserter fast-inserter#18146 moves belt to belt",
+  "inserter fast-inserter#18147 moves belt to belt",
+  "inserter fast-inserter#18161 moves belt to belt",
+  "inserter fast-inserter#18162 moves belt to belt",
+  "inserter fast-inserter#18163 moves belt to belt",
+  "inserter fast-inserter#18164 moves belt to belt",
+  "inserter fast-inserter#18165 moves belt to belt",
+  "inserter fast-inserter#18166 moves belt to belt",
+  "inserter fast-inserter#18180 moves belt to belt",
+  "inserter fast-inserter#18181 moves belt to belt",
+  "inserter fast-inserter#18182 moves belt to belt",
+  "inserter fast-inserter#18183 moves belt to belt",
+  "inserter fast-inserter#18184 moves belt to belt",
+  "inserter fast-inserter#18185 moves belt to belt",
+  "inserter fast-inserter#18199 moves belt to belt",
+  "inserter fast-inserter#18200 moves belt to belt",
+  "inserter fast-inserter#18201 moves belt to belt",
+  "inserter fast-inserter#18202 moves belt to belt",
+  "inserter fast-inserter#18203 moves belt to belt",
+  "inserter fast-inserter#18204 moves belt to belt",
+  "inserter fast-inserter#18218 moves belt to belt",
+  "inserter fast-inserter#18219 moves belt to belt",
+  "inserter fast-inserter#18220 moves belt to belt",
+  "inserter fast-inserter#18221 moves belt to belt",
+  "inserter fast-inserter#18222 moves belt to belt",
+  "inserter fast-inserter#18223 moves belt to belt",
+  "inserter fast-inserter#18231 moves belt to belt",
+  "inserter fast-inserter#18232 moves belt to belt",
+  "inserter bob-express-inserter#52342 moves belt to belt",
+  "inserter bob-express-inserter#52343 moves belt to belt",
+  "inserter bob-express-inserter#52344 moves belt to belt",
+  "inserter bob-express-inserter#52345 moves belt to belt",
+  "inserter bob-express-inserter#52356 moves belt to belt",
+  "inserter bob-express-inserter#52357 moves belt to belt",
+  "inserter bob-express-inserter#52358 moves belt to belt",
+  "inserter bob-express-inserter#52359 moves belt to belt",
+  "inserter bob-express-inserter#52370 moves belt to belt",
+  "inserter bob-express-inserter#52371 moves belt to belt",
+  "inserter bob-express-inserter#52372 moves belt to belt",
+  "inserter bob-express-inserter#52373 moves belt to belt",
+  "inserter bob-express-inserter#52390 moves belt to belt",
+  "inserter bob-express-inserter#52391 moves belt to belt",
+  "inserter bob-express-inserter#52392 moves belt to belt",
+  "inserter bob-express-inserter#52393 moves belt to belt",
+  "inserter bob-express-inserter#52394 moves belt to belt",
+  "inserter bob-express-inserter#52395 moves belt to belt",
+  "inserter bob-express-inserter#52396 moves belt to belt",
+  "inserter bob-express-inserter#52397 moves belt to belt",
+  "inserter bob-express-inserter#52411 moves belt to belt",
+  "inserter bob-express-inserter#52412 moves belt to belt",
+  "inserter fast-inserter#52413 moves belt to belt",
+  "inserter fast-inserter#52414 moves belt to belt",
+  "inserter fast-inserter#52415 moves belt to belt",
+  "inserter bob-express-inserter#52429 moves belt to belt",
+  "inserter bob-express-inserter#52430 moves belt to belt",
+  "inserter fast-inserter#52431 moves belt to belt",
+  "inserter fast-inserter#52432 moves belt to belt",
+  "inserter fast-inserter#52433 moves belt to belt",
+  "inserter bob-express-inserter#52444 moves belt to belt",
+  "inserter bob-express-inserter#52445 moves belt to belt",
+  "inserter bob-express-inserter#52446 moves belt to belt",
+  "inserter bob-express-inserter#52447 moves belt to belt",
+  "inserter bob-express-inserter#52458 moves belt to belt",
+  "inserter bob-express-inserter#52459 moves belt to belt",
+  "inserter fast-inserter#52460 moves belt to belt",
+  "inserter bob-express-inserter#52471 moves belt to belt",
+  "inserter bob-express-inserter#52472 moves belt to belt",
+  "inserter fast-inserter#52473 moves belt to belt",
+  "inserter bob-express-inserter#52484 moves belt to belt",
+  "inserter bob-express-inserter#52485 moves belt to belt",
+  "inserter fast-inserter#52486 moves belt to belt",
+  "inserter fast-inserter#52500 moves belt to belt",
+  "inserter fast-inserter#52501 moves belt to belt",
+  "inserter fast-inserter#52502 moves belt to belt",
+  "inserter fast-inserter#52503 moves belt to belt",
+  "belt group of bob-ultimate-transport-belt#1: lane R gets 431.8/s from inserters = 1151% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1: lane L gets 431.8/s from inserters = 1151% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#61: lane R gets 432.0/s from inserters = 1152% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#61: lane L gets 430.8/s from inserters = 1149% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#91: lane R gets 283.7/s from inserters = 756% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#91: lane L gets 283.7/s from inserters = 756% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1495: lane R gets 43.2/s from inserters = 115% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1495: lane L gets 40.8/s from inserters = 109% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1573: lane R gets 230.9/s from inserters = 616% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1573: lane L gets 230.9/s from inserters = 616% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1811: lane R gets 162.2/s from inserters = 433% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1811: lane L gets 162.2/s from inserters = 433% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1849: lane R gets 47.5/s from inserters = 127% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1849: lane L gets 50.9/s from inserters = 136% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#3045: lane R gets 316.7/s from inserters = 844% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#3045: lane L gets 316.7/s from inserters = 844% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#3078: lane R gets 49.3/s from inserters = 131% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#3078: lane L gets 45.0/s from inserters = 120% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#4191: lane R gets 96.8/s from inserters = 258% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#4191: lane L gets 89.9/s from inserters = 240% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#4590: lane R gets 114.0/s from inserters = 304% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#4590: lane L gets 114.0/s from inserters = 304% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#5794: lane R gets 476.7/s from inserters = 1271% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#5794: lane L gets 476.7/s from inserters = 1271% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#6642: lane R gets 325.5/s from inserters = 868% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#6642: lane L gets 325.5/s from inserters = 868% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#8072: lane R gets 174.4/s from inserters = 465% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#8072: lane L gets 178.4/s from inserters = 476% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#9900: lane R gets 39.2/s from inserters = 105% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#9900: lane L gets 36.4/s from inserters = 97% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#10380: lane R gets 46.8/s from inserters = 125% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#10380: lane L gets 62.4/s from inserters = 166% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#10433: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#10433: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#10531: lane R gets 54.6/s from inserters = 146% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#10531: lane L gets 54.6/s from inserters = 146% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#13823: lane R gets 54.6/s from inserters = 146% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#13823: lane L gets 54.6/s from inserters = 146% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#14256: lane R gets 35.2/s from inserters = 94% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#14256: lane L gets 32.0/s from inserters = 85% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#15990: lane R gets 67.2/s from inserters = 179% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#15990: lane L gets 67.2/s from inserters = 179% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#15998: lane R gets 54.6/s from inserters = 146% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#15998: lane L gets 54.6/s from inserters = 146% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#18138: lane R gets 34.7/s from inserters = 92% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#18138: lane L gets 32.5/s from inserters = 87% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#38939: lane R gets 65.7/s from inserters = 175% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#38939: lane L gets 62.2/s from inserters = 166% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#41160: lane R gets 65.1/s from inserters = 174% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#41160: lane L gets 62.8/s from inserters = 168% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#43742: lane R gets 65.7/s from inserters = 175% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#43742: lane L gets 62.2/s from inserters = 166% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#45977: lane R gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#45977: lane L gets 33.6/s from inserters = 90% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#48330: lane R gets 72.0/s from inserters = 192% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#48330: lane L gets 56.0/s from inserters = 149% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#49561: lane R gets 67.9/s from inserters = 181% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#49561: lane L gets 47.4/s from inserters = 126% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt bob-ultimate-transport-belt#90 dead end at (119, 556) without pickup",
+  "belt bob-ultimate-transport-belt#120 dead end at (120, 556) without pickup",
+  "belt bob-ultimate-transport-belt#250 dead end at (128, 556) without pickup",
+  "belt bob-ultimate-transport-belt#280 dead end at (129, 556) without pickup",
+  "belt bob-ultimate-transport-belt#410 dead end at (137, 556) without pickup",
+  "belt bob-ultimate-transport-belt#440 dead end at (138, 556) without pickup",
+  "belt bob-ultimate-transport-belt#570 dead end at (146, 556) without pickup",
+  "belt bob-ultimate-transport-belt#600 dead end at (147, 556) without pickup",
+  "belt bob-ultimate-transport-belt#730 dead end at (155, 556) without pickup",
+  "belt bob-ultimate-transport-belt#760 dead end at (156, 556) without pickup",
+  "belt bob-ultimate-transport-belt#890 dead end at (164, 556) without pickup",
+  "belt bob-ultimate-transport-belt#920 dead end at (165, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1050 dead end at (173, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1080 dead end at (174, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1210 dead end at (182, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1240 dead end at (183, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1370 dead end at (191, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1400 dead end at (192, 556) without pickup",
+  "belt bob-ultimate-transport-belt#1494 dead end at (387, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1521 dead end at (388, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1590 dead end at (399, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1650 dead end at (410, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1710 dead end at (421, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1770 dead end at (432, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1805 dead end at (443, 486) without pickup",
+  "belt bob-ultimate-transport-belt#1886 dead end at (197, 564) without pickup",
+  "belt bob-ultimate-transport-belt#1924 dead end at (203, 564) without pickup",
+  "belt bob-ultimate-transport-belt#1962 dead end at (204, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2000 dead end at (210, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2190 dead end at (213, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2228 dead end at (219, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2266 dead end at (220, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2304 dead end at (226, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2494 dead end at (229, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2532 dead end at (235, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2570 dead end at (236, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2608 dead end at (242, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2798 dead end at (245, 564) without pickup",
+  "belt bob-ultimate-transport-belt#2912 dead end at (258, 564) without pickup",
+  "belt bob-ultimate-transport-belt#3110 dead end at (119, 492) without pickup",
+  "belt bob-ultimate-transport-belt#3272 dead end at (132, 492) without pickup",
+  "belt bob-ultimate-transport-belt#3434 dead end at (145, 492) without pickup",
+  "belt bob-ultimate-transport-belt#3596 dead end at (158, 492) without pickup",
+  "belt bob-ultimate-transport-belt#3752 dead end at (171, 492) without pickup",
+  "belt bob-ultimate-transport-belt#3908 dead end at (184, 492) without pickup",
+  "belt bob-ultimate-transport-belt#4064 dead end at (197, 492) without pickup",
+  "belt bob-ultimate-transport-belt#4214 dead end at (213, 492) without pickup",
+  "belt bob-ultimate-transport-belt#4398 dead end at (226, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5076 dead end at (315, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5223 dead end at (325, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5247 dead end at (335, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5503 dead end at (338, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5506 dead end at (348, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5545 dead end at (353, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5563 dead end at (363, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5675 dead end at (366, 492) without pickup",
+  "belt bob-ultimate-transport-belt#5693 dead end at (376, 492) without pickup",
+  "belt bob-ultimate-transport-belt#7277 dead end at (260, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7299 dead end at (261, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7321 dead end at (254, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7343 dead end at (267, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7501 dead end at (274, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7523 dead end at (275, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7545 dead end at (268, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7567 dead end at (281, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7725 dead end at (288, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7747 dead end at (289, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7769 dead end at (282, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7791 dead end at (295, 644) without pickup",
+  "belt bob-ultimate-transport-belt#7963 dead end at (307, 658) without pickup",
+  "belt bob-ultimate-transport-belt#7999 dead end at (308, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8035 dead end at (301, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8071 dead end at (314, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8433 dead end at (325, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8469 dead end at (326, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8505 dead end at (319, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8541 dead end at (332, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8903 dead end at (343, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8939 dead end at (344, 658) without pickup",
+  "belt bob-ultimate-transport-belt#8975 dead end at (337, 658) without pickup",
+  "belt bob-ultimate-transport-belt#9011 dead end at (350, 658) without pickup",
+  "belt bob-ultimate-transport-belt#9373 dead end at (361, 658) without pickup",
+  "belt bob-ultimate-transport-belt#9481 dead end at (368, 658) without pickup",
+  "belt bob-ultimate-transport-belt#10120 dead end at (400, 643) without pickup",
+  "belt bob-ultimate-transport-belt#10183 dead end at (407, 643) without pickup",
+  "belt bob-ultimate-transport-belt#10462 dead end at (305, 530) without pickup",
+  "belt bob-ultimate-transport-belt#10466 dead end at (306, 530) without pickup",
+  "belt bob-ultimate-transport-belt#10724 dead end at (166, 686) without pickup",
+  "belt bob-ultimate-transport-belt#10730 dead end at (167, 686) without pickup",
+  "belt bob-ultimate-transport-belt#14255 dead end at (227, 803) without pickup",
+  "belt bob-ultimate-transport-belt#14506 dead end at (241, 803) without pickup",
+  "belt bob-ultimate-transport-belt#14757 dead end at (255, 803) without pickup",
+  "belt bob-ultimate-transport-belt#15008 dead end at (269, 803) without pickup",
+  "belt bob-ultimate-transport-belt#15215 dead end at (286, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15349 dead end at (300, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15444 dead end at (307, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15457 dead end at (308, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15470 dead end at (301, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15483 dead end at (314, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15573 dead end at (321, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15586 dead end at (322, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15599 dead end at (315, 792) without pickup",
+  "belt bob-ultimate-transport-belt#15612 dead end at (328, 792) without pickup",
+  "belt bob-ultimate-transport-belt#16055 dead end at (130, 859) without pickup",
+  "belt bob-ultimate-transport-belt#16063 dead end at (131, 859) without pickup",
+  "belt bob-ultimate-transport-belt#16441 dead end at (160, 880) without pickup",
+  "belt bob-ultimate-transport-belt#16528 dead end at (167, 880) without pickup",
+  "belt bob-ultimate-transport-belt#16747 dead end at (179, 884) without pickup",
+  "belt bob-ultimate-transport-belt#16846 dead end at (186, 884) without pickup",
+  "belt bob-ultimate-transport-belt#17569 dead end at (278, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17587 dead end at (294, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17616 dead end at (276, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17639 dead end at (293, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17662 dead end at (288, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17685 dead end at (303, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17708 dead end at (308, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17731 dead end at (318, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17754 dead end at (323, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17777 dead end at (333, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17789 dead end at (309, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17807 dead end at (324, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17921 dead end at (344, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17938 dead end at (364, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17955 dead end at (384, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17972 dead end at (404, 776) without pickup",
+  "belt bob-ultimate-transport-belt#17997 dead end at (338, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18015 dead end at (353, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18033 dead end at (358, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18051 dead end at (373, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18069 dead end at (378, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18087 dead end at (393, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18105 dead end at (398, 776) without pickup",
+  "belt bob-ultimate-transport-belt#18123 dead end at (413, 776) without pickup",
+  "belt bob-ultimate-transport-belt#29105 dead end at (10, 112) without pickup",
+  "belt bob-ultimate-transport-belt#29465 dead end at (23, 112) without pickup",
+  "belt bob-ultimate-transport-belt#29825 dead end at (36, 112) without pickup",
+  "belt bob-ultimate-transport-belt#30185 dead end at (49, 112) without pickup",
+  "belt bob-ultimate-transport-belt#30545 dead end at (62, 112) without pickup",
+  "belt bob-ultimate-transport-belt#30905 dead end at (75, 112) without pickup",
+  "belt bob-ultimate-transport-belt#31265 dead end at (88, 112) without pickup",
+  "belt bob-ultimate-transport-belt#31625 dead end at (101, 112) without pickup",
+  "belt bob-ultimate-transport-belt#31985 dead end at (114, 112) without pickup",
+  "belt bob-ultimate-transport-belt#32345 dead end at (127, 112) without pickup",
+  "belt bob-ultimate-transport-belt#32705 dead end at (140, 112) without pickup",
+  "belt bob-ultimate-transport-belt#33065 dead end at (153, 112) without pickup",
+  "belt bob-ultimate-transport-belt#33425 dead end at (166, 112) without pickup",
+  "belt bob-ultimate-transport-belt#33779 dead end at (179, 112) without pickup",
+  "belt bob-ultimate-transport-belt#34133 dead end at (192, 112) without pickup",
+  "belt bob-ultimate-transport-belt#34550 dead end at (208, 109) without pickup",
+  "belt bob-ultimate-transport-belt#34895 dead end at (221, 109) without pickup",
+  "belt bob-ultimate-transport-belt#35240 dead end at (234, 109) without pickup",
+  "belt bob-ultimate-transport-belt#35585 dead end at (247, 109) without pickup",
+  "belt bob-ultimate-transport-belt#35930 dead end at (260, 109) without pickup",
+  "belt bob-ultimate-transport-belt#36275 dead end at (273, 109) without pickup",
+  "belt bob-ultimate-transport-belt#36620 dead end at (286, 109) without pickup",
+  "belt bob-ultimate-transport-belt#36965 dead end at (299, 109) without pickup",
+  "belt bob-ultimate-transport-belt#37304 dead end at (312, 109) without pickup",
+  "belt bob-ultimate-transport-belt#37643 dead end at (325, 109) without pickup",
+  "belt bob-ultimate-transport-belt#38092 dead end at (346, 94) without pickup",
+  "belt bob-ultimate-transport-belt#38362 dead end at (359, 94) without pickup",
+  "belt bob-ultimate-transport-belt#38632 dead end at (372, 94) without pickup",
+  "belt bob-ultimate-transport-belt#39071 dead end at (453, 97) without pickup",
+  "belt bob-ultimate-transport-belt#39337 dead end at (463, 97) without pickup",
+  "belt bob-ultimate-transport-belt#39590 dead end at (473, 94) without pickup",
+  "belt bob-ultimate-transport-belt#39848 dead end at (483, 94) without pickup",
+  "belt bob-ultimate-transport-belt#40239 dead end at (414, 112) without pickup",
+  "belt bob-ultimate-transport-belt#40561 dead end at (424, 112) without pickup",
+  "belt bob-ultimate-transport-belt#40870 dead end at (434, 109) without pickup",
+  "belt bob-ultimate-transport-belt#42205 dead end at (393, 109) without pickup",
+  "belt bob-ultimate-transport-belt#42546 dead end at (175, 282) without pickup",
+  "belt bob-ultimate-transport-belt#42741 dead end at (184, 282) without pickup",
+  "belt bob-ultimate-transport-belt#42928 dead end at (193, 279) without pickup",
+  "belt bob-ultimate-transport-belt#46078 dead end at (227, 288) without pickup",
+  "belt bob-ultimate-transport-belt#47567 dead end at (499, 82) without pickup",
+  "belt bob-ultimate-transport-belt#47736 dead end at (509, 79) without pickup",
+  "belt bob-ultimate-transport-belt#48813 dead end at (210, 285) without pickup",
+  "belt bob-ultimate-transport-belt#49852 dead end at (346, 240) without pickup",
+  "belt bob-ultimate-transport-belt#52402 dead end at (246, 234) without pickup",
+  "belt bob-ultimate-transport-belt#52420 dead end at (254, 234) without pickup",
+  "belt bob-ultimate-transport-belt#52457 dead end at (234, 340) without pickup",
+  "belt bob-ultimate-transport-belt#52470 dead end at (243, 340) without pickup",
+  "belt bob-ultimate-transport-belt#52483 dead end at (252, 340) without pickup",
+  "belt bob-ultimate-transport-belt#52499 dead end at (261, 340) without pickup"
+ ],
+ "connect_info": {
+  "one_lane_groups": [
+   "bob-ultimate-transport-belt#17392"
+  ],
+  "belt_pieces": 38403,
+  "belt_groups": 129,
+  "one_lane_fills": 1,
+  "open_belt_ends_out_of_blueprint": 0,
+  "pipe_networks_with_machines": 24,
+  "longest_fluid_segment_tiles": 319,
+  "inserters": 8176
+ },
+ "wire_errors": [],
+ "unpowered": [],
+ "foreign_feeds": [],
+ "pairing_errors": [],
+ "extraction_errors": [],
+ "nets": 376,
+ "place": {
+  "factory": [
+   110,
+   456,
+   337,
+   443,
+   "factory"
+  ],
+  "s2:copper-plate": [
+   4,
+   40,
+   190,
+   72,
+   "unit"
+  ],
+  "s2:bob-tin-plate": [
+   202,
+   40,
+   130,
+   69,
+   "unit"
+  ],
+  "s2:iron-plate": [
+   340,
+   40,
+   39,
+   54,
+   "unit"
+  ],
+  "s2:bob-limestone": [
+   445,
+   40,
+   40,
+   60,
+   "unit"
+  ],
+  "s2:bob-gold-plate": [
+   408,
+   40,
+   29,
+   72,
+   "unit"
+  ],
+  "s2:bob-brine-electrolysis": [
+   57,
+   237,
+   33,
+   65,
+   "unit"
+  ],
+  "s2:bob-silver-plate": [
+   387,
+   40,
+   13,
+   69,
+   "unit"
+  ],
+  "s2:bob-silicon-plate": [
+   169,
+   237,
+   27,
+   45,
+   "unit"
+  ],
+  "s2:bob-hydrogen-chloride": [
+   98,
+   237,
+   19,
+   71,
+   "unit"
+  ],
+  "s2:bob-calcium-chloride": [
+   125,
+   237,
+   36,
+   45,
+   "unit"
+  ],
+  "s2:advanced-oil-processing": [
+   27,
+   343,
+   53,
+   72,
+   "unit"
+  ],
+  "s2:bob-alumina": [
+   221,
+   237,
+   13,
+   51,
+   "unit"
+  ],
+  "s2:bob-aluminium-plate": [
+   242,
+   237,
+   16,
+   48,
+   "unit"
+  ],
+  "s2:bob-water-electrolysis": [
+   283,
+   237,
+   20,
+   47,
+   "unit"
+  ],
+  "s2:light-oil-cracking": [
+   113,
+   343,
+   19,
+   47,
+   "unit"
+  ],
+  "s2:carbon": [
+   493,
+   40,
+   19,
+   42,
+   "unit"
+  ],
+  "s2:void-steam": [
+   379,
+   343,
+   3,
+   25,
+   "unit"
+  ],
+  "s2:void-bob-carbon-dioxide": [
+   390,
+   343,
+   3,
+   24,
+   "unit"
+  ],
+  "s2:bob-petroleum-gas-sweetening": [
+   140,
+   343,
+   10,
+   66,
+   "unit"
+  ],
+  "s2:void-bob-hydrogen": [
+   401,
+   343,
+   3,
+   20,
+   "unit"
+  ],
+  "s2:bob-brine": [
+   31,
+   237,
+   18,
+   36,
+   "unit"
+  ],
+  "s2:bob-salt": [
+   520,
+   40,
+   20,
+   21,
+   "unit"
+  ],
+  "s2:bob-titanium-plate": [
+   204,
+   237,
+   9,
+   48,
+   "unit"
+  ],
+  "s2:bob-ferric-chloride-solution": [
+   266,
+   237,
+   9,
+   30,
+   "unit"
+  ],
+  "s2:bob-pure-water": [
+   548,
+   40,
+   5,
+   20,
+   "unit"
+  ],
+  "s2:bob-carbon-dioxide-oil-processing": [
+   88,
+   343,
+   17,
+   40,
+   "unit"
+  ],
+  "s2:sulfuric-acid": [
+   227,
+   343,
+   35,
+   12,
+   "unit"
+  ],
+  "s2:bob-sulfur-3": [
+   176,
+   343,
+   43,
+   11,
+   "unit"
+  ],
+  "s2:bob-nitrogen": [
+   323,
+   237,
+   9,
+   9,
+   "unit"
+  ],
+  "s2:bob-sodium-hydroxide-sink": [
+   270,
+   343,
+   12,
+   6,
+   "unit"
+  ],
+  "s2:steel-plate": [
+   340,
+   237,
+   9,
+   3,
+   "unit"
+  ],
+  "s2:sulfur": [
+   158,
+   343,
+   10,
+   3,
+   "unit"
+  ],
+  "s2:bob-liquid-air": [
+   311,
+   237,
+   4,
+   2,
+   "unit"
+  ],
+  "s2:bob-hydrogen-peroxide": [
+   345,
+   343,
+   9,
+   3,
+   "unit"
+  ],
+  "s2:ammonia": [
+   290,
+   343,
+   9,
+   3,
+   "unit"
+  ],
+  "s2:bob-nitric-acid": [
+   362,
+   343,
+   9,
+   3,
+   "unit"
+  ],
+  "s2:bob-nitric-oxide": [
+   307,
+   343,
+   13,
+   3,
+   "unit"
+  ],
+  "s2:bob-nitrogen-dioxide": [
+   328,
+   343,
+   9,
+   3,
+   "unit"
+  ],
+  "plant0": [
+   7,
+   456,
+   67,
+   59,
+   "plant"
+  ],
+  "plant1": [
+   7,
+   537,
+   67,
+   59,
+   "plant"
+  ],
+  "plant2": [
+   7,
+   618,
+   67,
+   59,
+   "plant"
+  ],
+  "pack2@s2:bob-silicon-plate:in6": [
+   173,
+   231,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:bob-silicon-plate:in15": [
+   182,
+   231,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:bob-silicon-plate:in24": [
+   191,
+   231,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:bob-alumina:in6": [
+   225,
+   229,
+   5,
+   5,
+   "packer"
+  ],
+  "pack2@s2:bob-aluminium-plate:in6": [
+   246,
+   230,
+   5,
+   4,
+   "packer"
+  ],
+  "pack2@s2:bob-aluminium-plate:in14": [
+   254,
+   230,
+   5,
+   4,
+   "packer"
+  ],
+  "pack2@s2:bob-titanium-plate:in6": [
+   208,
+   231,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:sulfuric-acid:in5": [
+   230,
+   337,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:sulfuric-acid:in14": [
+   239,
+   337,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:sulfuric-acid:in23": [
+   248,
+   337,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:sulfuric-acid:in32": [
+   257,
+   336,
+   5,
+   4,
+   "packer"
+  ],
+  "mine:bob-quartz": [
+   178,
+   4,
+   16,
+   3,
+   "mine"
+  ],
+  "mine:coal": [
+   484,
+   4,
+   64,
+   3,
+   "mine"
+  ],
+  "mine:copper-ore": [
+   53,
+   4,
+   96,
+   3,
+   "mine"
+  ],
+  "mine:bob-tin-ore": [
+   241,
+   4,
+   64,
+   3,
+   "mine"
+  ],
+  "mine:iron-ore": [
+   329,
+   4,
+   16,
+   3,
+   "mine"
+  ],
+  "mine:stone": [
+   460,
+   4,
+   16,
+   3,
+   "mine"
+  ],
+  "mine:bob-gold-ore": [
+   416,
+   4,
+   16,
+   3,
+   "mine"
+  ],
+  "mine:bob-silver-ore": [
+   389,
+   4,
+   8,
+   3,
+   "mine"
+  ],
+  "mine:bob-bauxite-ore": [
+   225,
+   4,
+   8,
+   3,
+   "mine"
+  ],
+  "mine:bob-rutile-ore": [
+   208,
+   4,
+   8,
+   3,
+   "mine"
+  ],
+  "waterworks": [
+   4,
+   237,
+   19,
+   7,
+   "source"
+  ],
+  "oilfield": [
+   4,
+   343,
+   15,
+   8,
+   "source"
+  ],
+  "dist2:bob-alumina": [
+   226,
+   294,
+   2,
+   3,
+   "dist"
+  ],
+  "dist2:bob-aluminium-plate": [
+   244,
+   291,
+   4,
+   4,
+   "dist"
+  ],
+  "dist2:bob-calcium-chloride": [
+   136,
+   289,
+   4,
+   5,
+   "dist"
+  ],
+  "manif:bob-carbon-dioxide": [
+   467,
+   109,
+   3,
+   5,
+   "manifold"
+  ],
+  "manif:bob-chlorine": [
+   74,
+   311,
+   9,
+   5,
+   "manifold"
+  ],
+  "manif:bob-ferric-chloride-solution": [
+   260,
+   276,
+   13,
+   5,
+   "manifold"
+  ],
+  "dist2:bob-gold-ore": [
+   422,
+   13,
+   3,
+   3,
+   "dist"
+  ],
+  "dist2:bob-gold-plate": [
+   416,
+   119,
+   3,
+   4,
+   "dist"
+  ],
+  "manif:bob-hydrogen": [
+   85,
+   313,
+   7,
+   5,
+   "manifold"
+  ],
+  "manif:bob-hydrogen-chloride": [
+   106,
+   317,
+   3,
+   5,
+   "manifold"
+  ],
+  "dist2:bob-limestone": [
+   461,
+   107,
+   4,
+   7,
+   "dist"
+  ],
+  "manif:bob-nitric-acid": [
+   360,
+   355,
+   3,
+   5,
+   "manifold"
+  ],
+  "manif:bob-nitrogen": [
+   322,
+   255,
+   5,
+   5,
+   "manifold"
+  ],
+  "manif:bob-oxygen": [
+   287,
+   294,
+   9,
+   5,
+   "manifold"
+  ],
+  "manif:bob-pure-water": [
+   550,
+   70,
+   3,
+   5,
+   "manifold"
+  ],
+  "dist2:bob-quartz": [
+   183,
+   13,
+   4,
+   3,
+   "dist"
+  ],
+  "dist2:bob-salt": [
+   526,
+   68,
+   3,
+   6,
+   "dist"
+  ],
+  "dist2:bob-silicon-plate": [
+   174,
+   289,
+   7,
+   5,
+   "dist"
+  ],
+  "dist2:bob-silver-plate": [
+   390,
+   115,
+   5,
+   7,
+   "dist"
+  ],
+  "dist2:bob-sodium-hydroxide": [
+   69,
+   309,
+   3,
+   6,
+   "dist"
+  ],
+  "manif:bob-sour-gas": [
+   57,
+   425,
+   3,
+   5,
+   "manifold"
+  ],
+  "dist2:bob-tin-ore": [
+   267,
+   17,
+   10,
+   5,
+   "dist"
+  ],
+  "dist2:bob-tin-plate": [
+   256,
+   127,
+   20,
+   31,
+   "dist"
+  ],
+  "dist2:bob-titanium-plate": [
+   203,
+   290,
+   2,
+   3,
+   "dist"
+  ],
+  "dist2:carbon": [
+   495,
+   88,
+   6,
+   5,
+   "dist"
+  ],
+  "dist2:coal": [
+   508,
+   17,
+   15,
+   5,
+   "dist"
+  ],
+  "dist2:copper-ore": [
+   92,
+   20,
+   15,
+   6,
+   "dist"
+  ],
+  "dist2:copper-plate": [
+   83,
+   137,
+   29,
+   78,
+   "dist"
+  ],
+  "manif:heavy-oil": [
+   62,
+   425,
+   3,
+   5,
+   "manifold"
+  ],
+  "dist2:iron-ore": [
+   334,
+   13,
+   4,
+   5,
+   "dist"
+  ],
+  "dist2:iron-plate": [
+   356,
+   103,
+   7,
+   8,
+   "dist"
+  ],
+  "manif:light-oil": [
+   67,
+   425,
+   3,
+   5,
+   "manifold"
+  ],
+  "manif:petroleum-gas": [
+   120,
+   400,
+   7,
+   5,
+   "manifold"
+  ],
+  "dist2:stone": [
+   465,
+   13,
+   4,
+   3,
+   "dist"
+  ],
+  "dist2:sulfur": [
+   190,
+   362,
+   5,
+   5,
+   "dist"
+  ],
+  "manif:sulfuric-acid": [
+   234,
+   364,
+   21,
+   5,
+   "manifold"
+  ]
+ }
+}
