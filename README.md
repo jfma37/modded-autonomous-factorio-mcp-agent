@@ -4,9 +4,9 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 
 | Headline KPI | Value | Source |
 |---|---|---|
-| Measured throughput, boundary-fed factory (third production run) | **0.947 /s** (94.7% of target over 2 game hours) | [v2/measured/final3/run.md](v2/measured/final3/run.md) |
-| Factory size (current build, 5% capacity buffer) | 339 x 445 = 150,855 tiles, 1,306 machines, 29,842 entities | [v2/assembly/final_kpi.md](v2/assembly/final_kpi.md) |
-| Factory power, measured | 498 MW at 0.947 /s, about 526 MW per robot brain/s | [v2/measured/final3/run.md](v2/measured/final3/run.md) |
+| Measured throughput, boundary-fed factory (fifth production run) | **1.000 /s** (target met over 2 game hours; lowest 10-window block 0.993 /s) | [v2/measured/final5/run.md](v2/measured/final5/run.md) |
+| Factory size (current build, 5% capacity buffer) | 339 x 445 = 150,855 tiles, 1,306 machines, 29,789 entities | [v2/assembly/final_kpi.md](v2/assembly/final_kpi.md) |
+| Factory power, measured | 525 MW at 1.000 /s, idle time 5.8% | [v2/measured/final5/run.md](v2/measured/final5/run.md) |
 | Full network from ore, water and oil (offline design) | 553 x 900 = 497,700 tiles, 3,299 production machines, about 1,840 MW, 0 validation errors | [v2/stage2/final_s2_kpi.md](v2/stage2/final_s2_kpi.md) |
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
@@ -223,7 +223,7 @@ Switches happen at phase boundaries, not every turn, because each switch re-read
 
 | Part | MW |
 |---|---|
-| Factory (measured 498 MW at 0.947 /s, scaled to 1.0 /s) | 526 |
+| Factory (measured in the fifth run at 1.000 /s) | 525 |
 | Stage 2 processing | 1,172 |
 | Stage 2 drills | 86 |
 | Stage 2 inserters | 48 |
@@ -574,15 +574,17 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
 
    [Plan](v2/handover/handover-plan.md)
 9. **Final assembly.** All blocks, hand-overs, boundary sources, the 810 MW plant and poles go into one blueprint, routed and validated with 0 errors. [v2/assembly/](v2/assembly/)
-10. **Production runs in the v2 world.** Each run lasted 2 game hours. [Run 3 results](v2/measured/final3/run.md)
+10. **Production runs in the v2 world.** Each run lasted 2 game hours. [Run 5 results](v2/measured/final5/run.md)
 
     | Run | Output | Limited by | Fix that followed |
     |---|---|---|---|
     | 1 | 0.696 /s | Resin distributor | Distributors rebuilt to pass the splitter simulation |
     | 2 | 0.923 /s | Lane packer 7 | Packers re-rated to 7.5 /s per fast inserter |
     | 3 | 0.947 /s | No single bottleneck; most recipes at 94 to 95% of need | 5% capacity buffer (step 11) |
+    | 4 | 0.963 /s | Lane imbalance: the four copies of lane packer 9 drew almost only from one lane of the electronic components belt | Every second packer copy mirrored, so it draws from the other lane |
+    | 5 | **1.000 /s** | Target met; all 34 recipes at or above need, 525 MW, idle 5.8% | None needed |
 
-11. **Capacity buffer.** Every recipe was re-sized for 1.05 /s, about 5% spare machines: 1,306 machines, 339 x 445 tiles, 0 errors. The fourth run is pending.
+11. **Capacity buffer.** Every recipe was re-sized for 1.05 /s, about 5% spare machines: 1,306 machines, 339 x 445 tiles, 0 errors. The fourth run then exposed a lane imbalance at the lane packers; after the mirror fix the fifth run met the target (step 10).
 12. **Stage 2: supply from ore, water and oil (offline).** [v2/stage2/](v2/stage2/README.md)
     - **Factory:** the tested factory is kept unchanged.
     - **Supply:** its 98 boundary sources are replaced by:
@@ -594,8 +596,8 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
     - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
     - **Result:** 553 x 900 tiles, 0 errors in every check.
 13. **Next.**
-    - Fourth production run.
-    - Stage 2 build and test in the game.
+    - Stage 2 rebuild on the current factory, then build and test in the game.
+    - Trace why output settles at 1.0 /s rather than the 1.05 /s design rate (optional, no gate depends on it).
     - Layout optimisation (compaction).
     - Export.
 
@@ -629,6 +631,8 @@ It reached 0.22 /s ([timeline](milestones/TIMELINE.md)). v2 took four things fro
 - **Lane load above 80% costs output.** At 89.6% the last inserter on the lane waits for gaps and loses 12%.
 - **Splitters do not steer.** A max-flow check that assumed steerable splitters passed a distributor that starved in the game: 14 of 32 /s. A simulation with even splits and back-pressure predicted it, and is now a release gate.
 - **Plan a capacity buffer.** Without spare capacity every recipe ran at 94 to 95% of need. A 5% buffer is cheaper than chasing each small loss.
+- **Belts have two lanes, and inserters prefer the near one.** Inserters standing on one side of a belt empty the near lane first. Four identical packers took 101.9 /s from one lane and 2.2 /s from the other, so one lane hit its 37.5 /s limit while the other backed up into the makers. Mirroring every second copy balanced the lanes and lifted output from 0.963 to 1.000 /s.
+- **A model is only as fine as its smallest unit.** The splitter simulation tracked items per belt tile, not per lane, so it could not see the lane imbalance. Only lane-level counts in the game found it.
 
 **Measurement and validation**
 

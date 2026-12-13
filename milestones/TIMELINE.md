@@ -143,7 +143,9 @@ Times are Rome time; "~" marks a time taken from the session notes, not from a s
 - V4 | ~2026-12-13 00:07-00:25 | final assembly built in the v2 world (27,789 entities, one power network, smoke test passed) and first 2 game hour run: robot brain 4 0.696/s, 368 MW, limited by the resin distributor | `factorio-testworld-v2-final-assembly` (backup before: `factorio-testworld-v2-before final assembly`) | build commit 388d426, results b758f37
 - V5 | ~2026-12-13 00:55 | second run after the distributor fix (splitter simulation): 0.923/s, 493 MW, idle 7.2%, limited by lane packer 7 | results commit b758f37
 - V6 | ~2026-12-13 01:30 | third run after re-rating the packers (7.5/s per fast inserter): 0.947/s (lowest window 0.883), 498 MW, idle 6.3%, most recipes at 94 to 95% of need | `factorio-testworld-v2-final-assembly-3` (backup before: `...-before-rerun-3`) | results commit 60120ef
-- Not run yet: run 4 of the factory sized for 1.05/s (commit e1378b0) and the stage 2 build fed from ore, water and oil (commit 36da0a9, offline design, 0 errors)
+- V7 | ~2026-12-13 17:00 | fourth run, factory sized for 1.05/s (5% spare machines): 0.963/s (lowest window 0.917, lowest 10-window block 0.957), 507 MW, idle 9.2%, 31 of 34 recipes at 96 to 97% of need. Cause: the four copies of lane packer 9 took 101.9/s of electronic components from one belt lane and 2.2/s from the other, so one lane ran at its 37.5/s limit while the other backed up into the makers | `factorio-testworld-v2-final-assembly-4` (backup before: `...-before-rerun-4`) | build commit e1378b0, results in `v2/measured/final4/`
+- V8 | ~2026-12-13 17:25 | fifth run with every second lane packer copy mirrored (both lanes used): **1.000/s, every gate passed** (lowest window 0.95, lowest 10-window block 0.993), all 34 recipes at or above need (lowest 99.8%, solder), 525 MW, idle 5.8%, 29,789 of 29,789 entities, one power network | `factorio-testworld-v2-final-assembly-5` (backup before: `...-before-rerun-5`) | build commit 9a4e323, results in `v2/measured/final5/`
+- Not run yet: the stage 2 build fed from ore, water and oil (commit 36da0a9, offline design on the pre-mirror factory; needs a rebuild on the current factory)
 
 ## Other commits (tools, documentation, fixes)
 
@@ -207,3 +209,12 @@ Times are Rome time; "~" marks a time taken from the session notes, not from a s
 - 2026-12-13 12:00 | Stage 2: recipe plan by linear program (1,993 machines, 2.2 plants) and layout plan | 62cb03b
 - 2026-12-13 13:27 | Stage 2: final assembly fed from infinite ore, crude oil and water | 36da0a9
 - 2026-12-13 13:54 | Rewrite the README as a professional project report | cd71937
+- 2026-12-13 13:55 | README revised on GitHub (Joseph) | ab137fe
+- 2026-12-13 14:00 | README updated on GitHub (Joseph) | 40ad73b
+- 2026-12-13 14:00 | TIMELINE: v2 game tests and runs, and every commit since 2026-12-11 | 04c034d
+- 2026-12-13 14:03 | README updated on GitHub (Joseph) | eb38812
+- 2026-12-13 14:08 | Add v2/thread-outputs: every file delivered in the v2 work thread, in delivery order | 8f2c955
+- 2026-12-13 14:11 | Stage 2 picture: draw the factory's own routed belts and pipes in colour | 25074ad
+- 2026-12-13 14:14 | Result pictures uploaded on GitHub (Joseph) | a587146
+- 2026-12-13 14:16 | README: images for the final results (Joseph) | 884c49c
+- 2026-12-13 17:20 | Mirror every second lane packer copy so both lanes of each input are used | 9a4e323
