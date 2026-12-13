@@ -2,7 +2,7 @@
 
 Offline result, 2026-12-13. Not built in the game yet.
 
-The tested factory (`v2/assembly/final.json`, built for 1.05 robot brains /s) is kept unchanged. Its boundary sources are taken out:
+The tested factory (`v2/assembly/final.json`, built for 1.05 robot brains /s, the build that made 1.000 /s in the fifth run) is kept unchanged. Its boundary sources are taken out:
 
 - 64 infinity loaders and 34 infinity pipes at the wall;
 - its own infinity-fed steam plant.
@@ -52,10 +52,10 @@ These come from `final_s2_kpi.md`.
 | | |
 |---|---|
 | Footprint | 553 x 900 = 497,700 tiles (the factory alone is 150,855) |
-| Entities | 64,948 (34,791 outside the factory) |
+| Entities | 64,961 (34,776 outside the factory) |
 | Stage 2 machines | 1,993 processing machines, 78 drills, 5 pumpjacks, 28 offshore pumps |
 | Routed between blocks | 283 belts (6,879 tiles) and 93 pipes (2,824 pieces) |
-| Power, estimate | 1,840 MW at 1.0 /s. The factory takes 526 MW (measured) and stage 2 about 1,314 MW. Capacity is 3 x 810 MW, so each plant runs at about 613 MW. |
+| Power, estimate | 1,840 MW at 1.0 /s. The factory takes 525 MW (measured in the fifth run) and stage 2 about 1,315 MW. Capacity is 3 x 810 MW, so each plant runs at about 613 MW. |
 | Recipe plan | Linear program: [../extraction/lp.md](../extraction/lp.md) (38 recipes, no leftover byproduct) |
 
 ## Checks (all pass)

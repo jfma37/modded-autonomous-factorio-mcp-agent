@@ -248,6 +248,8 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
         return x
     def pjoin(a, b): ppar[pf(id(a))] = pf(id(b))
     def opens(e, tl):  # does pipe-like e connect toward tile tl?
+        if ty(e) == 'pump':                                              # a pump connects only at its two ends, along its direction
+            return (tl[0] == math.floor(e['position']['x'])) if e.get('direction', 0) in (0, 8) else (tl[1] == math.floor(e['position']['y']))
         if ty(e) != 'pipe-to-ground': return True
         vx, vy = DIRV[e.get('direction', 0)]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
         return (x + vx, y + vy) == tl
@@ -266,9 +268,9 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
     net = {}
     for m, tl, fl in fluid_port:
         pe = tile_pipe.get(tl)
-        if pe is not None: net.setdefault(pf(id(pe)), set()).add(fl)
+        if pe is not None: net.setdefault(pf(id(pe)), {}).setdefault(fl, (m, tl))
     for k, fs in net.items():
-        if len(fs) > 1: errs.append(f"pipe network mixes fluids {sorted(fs)}")
+        if len(fs) > 1: errs.append(f"pipe network mixes fluids {sorted(fs)}: " + ', '.join(f"{fl} at {nid(m)} port {tl}" for fl, (m, tl) in sorted(fs.items())))
     info['pipe_networks_with_machines'] = len(net)
     # ---- fluid segment extent (game: "overextended"). Pumps split segments; the limit is the prototype's max_pipeline_extent (Factorio 2 default 320).
     # Joseph's rule (2026-12-12): where a line is overextended, put a 4,800 /s pump (bob-pump-4, 80 per tick) in it.

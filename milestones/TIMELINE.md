@@ -145,7 +145,7 @@ Times are Rome time; "~" marks a time taken from the session notes, not from a s
 - V6 | ~2026-12-13 01:30 | third run after re-rating the packers (7.5/s per fast inserter): 0.947/s (lowest window 0.883), 498 MW, idle 6.3%, most recipes at 94 to 95% of need | `factorio-testworld-v2-final-assembly-3` (backup before: `...-before-rerun-3`) | results commit 60120ef
 - V7 | ~2026-12-13 17:00 | fourth run, factory sized for 1.05/s (5% spare machines): 0.963/s (lowest window 0.917, lowest 10-window block 0.957), 507 MW, idle 9.2%, 31 of 34 recipes at 96 to 97% of need. Cause: the four copies of lane packer 9 took 101.9/s of electronic components from one belt lane and 2.2/s from the other, so one lane ran at its 37.5/s limit while the other backed up into the makers | `factorio-testworld-v2-final-assembly-4` (backup before: `...-before-rerun-4`) | build commit e1378b0, results in `v2/measured/final4/`
 - V8 | ~2026-12-13 17:25 | fifth run with every second lane packer copy mirrored (both lanes used): **1.000/s, every gate passed** (lowest window 0.95, lowest 10-window block 0.993), all 34 recipes at or above need (lowest 99.8%, solder), 525 MW, idle 5.8%, 29,789 of 29,789 entities, one power network | `factorio-testworld-v2-final-assembly-5` (backup before: `...-before-rerun-5`) | build commit 9a4e323, results in `v2/measured/final5/`
-- Not run yet: the stage 2 build fed from ore, water and oil (commit 36da0a9, offline design on the pre-mirror factory; needs a rebuild on the current factory)
+- Not run yet: the stage 2 build fed from ore, water and oil (offline design, 0 errors, rebuilt on the run 5 factory on 2026-12-13)
 
 ## Other commits (tools, documentation, fixes)
 

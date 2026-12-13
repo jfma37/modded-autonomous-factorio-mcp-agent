@@ -117,3 +117,14 @@ def test_overextended_segment_and_pump():
     r = run(*cut, dict(name='pump', x=.5, y=166, direction=8))
     assert not has(r['warnings'], 'overextended') and r['info']['longest_fluid_segment_tiles'] == 165
     assert not has(run(*pipes[:320])['warnings'], 'overextended')
+
+def test_pump_side_does_not_join():
+    m1 = dict(name='mach', x=0, y=0, recipe='wa'); m2 = dict(name='mach', x=4, y=0, recipe='oi')
+    # water line ends in a vertical pump at x 1.5; the oil line passes the pump's side at x 2.5: no join in the game
+    side = run(m1, m2, dict(name='pipe', x=.5, y=-1.5), dict(name='pipe', x=1.5, y=-1.5), dict(name='pump', x=1.5, y=-3, direction=0),
+               dict(name='pipe', x=2.5, y=-3.5), dict(name='pipe', x=3.5, y=-3.5), dict(name='pipe', x=4.5, y=-3.5), dict(name='pipe', x=4.5, y=-2.5), dict(name='pipe', x=4.5, y=-1.5))
+    assert not has(side['errors'], 'mixes fluids')
+    end = run(m1, m2, dict(name='pipe', x=.5, y=-1.5), dict(name='pipe', x=1.5, y=-1.5), dict(name='pump', x=1.5, y=-3, direction=0),
+              dict(name='pipe', x=1.5, y=-4.5), dict(name='pipe', x=2.5, y=-4.5), dict(name='pipe', x=3.5, y=-4.5), dict(name='pipe', x=4.5, y=-4.5),
+              dict(name='pipe', x=4.5, y=-3.5), dict(name='pipe', x=4.5, y=-2.5), dict(name='pipe', x=4.5, y=-1.5))
+    assert has(end['errors'], 'mixes fluids')

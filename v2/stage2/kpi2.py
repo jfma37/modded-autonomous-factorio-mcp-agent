@@ -2,14 +2,14 @@
 """KPI table and picture of the final assembly with stage 2: kpi2.py [--out final_s2] -> <out>_kpi.md, <out>_kpi.json, <out>.png
 Power: processing machines draw energy_usage x utilisation (need / capacity) plus a drain of energy_usage / 30 (measured on slice 3); drills,
 pumpjacks and pumps their full energy_usage (super speed modules add speed, no consumption); inserters 50% duty at the measured full-duty draw;
-the factory the measured 498 MW of the third whole-chain run (0.947 /s) scaled to 1.0 /s."""
+the factory the measured 525 MW of the fifth whole-chain run (1.000 /s)."""
 import argparse, collections, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); V2 = os.path.normpath(os.path.join(HERE, '..')); REPO = os.path.normpath(os.path.join(V2, '..'))
 sys.path.insert(0, os.path.join(REPO, 'agent'))
 from tesi.validate import load_sizes
 
 INS_KW = {'fast-inserter': 24.3, 'long-fast-inserter': 24.3, 'bob-express-inserter': 90.7, 'long-bob-express-inserter': 90.7}
-FACTORY_MW = 498.0 / 0.947
+FACTORY_MW = 525.0
 
 
 def kw(s):
@@ -99,7 +99,7 @@ def main():
           f'| crude oil | {cnt["bob-pumpjack-3"]} pumpjacks on crude-oil (100% yield) | {675 * cnt["bob-pumpjack-3"]:,} | {raw.get("crude-oil", 0):,.0f} |', '',
           'Drill rate: one drill fills one lane of its belt (37.5 /s; it mines 168+ /s with the modules), two drills per belt. To confirm in the game first.', '',
           '## Power (estimate)', '', '| Part | MW |', '|---|---|',
-          f'| Factory (measured 498 MW at 0.947 /s, scaled to 1.0 /s) | {FACTORY_MW:.0f} |', f'| Stage 2 processing machines | {mw_mach:.0f} |',
+          f'| Factory (measured in the fifth run, 1.000 /s) | {FACTORY_MW:.0f} |', f'| Stage 2 processing machines | {mw_mach:.0f} |',
           f'| Drills / pumpjacks / pumps | {ext["drills"]:.0f} / {ext["pumpjacks"]:.1f} / {ext["pumps"]:.1f} |', f'| Stage 2 inserters (50% duty) | {mw_ins:.1f} |',
           f'| **Total** | **{total:.0f}** |', f'| Steam plants | {nplants} x 810 MW = {810 * nplants:,} (each at {total / nplants:.0f} MW; one plant stops at exactly 810) |',
           f'| MW per robot brain/s | {total:.0f} |', '',

@@ -55,3 +55,5 @@ The date is when the delivered copy was last written (Rome time), so a copy that
 | 46 | 2026-12-13 13:27 | [46_2026-12-13_final_s2_kpi.md](46_2026-12-13_final_s2_kpi.md) | Factory with stage 2 extraction, KPI table | [v2/stage2/final_s2_kpi.md](../stage2/final_s2_kpi.md) |
 | 47 | 2026-12-13 13:27 | [47_2026-12-13_stage2-README.md](47_2026-12-13_stage2-README.md) | Stage 2 overview, setup and checks | [v2/stage2/README.md](../stage2/README.md) |
 | 48 | 2026-12-13 14:20 | [48_2026-12-13_final_s2.png](48_2026-12-13_final_s2.png) | Factory with stage 2, picture redrawn with the factory's own routed belts and pipes in colour | [v2/stage2/final_s2.png](../stage2/final_s2.png) |
+| 49 | 2026-12-13 17:39 | [49_2026-12-13_final-run5-layout.png](49_2026-12-13_final-run5-layout.png) | Factory layout with mirrored lane packers, the build that made 1.000 /s in run 5 | [v2/assembly/final.png](../assembly/final.png) |
+| 50 | 2026-12-13 18:00 | [50_2026-12-13_final_s2.png](50_2026-12-13_final_s2.png) | Factory with stage 2, rebuilt on the run 5 factory | [v2/stage2/final_s2.png](../stage2/final_s2.png) |

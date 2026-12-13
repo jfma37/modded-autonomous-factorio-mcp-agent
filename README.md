@@ -227,7 +227,7 @@ Switches happen at phase boundaries, not every turn, because each switch re-read
 | Stage 2 processing | 1,172 |
 | Stage 2 drills | 86 |
 | Stage 2 inserters | 48 |
-| Stage 2 pumps | 8 |
+| Stage 2 pumps and pumpjacks | 9 |
 | **Total** | **about 1,840** |
 
 That needs 3 plants, each running at about 613 MW.
@@ -596,7 +596,7 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
     - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
     - **Result:** 553 x 900 tiles, 0 errors in every check.
 13. **Next.**
-    - Stage 2 rebuild on the current factory, then build and test in the game.
+    - Stage 2 build and test in the game (rebuilt offline on the factory that passed run 5).
     - Trace why output settles at 1.0 /s rather than the 1.05 /s design rate (optional, no gate depends on it).
     - Layout optimisation (compaction).
     - Export.

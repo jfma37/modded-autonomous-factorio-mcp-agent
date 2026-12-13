@@ -399,8 +399,9 @@ def main():
             if G.owner[i] not in (-1, n['id']): raise SystemExit(f"access tile {t} shared by nets {G.owner[i]} and {n['id']}")
             G.owner[i] = n['id']
     for n in nets:                                                     # belts: also keep the tile after the start and before the goal for them,
-        if n['kind'] != 'belt': continue                               # so that the pipes (routed first) cannot box a port in
-        for end, sg in ((n['src'], 1), (n['dst'], -1)):
+        if n['kind'] != 'belt' and n['dst'][1] != 'factory': continue  # so that the pipes (routed first) cannot box a port in; the same for the
+        ends_ = ((n['src'], 1), (n['dst'], -1)) if n['kind'] == 'belt' else ((n['dst'], -1),)   # tile in front of each factory fluid feed, where
+        for end, sg in ends_:                                          # the feeds sit two tiles apart and an earlier pipe could take it
             b = blocks[end[1]]; (x, y), d = b.access(b.port(end[2])); vx, vy = VEC4[D4.index(d)]; t = (x + sg * vx, y + sg * vy)
             if G.inside(*t) and not (G.blk[G.idx(*t)] & 1) and G.owner[G.idx(*t)] == -1: G.owner[G.idx(*t)] = n['id']
     log(f'static grid: {int((G.blk & 1).sum())} blocked tiles ({time.time() - t0:.0f} s)')
