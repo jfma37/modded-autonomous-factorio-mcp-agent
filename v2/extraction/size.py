@@ -104,15 +104,32 @@ def main():
         rows.append(dict(recipe=r, machine=m[0], crafts_s=x[r], exact=n, n=nm, tiles=nm * tiles, mw=mw)); tot_m += nm; tot_mw += mw; tot_tiles += nm * tiles
     raw = {i: net[i] for i in RAW if net[i] > 1e-9}
     res = {n: p for sec in ('vanilla', 'modified_vanilla', 'added') for n, p in items.get(sec, {}).get('resource', {}).items()}
+    # Joseph 2026-12-13: infinite resource variants only; bob-mining-drill-4 (8 slots) and bob-pumpjack-3 (5 slots), every slot an
+    # ee-super-speed-module (+250% speed, no consumption effect). Same for bob-water-miner-4 (4 slots) on bob-ground-water.
+    SSM = 2.5
+    drill_speed = 8 * (1 + 8 * SSM); pj_speed = 5 * (1 + 5 * SSM); wm_speed = 5 * (1 + 4 * SSM)
+    BELT, LANE = 75.0, 37.5
     ext = []
     for i, v in sorted(raw.items(), key=lambda t: -t[1]):
         if i == 'water':
-            n = math.ceil(v / 1200 - 1e-9); ext.append(dict(raw=i, per_s=v, entity='offshore-pump', each=1200, n=n, tiles=n * 2, mw=0))
+            per = wm_speed * 10                                       # bob-ground-water: 10 per cycle at 100% yield (amount 400,000 = normal)
+            ext.append(dict(raw=i, per_s=v, source='bob-ground-water (infinite)', entity='bob-water-miner-4 + 4 super speed', each=per, cap=None,
+                            n=math.ceil(v / per - 1e-9), tiles=9, mw_each=0.18, note='alternative: offshore-pump 1,200 /s on water tiles, ' + str(math.ceil(v / 1200 - 1e-9)) + ' pumps'))
         elif i == 'crude-oil':
-            n = math.ceil(v / 50 - 1e-9); ext.append(dict(raw=i, per_s=v, entity='bob-pumpjack-3', each=50, n=n, tiles=n * 9, mw=n * 0.36))
+            per = pj_speed * 10                                       # 10 crude per cycle at 100% yield (amount 300,000 = normal)
+            ext.append(dict(raw=i, per_s=v, source='crude-oil (infinite by default)', entity='bob-pumpjack-3 + 5 super speed', each=per, cap=None,
+                            n=math.ceil(v / per - 1e-9), tiles=9, mw_each=0.36, note='100% yield assumed (patch amount 300,000)'))
         else:
-            each = 8 / res[i]['minable']['mining_time']; n = math.ceil(v / each - 1e-9)
-            ext.append(dict(raw=i, per_s=v, entity='bob-mining-drill-4', each=each, n=n, tiles=n * 9, mw=n * 1.1))
+            name = 'creative-mod_infinite-' + i
+            r = res[name]; m = r['minable']; rs = m.get('results')
+            per_cycle = (rs[0].get('amount_max') or rs[0].get('amount') or 1) if rs else (m.get('count') or 1)
+            known = bool(rs)
+            per = drill_speed / m['mining_time'] * per_cycle
+            eff = min(per, LANE)                                     # a drill drops onto one point: one belt lane, unless it fills a chest + loader (75 /s)
+            ext.append(dict(raw=i, per_s=v, source=name, entity='bob-mining-drill-4 + 8 super speed', each=per, cap=eff,
+                            n=math.ceil(v / eff - 1e-9), n_loader=math.ceil(v / min(per, BELT) - 1e-9), tiles=9, mw_each=1.1,
+                            note=('' if known else 'items per cycle not in the prototype dump (taken as 1): measure') ))
+    for e in ext: e['tiles'] = e['n'] * e['tiles']; e['mw'] = e['n'] * e['mw_each']
     surplus = {i: -v for i, v in net.items() if v < -1e-6}
     out = dict(demand=demand, recipes=rows, raw=raw, extraction=ext, surplus=surplus,
                totals=dict(machines=tot_m, machine_tiles=tot_tiles, machine_mw=round(tot_mw, 1),
@@ -129,10 +146,14 @@ def main():
     L += ['', '## Processing', '', '| recipe | machine | crafts/s | machines (exact) | machines | tiles | MW |', '|---|---|---|---|---|---|---|']
     L += [f"| {r['recipe']} | {r['machine']} | {r['crafts_s']:.2f} | {r['exact']:.1f} | {r['n']} | {r['tiles']:,} | {r['mw']:.1f} |" for r in sorted(rows, key=lambda r: -r['mw'])]
     L += [f"| **total** | | | | **{tot_m:,}** | **{tot_tiles:,}** | **{tot_mw:,.1f}** |", '', '## Extraction', '',
-          '| raw | /s | entity | each /s | count | tiles | MW |', '|---|---|---|---|---|---|---|']
-    L += [f"| {e['raw']} | {e['per_s']:,.1f} | {e['entity']} | {e['each']:g} | {e['n']:,} | {e['tiles']:,} | {e['mw']:.1f} |" for e in ext]
+          'Infinite resources only; drills and pumpjacks at the highest tier with every module slot an `ee-super-speed-module` (+250% speed, '
+          'no extra power). A drill then mines far more than a belt carries: it drops its ore on one point, so one drill fills at most one lane '
+          'of an ultimate belt (37.5 /s), or a full belt (75 /s) through a chest and a loader (to confirm in the game). Counts below use the lane limit. '
+          'Items per mining cycle: the bob infinite ores list 10 per cycle in the dump (taken as is, at 100% yield); the vanilla infinite ores list none (taken as 1). Either way the belt, not the drill, sets the count.', '',
+          '| raw | /s | resource | extractor | mines /s | delivers /s | count | MW | note |', '|---|---|---|---|---|---|---|---|---|']
+    L += [f"| {e['raw']} | {e['per_s']:,.1f} | {e['source']} | {e['entity']} | {e['each']:,.0f} | {e['cap'] if e['cap'] else '-'} | {e['n']:,}{' (' + str(e['n_loader']) + ' with chest + loader)' if 'n_loader' in e else ''} | {e['mw']:.1f} | {e['note']} |" for e in ext]
     T = out['totals']
-    L += [f"| **total** | | | | **{T['extractors']:,}** | **{T['extractor_tiles']:,}** | **{T['extractor_mw']:,.1f}** |", '',
+    L += [f"| **total** | | | | | | **{T['extractors']:,}** | **{T['extractor_mw']:,.1f}** | |", '',
           '## Surplus (made as byproduct, not used)', '', '| item | /s |', '|---|---|']
     L += [f'| {i} | {v:,.1f} |' for i, v in sorted(surplus.items(), key=lambda t: -t[1])]
     L += ['', f"Power for stage 2: about {T['machine_mw'] + T['extractor_mw']:,.0f} MW on top of the factory's measured 493 MW.", '']
