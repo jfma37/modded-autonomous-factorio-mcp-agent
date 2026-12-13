@@ -1,0 +1,443 @@
+{
+ "demand": {
+  "bob-aluminium-plate": 64.0,
+  "bob-gold-plate": 80.0,
+  "bob-quartz": 25.0,
+  "bob-silicon-plate": 89.8,
+  "bob-silver-plate": 54.48,
+  "bob-tin-plate": 540.38,
+  "bob-titanium-plate": 32.0,
+  "coal": 45.39,
+  "copper-plate": 821.64,
+  "iron-plate": 104.0,
+  "steel-plate": 1.0,
+  "sulfuric-acid": 520.0,
+  "water": 227.0,
+  "heavy-oil": 889.0,
+  "bob-ferric-chloride-solution": 660.0,
+  "petroleum-gas": 2172.0,
+  "bob-chlorine": 1086.0,
+  "bob-nitric-acid": 10.0,
+  "bob-nitrogen": 180.0
+ },
+ "recipes": [
+  {
+   "recipe": "advanced-oil-processing",
+   "machine": "bob-oil-refinery-4",
+   "crafts_s": 35.560000000001374,
+   "exact": 50.80000000000196,
+   "n": 51,
+   "tiles": 816,
+   "mw": 70.87500000000264
+  },
+  {
+   "recipe": "ammonia",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.49999999996718536,
+   "exact": 0.14285714284776724,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.08457142856692827
+  },
+  {
+   "recipe": "bob-alumina",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 63.99999999998886,
+   "exact": 31.99999999999443,
+   "n": 32,
+   "tiles": 128,
+   "mw": 9.919999999998328
+  },
+  {
+   "recipe": "bob-aluminium-plate",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 31.999999999999886,
+   "exact": 29.257142857142753,
+   "n": 30,
+   "tiles": 120,
+   "mw": 93.19199999999968
+  },
+  {
+   "recipe": "bob-calcium-chloride",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 121.7999999999788,
+   "exact": 34.79999999999394,
+   "n": 35,
+   "tiles": 140,
+   "mw": 17.263999999997093
+  },
+  {
+   "recipe": "bob-ferric-chloride-solution",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 13.199999999999953,
+   "exact": 9.428571428571397,
+   "n": 10,
+   "tiles": 40,
+   "mw": 4.685714285714271
+  },
+  {
+   "recipe": "bob-gold-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 79.99999999999972,
+   "exact": 63.99999999999977,
+   "n": 64,
+   "tiles": 256,
+   "mw": 19.839999999999932
+  },
+  {
+   "recipe": "bob-hydrogen-chloride",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 137.63999999948794,
+   "exact": 39.32571428556798,
+   "n": 40,
+   "tiles": 160,
+   "mw": 19.516342857072633
+  },
+  {
+   "recipe": "bob-hydrogen-peroxide",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 1.2499999999997824,
+   "exact": 0.357142857142795,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.18742857142854158
+  },
+  {
+   "recipe": "bob-limestone",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 121.7999999994907,
+   "exact": 69.59999999970897,
+   "n": 70,
+   "tiles": 280,
+   "mw": 34.527999999860306
+  },
+  {
+   "recipe": "bob-liquid-air",
+   "machine": "bob-air-pump-4",
+   "crafts_s": 2.3124999995720934,
+   "exact": 0.4624999999144187,
+   "n": 1,
+   "tiles": 1,
+   "mw": 0.08677083331835661
+  },
+  {
+   "recipe": "bob-nitric-acid",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.4999999999999982,
+   "exact": 0.14285714285714235,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.08457142857142833
+  },
+  {
+   "recipe": "bob-nitric-oxide",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.49999999999790923,
+   "exact": 0.1428571428565455,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.08457142857114183
+  },
+  {
+   "recipe": "bob-nitrogen",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 9.24999999981074,
+   "exact": 2.6428571428030687,
+   "n": 3,
+   "tiles": 12,
+   "mw": 1.316571428545473
+  },
+  {
+   "recipe": "bob-nitrogen-dioxide",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.49999999999991296,
+   "exact": 0.14285714285711798,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.08457142857141663
+  },
+  {
+   "recipe": "bob-petroleum-gas-sweetening",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 97.79000000016333,
+   "exact": 27.940000000046666,
+   "n": 28,
+   "tiles": 112,
+   "mw": 13.8592000000224
+  },
+  {
+   "recipe": "bob-pure-water",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 14.255999995615209,
+   "exact": 8.14628571178012,
+   "n": 9,
+   "tiles": 36,
+   "mw": 4.0542171416544575
+  },
+  {
+   "recipe": "bob-salt",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 121.85999995333631,
+   "exact": 15.23249999416704,
+   "n": 16,
+   "tiles": 64,
+   "mw": 4.729749998250112
+  },
+  {
+   "recipe": "bob-salt-water-electrolysis",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 121.85999999596824,
+   "exact": 69.63428571198185,
+   "n": 70,
+   "tiles": 280,
+   "mw": 221.66026665957077
+  },
+  {
+   "recipe": "bob-silicon-plate",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 44.899999999999835,
+   "exact": 41.05142857142842,
+   "n": 42,
+   "tiles": 168,
+   "mw": 130.75039999999953
+  },
+  {
+   "recipe": "bob-silver-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 54.479999999999805,
+   "exact": 43.58399999999985,
+   "n": 44,
+   "tiles": 176,
+   "mw": 13.515199999999952
+  },
+  {
+   "recipe": "bob-sulfur-3",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 10.39999999999819,
+   "exact": 2.971428571428054,
+   "n": 3,
+   "tiles": 12,
+   "mw": 1.474285714285466
+  },
+  {
+   "recipe": "bob-tin-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 540.3799999999981,
+   "exact": 432.3039999999985,
+   "n": 433,
+   "tiles": 1732,
+   "mw": 134.02119999999957
+  },
+  {
+   "recipe": "bob-titanium-plate",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 15.999999999999943,
+   "exact": 14.628571428571377,
+   "n": 15,
+   "tiles": 60,
+   "mw": 46.59599999999984
+  },
+  {
+   "recipe": "bob-water-electrolysis",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 21.300000000521884,
+   "exact": 12.171428571726791,
+   "n": 13,
+   "tiles": 52,
+   "mw": 38.82266666758518
+  },
+  {
+   "recipe": "carbon",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 46.44999999999192,
+   "exact": 23.22499999999596,
+   "n": 24,
+   "tiles": 96,
+   "mw": 7.207499999998788
+  },
+  {
+   "recipe": "copper-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 821.6399999999971,
+   "exact": 657.3119999999977,
+   "n": 658,
+   "tiles": 2632,
+   "mw": 203.77359999999933
+  },
+  {
+   "recipe": "iron-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 116.39999999999748,
+   "exact": 93.11999999999799,
+   "n": 94,
+   "tiles": 376,
+   "mw": 28.875999999999397
+  },
+  {
+   "recipe": "light-oil-cracking",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 10.809999996561636,
+   "exact": 6.177142855178078,
+   "n": 7,
+   "tiles": 28,
+   "mw": 3.0770285704854774
+  },
+  {
+   "recipe": "steel-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 0.9999999999999964,
+   "exact": 0.7999999999999972,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.24999999999999917
+  },
+  {
+   "recipe": "sulfuric-acid",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 10.399999999999963,
+   "exact": 2.971428571428561,
+   "n": 3,
+   "tiles": 12,
+   "mw": 1.4742857142857093
+  }
+ ],
+ "raw": {
+  "bob-quartz": 114.79999999999967,
+  "iron-ore": 129.59999999999744,
+  "bob-rutile-ore": 31.999999999999886,
+  "bob-silver-ore": 54.479999999999805,
+  "bob-gold-ore": 79.99999999999972,
+  "copper-ore": 821.6399999999971,
+  "crude-oil": 3556.0000000001373,
+  "bob-bauxite-ore": 63.99999999998886,
+  "bob-tin-ore": 540.3799999999981,
+  "coal": 91.83999999999192,
+  "water": 8073.649998291802,
+  "stone": 121.7999999994907
+ },
+ "extraction": [
+  {
+   "raw": "water",
+   "per_s": 8073.649998291802,
+   "entity": "offshore-pump",
+   "each": 1200,
+   "n": 7,
+   "tiles": 14,
+   "mw": 0
+  },
+  {
+   "raw": "crude-oil",
+   "per_s": 3556.0000000001373,
+   "entity": "bob-pumpjack-3",
+   "each": 50,
+   "n": 72,
+   "tiles": 648,
+   "mw": 25.919999999999998
+  },
+  {
+   "raw": "copper-ore",
+   "per_s": 821.6399999999971,
+   "entity": "bob-mining-drill-4",
+   "each": 8.0,
+   "n": 103,
+   "tiles": 927,
+   "mw": 113.30000000000001
+  },
+  {
+   "raw": "bob-tin-ore",
+   "per_s": 540.3799999999981,
+   "entity": "bob-mining-drill-4",
+   "each": 10.0,
+   "n": 55,
+   "tiles": 495,
+   "mw": 60.50000000000001
+  },
+  {
+   "raw": "iron-ore",
+   "per_s": 129.59999999999744,
+   "entity": "bob-mining-drill-4",
+   "each": 8.0,
+   "n": 17,
+   "tiles": 153,
+   "mw": 18.700000000000003
+  },
+  {
+   "raw": "stone",
+   "per_s": 121.7999999994907,
+   "entity": "bob-mining-drill-4",
+   "each": 8.0,
+   "n": 16,
+   "tiles": 144,
+   "mw": 17.6
+  },
+  {
+   "raw": "bob-quartz",
+   "per_s": 114.79999999999967,
+   "entity": "bob-mining-drill-4",
+   "each": 12.8,
+   "n": 9,
+   "tiles": 81,
+   "mw": 9.9
+  },
+  {
+   "raw": "coal",
+   "per_s": 91.83999999999192,
+   "entity": "bob-mining-drill-4",
+   "each": 8.0,
+   "n": 12,
+   "tiles": 108,
+   "mw": 13.200000000000001
+  },
+  {
+   "raw": "bob-gold-ore",
+   "per_s": 79.99999999999972,
+   "entity": "bob-mining-drill-4",
+   "each": 10.666666666666666,
+   "n": 8,
+   "tiles": 72,
+   "mw": 8.8
+  },
+  {
+   "raw": "bob-bauxite-ore",
+   "per_s": 63.99999999998886,
+   "entity": "bob-mining-drill-4",
+   "each": 5.333333333333333,
+   "n": 12,
+   "tiles": 108,
+   "mw": 13.200000000000001
+  },
+  {
+   "raw": "bob-silver-ore",
+   "per_s": 54.479999999999805,
+   "entity": "bob-mining-drill-4",
+   "each": 12.8,
+   "n": 5,
+   "tiles": 45,
+   "mw": 5.5
+  },
+  {
+   "raw": "bob-rutile-ore",
+   "per_s": 31.999999999999886,
+   "entity": "bob-mining-drill-4",
+   "each": 2.909090909090909,
+   "n": 11,
+   "tiles": 99,
+   "mw": 12.100000000000001
+  }
+ ],
+ "surplus": {
+  "light-oil": 1275.9000001032127,
+  "bob-hydrogen": 1454.1999999758195,
+  "bob-sodium-hydroxide": 57.85999999597938,
+  "bob-carbon-dioxide": 3044.9999999872675,
+  "bob-hydrogen-sulfide": 946.8500000025406
+ },
+ "totals": {
+  "machines": 1801,
+  "machine_tiles": 7813,
+  "machine_mw": 1125.9,
+  "extractors": 327,
+  "extractor_tiles": 2894,
+  "extractor_mw": 298.7
+ }
+}
