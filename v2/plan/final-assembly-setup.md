@@ -1,6 +1,6 @@
 # Setting up the final assembly in the v2 world (plan for the session on the PC)
 
-Status: **third run done 2026-12-13 (0.947 /s); fourth run with about 5% spare machines prepared (section "Fourth run")**. Earlier: **first run done 2026-12-13** (setup and smoke test passed; whole-chain run 0.696 /s, limited by the resin distributor; results in `v2/measured/final/run.md`). Distributors rebuilt to pass the splitter simulation and the infinity pipe temperature fixed, so the procedure below is now a **rerun** (see "Rerun"). Original status: prepared, not run. It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
+Status: **fourth run done 2026-12-13 (0.963 /s, lane imbalance at packer 9); fifth run with mirrored lane packers prepared (section "Fifth run")**. Third run: 0.947 /s. Earlier: **first run done 2026-12-13** (setup and smoke test passed; whole-chain run 0.696 /s, limited by the resin distributor; results in `v2/measured/final/run.md`). Distributors rebuilt to pass the splitter simulation and the infinity pipe temperature fixed, so the procedure below is now a **rerun** (see "Rerun"). Original status: prepared, not run. It needs Joseph's go-ahead, because step 2 removes everything that is in the v2 world now (the slice test harnesses, the Part C pipe lines, the slice 3 harness and the old plant). All of that is already saved as `factorio-testworld-v2-slices test`, and step 1 takes one more backup first.
 
 Goal: bring the whole factory (`v2/assembly/final.txt`, one blueprint with the factory, the boundary sources and the 810 MW plant) into the v2 world, prove it was built exactly as designed, start the plant, and run a short smoke test. The 2 game hour whole-chain run is step 3 below and needs its own go-ahead (it can follow straight on if Joseph approves both).
 
@@ -41,6 +41,18 @@ Third run: 0.947 /s, with 15 recipes at exactly full load and no single cause le
 - Expected per recipe: `v2\assembly\final_kpi.json` `recipes[]` (`crafts_need` is at 1.0 /s; every recipe has at least 5% spare capacity, `crafts_cap`).
 - Step 8 and the run: Save as `factorio-testworld-v2-final-assembly-4`. Unthrottled as before (windows in ticks), warm-up then 2 game hours, same gates, plus the 10-window minimum.
 - Report as in the third run (`v2\measured\final3\` scripts can be reused), into `v2\measured\final4\`. If the rate is below 0.995 /s, trace the shortest recipe back to its cause as in `final2\diag2`.
+
+## Fifth run: mirrored lane packers (2026-12-13)
+
+Fourth run: **0.963 /s** (lowest window 0.917, lowest 10-window block 0.957), 507 MW, idle 9.2%, 31 of 34 recipes at 0.963 to 0.972 of need, import 29,842 of 29,842. Cause (lane balance, not machines): a packer's inserters stand on one side of each input belt and empty the near lane first. The 4 copies of packer 9 took 101.9 /s of electronic components from the right lane and 2.2 /s from the left. All right-lane takers together drew 326 /s, the right lane's supply limit (half of the 651 /s the makers can make, filled about 50/50), while the left-lane takers drew only 271 /s; the surplus on the left lane backed up into the makers (full output 8.2%) and everything downstream ran about 4% short. The splitter simulation treats a belt as one lane, so it could not see this.
+
+Fix (`v2/assembly/model.py`, `mirror_packer`): every second copy of each packer kind is mirrored left to right (P input on the east, Q on the west), so it empties the other lane of each item. Packer 9: 2 of 4 copies mirrored, which moves about 51 /s of electronic components to the left lane (right about 275 /s, left about 322 /s, both under 325). The same applies to packers 1, 3, 4, 5, 6, 7, 8, 10, 11 and 12 (several copies each).
+
+Rebuilt: 545 belt nets routed, 0 overused, 0 errors in every check; **29,789 entities** (65 fewer belts, 12 more undergrounds), the same 1,306 machines. `final.txt` md5 ce92d042f0b218c1fc04848ff91df4fd. The world holds the fourth build (`factorio-testworld-v2-final-assembly-4`). Do steps 1 to 8 and step 3 again as in the fourth run, with:
+- Step 1: Save as `factorio-testworld-v2-before-rerun-5` and a zip copy `backup-<date>-before-rerun-5.zip`.
+- Step 4: import `v2\assembly\final.txt` (md5 above, 29,842 -> 29,789 entities; counts in `final_report.json`).
+- Step 8 and the run: Save as `factorio-testworld-v2-final-assembly-5`; results into `v2\measured\final5\`.
+- Extra: on the 4 packer 9 Q input belts, report both lanes (rate and items per tile) as in the fourth run's diagnosis, and the electronic components makers' full-output share.
 
 ## Steps
 

@@ -77,15 +77,15 @@
    "dists": 4
   }
  ],
- "entities": 29842,
+ "entities": 29789,
  "counts": [
   [
    "bob-ultimate-transport-belt",
-   14970
+   14905
   ],
   [
    "bob-ultimate-underground-belt",
-   4590
+   4602
   ],
   [
    "fast-inserter",
@@ -551,32 +551,32 @@
   "belt bob-ultimate-transport-belt#16747 dead end at (70, 429) without pickup",
   "belt bob-ultimate-transport-belt#16846 dead end at (77, 429) without pickup",
   "belt bob-ultimate-transport-belt#17569 dead end at (169, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17587 dead end at (185, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17587 dead end at (189, 321) without pickup",
   "belt bob-ultimate-transport-belt#17616 dead end at (167, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17639 dead end at (184, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17639 dead end at (180, 321) without pickup",
   "belt bob-ultimate-transport-belt#17662 dead end at (179, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17685 dead end at (194, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17685 dead end at (190, 321) without pickup",
   "belt bob-ultimate-transport-belt#17708 dead end at (199, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17731 dead end at (209, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17731 dead end at (205, 321) without pickup",
   "belt bob-ultimate-transport-belt#17754 dead end at (214, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17777 dead end at (224, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17777 dead end at (220, 321) without pickup",
   "belt bob-ultimate-transport-belt#17789 dead end at (200, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17807 dead end at (215, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17807 dead end at (219, 321) without pickup",
   "belt bob-ultimate-transport-belt#17921 dead end at (235, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17938 dead end at (255, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17938 dead end at (259, 321) without pickup",
   "belt bob-ultimate-transport-belt#17955 dead end at (275, 321) without pickup",
-  "belt bob-ultimate-transport-belt#17972 dead end at (295, 321) without pickup",
+  "belt bob-ultimate-transport-belt#17972 dead end at (299, 321) without pickup",
   "belt bob-ultimate-transport-belt#17997 dead end at (229, 321) without pickup",
-  "belt bob-ultimate-transport-belt#18015 dead end at (244, 321) without pickup",
+  "belt bob-ultimate-transport-belt#18015 dead end at (240, 321) without pickup",
   "belt bob-ultimate-transport-belt#18033 dead end at (249, 321) without pickup",
-  "belt bob-ultimate-transport-belt#18051 dead end at (264, 321) without pickup",
+  "belt bob-ultimate-transport-belt#18051 dead end at (260, 321) without pickup",
   "belt bob-ultimate-transport-belt#18069 dead end at (269, 321) without pickup",
-  "belt bob-ultimate-transport-belt#18087 dead end at (284, 321) without pickup",
+  "belt bob-ultimate-transport-belt#18087 dead end at (280, 321) without pickup",
   "belt bob-ultimate-transport-belt#18105 dead end at (289, 321) without pickup",
-  "belt bob-ultimate-transport-belt#18123 dead end at (304, 321) without pickup"
+  "belt bob-ultimate-transport-belt#18123 dead end at (300, 321) without pickup"
  ],
  "connect_info": {
-  "belt_pieces": 20527,
+  "belt_pieces": 20474,
   "belt_groups": 159,
   "one_lane_fills": 0,
   "open_belt_ends_out_of_blueprint": 0,

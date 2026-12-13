@@ -75,6 +75,18 @@ def load_all(all_items, merged, linesheet):
     return sizes, protos, recipes, blocks, util
 
 
+def mirror_packer(ents):
+    """Lane packer mirrored left to right (5 tiles wide): positions x -> 5 - x, inserters turned west <-> east; belts run south either way."""
+    out = []
+    for e in ents:
+        e = dict(e); e['position'] = dict(e['position'], x=5 - e['position']['x'])
+        if 'inserter' in e['name']: e['direction'] = {4: 12, 12: 4}.get(e.get('direction', 0), e.get('direction', 0))
+        for k in ('pickup_position', 'drop_position'):
+            if k in e: e[k] = dict(e[k], x=-e[k]['x'])
+        out.append(e)
+    return out
+
+
 def build_netlist(blocks, sizes, handover_dir):
     """Adds distributor and packer blocks; returns nets: dict(id, kind, item(s), rate, src=('block', bid, key) | ('wall', items),
     dst=('block', bid, key))."""
@@ -87,13 +99,20 @@ def build_netlist(blocks, sizes, handover_dir):
     pack_of = {}
     for pk in H['packers']:
         mod = json.load(open(os.path.join(handover_dir, pk['file'].replace('.txt', '.json'))))
-        for u in pk['used_by']:
+        for j, u in enumerate(pk['used_by']):
             _, s, b, xs = u.split(' '); x = int(xs.split('=')[1])
             bid = f"pack{pk['id']}@{s}:{b}:{x}"; Hh = pk['height']
-            ports = [dict(dir='in', kind='belt', x=0, y=0, items=[pk['P']], rate={pk['P']: pk['rate_P']}, key='P'),
-                     dict(dir='in', kind='belt', x=4, y=0, items=[pk['Q']], rate={pk['Q']: pk['rate_Q']}, key='Q'),
+            # Every second copy of a packer kind is mirrored. A packer's inserters stand on one side of each input belt and empty the near lane
+            # first (run 4, 2026-12-13: the 4 copies of packer 9 took 102 /s of electronic components from the right lane and 2 /s from the left,
+            # so the right lane ran out at its supply limit, half of the makers' output, while the left lane backed up into the makers: 0.963 /s).
+            # A mirrored copy has P on the east and Q on the west input, so it empties the other lane of each item.
+            mir = bool(j % 2)
+            ents_ = mirror_packer(mod['blueprint']['entities']) if mir else mod['blueprint']['entities']
+            xP, xQ = (4, 0) if mir else (0, 4)
+            ports = [dict(dir='in', kind='belt', x=xP, y=0, items=[pk['P']], rate={pk['P']: pk['rate_P']}, key='P'),
+                     dict(dir='in', kind='belt', x=xQ, y=0, items=[pk['Q']], rate={pk['Q']: pk['rate_Q']}, key='Q'),
                      dict(dir='out', kind='belt', x=2, y=Hh - 1, items=[pk['P'], pk['Q']], rate={pk['P']: pk['rate_P'], pk['Q']: pk['rate_Q']}, key='O')]
-            blk = Block(bid, 'packer', mod['blueprint']['entities'], ports, sizes, label=f"lane packer {pk['id']} for slice {s} {b} x={x}", wires=mod['blueprint'].get('wires'))
+            blk = Block(bid, 'packer', ents_, ports, sizes, label=f"lane packer {pk['id']}{' (mirrored)' if mir else ''} for slice {s} {b} x={x}", wires=mod['blueprint'].get('wires'))
             assert blk.w == 5 and blk.h == Hh, (blk.w, blk.h, Hh)
             blocks[bid] = blk; pack_of[(s, b, x)] = blk
             ublk = blocks[ub(s, b)]; key = f'in{x - 0}'

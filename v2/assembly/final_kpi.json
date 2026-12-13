@@ -20,7 +20,7 @@
    "packer": 890,
    "distributor": 3243
   },
-  "occupied_tiles": 36134,
+  "occupied_tiles": 36081,
   "machine_tiles": 6934
  },
  "machines": {
@@ -338,10 +338,10 @@
   }
  ],
  "robot_brain_capacity": 1.2,
- "entities": 29842,
+ "entities": 29789,
  "counts": {
-  "bob-ultimate-transport-belt": 14970,
-  "bob-ultimate-underground-belt": 4590,
+  "bob-ultimate-transport-belt": 14905,
+  "bob-ultimate-underground-belt": 4602,
   "fast-inserter": 2603,
   "pipe": 1799,
   "long-fast-inserter": 1540,
@@ -365,14 +365,14 @@
  },
  "routed": {
   "ee-infinity-loader": 67,
-  "bob-ultimate-transport-belt": 3941,
-  "bob-ultimate-underground-belt": 4584,
+  "bob-ultimate-transport-belt": 3876,
+  "bob-ultimate-underground-belt": 4596,
   "infinity-pipe": 31,
   "bob-copper-tungsten-pipe-to-ground": 178,
   "pipe": 47
  },
- "routed_belt_tiles": 8525,
- "routed_ug_span_tiles": 43519,
+ "routed_belt_tiles": 8472,
+ "routed_ug_span_tiles": 43536,
  "routed_pipe_tiles": 256,
  "routed_ptg_span_tiles": 1733,
  "inserters": {
