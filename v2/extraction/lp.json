@@ -1,0 +1,1001 @@
+{
+ "plants": 2.1964697953563412,
+ "demand": {
+  "bob-aluminium-plate": 67.2,
+  "bob-gold-plate": 84.0,
+  "bob-quartz": 26.25,
+  "bob-silicon-plate": 94.29,
+  "bob-silver-plate": 57.2,
+  "bob-tin-plate": 567.37,
+  "bob-titanium-plate": 33.6,
+  "coal": 492.4651335596591,
+  "copper-plate": 862.8,
+  "iron-plate": 109.2,
+  "steel-plate": 1.05,
+  "sulfuric-acid": 546.0,
+  "water": 12099.286894924244,
+  "heavy-oil": 933.45,
+  "bob-ferric-chloride-solution": 693.0,
+  "petroleum-gas": 2280.6,
+  "bob-chlorine": 1140.3,
+  "bob-nitric-acid": 10.5,
+  "bob-nitrogen": 189.0
+ },
+ "recipes": [
+  {
+   "recipe": "copper-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 862.8,
+   "exact": 690.24,
+   "n": 691,
+   "tiles": 6219,
+   "mw": 213.982,
+   "ins": [
+    [
+     "copper-ore",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "copper-plate",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-tin-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 567.37,
+   "exact": 453.896,
+   "n": 454,
+   "tiles": 4086,
+   "mw": 140.7088,
+   "ins": [
+    [
+     "bob-tin-ore",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "bob-tin-plate",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "iron-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 134.3706,
+   "exact": 107.49648,
+   "n": 108,
+   "tiles": 972,
+   "mw": 33.328944,
+   "ins": [
+    [
+     "iron-ore",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "iron-plate",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-limestone",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 127.89000000000001,
+   "exact": 73.08000000000001,
+   "n": 74,
+   "tiles": 666,
+   "mw": 36.26240000000001,
+   "ins": [
+    [
+     "stone",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "bob-limestone",
+     1
+    ],
+    [
+     "bob-carbon-dioxide",
+     25
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-gold-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 84.0,
+   "exact": 67.2,
+   "n": 68,
+   "tiles": 612,
+   "mw": 20.84,
+   "ins": [
+    [
+     "bob-gold-ore",
+     1
+    ],
+    [
+     "bob-chlorine",
+     3
+    ]
+   ],
+   "outs": [
+    [
+     "bob-gold-plate",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-brine-electrolysis",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 127.95300000000002,
+   "exact": 54.837,
+   "n": 55,
+   "tiles": 495,
+   "mw": 174.5446266666667,
+   "ins": [
+    [
+     "bob-brine",
+     10
+    ]
+   ],
+   "outs": [
+    [
+     "bob-sodium-hydroxide",
+     1
+    ],
+    [
+     "bob-chlorine",
+     25
+    ],
+    [
+     "bob-hydrogen",
+     10
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-silver-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 57.2,
+   "exact": 45.760000000000005,
+   "n": 46,
+   "tiles": 414,
+   "mw": 14.188000000000002,
+   "ins": [
+    [
+     "bob-silver-ore",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "bob-silver-plate",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-silicon-plate",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 47.145,
+   "exact": 43.104,
+   "n": 44,
+   "tiles": 396,
+   "mw": 137.27765333333335,
+   "ins": [
+    [
+     "bob-calcium-chloride",
+     2
+    ],
+    [
+     "carbon",
+     1
+    ],
+    [
+     "bob-quartz",
+     2
+    ]
+   ],
+   "outs": [
+    [
+     "bob-silicon-plate",
+     2
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-hydrogen-chloride",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 144.52200000000002,
+   "exact": 41.29200000000001,
+   "n": 42,
+   "tiles": 378,
+   "mw": 20.492160000000005,
+   "ins": [
+    [
+     "bob-chlorine",
+     12.5
+    ],
+    [
+     "bob-hydrogen",
+     10
+    ]
+   ],
+   "outs": [
+    [
+     "bob-hydrogen-chloride",
+     25
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-calcium-chloride",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 127.89000000000001,
+   "exact": 36.540000000000006,
+   "n": 37,
+   "tiles": 333,
+   "mw": 18.131200000000003,
+   "ins": [
+    [
+     "bob-hydrogen-chloride",
+     25
+    ],
+    [
+     "bob-limestone",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "bob-calcium-chloride",
+     1
+    ],
+    [
+     "bob-hydrogen",
+     10
+    ]
+   ]
+  },
+  {
+   "recipe": "advanced-oil-processing",
+   "machine": "bob-oil-refinery-4",
+   "crafts_s": 24.37361069518716,
+   "exact": 34.81944385026737,
+   "n": 35,
+   "tiles": 875,
+   "mw": 48.58124919786095,
+   "ins": [
+    [
+     "water",
+     50
+    ],
+    [
+     "crude-oil",
+     100
+    ]
+   ],
+   "outs": [
+    [
+     "heavy-oil",
+     25
+    ],
+    [
+     "light-oil",
+     45
+    ],
+    [
+     "bob-sour-gas",
+     55
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-alumina",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 67.2,
+   "exact": 33.6,
+   "n": 34,
+   "tiles": 306,
+   "mw": 10.42,
+   "ins": [
+    [
+     "bob-sodium-hydroxide",
+     1
+    ],
+    [
+     "bob-bauxite-ore",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "bob-alumina",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-aluminium-plate",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 33.6,
+   "exact": 30.720000000000002,
+   "n": 31,
+   "tiles": 279,
+   "mw": 97.80026666666667,
+   "ins": [
+    [
+     "bob-alumina",
+     2
+    ],
+    [
+     "carbon",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "bob-aluminium-plate",
+     2
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-water-electrolysis",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 44.79282930481284,
+   "exact": 25.59590245989305,
+   "n": 26,
+   "tiles": 234,
+   "mw": 81.50471290980393,
+   "ins": [
+    [
+     "bob-pure-water",
+     10
+    ]
+   ],
+   "outs": [
+    [
+     "bob-hydrogen",
+     20
+    ],
+    [
+     "bob-oxygen",
+     12.5
+    ]
+   ]
+  },
+  {
+   "recipe": "light-oil-cracking",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 43.76285454545455,
+   "exact": 25.007345454545458,
+   "n": 26,
+   "tiles": 234,
+   "mw": 12.419525818181821,
+   "ins": [
+    [
+     "water",
+     30
+    ],
+    [
+     "light-oil",
+     30
+    ]
+   ],
+   "outs": [
+    [
+     "petroleum-gas",
+     20
+    ]
+   ]
+  },
+  {
+   "recipe": "carbon",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 48.7725,
+   "exact": 24.38625,
+   "n": 25,
+   "tiles": 225,
+   "mw": 7.565875,
+   "ins": [
+    [
+     "water",
+     5
+    ],
+    [
+     "coal",
+     1
+    ]
+   ],
+   "outs": [
+    [
+     "carbon",
+     2
+    ]
+   ]
+  },
+  {
+   "recipe": "void-steam",
+   "machine": "bob-void-pump",
+   "crafts_s": 121.50600000000004,
+   "exact": 24.30120000000001,
+   "n": 25,
+   "tiles": 25,
+   "mw": 0.7540360000000003,
+   "ins": [
+    [
+     "steam",
+     10
+    ]
+   ],
+   "outs": []
+  },
+  {
+   "recipe": "void-bob-carbon-dioxide",
+   "machine": "bob-void-pump",
+   "crafts_s": 117.08634224598929,
+   "exact": 23.417268449197856,
+   "n": 24,
+   "tiles": 24,
+   "mw": 0.7265180534759357,
+   "ins": [
+    [
+     "bob-carbon-dioxide",
+     25
+    ]
+   ],
+   "outs": []
+  },
+  {
+   "recipe": "bob-petroleum-gas-sweetening",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 73.7797155080214,
+   "exact": 21.07991871657754,
+   "n": 22,
+   "tiles": 198,
+   "mw": 10.470360983957221,
+   "ins": [
+    [
+     "bob-sour-gas",
+     20
+    ]
+   ],
+   "outs": [
+    [
+     "petroleum-gas",
+     20
+    ],
+    [
+     "bob-hydrogen-sulfide",
+     15
+    ]
+   ]
+  },
+  {
+   "recipe": "void-bob-hydrogen",
+   "machine": "bob-void-pump",
+   "crafts_s": 98.77332930481285,
+   "exact": 19.754665860962568,
+   "n": 20,
+   "tiles": 20,
+   "mw": 0.6126399758288771,
+   "ins": [
+    [
+     "bob-hydrogen",
+     20
+    ]
+   ],
+   "outs": []
+  },
+  {
+   "recipe": "bob-brine",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 127.95300000000002,
+   "exact": 18.279000000000003,
+   "n": 19,
+   "tiles": 171,
+   "mw": 9.077920000000002,
+   "ins": [
+    [
+     "bob-salt",
+     1
+    ],
+    [
+     "bob-pure-water",
+     10
+    ]
+   ],
+   "outs": [
+    [
+     "bob-brine",
+     10
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-salt",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 127.95300000000002,
+   "exact": 15.994125000000002,
+   "n": 16,
+   "tiles": 144,
+   "mw": 4.958237500000001,
+   "ins": [
+    [
+     "water",
+     25
+    ]
+   ],
+   "outs": [
+    [
+     "bob-salt",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-titanium-plate",
+   "machine": "bob-electrolyser-5",
+   "crafts_s": 16.8,
+   "exact": 15.360000000000001,
+   "n": 16,
+   "tiles": 144,
+   "mw": 48.95146666666667,
+   "ins": [
+    [
+     "bob-calcium-chloride",
+     2
+    ],
+    [
+     "carbon",
+     1
+    ],
+    [
+     "bob-rutile-ore",
+     2
+    ]
+   ],
+   "outs": [
+    [
+     "bob-titanium-plate",
+     2
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-ferric-chloride-solution",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 13.86,
+   "exact": 9.9,
+   "n": 10,
+   "tiles": 90,
+   "mw": 4.912,
+   "ins": [
+    [
+     "iron-ore",
+     1
+    ],
+    [
+     "bob-hydrogen-chloride",
+     30
+    ]
+   ],
+   "outs": [
+    [
+     "bob-ferric-chloride-solution",
+     50
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-pure-water",
+   "machine": "bob-distillery-5",
+   "crafts_s": 17.211582930481285,
+   "exact": 9.835190245989306,
+   "n": 10,
+   "tiles": 40,
+   "mw": 2.7455013664171126,
+   "ins": [
+    [
+     "water",
+     100
+    ]
+   ],
+   "outs": [
+    [
+     "bob-pure-water",
+     100
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-carbon-dioxide-oil-processing",
+   "machine": "bob-oil-refinery-4",
+   "crafts_s": 5.401828877005362,
+   "exact": 7.7168983957219455,
+   "n": 8,
+   "tiles": 200,
+   "mw": 10.777812834224624,
+   "ins": [
+    [
+     "bob-carbon-dioxide",
+     50
+    ],
+    [
+     "crude-oil",
+     100
+    ]
+   ],
+   "outs": [
+    [
+     "heavy-oil",
+     60
+    ],
+    [
+     "light-oil",
+     40
+    ],
+    [
+     "bob-sour-gas",
+     25
+    ]
+   ]
+  },
+  {
+   "recipe": "sulfuric-acid",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 23.070600000000002,
+   "exact": 6.591600000000001,
+   "n": 7,
+   "tiles": 63,
+   "mw": 3.275968,
+   "ins": [
+    [
+     "sulfur",
+     5
+    ],
+    [
+     "iron-plate",
+     1
+    ],
+    [
+     "water",
+     100
+    ]
+   ],
+   "outs": [
+    [
+     "sulfuric-acid",
+     50
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-sulfur-3",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 22.13391465240642,
+   "exact": 6.323975614973263,
+   "n": 7,
+   "tiles": 63,
+   "mw": 3.1475082951871665,
+   "ins": [
+    [
+     "bob-hydrogen-sulfide",
+     50
+    ],
+    [
+     "bob-oxygen",
+     25
+    ]
+   ],
+   "outs": [
+    [
+     "sulfur",
+     5
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-nitrogen",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 9.7125,
+   "exact": 2.775,
+   "n": 3,
+   "tiles": 27,
+   "mw": 1.3800000000000001,
+   "ins": [
+    [
+     "bob-liquid-air",
+     25
+    ]
+   ],
+   "outs": [
+    [
+     "bob-nitrogen",
+     20
+    ],
+    [
+     "bob-oxygen",
+     5
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-sodium-hydroxide-sink",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 60.753000000000014,
+   "exact": 1.7358000000000007,
+   "n": 2,
+   "tiles": 18,
+   "mw": 0.8651840000000003,
+   "ins": [
+    [
+     "bob-sodium-hydroxide",
+     1
+    ],
+    [
+     "sulfuric-acid",
+     10
+    ],
+    [
+     "water",
+     5
+    ]
+   ],
+   "outs": [
+    [
+     "steam",
+     20
+    ]
+   ]
+  },
+  {
+   "recipe": "steel-plate",
+   "machine": "bob-electric-chemical-mixing-furnace-2",
+   "crafts_s": 1.05,
+   "exact": 0.8400000000000001,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.262,
+   "ins": [
+    [
+     "iron-plate",
+     2
+    ],
+    [
+     "bob-oxygen",
+     10
+    ]
+   ],
+   "outs": [
+    [
+     "steel-plate",
+     1
+    ]
+   ]
+  },
+  {
+   "recipe": "sulfur",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 2.34171336898396,
+   "exact": 0.6690609625668458,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.337149262032086,
+   "ins": [
+    [
+     "water",
+     30
+    ],
+    [
+     "petroleum-gas",
+     30
+    ]
+   ],
+   "outs": [
+    [
+     "sulfur",
+     2
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-liquid-air",
+   "machine": "bob-air-pump-4",
+   "crafts_s": 2.428125,
+   "exact": 0.48562500000000003,
+   "n": 1,
+   "tiles": 4,
+   "mw": 0.09081770833333333,
+   "ins": [],
+   "outs": [
+    [
+     "bob-liquid-air",
+     100
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-hydrogen-peroxide",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 1.3125,
+   "exact": 0.375,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.196,
+   "ins": [
+    [
+     "bob-hydrogen",
+     16
+    ],
+    [
+     "bob-oxygen",
+     20
+    ]
+   ],
+   "outs": [
+    [
+     "bob-hydrogen-peroxide",
+     8
+    ]
+   ]
+  },
+  {
+   "recipe": "ammonia",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.525,
+   "exact": 0.15,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.088,
+   "ins": [
+    [
+     "bob-nitrogen",
+     10
+    ],
+    [
+     "bob-hydrogen",
+     24
+    ]
+   ],
+   "outs": [
+    [
+     "ammonia",
+     20
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-nitric-acid",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.525,
+   "exact": 0.15,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.088,
+   "ins": [
+    [
+     "bob-nitrogen-dioxide",
+     20
+    ],
+    [
+     "bob-hydrogen-peroxide",
+     20
+    ]
+   ],
+   "outs": [
+    [
+     "bob-nitric-acid",
+     20
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-nitric-oxide",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.525,
+   "exact": 0.15,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.088,
+   "ins": [
+    [
+     "ammonia",
+     20
+    ],
+    [
+     "bob-oxygen",
+     25
+    ]
+   ],
+   "outs": [
+    [
+     "bob-nitric-oxide",
+     20
+    ],
+    [
+     "bob-pure-water",
+     12
+    ]
+   ]
+  },
+  {
+   "recipe": "bob-nitrogen-dioxide",
+   "machine": "bob-chemical-plant-4",
+   "crafts_s": 0.525,
+   "exact": 0.15,
+   "n": 1,
+   "tiles": 9,
+   "mw": 0.088,
+   "ins": [
+    [
+     "bob-nitric-oxide",
+     20
+    ],
+    [
+     "bob-oxygen",
+     10
+    ]
+   ],
+   "outs": [
+    [
+     "bob-nitrogen-dioxide",
+     20
+    ]
+   ]
+  }
+ ],
+ "raw": {
+  "bob-bauxite-ore": 67.2,
+  "bob-gold-ore": 84.0,
+  "bob-quartz": 120.54,
+  "bob-rutile-ore": 33.6,
+  "bob-silver-ore": 57.2,
+  "bob-tin-ore": 567.37,
+  "coal": 541.2376335596591,
+  "copper-ore": 862.8,
+  "crude-oil": 2977.5439572192527,
+  "iron-ore": 148.23059999999998,
+  "stone": 127.89000000000001,
+  "water": 22475.775260164886
+ },
+ "mw": 1171.9405342386365,
+ "objective": 19688.919697143672,
+ "duals": null,
+ "extraction_mw": 84.30000000000001,
+ "stage2_mw": 1256.2405342386364,
+ "scale": 1.05,
+ "wall": {
+  "bob-aluminium-plate": 67.2,
+  "bob-gold-plate": 84.0,
+  "bob-quartz": 26.25,
+  "bob-silicon-plate": 94.29,
+  "bob-silver-plate": 57.2,
+  "bob-tin-plate": 567.37,
+  "bob-titanium-plate": 33.6,
+  "coal": 47.68,
+  "copper-plate": 862.8,
+  "iron-plate": 109.2,
+  "steel-plate": 1.05,
+  "sulfuric-acid": 546.0,
+  "water": 238.35,
+  "heavy-oil": 933.45,
+  "bob-ferric-chloride-solution": 693.0,
+  "petroleum-gas": 2280.6,
+  "bob-chlorine": 1140.3,
+  "bob-nitric-acid": 10.5,
+  "bob-nitrogen": 189.0
+ }
+}
