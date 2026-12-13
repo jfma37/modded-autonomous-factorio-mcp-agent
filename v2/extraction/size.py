@@ -47,7 +47,7 @@ def machines_for(cat):
         for kind in ('assembling-machine', 'furnace'):
             for n, p in items.get(sec, {}).get(kind, {}).items():
                 if cat in (p.get('crafting_categories') or []):
-                    (ax, ay), (bx, by) = p['collision_box']; key = (p['crafting_speed'], -round(bx - ax) * round(by - ay), -kw(p.get('energy_usage')))
+                    (ax, ay), (bx, by) = p['collision_box']; key = (p['crafting_speed'], -math.ceil(bx - ax) * math.ceil(by - ay), -kw(p.get('energy_usage')))
                     if best is None or key > best[4]:                  # fastest; on a tie the smaller, then the less power-hungry machine
                         best = (n, p['crafting_speed'], p.get('energy_usage'), p.get('collision_box'), key)
     return best
@@ -101,7 +101,7 @@ def main():
         if x[r] <= 1e-9: continue
         cats = recipes[r].get('categories') or [recipes[r].get('category', 'crafting')]
         m = machines_for(cats[0]); t = recipes[r].get('energy_required', .5)
-        n = x[r] * t / m[1]; nm = math.ceil(n - 1e-9); (ax, ay), (bx, by) = m[3]; tiles = round(bx - ax) * round(by - ay)
+        n = x[r] * t / m[1]; nm = math.ceil(n - 1e-9); (ax, ay), (bx, by) = m[3]; tiles = math.ceil(bx - ax) * math.ceil(by - ay)
         mw = n * kw(m[2]) / 1000 + nm * kw(m[2]) / 30 / 1000
         rows.append(dict(recipe=r, machine=m[0], crafts_s=x[r], exact=n, n=nm, tiles=nm * tiles, mw=mw)); tot_m += nm; tot_mw += mw; tot_tiles += nm * tiles
     raw = {i: net[i] for i in RAW if net[i] > 1e-9}
