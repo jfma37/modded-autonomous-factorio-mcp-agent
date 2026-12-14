@@ -15,6 +15,8 @@ for pass=1,3 do for _,e in pairs(s.find_entities()) do if e.valid and e.type~="c
 local c={} for _,e in pairs(s.find_entities()) do if e.type~="character" then c[e.name]=(c[e.name] or 0)+1 end end
 rcon.print(helpers.table_to_json({left=c,failed=failed}))"""
 rec["clear"] = luaj(r, CLEAR)
+# leftovers of an earlier stage 2 paint: remove infinite ore and crude oil in the area (water tiles must come from a clean save)
+lua(r, """local s=game.surfaces.nauvis for _,e in pairs(s.find_entities_filtered{area={{%d,%d},{%d,%d}},type='resource'}) do e.destroy() end""" % (x0, y0, x1, y1))
 print("clear:", json.dumps(rec["clear"])[:400])
 
 lua(r, """local s=game.surfaces.nauvis for cx=%d,%d do for cy=%d,%d do s.request_to_generate_chunks({cx*32+16,cy*32+16},0) end end

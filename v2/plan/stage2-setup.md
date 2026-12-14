@@ -1,6 +1,8 @@
 # Stage 2 in the game: setup procedure (plan for the session on the PC)
 
-Status: **prepared, not run.** It needs Joseph's typed go before any game run. Stage 2 is the offline design in `v2/stage2/` (main at 0ded64f): ore fields, waterworks, oilfield, 38 processing blocks and 3 coal steam plants around the factory that made 1.000 robot brain 4 /s in run 5.
+Status: **first game test 2026-12-13 failed, fixes made 2026-12-14 (round 2 not run yet).** Round 1 findings: ore painted at 8,000 gave only 2.7% yield (6.4 /s per drill; the one-drill test shows items/s = 8 x 1.5 x (1 + speed bonus) x amount / 300,000 with the infinite minimum 60,000 as floor), sulfur and sulfuric-acid recipes are locked in Bob's, offshore pumps are 1.2 wide (one per 2 tiles), 20 coal per boiler is not a start. Round 2 changes: ore at 60,000 (20% yield, about 50 /s per drill, never depletes), 9 pumps in the waterworks and 2 per plant inlet, `import_bp.py` enables the locked recipes, `bootstrap.py` pre-fills the coal belts (`coal_belts` in `final_s2_setup.json`, 1,144 tiles) and gives every boiler 200 coal. Start round 2 from the save `factorio-testworld-v2-before-stage2` (copy it over `factorio-testworld-v2.zip`), because the stalled world holds 8,000 ore and water tiles.
+
+Original status: prepared, not run. It needs Joseph's typed go before any game run. Stage 2 is the offline design in `v2/stage2/` (main at 0ded64f): ore fields, waterworks, oilfield, 38 processing blocks and 3 coal steam plants around the factory that made 1.000 robot brain 4 /s in run 5.
 
 Goal of the game test: the same factory, but fed from the ground instead of from boundary loaders, still delivers at least 0.995 /s. Everything is built from one blueprint, `v2/stage2/final_s2.txt`.
 
@@ -10,7 +12,7 @@ Goal of the game test: the same factory, but fed from the ground instead of from
 |---|---|
 | Blueprint | `v2/stage2/final_s2.txt` (JSON: `final_s2.json`, 64,961 entities) |
 | Extent | x 4.5 to 556, y 4.5 to 902.5 (553 x 900 tiles), blueprint coordinates = world coordinates (factory top left tile as in the earlier runs) |
-| Sources | 78 `bob-mining-drill-4`, 5 `bob-pumpjack-3`, 28 `offshore-pump` (10 waterworks, 6 per plant) |
+| Sources | 78 `bob-mining-drill-4`, 5 `bob-pumpjack-3`, 28 `offshore-pump` (9 waterworks, 4 per plant) |
 | Machines | 1,993 stage 2 processing machines plus the 1,306 of the factory |
 | Pipes | 98 `bob-pump-4` in long pipe runs, 69 `bob-void-pump` for unused byproducts |
 | Power | 3 plants of 90 `bob-boiler-5` and 90 `bob-steam-turbine-3` (810 MW each), design load about 1,840 MW (factory 525 measured, stage 2 about 1,315 estimated) |
@@ -25,7 +27,7 @@ Goal of the game test: the same factory, but fed from the ground instead of from
 3. **Check only.** Count water, cliffs, trees and resources in that rectangle; expected 0 each. Report anything else instead of removing it.
 4. **Clear the surface** of every entity except characters (the factory of run 5 is replaced by the factory inside the stage 2 blueprint). Count entities by name before and after.
 5. **Paint the sources** from `final_s2_setup.json`:
-   - 10 ore areas along the north edge (y 3 to 8): one `creative-mod_infinite-*` resource entity per tile, 8,000 per tile (the infinite variants of Editor Extensions). Verify each prototype name exists in the game before painting.
+   - 10 ore areas along the north edge (y 3 to 8): one `creative-mod_infinite-*` resource entity per tile, 60,000 per tile (the infinite variants of Editor Extensions; the minimum of the infinite resource, 20% yield, about 50 items/s per drill with 8 super speed modules). Verify each prototype name exists in the game before painting.
    - 5 crude oil spots at y 345.5, x 5.5 to 17.5, 300,000 each (100% yield).
    - 7 water strips (1 waterworks, 6 at the plants): `set_tiles` to `water` over each listed area. Check that every offshore pump of the blueprint touches water after the import.
 
@@ -42,7 +44,7 @@ After the import:
 
 In run 5 the plant was fed by an infinity loader. Here the coal comes from drills that need power that needs coal.
 
-1. Put 20 coal into the fuel slot of each of the 270 boilers (cold start kick). 270 boilers x 20 coal gives the drills power for a few minutes.
+1. `bootstrap.py` fills every coal belt tile of the coal nets with coal (so coal is at the boilers at once, the belt is about 950 tiles) and puts 200 coal (a full stack) into each of the 270 boilers. Round 1 showed 20 coal lasts only about 9 s at full power and boiler inserters need power.
 2. Start the game. Coal reaches the boilers by belt from the coal field (8 belts, 2 drills each). Watch the lowest boiler fuel; if it falls to 0 before the belt delivers, put 50 more into the boilers of that plant.
 3. Offshore pumps need no power. `bob-pump-4`, drills and processing machines start once the grid has power; do not tune anything by hand.
 
