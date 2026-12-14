@@ -35,19 +35,19 @@
    "handovers": 7
   }
  ],
- "entities": 64985,
+ "entities": 65021,
  "counts": [
   [
    "bob-ultimate-transport-belt",
-   26386
+   26396
   ],
   [
    "bob-ultimate-underground-belt",
-   9650
+   9648
   ],
   [
    "pipe",
-   7938
+   7953
   ],
   [
    "fast-inserter",
@@ -59,7 +59,7 @@
   ],
   [
    "bob-copper-tungsten-pipe-to-ground",
-   2302
+   2310
   ],
   [
    "bob-ultimate-splitter",
@@ -75,7 +75,7 @@
   ],
   [
    "bob-medium-electric-pole-4",
-   1055
+   1056
   ],
   [
    "bob-electronics-machine-3",
@@ -123,7 +123,7 @@
   ],
   [
    "bob-void-pump",
-   69
+   72
   ],
   [
    "bob-oil-refinery-4",
@@ -151,6 +151,10 @@
   ],
   [
    "bob-air-pump-4",
+   1
+  ],
+  [
+   "bob-overflow-valve",
    1
   ]
  ],
@@ -686,11 +690,11 @@
   "one_lane_groups": [
    "bob-ultimate-transport-belt#17392"
   ],
-  "belt_pieces": 38332,
+  "belt_pieces": 38340,
   "belt_groups": 129,
   "one_lane_fills": 1,
   "open_belt_ends_out_of_blueprint": 0,
-  "pipe_networks_with_machines": 24,
+  "pipe_networks_with_machines": 25,
   "longest_fluid_segment_tiles": 318,
   "inserters": 8176
  },
@@ -1248,9 +1252,9 @@
    "manifold"
   ],
   "manif:bob-oxygen": [
-   288,
+   286,
    294,
-   9,
+   12,
    5,
    "manifold"
   ],

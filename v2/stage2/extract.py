@@ -19,6 +19,8 @@ BELT, POLE, PIPE, PUMP = 'bob-ultimate-transport-belt', 'bob-medium-electric-pol
 DRILL, JACK, OFFSHORE, MODULE = 'bob-mining-drill-4', 'bob-pumpjack-3', 'offshore-pump', 'ee-super-speed-module'
 N, E, S, W = 0, 4, 8, 12
 DRILL_SLOTS, JACK_SLOTS, MOD_INV = 8, 5, 2                     # mining drill module inventory = 2 (Joseph's ore drilling.txt)
+OVERFLOW = ('bob-oxygen',)      # fluids whose manifold drains its surplus (run 2: oxygen from electrolysis and nitrogen has no other sink)
+VOID = 'bob-void-pump'
 LANE, BELT_RATE, OFFSHORE_RATE, PUMP_RATE = 37.5, 75.0, 1200.0, 4800.0
 HERE = os.path.dirname(os.path.abspath(__file__)); V2 = os.path.normpath(os.path.join(HERE, '..'))
 
@@ -86,7 +88,14 @@ def manifold(fluid, ins, outs):
         add(PUMP, x + .5, 3.0, direction=S); add(PIPE, x + .5, 4.5)
         ports.append(dict(dir='out', kind='pipe', x=x, y=4, items=[fluid], rate={fluid: r}, key=f'o{j}'))
     for x in range(1, max(2, 2 * C - 1), 10): add(POLE, x + .5, 2.5)
-    return ents, ports, dict(kind='manifold', fluid=fluid, inputs=P, outputs=C, pumps=C)
+    if fluid in OVERFLOW:                                              # surplus drain: overflow valve (opens above 80% full) -> pipe -> void pumps
+        add('bob-overflow-valve', wd + .5, 1.5, direction=E)           # input west (the header end), output east
+        add(PIPE, wd + 1.5, 1.5)
+        add(VOID, wd + 2.5, 1.5, direction=E, recipe='void-' + fluid)  # input faces west
+        add(VOID, wd + 1.5, .5, direction=N, recipe='void-' + fluid)   # input faces south
+        add(VOID, wd + 1.5, 2.5, direction=S, recipe='void-' + fluid)  # input faces north
+        add(POLE, wd + 2.5, 2.5)
+    return ents, ports, dict(kind='manifold', fluid=fluid, inputs=P, outputs=C, pumps=C, overflow=fluid in OVERFLOW)
 
 
 def plant():
