@@ -62,7 +62,7 @@ def source_manifold(fluid, outs, n_src):
         wd = max(3 * n_src, 2 * C - 1)
         for i in range(n_src): add(JACK, 3 * i + 1.5, 1.5, direction=S, items=modules(JACK_SLOTS))
         for i in range(0, n_src, 2): add(POLE, 3 * i + 1.5, -0.5)
-        meta.update(resources=[dict(name='crude-oil', position=[3 * i + 1.5, 1.5], amount=30000000) for i in range(n_src)], pumpjacks=n_src,
+        meta.update(resources=[dict(name='crude-oil', position=[3 * i + 1.5, 1.5], amount=300000) for i in range(n_src)], pumpjacks=n_src,
                     rate=n_src * 675.0)
     for x in range(wd): add(PIPE, x + .5, 3.5)
     for j, r in enumerate(outs):
