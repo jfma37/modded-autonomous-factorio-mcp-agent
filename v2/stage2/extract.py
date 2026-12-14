@@ -19,7 +19,7 @@ BELT, POLE, PIPE, PUMP = 'bob-ultimate-transport-belt', 'bob-medium-electric-pol
 DRILL, JACK, OFFSHORE, MODULE = 'bob-mining-drill-4', 'bob-pumpjack-3', 'offshore-pump', 'ee-super-speed-module'
 N, E, S, W = 0, 4, 8, 12
 DRILL_SLOTS, JACK_SLOTS, MOD_INV = 8, 5, 2                     # mining drill module inventory = 2 (Joseph's ore drilling.txt)
-OVERFLOW = ('bob-oxygen',)      # fluids whose manifold drains its surplus (run 2: oxygen from electrolysis and nitrogen has no other sink)
+OVERFLOW = ('bob-oxygen', 'bob-chlorine')      # fluids whose manifold drains its surplus (run 2: oxygen from electrolysis and nitrogen has no other sink; run 3: chlorine from brine electrolysis filled up and blocked the electrolysers)
 VOID = 'bob-void-pump'
 LANE, BELT_RATE, OFFSHORE_RATE, PUMP_RATE = 37.5, 75.0, 1200.0, 4800.0
 HERE = os.path.dirname(os.path.abspath(__file__)); V2 = os.path.normpath(os.path.join(HERE, '..'))

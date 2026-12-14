@@ -2578,12 +2578,12 @@
   "crafts_per_s": 68.0,
   "crafts_needed": 67.2,
   "bbox": [
-   13,
+   14,
    51
   ],
-  "bbox_tiles": 663,
+  "bbox_tiles": 714,
   "counts": {
-   "bob-ultimate-transport-belt": 153,
+   "bob-ultimate-transport-belt": 204,
    "bob-electric-chemical-mixing-furnace-2": 34,
    "fast-inserter": 68,
    "bob-medium-electric-pole-4": 10
@@ -2614,20 +2614,39 @@
      "bob-sodium-hydroxide",
      "bob-bauxite-ore"
     ],
-    "machines": 34,
+    "machines": 17,
     "rate": {
-     "bob-sodium-hydroxide": 67.2,
-     "bob-bauxite-ore": 67.2
+     "bob-sodium-hydroxide": 33.6,
+     "bob-bauxite-ore": 33.6
     },
     "cap": {
-     "bob-sodium-hydroxide": 68.0,
-     "bob-bauxite-ore": 68.0
+     "bob-sodium-hydroxide": 34.0,
+     "bob-bauxite-ore": 34.0
+    }
+   },
+   {
+    "dir": "in",
+    "kind": "belt",
+    "x": 7,
+    "y": 0,
+    "items": [
+     "bob-sodium-hydroxide",
+     "bob-bauxite-ore"
+    ],
+    "machines": 17,
+    "rate": {
+     "bob-sodium-hydroxide": 33.6,
+     "bob-bauxite-ore": 33.6
+    },
+    "cap": {
+     "bob-sodium-hydroxide": 34.0,
+     "bob-bauxite-ore": 34.0
     }
    },
    {
     "dir": "out",
     "kind": "belt",
-    "x": 12,
+    "x": 13,
     "y": 50,
     "items": [
      "bob-alumina"

@@ -100,21 +100,21 @@ def fluid_check(ents, ports, protos, recipes):
     return errs, n
 
 
-def smelt_pairs(proto, recipe, cols, H, add):
+def smelt_pairs(proto, recipe, cols, H, add, two_belt=False):
     """Item-only recipe: mirrored column pairs (slice 4 belt cell): O | ins | M | ins | input belt | ins | M | ins | O; width 3 + 2 * machine width + 4."""
-    mw, mh = proto['_size']; width = 2 * mw + 7; ports = []; x0 = 0
+    mw, mh = proto['_size']; g = 1 if two_belt else 0; width = 2 * mw + 7 + g; ports = []; x0 = 0
     rc = recipe; its = [x['name'] for x in rc['ingredients'] if x.get('type', 'item') == 'item']; out = [x['name'] for x in rc['results'] if x.get('type', 'item') == 'item'][0]
     pairs = [(cols[i], cols[i + 1] if i + 1 < len(cols) else 0) for i in range(0, len(cols), 2)]
     occupied = set()
     for nw, ne in pairs:
         hp = mh * max(nw, ne)
         oW, iW, mW, iC, bC = x0, x0 + 1, x0 + 2, x0 + 2 + mw, x0 + 3 + mw
-        iE, mE, iE2, oE = x0 + 4 + mw, x0 + 5 + mw, x0 + 5 + 2 * mw, x0 + 6 + 2 * mw
-        for bx, io, it, nm_ in ((oW, 'out', [out], nw), (bC, 'in', its, nw + ne), (oE, 'out', [out], ne)):
+        iE, mE, iE2, oE = x0 + 4 + mw + g, x0 + 5 + mw + g, x0 + 5 + 2 * mw + g, x0 + 6 + 2 * mw + g
+        for bx, io, it, nm_ in ((oW, 'out', [out], nw), (bC, 'in', its, nw if two_belt else nw + ne), *(((bC + 1, 'in', its, ne),) if two_belt else ()), (oE, 'out', [out], ne)):
             if io == 'out' and bx == oE and ne == 0: continue
             for y in range(H): add(C.BELT, bx + .5, y + .5, direction=C.S); occupied.add((bx, y))
             ports.append(dict(dir=io, kind='belt', x=bx, y=0 if io == 'in' else H - 1, items=it, machines=nm_))
-        for n, mx, ii, io_, side in ((nw, mW, iC, iW, -1), (ne, mE, iE, iE2, +1)):
+        for n, mx, ii, io_, side in ((nw, mW, iC, iW, -1), (ne, mE, iE, iE2, +1)):  # (two_belt: the east inserters pick from the second belt, bC + 1)
             for k in range(n):
                 top = k * mh
                 add(proto['name'], mx + mw / 2, top + mh / 2, recipe=rc['name'], direction=C.E if side < 0 else C.W)
@@ -181,11 +181,12 @@ def build_block(name, cfg, protos, recipes, sizes):
     proto = dict(protos[cfg['machine']], name=cfg['machine'], _size=sizes[cfg['machine']]); rc = dict(recipes[cfg['recipe']], name=cfg['recipe'])
     mh = proto['_size'][1]; H = mh * max(cfg['cols']); ports = []; occupied = set()
     if cfg.get('mode') == 'pairs':
-        ports, occupied, width = smelt_pairs(proto, rc, cfg['cols'], H, add)
+        ports, occupied, width = smelt_pairs(proto, rc, cfg['cols'], H, add, two_belt=cfg.get('two_belt', False))
         mcols = []
         x = 0
         for i in range(0, len(cfg['cols']), 2):
-            mcols += [(x + 2, proto['_size'][0]), (x + 5 + proto['_size'][0], proto['_size'][0])]; x += 2 * proto['_size'][0] + 7
+            gg = 1 if cfg.get('two_belt') else 0
+            mcols += [(x + 2, proto['_size'][0]), (x + 5 + proto['_size'][0] + gg, proto['_size'][0])]; x += 2 * proto['_size'][0] + 7 + gg
     else:
         x0 = 0; mcols = []
         for i, n in enumerate(cfg['cols']):
@@ -282,7 +283,8 @@ def main():
         mode = 'pairs' if not fluids and m == FURN else 'columns'
         cols = split_columns(r['n'], lim)
         if mode == 'pairs' and len(cols) % 2: cols = split_columns(r['n'], lim) if len(cols) == 1 else split_columns(r['n'], math.ceil(r['n'] / (len(cols) + 1)))
-        cfg = dict(recipe=name, machine=m, d=DIR[m], cols=cols, mode=mode, cps=cps)
+        cfg = dict(recipe=name, machine=m, d=DIR[m], cols=cols, mode=mode, cps=cps,
+                   two_belt=mode == 'pairs' and sum(1 for x in rc['ingredients'] if x.get('type', 'item') == 'item') >= 2)   # two-item recipes: one input belt per side (run 3: alumina's single shared belt gave 0.586)
         try:
             ents, ports, H, width = build_block(name, cfg, protos, recipes, sizes)
         except ValueError as ex:

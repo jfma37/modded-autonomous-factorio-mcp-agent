@@ -189,7 +189,7 @@ BANDS = [
 ]
 
 
-def place(blocks, nets, side_gap, channel, corr, margin=4, pk_gap=3, dist_gap=2, west_gap=12):
+def place(blocks, nets, side_gap, channel, corr, margin=4, pk_gap=int(os.environ.get('S2_PK', 3)), dist_gap=int(os.environ.get('S2_DIST', 2)), west_gap=int(os.environ.get('S2_WEST', 12))):
     """Bands of units left to right (packers above their consumer, hand-overs under their first producer), the ore fields on top above
     the centre of what they feed, the factory under the last band with free corridors around it, the source column on the west."""
     feeds, makes = {}, {}
@@ -278,7 +278,7 @@ def place(blocks, nets, side_gap, channel, corr, margin=4, pk_gap=3, dist_gap=2,
 HW = 0.7                                                                  # weighted A*: faster on a big grid, paths a little longer
 
 
-def route_fluids(G, nets, blocks, log, max_exp=6000000):
+def route_fluids(G, nets, blocks, log, max_exp=int(os.environ.get('S2_MAXEXP', 6000000))):
     """route_fluids of the factory assembler, for nets that start at a block's output port (the first piece goes on the tile under it) and
     end at a port whose access tile may face any way (the factory's former sources)."""
     import heapq
