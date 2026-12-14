@@ -48,6 +48,11 @@ while i <= b["ghosts"]:
 lua(r, "storage.tmp_gh=nil storage.tmp_bp=nil")
 rec["import"] = {"ghosts": b["ghosts"], "revived": revived, "failed": failed, "seconds": round(time.time() - t0)}
 
+# recipes that Bob's mods leave locked (sulfur, sulfuric-acid): enable every recipe the design uses
+rec["recipes_enabled"] = luaj(r, """local f=game.forces.player local o={} for _,n in pairs({%s}) do local rc=f.recipes[n] if rc and not rc.enabled then rc.enabled=true o[#o+1]=n end end
+rcon.print(helpers.table_to_json(o))""" % ",".join("'%s'" % n for n in sorted({e["recipe"] for e in E if "recipe" in e})))
+print("recipes enabled:", rec["recipes_enabled"])
+
 # modules: 8 in every drill, 5 in every pumpjack
 rec["modules"] = luaj(r, """local s=game.surfaces.nauvis local o={}
 for name,k in pairs({['bob-mining-drill-4']=8,['bob-pumpjack-3']=5}) do local n,full=0,0

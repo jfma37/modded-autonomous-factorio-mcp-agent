@@ -133,7 +133,7 @@ def build(sizes, protos, recipes, fnets, lp, log):
         for q in b.ports: prod[it].append((b.id, q['key'], X.BELT_RATE, 'belt'))
         log(f'  field {it}: need {need:.1f}/s -> {k} belts, {2 * k} drills')
     for fl, unit in (('water', X.OFFSHORE_RATE), ('crude-oil', 675.0)):
-        cs = cons[fl]; need = sum(c[2] for c in cs); n_src = math.ceil(need * 1.05 / unit - 1e-9)     # 5% spare
+        cs = cons[fl]; need = sum(c[2] for c in cs); n_src = math.ceil(need * (1.0 if fl == "water" else 1.05) / unit - 1e-9)     # oil 5% spare; water none (a pump is 1.2 wide, one per 2 tiles)
         e, ps, meta = X.source_manifold(fl, [c[2] for c in cs], n_src)
         bid = 'waterworks' if fl == 'water' else 'oilfield'
         b = Block(bid, 'source', numbered(e), ps, sizes, label=f'{fl} source, {n_src} {"offshore pumps" if fl == "water" else "pumpjacks"}',
@@ -337,7 +337,9 @@ def route_fluids(G, nets, blocks, log, max_exp=6000000):
                     s2 = (r, d); g2 = g + 2.0 + 0.25 * (k - 1)
                     if g2 < best.get(s2, 1e18): best[s2] = g2; par[s2] = (s, ('ptg', q)); heapq.heappush(openq, (g2 + h(r), g2, s2))
             if found is None:
-                log(f'fluid net {nid} {n["items"]} {n["src"][1]} -> {n["dst"][1]}: no route ({exp} expansions)'); failed.append(nid); break
+                log(f'fluid net {nid} {n["items"]} {n["src"][1]} -> {n["dst"][1]}: no route ({exp} expansions)'); failed.append(nid)
+                nb = lambda t: dict(inside=G.inside(*t), blk=int(G.blk[G.idx(*t)]), owner=int(G.owner[G.idx(*t)]), used=t in used, plain=plain.get(t), fa=t in G.fa, acc=acc_owner.get(t)) if G.inside(*t) else None
+                log(f'  start {ptile} acc {sacc} dir {sdir}; goal {goal} dir {gdir}: goal {nb(goal)}'); log('  around goal: ' + str({(vx, vy): nb((goal[0] + vx, goal[1] + vy)) for vx, vy in VEC4})); log('  around start: ' + str({(vx, vy): nb((sacc[0] + vx, sacc[1] + vy)) for vx, vy in VEC4})); break
             pieces = []; s = found
             while par[s] is not None:
                 ps, how = par[s]
@@ -636,6 +638,8 @@ def finish(a, blocks, nets, fl, paths, G, W, H, rows, sizes, protos, recipes, lp
         if b.reserve:
             xs = [x for x, _ in b.reserve]; ys = [y for _, y in b.reserve]
             for (x0, y0, x1, y1) in (m.get('water') or []): setup['water'].append(dict(area=[x0 + dx, y0 + dy, x1 + dx, y1 + dy], block=b.id))
+    # tiles of the belts that carry coal to the plants: the game start fills them so the plants do not run dry before the first drill coal arrives
+    setup['coal_belts'] = sorted({(p[0], p[1]) for n in nets if n['kind'] == 'belt' and n['items'] == ['coal'] for p in paths.get(n['id'], [])})
     json.dump(setup, open(a.out + '_setup.json', 'w'), indent=1)
     rep = dict(W=W, H=H, rows=rows, entities=len(ents), counts=collections.Counter(e['name'] for e in ents).most_common(), validate_errors=e1,
                connect_errors=r['errors'], connect_warnings=r['warnings'], connect_info=r['info'], wire_errors=e3, unpowered=e4, foreign_feeds=ff,

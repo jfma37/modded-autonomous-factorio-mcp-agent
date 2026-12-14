@@ -43,7 +43,7 @@ def mine(ore, k):
         add(POLE, x0 + 7.5, 1.5)
         ports.append(dict(dir='out', kind='belt', x=x0 + 3, y=2, items=[ore], rate={ore: BELT_RATE}, cap={ore: BELT_RATE}))
     meta = dict(kind='mine', ore=ore, belts=k, drills=2 * k, rate=k * BELT_RATE,
-                resources=[dict(name=infinite_ore(ore), area=[-1, -1, 8 * k, 4], amount=8000)])   # every drill's 5 x 5 area
+                resources=[dict(name=infinite_ore(ore), area=[-1, -1, 8 * k, 4], amount=60000)])   # every drill's 5 x 5 area; 60,000 = the infinite minimum, 20% yield (game test: 8,000 gave 2.7%, 6.4 /s per drill)
     return ents, ports, meta
 
 
@@ -55,9 +55,9 @@ def source_manifold(fluid, outs, n_src):
     add = lambda nm, x, y, **kw: ents.append(dict(name=nm, position=dict(x=x, y=y), **kw))
     C = len(outs)
     if fluid == 'water':
-        wd = max(n_src + 2, 2 * C - 1)
-        for i in range(n_src): add(OFFSHORE, i + 1.5, 2.5, direction=N)
-        meta.update(water=[[0, 0, n_src + 2, 2]], offshore_pumps=n_src, rate=n_src * OFFSHORE_RATE)
+        wd = max(2 * n_src + 2, 2 * C - 1)
+        for i in range(n_src): add(OFFSHORE, 2 * i + 1.5, 2.5, direction=N)      # the pump is 1.2 wide: one every 2 tiles
+        meta.update(water=[[0, 0, 2 * n_src + 2, 2]], offshore_pumps=n_src, rate=n_src * OFFSHORE_RATE)
     else:
         wd = max(3 * n_src, 2 * C - 1)
         for i in range(n_src): add(JACK, 3 * i + 1.5, 1.5, direction=S, items=modules(JACK_SLOTS))
@@ -102,10 +102,10 @@ def plant():
         if e['name'] == 'infinity-pipe':                               # water inlet: plain pipe, header above, 3 offshore pumps, water strip
             g = dict(name=PIPE, position=e['position'], entity_number=e['entity_number'])
             x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
-            for dx in (-1, 0, 1):
+            for dx in (-1, 0, 1):                                       # pumps 1.2 wide: two per inlet, at dx -1 and +1 (2,400 /s of the 2,700 /s full-load need; plants run at 73%)
                 ents.append(dict(name=PIPE, position=dict(x=x + dx + .5, y=y - .5)))
-                ents.append(dict(name=OFFSHORE, position=dict(x=x + dx + .5, y=y - 1.5), direction=N))
+                if dx != 0: ents.append(dict(name=OFFSHORE, position=dict(x=x + dx + .5, y=y - 1.5), direction=N))
             water.append([x - 2, y - 4, x + 3, y - 2])
         ents.append(g)
     wires = bp.get('wires', [])
-    return ents, ports, dict(kind='plant', water=water, offshore_pumps=3 * len(water), wires=wires, mw=810)
+    return ents, ports, dict(kind='plant', water=water, offshore_pumps=2 * len(water), wires=wires, mw=810)

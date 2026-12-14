@@ -1,6 +1,6 @@
 # Stage 2: the final assembly fed from ore, water and oil
 
-Offline result, 2026-12-13. Not built in the game yet.
+Offline result, 2026-12-13, revised 2026-12-14 after the first game test (see `../plan/stage2-setup.md`): ore amount 60,000 instead of 8,000, offshore pumps one per 2 tiles (the pump is 1.2 wide), the locked sulfur and sulfuric-acid recipes enabled by script, coal belts pre-filled at the start.
 
 The tested factory (`v2/assembly/final.json`, built for 1.05 robot brains /s, the build that made 1.000 /s in the fifth run) is kept unchanged. Its boundary sources are taken out:
 
@@ -32,10 +32,10 @@ Picture: [final_s2.png](final_s2.png). KPI table: [final_s2_kpi.md](final_s2_kpi
 |---|---|---|
 | Ore fields | 10 fields side by side on the top edge, 78 drills. Copper uses 12 belts, tin and coal 8 each, iron, stone, quartz and gold 2 each, silver, bauxite and rutile 1 each. | 553 x 3 |
 | Band 1, smelting | Copper, tin, iron, silver, gold, limestone, carbon, salt, pure water | |
-| Band 2, chemistry | Waterworks (10 offshore pumps), brine, electrolysis, HCl, calcium chloride, silicon, titanium, alumina, aluminium, ferric chloride, liquid air, nitrogen, steel | |
+| Band 2, chemistry | Waterworks (9 offshore pumps, one every 2 tiles), brine, electrolysis, HCl, calcium chloride, silicon, titanium, alumina, aluminium, ferric chloride, liquid air, nitrogen, steel | |
 | Band 3, oil | Oilfield (5 pumpjacks), advanced oil processing, cracking, sweetening, sulfur, acids, ammonia, nitrogen oxides, peroxide, voids | |
 | Factory | The tested v2 assembly, 337 x 443, unchanged | |
-| West of the factory | 3 steam plants (90 boilers and 90 turbines each, 6 offshore pumps each), fed with coal by belt from the coal field | 67 x 59 each |
+| West of the factory | 3 steam plants (90 boilers and 90 turbines each, 4 offshore pumps each), fed with coal by belt from the coal field | 67 x 59 each |
 
 Belts run south, from fields to bands to the factory, in corridors between the blocks. Hand-overs work the same way as inside the factory:
 
@@ -53,7 +53,7 @@ These come from `final_s2_kpi.md`.
 |---|---|
 | Footprint | 553 x 900 = 497,700 tiles (the factory alone is 150,855) |
 | Entities | 64,961 (34,776 outside the factory) |
-| Stage 2 machines | 1,993 processing machines, 78 drills, 5 pumpjacks, 28 offshore pumps |
+| Stage 2 machines | 1,993 processing machines, 78 drills, 5 pumpjacks, 21 offshore pumps |
 | Routed between blocks | 283 belts (6,879 tiles) and 93 pipes (2,824 pieces) |
 | Power, estimate | 1,840 MW at 1.0 /s. The factory takes 525 MW (measured in the fifth run) and stage 2 about 1,315 MW. Capacity is 3 x 810 MW, so each plant runs at about 613 MW. |
 | Recipe plan | Linear program: [../extraction/lp.md](../extraction/lp.md) (38 recipes, no leftover byproduct) |
@@ -74,7 +74,7 @@ These come from `final_s2_kpi.md`.
 
 `final_s2_setup.json` lists what must exist in the world first, in blueprint coordinates:
 
-- 10 ore areas (infinite variant, 8,000 per tile, covering each drill's 5 x 5 mining area);
+- 10 ore areas (infinite variant, 60,000 per tile (the infinite minimum, 20% yield; 8,000 gave 2.7% and only 6.4 /s per drill in the game), covering each drill's 5 x 5 mining area);
 - 5 crude-oil spots;
 - 7 water strips (1 waterworks + 6 at the plants).
 

@@ -22,7 +22,7 @@
    "band": "waterworks",
    "top": 225,
    "bottom": 318,
-   "width": 345,
+   "width": 346,
    "packers": 7,
    "handovers": 12
   },
@@ -35,19 +35,19 @@
    "handovers": 7
   }
  ],
- "entities": 64961,
+ "entities": 64985,
  "counts": [
   [
    "bob-ultimate-transport-belt",
-   26423
+   26386
   ],
   [
    "bob-ultimate-underground-belt",
-   9646
+   9650
   ],
   [
    "pipe",
-   7902
+   7938
   ],
   [
    "fast-inserter",
@@ -59,7 +59,7 @@
   ],
   [
    "bob-copper-tungsten-pipe-to-ground",
-   2298
+   2302
   ],
   [
    "bob-ultimate-splitter",
@@ -83,7 +83,7 @@
   ],
   [
    "bob-substation-4",
-   369
+   394
   ],
   [
    "bob-chemical-plant-4",
@@ -115,7 +115,7 @@
   ],
   [
    "bob-pump-4",
-   98
+   97
   ],
   [
    "bob-mining-drill-4",
@@ -131,7 +131,7 @@
   ],
   [
    "offshore-pump",
-   28
+   21
   ],
   [
    "bob-distillery-5",
@@ -393,53 +393,53 @@
   "inserter fast-inserter#18223 moves belt to belt",
   "inserter fast-inserter#18231 moves belt to belt",
   "inserter fast-inserter#18232 moves belt to belt",
-  "inserter bob-express-inserter#52289 moves belt to belt",
-  "inserter bob-express-inserter#52290 moves belt to belt",
-  "inserter bob-express-inserter#52291 moves belt to belt",
-  "inserter bob-express-inserter#52292 moves belt to belt",
-  "inserter bob-express-inserter#52303 moves belt to belt",
-  "inserter bob-express-inserter#52304 moves belt to belt",
-  "inserter bob-express-inserter#52305 moves belt to belt",
-  "inserter bob-express-inserter#52306 moves belt to belt",
-  "inserter bob-express-inserter#52317 moves belt to belt",
-  "inserter bob-express-inserter#52318 moves belt to belt",
-  "inserter bob-express-inserter#52319 moves belt to belt",
-  "inserter bob-express-inserter#52320 moves belt to belt",
+  "inserter bob-express-inserter#52283 moves belt to belt",
+  "inserter bob-express-inserter#52284 moves belt to belt",
+  "inserter bob-express-inserter#52285 moves belt to belt",
+  "inserter bob-express-inserter#52286 moves belt to belt",
+  "inserter bob-express-inserter#52297 moves belt to belt",
+  "inserter bob-express-inserter#52298 moves belt to belt",
+  "inserter bob-express-inserter#52299 moves belt to belt",
+  "inserter bob-express-inserter#52300 moves belt to belt",
+  "inserter bob-express-inserter#52311 moves belt to belt",
+  "inserter bob-express-inserter#52312 moves belt to belt",
+  "inserter bob-express-inserter#52313 moves belt to belt",
+  "inserter bob-express-inserter#52314 moves belt to belt",
+  "inserter bob-express-inserter#52331 moves belt to belt",
+  "inserter bob-express-inserter#52332 moves belt to belt",
+  "inserter bob-express-inserter#52333 moves belt to belt",
+  "inserter bob-express-inserter#52334 moves belt to belt",
+  "inserter bob-express-inserter#52335 moves belt to belt",
+  "inserter bob-express-inserter#52336 moves belt to belt",
   "inserter bob-express-inserter#52337 moves belt to belt",
   "inserter bob-express-inserter#52338 moves belt to belt",
-  "inserter bob-express-inserter#52339 moves belt to belt",
-  "inserter bob-express-inserter#52340 moves belt to belt",
-  "inserter bob-express-inserter#52341 moves belt to belt",
-  "inserter bob-express-inserter#52342 moves belt to belt",
-  "inserter bob-express-inserter#52343 moves belt to belt",
-  "inserter bob-express-inserter#52344 moves belt to belt",
-  "inserter bob-express-inserter#52358 moves belt to belt",
-  "inserter bob-express-inserter#52359 moves belt to belt",
-  "inserter fast-inserter#52360 moves belt to belt",
-  "inserter fast-inserter#52361 moves belt to belt",
-  "inserter fast-inserter#52362 moves belt to belt",
-  "inserter bob-express-inserter#52376 moves belt to belt",
-  "inserter bob-express-inserter#52377 moves belt to belt",
-  "inserter fast-inserter#52378 moves belt to belt",
-  "inserter fast-inserter#52379 moves belt to belt",
-  "inserter fast-inserter#52380 moves belt to belt",
-  "inserter bob-express-inserter#52391 moves belt to belt",
-  "inserter bob-express-inserter#52392 moves belt to belt",
-  "inserter bob-express-inserter#52393 moves belt to belt",
-  "inserter bob-express-inserter#52394 moves belt to belt",
-  "inserter bob-express-inserter#52405 moves belt to belt",
-  "inserter bob-express-inserter#52406 moves belt to belt",
-  "inserter fast-inserter#52407 moves belt to belt",
-  "inserter bob-express-inserter#52418 moves belt to belt",
-  "inserter bob-express-inserter#52419 moves belt to belt",
-  "inserter fast-inserter#52420 moves belt to belt",
-  "inserter bob-express-inserter#52431 moves belt to belt",
-  "inserter bob-express-inserter#52432 moves belt to belt",
-  "inserter fast-inserter#52433 moves belt to belt",
-  "inserter fast-inserter#52447 moves belt to belt",
-  "inserter fast-inserter#52448 moves belt to belt",
-  "inserter fast-inserter#52449 moves belt to belt",
-  "inserter fast-inserter#52450 moves belt to belt",
+  "inserter bob-express-inserter#52352 moves belt to belt",
+  "inserter bob-express-inserter#52353 moves belt to belt",
+  "inserter fast-inserter#52354 moves belt to belt",
+  "inserter fast-inserter#52355 moves belt to belt",
+  "inserter fast-inserter#52356 moves belt to belt",
+  "inserter bob-express-inserter#52370 moves belt to belt",
+  "inserter bob-express-inserter#52371 moves belt to belt",
+  "inserter fast-inserter#52372 moves belt to belt",
+  "inserter fast-inserter#52373 moves belt to belt",
+  "inserter fast-inserter#52374 moves belt to belt",
+  "inserter bob-express-inserter#52385 moves belt to belt",
+  "inserter bob-express-inserter#52386 moves belt to belt",
+  "inserter bob-express-inserter#52387 moves belt to belt",
+  "inserter bob-express-inserter#52388 moves belt to belt",
+  "inserter bob-express-inserter#52399 moves belt to belt",
+  "inserter bob-express-inserter#52400 moves belt to belt",
+  "inserter fast-inserter#52401 moves belt to belt",
+  "inserter bob-express-inserter#52412 moves belt to belt",
+  "inserter bob-express-inserter#52413 moves belt to belt",
+  "inserter fast-inserter#52414 moves belt to belt",
+  "inserter bob-express-inserter#52425 moves belt to belt",
+  "inserter bob-express-inserter#52426 moves belt to belt",
+  "inserter fast-inserter#52427 moves belt to belt",
+  "inserter fast-inserter#52441 moves belt to belt",
+  "inserter fast-inserter#52442 moves belt to belt",
+  "inserter fast-inserter#52443 moves belt to belt",
+  "inserter fast-inserter#52444 moves belt to belt",
   "belt group of bob-ultimate-transport-belt#1: lane R gets 431.8/s from inserters = 1151% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#1: lane L gets 431.8/s from inserters = 1151% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#61: lane R gets 432.0/s from inserters = 1152% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
@@ -667,31 +667,31 @@
   "belt bob-ultimate-transport-belt#40508 dead end at (424, 112) without pickup",
   "belt bob-ultimate-transport-belt#40817 dead end at (434, 109) without pickup",
   "belt bob-ultimate-transport-belt#42152 dead end at (393, 109) without pickup",
-  "belt bob-ultimate-transport-belt#42493 dead end at (175, 282) without pickup",
-  "belt bob-ultimate-transport-belt#42688 dead end at (184, 282) without pickup",
-  "belt bob-ultimate-transport-belt#42875 dead end at (193, 279) without pickup",
-  "belt bob-ultimate-transport-belt#46025 dead end at (227, 288) without pickup",
+  "belt bob-ultimate-transport-belt#42493 dead end at (176, 282) without pickup",
+  "belt bob-ultimate-transport-belt#42688 dead end at (185, 282) without pickup",
+  "belt bob-ultimate-transport-belt#42875 dead end at (194, 279) without pickup",
+  "belt bob-ultimate-transport-belt#46025 dead end at (228, 288) without pickup",
   "belt bob-ultimate-transport-belt#47514 dead end at (499, 82) without pickup",
   "belt bob-ultimate-transport-belt#47683 dead end at (509, 79) without pickup",
-  "belt bob-ultimate-transport-belt#48760 dead end at (210, 285) without pickup",
-  "belt bob-ultimate-transport-belt#49799 dead end at (346, 240) without pickup",
-  "belt bob-ultimate-transport-belt#52349 dead end at (246, 234) without pickup",
-  "belt bob-ultimate-transport-belt#52367 dead end at (254, 234) without pickup",
-  "belt bob-ultimate-transport-belt#52404 dead end at (234, 340) without pickup",
-  "belt bob-ultimate-transport-belt#52417 dead end at (243, 340) without pickup",
-  "belt bob-ultimate-transport-belt#52430 dead end at (252, 340) without pickup",
-  "belt bob-ultimate-transport-belt#52446 dead end at (261, 340) without pickup"
+  "belt bob-ultimate-transport-belt#48760 dead end at (211, 285) without pickup",
+  "belt bob-ultimate-transport-belt#49799 dead end at (347, 240) without pickup",
+  "belt bob-ultimate-transport-belt#52343 dead end at (247, 234) without pickup",
+  "belt bob-ultimate-transport-belt#52361 dead end at (255, 234) without pickup",
+  "belt bob-ultimate-transport-belt#52398 dead end at (234, 340) without pickup",
+  "belt bob-ultimate-transport-belt#52411 dead end at (243, 340) without pickup",
+  "belt bob-ultimate-transport-belt#52424 dead end at (252, 340) without pickup",
+  "belt bob-ultimate-transport-belt#52440 dead end at (261, 340) without pickup"
  ],
  "connect_info": {
   "one_lane_groups": [
    "bob-ultimate-transport-belt#17392"
   ],
-  "belt_pieces": 38365,
+  "belt_pieces": 38332,
   "belt_groups": 129,
   "one_lane_fills": 1,
   "open_belt_ends_out_of_blueprint": 0,
   "pipe_networks_with_machines": 24,
-  "longest_fluid_segment_tiles": 319,
+  "longest_fluid_segment_tiles": 318,
   "inserters": 8176
  },
  "wire_errors": [],
@@ -744,7 +744,7 @@
    "unit"
   ],
   "s2:bob-brine-electrolysis": [
-   57,
+   58,
    237,
    33,
    65,
@@ -758,21 +758,21 @@
    "unit"
   ],
   "s2:bob-silicon-plate": [
-   169,
+   170,
    237,
    27,
    45,
    "unit"
   ],
   "s2:bob-hydrogen-chloride": [
-   98,
+   99,
    237,
    19,
    71,
    "unit"
   ],
   "s2:bob-calcium-chloride": [
-   125,
+   126,
    237,
    36,
    45,
@@ -786,21 +786,21 @@
    "unit"
   ],
   "s2:bob-alumina": [
-   221,
+   222,
    237,
    13,
    51,
    "unit"
   ],
   "s2:bob-aluminium-plate": [
-   242,
+   243,
    237,
    16,
    48,
    "unit"
   ],
   "s2:bob-water-electrolysis": [
-   283,
+   284,
    237,
    20,
    47,
@@ -849,7 +849,7 @@
    "unit"
   ],
   "s2:bob-brine": [
-   31,
+   32,
    237,
    18,
    36,
@@ -863,14 +863,14 @@
    "unit"
   ],
   "s2:bob-titanium-plate": [
-   204,
+   205,
    237,
    9,
    48,
    "unit"
   ],
   "s2:bob-ferric-chloride-solution": [
-   266,
+   267,
    237,
    9,
    30,
@@ -905,7 +905,7 @@
    "unit"
   ],
   "s2:bob-nitrogen": [
-   323,
+   324,
    237,
    9,
    9,
@@ -919,7 +919,7 @@
    "unit"
   ],
   "s2:steel-plate": [
-   340,
+   341,
    237,
    9,
    3,
@@ -933,7 +933,7 @@
    "unit"
   ],
   "s2:bob-liquid-air": [
-   311,
+   312,
    237,
    4,
    2,
@@ -996,49 +996,49 @@
    "plant"
   ],
   "pack2@s2:bob-silicon-plate:in6": [
-   173,
+   174,
    231,
    5,
    3,
    "packer"
   ],
   "pack2@s2:bob-silicon-plate:in15": [
-   182,
+   183,
    231,
    5,
    3,
    "packer"
   ],
   "pack2@s2:bob-silicon-plate:in24": [
-   191,
+   192,
    231,
    5,
    3,
    "packer"
   ],
   "pack2@s2:bob-alumina:in6": [
-   225,
+   226,
    229,
    5,
    5,
    "packer"
   ],
   "pack2@s2:bob-aluminium-plate:in6": [
-   246,
+   247,
    230,
    5,
    4,
    "packer"
   ],
   "pack2@s2:bob-aluminium-plate:in14": [
-   254,
+   255,
    230,
    5,
    4,
    "packer"
   ],
   "pack2@s2:bob-titanium-plate:in6": [
-   208,
+   209,
    231,
    5,
    3,
@@ -1073,7 +1073,7 @@
    "packer"
   ],
   "mine:bob-quartz": [
-   178,
+   179,
    4,
    16,
    3,
@@ -1094,7 +1094,7 @@
    "mine"
   ],
   "mine:bob-tin-ore": [
-   241,
+   242,
    4,
    64,
    3,
@@ -1129,14 +1129,14 @@
    "mine"
   ],
   "mine:bob-bauxite-ore": [
-   225,
+   226,
    4,
    8,
    3,
    "mine"
   ],
   "mine:bob-rutile-ore": [
-   208,
+   209,
    4,
    8,
    3,
@@ -1145,7 +1145,7 @@
   "waterworks": [
    4,
    237,
-   19,
+   20,
    7,
    "source"
   ],
@@ -1157,21 +1157,21 @@
    "source"
   ],
   "dist2:bob-alumina": [
-   226,
+   227,
    294,
    2,
    3,
    "dist"
   ],
   "dist2:bob-aluminium-plate": [
-   244,
+   245,
    291,
    4,
    4,
    "dist"
   ],
   "dist2:bob-calcium-chloride": [
-   136,
+   138,
    289,
    4,
    5,
@@ -1185,7 +1185,7 @@
    "manifold"
   ],
   "manif:bob-chlorine": [
-   74,
+   75,
    311,
    9,
    5,
@@ -1213,14 +1213,14 @@
    "dist"
   ],
   "manif:bob-hydrogen": [
-   85,
+   86,
    313,
    7,
    5,
    "manifold"
   ],
   "manif:bob-hydrogen-chloride": [
-   106,
+   108,
    317,
    3,
    5,
@@ -1248,7 +1248,7 @@
    "manifold"
   ],
   "manif:bob-oxygen": [
-   287,
+   288,
    294,
    9,
    5,
@@ -1262,7 +1262,7 @@
    "manifold"
   ],
   "dist2:bob-quartz": [
-   183,
+   184,
    13,
    4,
    3,
@@ -1276,7 +1276,7 @@
    "dist"
   ],
   "dist2:bob-silicon-plate": [
-   174,
+   176,
    289,
    7,
    5,
@@ -1290,7 +1290,7 @@
    "dist"
   ],
   "dist2:bob-sodium-hydroxide": [
-   69,
+   70,
    309,
    3,
    6,
@@ -1304,7 +1304,7 @@
    "manifold"
   ],
   "dist2:bob-tin-ore": [
-   267,
+   268,
    17,
    10,
    5,
@@ -1318,7 +1318,7 @@
    "dist"
   ],
   "dist2:bob-titanium-plate": [
-   203,
+   204,
    290,
    2,
    3,

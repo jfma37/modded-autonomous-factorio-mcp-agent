@@ -95,7 +95,7 @@ def main():
         ore = k.split(':', 1)[1]; nb = v[2] // 8
         L.append(f'| {ore} field | {nb} belt{"s" if nb > 1 else ""}, {2 * nb} drills on infinite {ore} | {75 * nb:g} | {raw.get(ore, 0):.1f} |')
     nw = sum(1 for e in ents if e['name'] == 'offshore-pump')
-    L += [f'| water | {nw} offshore pumps ({nw - 3 * 2 * nplants} for processing, {3 * 2 * nplants} at the plants) | {1200 * nw:,} | {raw.get("water", 0):,.0f} |',
+    L += [f'| water | {nw} offshore pumps ({nw - 2 * 2 * nplants} for processing, {2 * 2 * nplants} at the plants) | {1200 * nw:,} | {raw.get("water", 0):,.0f} |',
           f'| crude oil | {cnt["bob-pumpjack-3"]} pumpjacks on crude-oil (100% yield) | {675 * cnt["bob-pumpjack-3"]:,} | {raw.get("crude-oil", 0):,.0f} |', '',
           'Drill rate: one drill fills one lane of its belt (37.5 /s; it mines 168+ /s with the modules), two drills per belt. To confirm in the game first.', '',
           '## Power (estimate)', '', '| Part | MW |', '|---|---|',
@@ -110,7 +110,7 @@ def main():
           f"| Pole wires | {len(rep['wire_errors'])} errors |", f"| Unpowered consumers | {len(rep['unpowered'])} |",
           f"| Longest fluid segment | {rep['connect_info'].get('longest_fluid_segment_tiles')} tiles (limit 320) |", '',
           '## World setup before the import', '',
-          f"`{a.out}_setup.json` (blueprint coordinates): {len(setup['resources'])} ore patches (infinite variants, amount 8,000 per tile, under every drill's "
+          f"`{a.out}_setup.json` (blueprint coordinates): {len(setup['resources'])} ore patches (infinite variants, amount 60,000 per tile = the infinite minimum, 20% yield, under every drill's "
           f"5 x 5 area), {len(setup['crude_oil'])} crude-oil spots (amount 300,000 = 100% yield), {len(setup['water'])} water strips for the offshore pumps. "
           'After the import, put 8 ee-super-speed-module into every drill and 5 into every pumpjack (a script import does not fill module requests).', '']
     open(a.out + '_kpi.md', 'w').write('\n'.join(L) + '\n')
