@@ -35,15 +35,15 @@
    "handovers": 7
   }
  ],
- "entities": 65338,
+ "entities": 65322,
  "counts": [
   [
    "bob-ultimate-transport-belt",
-   26641
+   26614
   ],
   [
    "bob-ultimate-underground-belt",
-   9742
+   9752
   ],
   [
    "pipe",
@@ -83,7 +83,7 @@
   ],
   [
    "bob-substation-4",
-   383
+   384
   ],
   [
    "bob-chemical-plant-4",
@@ -417,20 +417,20 @@
   "inserter bob-express-inserter#52391 moves belt to belt",
   "inserter bob-express-inserter#52392 moves belt to belt",
   "inserter bob-express-inserter#52393 moves belt to belt",
+  "inserter bob-express-inserter#52404 moves belt to belt",
+  "inserter bob-express-inserter#52405 moves belt to belt",
+  "inserter bob-express-inserter#52406 moves belt to belt",
   "inserter bob-express-inserter#52407 moves belt to belt",
-  "inserter bob-express-inserter#52408 moves belt to belt",
-  "inserter fast-inserter#52409 moves belt to belt",
-  "inserter fast-inserter#52410 moves belt to belt",
-  "inserter fast-inserter#52411 moves belt to belt",
-  "inserter bob-express-inserter#52425 moves belt to belt",
-  "inserter bob-express-inserter#52426 moves belt to belt",
-  "inserter fast-inserter#52427 moves belt to belt",
-  "inserter fast-inserter#52428 moves belt to belt",
-  "inserter fast-inserter#52429 moves belt to belt",
+  "inserter bob-express-inserter#52421 moves belt to belt",
+  "inserter bob-express-inserter#52422 moves belt to belt",
+  "inserter fast-inserter#52423 moves belt to belt",
+  "inserter fast-inserter#52424 moves belt to belt",
+  "inserter fast-inserter#52425 moves belt to belt",
+  "inserter bob-express-inserter#52439 moves belt to belt",
   "inserter bob-express-inserter#52440 moves belt to belt",
-  "inserter bob-express-inserter#52441 moves belt to belt",
-  "inserter bob-express-inserter#52442 moves belt to belt",
-  "inserter bob-express-inserter#52443 moves belt to belt",
+  "inserter fast-inserter#52441 moves belt to belt",
+  "inserter fast-inserter#52442 moves belt to belt",
+  "inserter fast-inserter#52443 moves belt to belt",
   "inserter bob-express-inserter#52454 moves belt to belt",
   "inserter bob-express-inserter#52455 moves belt to belt",
   "inserter fast-inserter#52456 moves belt to belt",
@@ -680,18 +680,18 @@
   "belt bob-ultimate-transport-belt#47734 dead end at (509, 80) without pickup",
   "belt bob-ultimate-transport-belt#48811 dead end at (211, 289) without pickup",
   "belt bob-ultimate-transport-belt#49850 dead end at (348, 244) without pickup",
-  "belt bob-ultimate-transport-belt#52398 dead end at (248, 238) without pickup",
-  "belt bob-ultimate-transport-belt#52416 dead end at (256, 238) without pickup",
-  "belt bob-ultimate-transport-belt#52453 dead end at (234, 344) without pickup",
-  "belt bob-ultimate-transport-belt#52466 dead end at (243, 344) without pickup",
-  "belt bob-ultimate-transport-belt#52479 dead end at (252, 344) without pickup",
-  "belt bob-ultimate-transport-belt#52495 dead end at (261, 344) without pickup"
+  "belt bob-ultimate-transport-belt#52412 dead end at (248, 238) without pickup",
+  "belt bob-ultimate-transport-belt#52430 dead end at (260, 238) without pickup",
+  "belt bob-ultimate-transport-belt#52453 dead end at (243, 344) without pickup",
+  "belt bob-ultimate-transport-belt#52466 dead end at (248, 344) without pickup",
+  "belt bob-ultimate-transport-belt#52479 dead end at (234, 344) without pickup",
+  "belt bob-ultimate-transport-belt#52495 dead end at (257, 344) without pickup"
  ],
  "connect_info": {
   "one_lane_groups": [
    "bob-ultimate-transport-belt#17392"
   ],
-  "belt_pieces": 38674,
+  "belt_pieces": 38657,
   "belt_groups": 138,
   "one_lane_fills": 1,
   "open_belt_ends_out_of_blueprint": 0,
@@ -1000,8 +1000,22 @@
    59,
    "plant"
   ],
-  "pack2@s2:bob-silicon-plate:in6": [
-   174,
+  "pack2@s2:bob-alumina:in6": [
+   226,
+   235,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:bob-alumina:in7": [
+   231,
+   235,
+   5,
+   3,
+   "packer"
+  ],
+  "pack2@s2:bob-titanium-plate:in6": [
+   209,
    235,
    5,
    3,
@@ -1014,22 +1028,15 @@
    3,
    "packer"
   ],
+  "pack2@s2:bob-silicon-plate:in6": [
+   174,
+   235,
+   5,
+   3,
+   "packer"
+  ],
   "pack2@s2:bob-silicon-plate:in24": [
    192,
-   235,
-   5,
-   3,
-   "packer"
-  ],
-  "pack2@s2:bob-alumina:in6": [
-   226,
-   235,
-   5,
-   3,
-   "packer"
-  ],
-  "pack2@s2:bob-alumina:in7": [
-   231,
    235,
    5,
    3,
@@ -1049,20 +1056,6 @@
    4,
    "packer"
   ],
-  "pack2@s2:bob-titanium-plate:in6": [
-   209,
-   235,
-   5,
-   3,
-   "packer"
-  ],
-  "pack2@s2:sulfuric-acid:in5": [
-   230,
-   341,
-   5,
-   3,
-   "packer"
-  ],
   "pack2@s2:sulfuric-acid:in14": [
    239,
    341,
@@ -1077,6 +1070,13 @@
    3,
    "packer"
   ],
+  "pack2@s2:sulfuric-acid:in5": [
+   230,
+   341,
+   5,
+   3,
+   "packer"
+  ],
   "pack2@s2:sulfuric-acid:in32": [
    257,
    340,
@@ -1085,7 +1085,7 @@
    "packer"
   ],
   "mine:bob-quartz": [
-   175,
+   172,
    4,
    24,
    3,
@@ -1281,7 +1281,7 @@
    "manifold"
   ],
   "dist2:bob-quartz": [
-   184,
+   181,
    14,
    4,
    4,

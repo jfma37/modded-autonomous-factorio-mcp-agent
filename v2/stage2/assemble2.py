@@ -85,6 +85,39 @@ def numbered(ents, start=1):
     return ents
 
 
+LANE_OF, LANE_WARN = {}, []                     # (packer id, 'P'|'Q') -> lane it empties (0 left, 1 right); distributors failing the lane check
+
+
+def lane_sim(ents, rep, P, Cn):
+    """The splitter simulation per belt lane (splitters and belts keep lanes; each lane carries 37.5 /s). Producers fill both lanes evenly
+    (pair blocks alternate far and near drops); a packer input takes all it needs from its near lane, any other consumer half from each lane
+    (a packer takes the far lane too where its near lane runs dry: whatever its near lane leaves short is asked of the far lane in a second pass)."""
+    SIM = DL.SIM; need, dem = {}, {0: {}, 1: {}}
+    ins = {c: p[2] / 2 for c, p in zip(rep['input_columns'], P)}
+    for c, cn in zip(rep['output_columns'], Cn):
+        v = cn[2] / SCALE; lo = LANE_OF.get((cn[0], cn[1])); need[c] = v
+        for ln in (0, 1): dem[ln][c] = v / 2 if lo is None else (v if lo == ln else 0.0)
+    def run(ln):
+        old = SIM.CAP_ITEMS, SIM.RATE; SIM.CAP_ITEMS, SIM.RATE = old[0] / 2, old[1] / 2
+        try: return SIM.simulate(ents, ins, {c: max(v, 1e-6) for c, v in dem[ln].items()}, T=600.0)
+        finally: SIM.CAP_ITEMS, SIM.RATE = old
+    res = {0: run(0), 1: run(1)}
+    for _ in range(3):
+        moved = False
+        for c, cn in zip(rep['output_columns'], Cn):
+            lo = LANE_OF.get((cn[0], cn[1]))
+            if lo is None: continue
+            short = dem[lo][c] - res[lo][c]
+            if short > 0.01 * need[c]: dem[lo][c] -= short; dem[1 - lo][c] += short; moved = True
+        if not moved: break
+        res = {0: run(0), 1: run(1)}
+    got = collections.Counter()
+    for ln in (0, 1):
+        for c, v in res[ln].items(): got[c] += v
+    pl = [round(sum(cn[2] for cn in Cn if LANE_OF.get((cn[0], cn[1])) == ln), 2) for ln in (0, 1)]
+    return dict(min_ratio=round(min(got[c] / v for c, v in need.items() if v > 0), 4), delivered=[round(got[c], 2) for c in rep['output_columns']], packer_lanes=pl)
+
+
 def build(sizes, protos, recipes, fnets, lp, log):
     blocks, nets = {}, []
     fb, ndrop = factory_block(sizes, fnets, lp); blocks['factory'] = fb
@@ -111,15 +144,29 @@ def build(sizes, protos, recipes, fnets, lp, log):
             if p['dir'] == 'out': prod[p['items'][0]].append((bid, p['key'], p.get('cap', p['rate'])[p['items'][0]], p['kind']))
             elif p['kind'] == 'belt' and len(p['items']) == 2: pk_need.append((bid, p))
             else: cons[p['items'][0]].append((bid, p['key'], p['rate'].get(p['items'][0], 0), p['kind']))
-    # lane packers for two-item belts
-    for bid, p in pk_need:
+    # lane packers for two-item belts. A packer's inserters stand on one side of each input belt and empty its near lane first (factory run 4):
+    # a plain packer takes P from the left lane (belts run south, east = left) and Q from the right lane, a mirrored one (P east, Q west) the
+    # other way round. Stage 2 run 5 (2026-12-17) had no mirrored packer: the 4 iron packers drained one lane of the iron distributor, that lane
+    # ran short at factory feed 542 (53 of 62 /s) while the other lane backed up into the furnaces (0.982 /s). Each packer, largest first, takes
+    # the orientation that keeps its two items' packer demand most even over the two lanes.
+    lane_load = collections.defaultdict(lambda: [0.0, 0.0]); LANE_OF.clear()
+    for bid, p in sorted(pk_need, key=lambda t: (-sum(t[1]['rate'].values()), t[0], t[1]['key'])):
         P, Q = p['items']; rP, rQ = p['rate'][P], p['rate'][Q]
+        def after(mir):
+            lP, lQ = (1, 0) if mir else (0, 1)
+            a, b = list(lane_load[P]), list(lane_load[Q]); a[lP] += rP; b[lQ] += rQ
+            return abs(a[0] - a[1]) + abs(b[0] - b[1])
+        mir = after(True) < after(False) - 1e-9
+        lP, lQ = (1, 0) if mir else (0, 1); lane_load[P][lP] += rP; lane_load[Q][lQ] += rQ
         bp, rep = DL.packer(P, Q, rP, rQ, f'tesi v2 stage 2 lane packer {P} | {Q}')
         if rep['errors']: raise SystemExit(f'packer {P}|{Q}: {rep["errors"][:3]}')
-        pid = f'pack2@{bid}:{p["key"]}'; H = rep['height']
-        ports = [dict(dir='in', kind='belt', x=0, y=0, items=[P], rate={P: rP}, key='P'), dict(dir='in', kind='belt', x=4, y=0, items=[Q], rate={Q: rQ}, key='Q'),
+        pid = f'pack2@{bid}:{p["key"]}'; H = rep['height']; LANE_OF[(pid, 'P')] = lP; LANE_OF[(pid, 'Q')] = lQ
+        ents_ = Mo.mirror_packer(bp['blueprint']['entities']) if mir else bp['blueprint']['entities']
+        xP, xQ = (4, 0) if mir else (0, 4)
+        ports = [dict(dir='in', kind='belt', x=xP, y=0, items=[P], rate={P: rP}, key='P'), dict(dir='in', kind='belt', x=xQ, y=0, items=[Q], rate={Q: rQ}, key='Q'),
                  dict(dir='out', kind='belt', x=2, y=H - 1, items=[P, Q], rate=dict(p['rate']), key='O')]
-        blocks[pid] = Block(pid, 'packer', bp['blueprint']['entities'], ports, sizes, label=f'lane packer for {bid}', wires=bp['blueprint'].get('wires'))
+        blocks[pid] = Block(pid, 'packer', ents_, ports, sizes, label=f"lane packer for {bid}{' (mirrored)' if mir else ''}", wires=bp['blueprint'].get('wires'))
+        assert blocks[pid].w == 5 and blocks[pid].h == H
         net('belt', [P, Q], dict(p['rate']), ('block', pid, 'O'), ('block', bid, p['key']), 'packer out')
         cons[P].append((pid, 'P', rP, 'belt')); cons[Q].append((pid, 'Q', rQ, 'belt'))
     # ore fields, oil field, water works
@@ -155,6 +202,8 @@ def build(sizes, protos, recipes, fnets, lp, log):
         if kind == 'belt':
             bp, rep = DL.distributor(it, [p[2] for p in P], [c[2] for c in Cn], f'tesi v2 stage 2 distributor {it}')
             if not (rep['feasible'] and rep['sim_pass']) or rep['errors']: bal.append(f"{it}: distributor fails (maxflow {rep['maxflow']}, sim {rep['sim']['min_ratio']})")
+            rep['lane_sim'] = lane_sim(bp['blueprint']['entities'], rep, P, Cn)
+            if rep['lane_sim']['min_ratio'] < DL.SIM_TOL: LANE_WARN.append(f"{it}: lane simulation {rep['lane_sim']['min_ratio']} (left/right packer demand {rep['lane_sim']['packer_lanes']})")
             did = f'dist2:{it}'
             ports = [dict(dir='in', kind='belt', x=c, y=0, items=[it], rate={it: p[2]}, key=f'i{i}') for i, (c, p) in enumerate(zip(rep['input_columns'], P))]
             ports += [dict(dir='out', kind='belt', x=c, y=rep['height'] - 1, items=[it], rate={it: cn[2]}, key=f'o{i}') for i, (c, cn) in enumerate(zip(rep['output_columns'], Cn))]
@@ -385,6 +434,11 @@ def main():
     blocks, nets, chk = build(sizes, protos, recipes, fnets, lp, log)
     log(f"{len(blocks)} blocks {dict(collections.Counter(b.kind for b in blocks.values()))}; {len(nets)} nets "
         f"({sum(1 for n in nets if n['kind'] == 'belt')} belt, {sum(1 for n in nets if n['kind'] == 'fluid')} fluid)")
+    npk = sum(1 for b in blocks.values() if b.kind == 'packer'); nmir = sum(1 for b in blocks.values() if b.kind == 'packer' and 'mirrored' in b.label)
+    dl = [b.rep['lane_sim']['min_ratio'] for b in blocks.values() if b.kind == 'dist']
+    log(f'packers: {npk} ({nmir} mirrored); lane simulation of {len(dl)} distributors: lowest {min(dl) if dl else None}')
+    for w in LANE_WARN: log(f'  LANE WARNING {w}')
+    if LANE_WARN: raise SystemExit('lane simulation fails')
     if chk['balance'] or chk['missing'] or chk['double']: raise SystemExit(f"netlist: {chk}")
     if a.netlist_only: return
     W, H, rows = place(blocks, nets, a.side_gap, a.channel, a.corr)
