@@ -440,7 +440,7 @@ def pairing_errors(ents, tags, sizes, protos):
     return errs
 
 
-def add_power(ents, wires, tags, sizes, reach, W, H, log, step=30, G=None):
+def add_power(ents, wires, tags, sizes, reach, W, H, log, step=30, G=None, cover=None):
     """bob-substation-4 grid (wire 36, supply 18) on free 2x2 spots every `step` tiles; then every pole network that is still apart gets
     bob-medium-electric-pole-4 links (wire 15) towards the nearest pole of the main network."""
     from tesi.wires import wire_poles, _poles, _groups, _find
@@ -460,6 +460,15 @@ def add_power(ents, wires, tags, sizes, reach, W, H, log, step=30, G=None):
                 spots = [(gx + dx, gy + dy) for dx in range(-r, r + 1) for dy in range(-r, r + 1) if max(abs(dx), abs(dy)) == r]
                 hit = next((s for s in spots if 0 <= s[0] < W - 1 and 0 <= s[1] < H - 1 and free2(*s)), None)
                 if hit: put(SUB, hit[0] + 1, hit[1] + 1); break
+    if cover:                                  # cover = (supply, consumers): a consumer no grid substation reaches (the grid spot was taken by a route) gets a substation of its own nearby
+        import re
+        for msg in powered(ents, sizes, *cover):
+            e = ents[int(re.search(r'#(\d+)', msg).group(1)) - 1]; ex, ey = math.floor(e['position']['x']), math.floor(e['position']['y']); hit = None
+            for r in range(0, 13):
+                spots = [(ex + dx, ey + dy) for dx in range(-r, r + 1) for dy in range(-r, r + 1) if max(abs(dx), abs(dy)) == r]
+                hit = next((s_ for s_ in spots if free2(*s_)), None)
+                if hit: break
+            if hit: put(SUB, hit[0] + 1, hit[1] + 1); log(f'  extra substation at {hit} for {msg}')
     bp = dict(blueprint=dict(entities=ents, wires=wires))
     for rnd in range(12):
         bp['blueprint']['wires'] = wires + wire_poles(bp, reach); wires[:] = bp['blueprint']['wires']

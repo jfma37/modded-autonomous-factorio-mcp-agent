@@ -188,7 +188,57 @@ def plan_groups(ins, outs, scale, margin=1.0005, hom=1.03, banned=()):
     return groups[::-1]
 
 
-def distributor(item, ins, outs, label):
+def distributor(item, ins, outs, label, lanes=None):
+    """lanes: per consumer None (takes both lanes) or 0/1 (a lane packer that empties only that lane): the result is also simulated per lane and
+    the splitter rows used when the balancer fails it (a balancer is lane-blind and may move items between lanes)."""
+    if item in BRICK_ITEMS: return distributor_bricks(item, ins, outs, label)
+    r = _distributor(item, ins, outs, label)
+    if lanes is None or all(l is None for l in lanes): return r
+    bp, rep = r; rep['lane_sim'] = lane_sim(bp['blueprint']['entities'], rep, ins, outs, lanes)
+    if rep['lane_sim']['min_ratio'] < LANE_TOL and rep.get('groups'):
+        print(f'  {item}: balancer fails the lane simulation ({rep["lane_sim"]["min_ratio"]}), using splitter rows')
+        bp2, rep2 = distributor_bricks(item, ins, outs, label); rep2['lane_sim'] = lane_sim(bp2['blueprint']['entities'], rep2, ins, outs, lanes)
+        if rep2['lane_sim']['min_ratio'] > rep['lane_sim']['min_ratio']: return bp2, rep2
+    return bp, rep
+
+
+LANE_TOL = 0.99
+# Factory run with balancers (2026-12-17, v2/measured/balancers): the solder balancers passed every offline check (lane simulation 0.998) but the game gave 294.9 of
+# 309 /s (0.9765 brains/s overall); splitter rows passed run 5 (1.000). Items listed here keep splitter rows until the balancer shortfall is understood.
+BRICK_ITEMS = set(os.environ.get('BRICK_ITEMS', 'bob-solder').split(','))
+def lane_sim(ents, rep, ins, outs, lanes):
+    """Simulation per belt lane (each lane half the belt): producers fill both lanes evenly, a lane packer takes what it needs from one lane (what its lane leaves short is asked of the other)."""
+    scale = C['scale']; H = rep['height']; need, dem = {}, {0: {}, 1: {}}
+    inr = {c: v / 2 for c, v in zip(rep['input_columns'], ins)}; bal = bool(rep.get('groups'))
+    for c, v, lo in zip(rep['output_columns'], outs, lanes):
+        v = v / scale; need[c] = v
+        for ln in (0, 1): dem[ln][c] = v / 2 if lo is None else (v if lo == ln else 0.0)
+    def run(ln):
+        if bal:
+            old = BSIM.CAP_ITEMS, BSIM.RATE; BSIM.CAP_ITEMS, BSIM.RATE = old[0] / 2, old[1] / 2
+            try:
+                r = BSIM.simulate(ents, {(c, 0): v for c, v in inr.items()}, {(c, H - 1): max(v, 1e-6) for c, v in dem[ln].items()}, T=60.0, measure=20.0)
+                return {c: r[(c, H - 1)] for c in dem[ln]}
+            finally: BSIM.CAP_ITEMS, BSIM.RATE = old
+        old = SIM.CAP_ITEMS, SIM.RATE; SIM.CAP_ITEMS, SIM.RATE = old[0] / 2, old[1] / 2
+        try: return SIM.simulate(ents, inr, {c: max(v, 1e-6) for c, v in dem[ln].items()}, T=600.0)
+        finally: SIM.CAP_ITEMS, SIM.RATE = old
+    res = {0: run(0), 1: run(1)}
+    for _ in range(3):
+        moved = False
+        for c, lo in zip(rep['output_columns'], lanes):
+            if lo is None: continue
+            short = dem[lo][c] - res[lo][c]
+            if short > 0.01 * need[c]: dem[lo][c] -= short; dem[1 - lo][c] += short; moved = True
+        if not moved: break
+        res = {0: run(0), 1: run(1)}
+    got = collections.Counter()
+    for ln in (0, 1):
+        for c, v in res[ln].items(): got[c] += v
+    return dict(min_ratio=round(min(got[c] / v for c, v in need.items() if v > 0), 4), delivered=[round(got[c], 2) for c in rep['output_columns']])
+
+
+def _distributor(item, ins, outs, label):
     """Balancer-based distributor: groups of compendium balancers side by side (north-flowing designs turned to flow south); inputs enter at the top row,
     outputs leave at the bottom row. Producers and consumers are sorted by rate so that each balancer serves similar consumers; the ports are returned
     in the caller's order. Tries tighter supply margins and looser grouping until the simulation passes; falls back to splitter rows."""

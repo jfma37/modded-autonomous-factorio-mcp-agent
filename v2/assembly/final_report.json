@@ -1,6 +1,6 @@
 {
  "W": 339,
- "H": 397,
+ "H": 398,
  "rows": [
   {
    "band": [
@@ -72,20 +72,20 @@
     "8:robot_brain_4"
    ],
    "top": 352,
-   "bottom": 393,
+   "bottom": 394,
    "packers": 6,
    "dists": 4
   }
  ],
- "entities": 52397,
+ "entities": 52319,
  "counts": [
   [
    "bob-ultimate-transport-belt",
-   38815
+   38701
   ],
   [
    "pipe",
-   3500
+   3504
   ],
   [
    "fast-inserter",
@@ -93,7 +93,7 @@
   ],
   [
    "bob-ultimate-underground-belt",
-   2432
+   2376
   ],
   [
    "long-fast-inserter",
@@ -108,12 +108,12 @@
    750
   ],
   [
-   "bob-medium-electric-pole-4",
-   349
+   "bob-ultimate-splitter",
+   390
   ],
   [
-   "bob-ultimate-splitter",
-   302
+   "bob-medium-electric-pole-4",
+   349
   ],
   [
    "bob-express-inserter",
@@ -408,7 +408,7 @@
   "inserter fast-inserter#18231 moves belt to belt",
   "inserter fast-inserter#18232 moves belt to belt",
   "belt bob-ultimate-splitter#18326 meets splitter bob-ultimate-splitter#18322 from the side",
-  "belt bob-ultimate-splitter#19738 meets splitter bob-ultimate-splitter#19727 from the side",
+  "belt bob-ultimate-splitter#19705 meets splitter bob-ultimate-splitter#19694 from the side",
   "belt group of bob-ultimate-transport-belt#1: lane R gets 72.0/s from inserters = 192% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#1: lane L gets 72.0/s from inserters = 192% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#191: lane R gets 167.9/s from inserters = 448% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
@@ -417,10 +417,8 @@
   "belt group of bob-ultimate-transport-belt#801: lane L gets 95.9/s from inserters = 256% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#1573: lane R gets 230.9/s from inserters = 616% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#1573: lane L gets 230.9/s from inserters = 616% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#1811: lane R gets 66.8/s from inserters = 178% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#1811: lane L gets 66.8/s from inserters = 178% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#2001: lane L gets 57.3/s from inserters = 153% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#2001: lane R gets 57.3/s from inserters = 153% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1811: lane R gets 162.2/s from inserters = 433% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#1811: lane L gets 162.2/s from inserters = 433% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#3045: lane R gets 111.1/s from inserters = 296% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#3045: lane L gets 111.1/s from inserters = 296% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#3369: lane R gets 55.6/s from inserters = 148% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
@@ -441,12 +439,8 @@
   "belt group of bob-ultimate-transport-belt#6284: lane L gets 59.6/s from inserters = 159% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#6382: lane R gets 119.2/s from inserters = 318% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#6382: lane L gets 119.2/s from inserters = 318% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#6642: lane R gets 199.9/s from inserters = 533% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#6642: lane L gets 194.2/s from inserters = 518% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#7366: lane L gets 79.9/s from inserters = 213% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#7366: lane R gets 74.2/s from inserters = 198% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#7792: lane R gets 51.4/s from inserters = 137% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
-  "belt group of bob-ultimate-transport-belt#7792: lane L gets 51.4/s from inserters = 137% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#6642: lane R gets 325.5/s from inserters = 868% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
+  "belt group of bob-ultimate-transport-belt#6642: lane L gets 325.5/s from inserters = 868% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#8072: lane R gets 91.2/s from inserters = 243% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#8072: lane L gets 87.2/s from inserters = 233% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
   "belt group of bob-ultimate-transport-belt#9012: lane R gets 63.4/s from inserters = 169% of 37.5 (over 80%: the last inserters wait for gaps, slice 3 test)",
@@ -596,40 +590,37 @@
   "belt bob-ultimate-transport-belt#18265 dead end at (35, 213) without pickup",
   "belt bob-ultimate-transport-belt#18274 dead end at (39, 213) without pickup",
   "belt bob-ultimate-transport-belt#18354 dead end at (45, 162) without pickup",
-  "belt bob-ultimate-transport-belt#18593 dead end at (144, 178) without pickup",
-  "belt bob-ultimate-transport-belt#18711 dead end at (153, 171) without pickup",
-  "belt bob-ultimate-transport-belt#18750 dead end at (299, 38) without pickup",
-  "belt bob-ultimate-transport-belt#18754 dead end at (301, 38) without pickup",
-  "belt bob-ultimate-transport-belt#18758 dead end at (182, 44) without pickup",
-  "belt bob-ultimate-transport-belt#18763 dead end at (223, 185) without pickup",
-  "belt bob-ultimate-transport-belt#18809 dead end at (233, 185) without pickup",
-  "belt bob-ultimate-transport-belt#18858 dead end at (191, 86) without pickup",
-  "belt bob-ultimate-transport-belt#18867 dead end at (193, 85) without pickup",
-  "belt bob-ultimate-transport-belt#18965 dead end at (203, 45) without pickup",
-  "belt bob-ultimate-transport-belt#18981 dead end at (55, 56) without pickup",
-  "belt bob-ultimate-transport-belt#19042 dead end at (59, 49) without pickup",
-  "belt bob-ultimate-transport-belt#19259 dead end at (40, 126) without pickup",
-  "belt bob-ultimate-transport-belt#19261 dead end at (39, 126) without pickup",
-  "belt bob-ultimate-transport-belt#19339 dead end at (44, 125) without pickup",
-  "belt bob-ultimate-transport-belt#19486 dead end at (167, 85) without pickup",
-  "belt bob-ultimate-transport-belt#19610 dead end at (129, 330) without pickup",
-  "belt bob-ultimate-transport-belt#19625 dead end at (135, 330) without pickup",
-  "belt bob-ultimate-transport-belt#19634 dead end at (250, 317) without pickup",
-  "belt bob-ultimate-transport-belt#19635 dead end at (251, 317) without pickup",
-  "belt bob-ultimate-transport-belt#19638 dead end at (249, 317) without pickup",
-  "belt bob-ultimate-transport-belt#19671 dead end at (49, 319) without pickup",
-  "belt bob-ultimate-transport-belt#19718 dead end at (57, 317) without pickup",
-  "belt bob-ultimate-transport-belt#19748 dead end at (192, 324) without pickup",
-  "belt bob-ultimate-transport-belt#19793 dead end at (17, 375) without pickup",
-  "belt bob-ultimate-transport-belt#19885 dead end at (237, 48) without pickup",
-  "belt bob-ultimate-transport-belt#19904 dead end at (71, 393) without pickup"
+  "belt bob-ultimate-transport-belt#18723 dead end at (299, 38) without pickup",
+  "belt bob-ultimate-transport-belt#18727 dead end at (301, 38) without pickup",
+  "belt bob-ultimate-transport-belt#18731 dead end at (182, 44) without pickup",
+  "belt bob-ultimate-transport-belt#18736 dead end at (223, 185) without pickup",
+  "belt bob-ultimate-transport-belt#18782 dead end at (233, 185) without pickup",
+  "belt bob-ultimate-transport-belt#18831 dead end at (191, 86) without pickup",
+  "belt bob-ultimate-transport-belt#18840 dead end at (193, 85) without pickup",
+  "belt bob-ultimate-transport-belt#18938 dead end at (203, 45) without pickup",
+  "belt bob-ultimate-transport-belt#18954 dead end at (55, 56) without pickup",
+  "belt bob-ultimate-transport-belt#19015 dead end at (59, 49) without pickup",
+  "belt bob-ultimate-transport-belt#19226 dead end at (40, 126) without pickup",
+  "belt bob-ultimate-transport-belt#19228 dead end at (39, 126) without pickup",
+  "belt bob-ultimate-transport-belt#19306 dead end at (44, 125) without pickup",
+  "belt bob-ultimate-transport-belt#19453 dead end at (167, 85) without pickup",
+  "belt bob-ultimate-transport-belt#19577 dead end at (129, 330) without pickup",
+  "belt bob-ultimate-transport-belt#19592 dead end at (135, 330) without pickup",
+  "belt bob-ultimate-transport-belt#19601 dead end at (250, 317) without pickup",
+  "belt bob-ultimate-transport-belt#19602 dead end at (251, 317) without pickup",
+  "belt bob-ultimate-transport-belt#19605 dead end at (249, 317) without pickup",
+  "belt bob-ultimate-transport-belt#19638 dead end at (49, 319) without pickup",
+  "belt bob-ultimate-transport-belt#19685 dead end at (57, 317) without pickup",
+  "belt bob-ultimate-transport-belt#19715 dead end at (192, 324) without pickup",
+  "belt bob-ultimate-transport-belt#19760 dead end at (17, 375) without pickup",
+  "belt bob-ultimate-transport-belt#19852 dead end at (237, 48) without pickup"
  ],
  "connect_info": {
   "one_lane_groups": [
    "bob-ultimate-transport-belt#10410"
   ],
-  "belt_pieces": 41549,
-  "belt_groups": 201,
+  "belt_pieces": 41467,
+  "belt_groups": 196,
   "one_lane_fills": 1,
   "open_belt_ends_out_of_blueprint": 0,
   "pipe_networks_with_machines": 31,

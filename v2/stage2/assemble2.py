@@ -677,7 +677,7 @@ def finish(a, blocks, nets, fl, paths, G, W, H, rows, sizes, protos, recipes, lp
     f = blocks['factory']
     for x in range(f.ox, f.ox + f.w):                                  # no new substations inside the factory: it has its own grid
         for y in range(f.oy, f.oy + f.h): G.blk[G.idx(x, y)] |= 1
-    wires = A1.add_power(ents, wires, tags, sizes, reach, W, H, log, G=G)
+    wires = A1.add_power(ents, wires, tags, sizes, reach, W, H, log, G=G, cover=(supply, consumers))
     ents, wires, tags, npr = prune_substations(ents, wires, tags, sizes, supply, consumers, reach)
     log(f'substations removed (nothing to power, not needed to join networks): {npr}')
     bp = dict(blueprint=dict(item='blueprint', label='tesi v2 final assembly with stage 2: 1.0 robot brain 4 /s from ore, water and crude oil',

@@ -85,6 +85,11 @@ for pk in packers:
     pack_types[key]['used_by'].append(f"slice {pk['slice']} {pk['block']} x={pk['x']}")
 
 
+# lane of every packer input: copy j of a kind is plain (P left lane 0, Q right lane 1) when j is even, mirrored (P lane 1, Q lane 0) when odd, as in assembly/model.py
+LANE = {}
+for pt in pack_types.values():
+    for j, u in enumerate(pt['used_by']):
+        _, s_, b_, xs_ = u.split(' '); k_ = (s_, b_, int(xs_.split('=')[1])); LANE[(k_, pt['P'])] = 1 if j % 2 else 0; LANE[(k_, pt['Q'])] = 0 if j % 2 else 1
 dists, plan = {}, {}
 for it in inter:
     P = producers[it]; C = consumers_[it]
@@ -93,7 +98,7 @@ for it in inter:
     if len(P) == 1 and len(C) == 1: entry['module'] = 'direct belt'
     else:
         safe = it.replace('bob-', '').replace('-', '_')
-        bp, rep = distributor(it, ins, outs, f'tesi v2 hand-over {it}: {len(P)} belts in, {len(C)} out')
+        bp, rep = distributor(it, ins, outs, f'tesi v2 hand-over {it}: {len(P)} belts in, {len(C)} out', lanes=[LANE.get(((str(c['slice']), str(c['block']), c['x']), it)) if c['split'] else None for c in C])
         json.dump(bp, open(f'modules/dist_{safe}.json', 'w')); open(f'modules/dist_{safe}.txt', 'w').write(encode(bp))
         rep['file'] = f'modules/dist_{safe}.txt'; dists[it] = rep; entry['module'] = rep['file']
     plan[it] = entry

@@ -54,7 +54,7 @@ Supply = what the producer belts carry with every producing machine at full spee
 | basic-circuit-board | 10 | 14 | 0 | 18 x 4 | 13 | 112 | 109.2 | - | 100.0% | yes | 0 |
 | basic-electronic-components | 16 | 23 | 0 | 26 x 14 | 38 | 960 | 953.4 | - | 100.0% | yes | 0 |
 | circuit-board | 4 | 8 | 0 | 8 x 3 | 4 | 67.2 | 67.2 | - | 100.0% | yes | 0 |
-| electronic-components | 12 | 12 | 0 | 18 x 11 | 19 | 651.43 | 651 | - | 100.0% | yes | 0 |
+| electronic-components | 12 | 12 | 15 | 12 x 17 | 83 | 651.43 | 651 | 651 | 100.0% | yes | 0 |
 | fibreglass-board | 2 | 4 | 0 | 4 x 4 | 3 | 64 | 52.5 | - | 100.0% | yes | 0 |
 | gilded-copper-cable | 2 | 2 | 0 | 4 x 3 | 2 | 96 | 75.6 | - | 100.0% | yes | 0 |
 | glass | 2 | 1 | 0 | 2 x 3 | 1 | 26.25 | 26.25 | - | 100.0% | yes | 0 |
@@ -67,7 +67,7 @@ Supply = what the producer belts carry with every producing machine at full spee
 | silicon-nitride | 4 | 4 | 0 | 7 x 7 | 5 | 15.47 | 15.12 | - | 100.0% | yes | 0 |
 | silicon-powder | 2 | 4 | 0 | 4 x 3 | 2 | 15.4 | 15.12 | - | 100.0% | yes | 0 |
 | silicon-wafer | 12 | 12 | 0 | 15 x 12 | 19 | 638.4 | 633.37 | - | 100.0% | yes | 0 |
-| solder | 8 | 24 | 0 | 24 x 6 | 22 | 340 | 324.45 | - | 100.0% | yes | 0 |
+| solder | 8 | 24 | 4 | 24 x 6 | 46 | 340 | 324.45 | 324.45 | 100.0% | yes | 0 |
 | superior-circuit-board | 2 | 4 | 0 | 4 x 3 | 2 | 33.6 | 33.6 | - | 100.0% | yes | 0 |
 | tinned-copper-cable | 18 | 18 | 0 | 25 x 11 | 28 | 864 | 863.57 | - | 100.0% | yes | 0 |
 | wooden-board | 4 | 5 | 0 | 6 x 10 | 7 | 112 | 109.2 | - | 100.0% | yes | 0 |
@@ -79,10 +79,10 @@ Supply = what the producer belts carry with every producing machine at full spee
 | cp-processing-board | 8 | 1 | 0 | 8 x 8 | 10 | 33.6 | 33.6 | - | 100.0% | yes | 0 |
 | electronic-circuit | 4 | 3 | 0 | 4 x 10 | 6 | 112 | 109.2 | - | 100.0% | yes | 0 |
 | plastic-bar | 6 | 22 | 0 | 24 x 5 | 19 | 238 | 228.05 | - | 100.0% | yes | 0 |
-| processing-unit | 2 | 3 | 0 | 4 x 4 | 3 | 8.4 | 8.4 | - | 100.0% | yes | 0 |
+| processing-unit | 2 | 3 | 3 | 3 x 5 | 3 | 8.4 | 8.4 | 8.4 | 100.0% | yes | 0 |
 | wood | 4 | 6 | 0 | 6 x 4 | 4 | 189 | 186.69 | - | 100.0% | yes | 0 |
 
-32 distributors, 302 splitters, 1245 belt tiles, 2312 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
+32 distributors, 390 splitters, 1151 belt tiles, 2317 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
 
 ## Lane packers
 
