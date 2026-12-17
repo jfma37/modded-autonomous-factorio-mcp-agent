@@ -85,6 +85,7 @@ def numbered(ents, start=1):
     return ents
 
 
+LANE_TOL = float(os.environ.get('LANE_TOL', 0.99))                    # lowest lane-simulation ratio accepted (the splitter rows reached 0.995; the balancer for sodium hydroxide 0.9944)
 LANE_OF, LANE_WARN = {}, []                     # (packer id, 'P'|'Q') -> lane it empties (0 left, 1 right); distributors failing the lane check
 
 
@@ -211,7 +212,11 @@ def build(sizes, protos, recipes, fnets, lp, log):
             bp, rep = DL.distributor(it, [p[2] for p in P], [c[2] for c in Cn], f'tesi v2 stage 2 distributor {it}')
             if not (rep['feasible'] and rep['sim_pass']) or rep['errors']: bal.append(f"{it}: distributor fails (maxflow {rep['maxflow']}, sim {rep['sim']['min_ratio']})")
             rep['lane_sim'] = lane_sim(bp['blueprint']['entities'], rep, P, Cn)
-            if rep['lane_sim']['min_ratio'] < DL.SIM_TOL: LANE_WARN.append(f"{it}: lane simulation {rep['lane_sim']['min_ratio']} (left/right packer demand {rep['lane_sim']['packer_lanes']})")
+            if rep['lane_sim']['min_ratio'] < LANE_TOL and rep.get('groups'):      # lane-blind balancers can move items between lanes; where the packers' lanes need them kept, use splitter rows
+                log(f'  {it}: balancer fails the lane simulation ({rep["lane_sim"]["min_ratio"]}), trying splitter rows')
+                bp2, rep2 = DL.distributor_bricks(it, [p[2] for p in P], [c[2] for c in Cn], f'tesi v2 stage 2 distributor {it}'); rep2['lane_sim'] = lane_sim(bp2['blueprint']['entities'], rep2, P, Cn)
+                if rep2['lane_sim']['min_ratio'] > rep['lane_sim']['min_ratio']: bp, rep = bp2, rep2
+            if rep['lane_sim']['min_ratio'] < LANE_TOL: LANE_WARN.append(f"{it}: lane simulation {rep['lane_sim']['min_ratio']} (left/right packer demand {rep['lane_sim']['packer_lanes']})")
             did = f'dist2:{it}'
             ports = [dict(dir='in', kind='belt', x=c, y=0, items=[it], rate={it: p[2]}, key=f'i{i}') for i, (c, p) in enumerate(zip(rep['input_columns'], P))]
             ports += [dict(dir='out', kind='belt', x=c, y=rep['height'] - 1, items=[it], rate={it: cn[2]}, key=f'o{i}') for i, (c, cn) in enumerate(zip(rep['output_columns'], Cn))]
@@ -336,6 +341,24 @@ HW = 0.7                                                                  # weig
 
 
 def route_fluids(G, nets, blocks, log, max_exp=int(os.environ.get('S2_MAXEXP', 6000000))):
+    """Surface pipes first; a net that gets walled in moves to the front and everything is routed again. FLUID_CACHE (a directory) keeps the result."""
+    import hashlib, pickle
+    key = hashlib.md5(G.blk.tobytes() + G.owner.tobytes() + repr([(n['id'], n['kind'], n['src'], n['dst']) for n in nets]).encode() + repr((A1.PTG_PEN, A1.PTG_GAP, max_exp)).encode()).hexdigest()[:16]
+    cache = os.environ.get('FLUID_CACHE'); cf = os.path.join(cache, f's2_fluids_{key}.pkl') if cache else None
+    if cf and os.path.exists(cf):
+        out, failed, own, blk, pax, ptg = pickle.load(open(cf, 'rb')); G.owner[:], G.blk[:] = own, blk; G.pax.update(pax); G.ptg_line.update(ptg); log(f'fluids: reused {cf}'); return out, failed
+    snap = (G.owner.copy(), G.blk.copy(), {k: set(v) for k, v in G.pax.items()}, {k: set(v) for k, v in G.ptg_line.items()}); first = []
+    while True:
+        out, failed = _route_fluids(G, nets, blocks, log, max_exp, first)
+        miss = [i for i in failed if i not in first]
+        if not miss or len(first) > 10:
+            if cf: pickle.dump((out, failed, G.owner, G.blk, G.pax, G.ptg_line), open(cf, 'wb'))
+            return out, failed
+        first += miss; log(f'fluid nets {miss} could not get through: routing them first and starting again')
+        G.owner[:], G.blk[:] = snap[0], snap[1]; G.pax.update({k: set(v) for k, v in snap[2].items()}); G.ptg_line.update({k: set(v) for k, v in snap[3].items()})
+
+
+def _route_fluids(G, nets, blocks, log, max_exp, first=()):
     """route_fluids of the factory assembler, for nets that start at a block's output port (the first piece goes on the tile under it) and
     end at a port whose access tile may face any way (the factory's former sources)."""
     import heapq
@@ -349,12 +372,13 @@ def route_fluids(G, nets, blocks, log, max_exp=int(os.environ.get('S2_MAXEXP', 6
     # the factory's feed tiles are the tightest goals (one tile apart, pipes and belts alternating): route them first, nearest first, so each
     # later pipe passes outside the earlier ones; then everything else, longest first
     order = sorted([n for n in fl if n['dst'][1] == 'factory'], key=dist) + sorted([n for n in fl if n['dst'][1] != 'factory'], key=lambda n: -dist(n))
+    order = [n for i in first for n in fl if n['id'] == i] + [n for n in order if n['id'] not in first]
     acc_owner = {}                                                     # access tiles of every fluid net: no other net's plain pipe may touch them
     for n in fl:
         _, sa, _, da, _ = ends(n); acc_owner[sa] = n['id']; acc_owner[da] = n['id']
     t0 = time.time(); failed = []
     for n in order:
-        ptile, sacc, sdir, goal, gdir = ends(n); nid = n['id']; avoid = set()
+        ptile, sacc, sdir, goal, gdir = ends(n); nid = n['id']; avoid = set(); pen, gap = A1.PTG_PEN, A1.PTG_GAP      # surface pipes first, cheap pipe-to-ground only for a net that cannot get through
         for attempt in range(6):
             def free(t):
                 if not G.inside(*t) or t in used or t in avoid: return False
@@ -391,8 +415,9 @@ def route_fluids(G, nets, blocks, log, max_exp=int(os.environ.get('S2_MAXEXP', 6
                     r = (q[0] + vx * k, q[1] + vy * k)
                     if not G.inside(*r) or r in G.pax[ax] or r in G.ptg_line['H'] or r in G.ptg_line['V']: break
                     if not free(r) or r in G.pax['H'] or r in G.pax['V'] or r == sacc: continue
-                    s2 = (r, d); g2 = g + 2.0 + 0.25 * (k - 1)
+                    s2 = (r, d); g2 = g + pen + gap * (k - 1)
                     if g2 < best.get(s2, 1e18): best[s2] = g2; par[s2] = (s, ('ptg', q)); heapq.heappush(openq, (g2 + h(r), g2, s2))
+            if found is None and (pen, gap) != (2.0, 0.25): pen, gap = 2.0, 0.25; log(f'fluid net {nid}: no surface route, allowing cheap pipe-to-ground'); continue
             if found is None:
                 log(f'fluid net {nid} {n["items"]} {n["src"][1]} -> {n["dst"][1]}: no route ({exp} expansions)'); failed.append(nid)
                 nb = lambda t: dict(inside=G.inside(*t), blk=int(G.blk[G.idx(*t)]), owner=int(G.owner[G.idx(*t)]), used=t in used, plain=plain.get(t), fa=t in G.fa, acc=acc_owner.get(t)) if G.inside(*t) else None
@@ -404,7 +429,7 @@ def route_fluids(G, nets, blocks, log, max_exp=int(os.environ.get('S2_MAXEXP', 6
                 else: pieces.append(('exit', s[0], s[1])); pieces.append(('entrance', how[1], s[1]))
                 s = ps
             pieces.reverse()
-            rep = [t for t, c in collections.Counter(tuple(t) for _, t, _ in pieces).items() if c > 1]
+            rep = [t for t, c in collections.Counter(tuple(t) for _, t, _ in pieces).items() if c > 1] + A1.ptg_inside_own_span(pieces)
             if rep:
                 avoid |= set(rep) - {sacc, goal}; log(f'fluid net {nid}: path crosses itself at {rep}, retrying'); continue
             for kind, t, d in pieces:
@@ -469,6 +494,12 @@ def main():
             b = blocks[end[1]]; (x, y), d = b.access(b.port(end[2])); vx, vy = VEC4[D4.index(d)]; t = (x + sg * vx, y + sg * vy)
             if G.inside(*t) and not (G.blk[G.idx(*t)] & 1) and G.owner[G.idx(*t)] == -1: G.owner[G.idx(*t)] = n['id']
     log(f'static grid: {int((G.blk & 1).sum())} blocked tiles ({time.time() - t0:.0f} s)')
+    for n in nets:                                                      # belt port access tiles are reserved before any pipe is laid (surface pipes would wall them in)
+        if n['kind'] != 'belt': continue
+        for side in ('src', 'dst'):
+            if n[side][0] == 'block':
+                b = blocks[n[side][1]]; (ax, ay), _ = b.access(b.port(n[side][2]))
+                if G.owner[G.idx(ax, ay)] in (-1, n['id']): G.owner[G.idx(ax, ay)] = n['id']
     fl, ffail = route_fluids(G, nets, blocks, log)
     log(f'fluids: {len(fl)} of {sum(1 for n in nets if n["kind"] == "fluid")} routed, {len(ffail)} failed ({time.time() - t0:.0f} s)')
     L = A1.lib()

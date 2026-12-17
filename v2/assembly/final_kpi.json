@@ -2,8 +2,8 @@
  "area": {
   "factory": [
    339,
-   445,
-   150855
+   397,
+   134583
   ],
   "plant": [
    67,
@@ -12,15 +12,15 @@
   ],
   "with_plant": [
    412,
-   445,
-   183340
+   397,
+   163564
   ],
   "blocks": {
    "block": 31083,
    "packer": 890,
-   "distributor": 3243
+   "distributor": 2312
   },
-  "occupied_tiles": 36081,
+  "occupied_tiles": 57958,
   "machine_tiles": 6934
  },
  "machines": {
@@ -338,21 +338,20 @@
   }
  ],
  "robot_brain_capacity": 1.2,
- "entities": 29789,
+ "entities": 52397,
  "counts": {
-  "bob-ultimate-transport-belt": 14905,
-  "bob-ultimate-underground-belt": 4602,
+  "bob-ultimate-transport-belt": 38815,
+  "pipe": 3500,
   "fast-inserter": 2603,
-  "pipe": 1799,
+  "bob-ultimate-underground-belt": 2432,
   "long-fast-inserter": 1540,
-  "bob-ultimate-splitter": 967,
   "bob-electronics-machine-3": 964,
   "pipe-to-ground": 750,
   "bob-medium-electric-pole-4": 349,
+  "bob-ultimate-splitter": 302,
   "bob-express-inserter": 223,
-  "bob-copper-tungsten-pipe-to-ground": 178,
-  "bob-substation-4": 172,
   "bob-assembling-machine-6": 165,
+  "bob-substation-4": 150,
   "bob-electric-chemical-mixing-furnace-2": 116,
   "long-bob-express-inserter": 108,
   "bob-steam-turbine-3": 90,
@@ -360,21 +359,22 @@
   "ee-infinity-loader": 70,
   "bob-chemical-plant-4": 61,
   "infinity-pipe": 33,
+  "bob-copper-tungsten-pipe-to-ground": 32,
   "mdrn-ultimate-loader": 2,
   "void-chest": 2
  },
  "routed": {
   "ee-infinity-loader": 67,
-  "bob-ultimate-transport-belt": 3876,
-  "bob-ultimate-underground-belt": 4596,
+  "bob-ultimate-transport-belt": 27388,
+  "bob-ultimate-underground-belt": 2278,
   "infinity-pipe": 31,
-  "bob-copper-tungsten-pipe-to-ground": 178,
-  "pipe": 47
+  "pipe": 1748,
+  "bob-copper-tungsten-pipe-to-ground": 32
  },
- "routed_belt_tiles": 8472,
- "routed_ug_span_tiles": 43536,
- "routed_pipe_tiles": 256,
- "routed_ptg_span_tiles": 1733,
+ "routed_belt_tiles": 29666,
+ "routed_ug_span_tiles": 20549,
+ "routed_pipe_tiles": 1811,
+ "routed_ptg_span_tiles": 176,
  "inserters": {
   "fast-inserter": 2603,
   "long-fast-inserter": 1540,
@@ -404,11 +404,11 @@
  "checks": {
   "validate": 0,
   "connect_errors": 0,
-  "connect_warnings": 403,
+  "connect_warnings": 452,
   "wires": 0,
   "unpowered": 0,
   "foreign_feeds": 0,
   "pairing": 0,
-  "longest_fluid_segment": 149
+  "longest_fluid_segment": 172
  }
 }

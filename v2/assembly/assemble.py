@@ -124,6 +124,21 @@ def perimeter(G):
     return out
 
 
+def ptg_inside_own_span(pieces):
+    """Pipe-to-ground tiles of this path that stand inside another span of the same path (the pairing check and the game scan along the line)."""
+    spans = []
+    for i, (kind, t, d) in enumerate(pieces):
+        if kind == 'entrance':
+            ex = pieces[i + 1][1]; spans.append((i, set((x, y) for x in range(min(t[0], ex[0]), max(t[0], ex[0]) + 1) for y in range(min(t[1], ex[1]), max(t[1], ex[1]) + 1))))
+    bad = []
+    for j, (kind, t, d) in enumerate(pieces):
+        if kind not in ('entrance', 'exit'): continue
+        for i, tiles in spans:
+            if j in (i, i + 1): continue
+            if tuple(t) in tiles: bad.append(tuple(t))
+    return bad
+
+
 # ---------------------------------------------------------------- fluids
 def route_fluids(G, nets, blocks, log):
     """Surface pipes first. A net that cannot get through (earlier nets walled it in) moves to the front and everything is routed again."""
@@ -212,7 +227,7 @@ def _route_fluids(G, nets, blocks, log, first=()):
               else: pieces.append(('exit', s[0], s[1])); pieces.append(('entrance', how[1], s[1]))
               s = ps
           pieces.reverse()
-          rep = [t for t, c in collections.Counter(tuple(t) for _, t, _ in pieces).items() if c > 1]
+          rep = [t for t, c in collections.Counter(tuple(t) for _, t, _ in pieces).items() if c > 1] + ptg_inside_own_span(pieces)
           if rep:
               avoid |= set(rep); log(f'fluid net {nid}: path crosses itself at {rep}, retrying'); continue
           for kind, t, d in pieces:
@@ -324,6 +339,7 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
             p = route_one(n, pres)
             if p is None: failed.append(n['id']); continue
             paths[n['id']] = p; usage[n['id']] = add_usage(n['id'], p, +1)
+        for fid in failed: nn = next(x for x in bn if x['id'] == fid); log(f'  belt net {fid} {nn.get("items")} {nn["src"]} -> {nn["dst"]}: no route')
         nover = int((occS > 1).sum() + (occH > 1).sum() + (occV > 1).sum())
         log(f'iteration {it}: rerouted {len(todo)}, failed {len(failed)}, overused {nover} (S {int((occS > 1).sum())}, H {int((occH > 1).sum())}, V {int((occV > 1).sum())}), pres {pres:.2f}, {time.time() - t0:.0f} s')
         if nover == 0 and not failed: break
