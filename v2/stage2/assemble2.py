@@ -97,7 +97,15 @@ def lane_sim(ents, rep, P, Cn):
     for c, cn in zip(rep['output_columns'], Cn):
         v = cn[2] / SCALE; lo = LANE_OF.get((cn[0], cn[1])); need[c] = v
         for ln in (0, 1): dem[ln][c] = v / 2 if lo is None else (v if lo == ln else 0.0)
+    bal = bool(rep.get('groups'))                                         # balancer module (any belt direction, undergrounds): generic simulator, ports are tiles
+    if bal: BS = DL.BSIM; H = rep['height']
     def run(ln):
+        if bal:
+            old = BS.CAP_ITEMS, BS.RATE; BS.CAP_ITEMS, BS.RATE = old[0] / 2, old[1] / 2
+            try:
+                r = BS.simulate(ents, {(c, 0): v for c, v in ins.items()}, {(c, H - 1): max(v, 1e-6) for c, v in dem[ln].items()}, T=60.0, measure=20.0)
+                return {c: r[(c, H - 1)] for c in dem[ln]}
+            finally: BS.CAP_ITEMS, BS.RATE = old
         old = SIM.CAP_ITEMS, SIM.RATE; SIM.CAP_ITEMS, SIM.RATE = old[0] / 2, old[1] / 2
         try: return SIM.simulate(ents, ins, {c: max(v, 1e-6) for c, v in dem[ln].items()}, T=600.0)
         finally: SIM.CAP_ITEMS, SIM.RATE = old

@@ -89,7 +89,7 @@ def input_columns(ins, outs, Wd):
     return cols
 
 
-def distributor(item, ins, outs, label):
+def distributor_bricks(item, ins, outs, label):
     """The smallest number of brick rows (0, 1, 2, ...) for which both the max-flow check and the splitter simulation pass.
     The max-flow alone is not enough (whole-chain run 2026-12-13: the resin distributor passed it and fed the phenolic board at 70%):
     splitters split evenly and cannot steer items, which splitsim.py models."""
@@ -138,3 +138,111 @@ def distributor_k(item, ins, outs, label, k, col_in=None):
                     errors=e1 + r_['errors'], warnings=r_['warnings'])
 
 
+
+
+# ---- balancer-based distributors (2026-12-17): proven balancer designs from the Belt Balancer Compendium, belts/splitters/undergrounds in the ultimate tier
+import os, json as _json
+import balsim as BSIM
+_BAL = None
+def balancers():
+    global _BAL
+    if _BAL is None: _BAL = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'balancers', 'balancers.json')))
+    return _BAL
+
+
+def best_design(n, m, banned=()):
+    """Smallest balancer (tiles) with at least n inputs and m outputs; an unused port costs 6 tiles so the exact size wins when it exists."""
+    best = None
+    for d in balancers():
+        if d['n'] < n or d['m'] < m or (d['label'], n, m) in banned: continue
+        c = d['W'] * d['H'] + 6 * (d['n'] - n + d['m'] - m)
+        if best is None or c < best[0]: best = (c, d)
+    return best
+
+
+def plan_groups(ins, outs, scale, margin=1.0005, hom=1.03, banned=()):
+    """Cut the (sorted) inputs and outputs into contiguous groups, each served by one balancer. A group's producers must supply its consumers (demand at
+    1.0/s = demand / scale, times `margin`) and its consumers must want nearly the same (largest / smallest <= `hom`): a balancer shares its input
+    evenly over its outputs, so outputs wanting very different amounts are only served when there is slack. Dynamic programme over (inputs used,
+    outputs used); minimises balancer tiles."""
+    N, M = len(ins), len(outs); pi = [0.0]; po = [0.0]
+    for v in ins: pi.append(pi[-1] + v)
+    for v in outs: po.append(po[-1] + v / scale)
+    dp = {(0, 0): (0.0, None)}
+    for i in range(N + 1):
+        for j in range(M + 1):
+            if (i, j) not in dp: continue
+            c0 = dp[(i, j)][0]
+            for j2 in range(j + 1, M + 1):
+                if max(outs[j:j2]) > hom * min(outs[j:j2]): break
+                for i2 in range(i + 1, N + 1):
+                    if pi[i2] - pi[i] < (po[j2] - po[j]) * margin: continue
+                    bd = best_design(i2 - i, j2 - j, banned)
+                    if bd is None: continue
+                    c = c0 + bd[0]
+                    if (i2, j2) not in dp or c < dp[(i2, j2)][0]: dp[(i2, j2)] = (c, (i, j, bd[1]))
+    if (N, M) not in dp: return None
+    groups, k = [], (N, M)
+    while k != (0, 0):
+        c, (i, j, d) = dp[k]; groups.append((i, k[0], j, k[1], d)); k = (i, j)
+    return groups[::-1]
+
+
+def distributor(item, ins, outs, label):
+    """Balancer-based distributor: groups of compendium balancers side by side (north-flowing designs turned to flow south); inputs enter at the top row,
+    outputs leave at the bottom row. Producers and consumers are sorted by rate so that each balancer serves similar consumers; the ports are returned
+    in the caller's order. Tries tighter supply margins and looser grouping until the simulation passes; falls back to splitter rows."""
+    scale = C['scale']; oi = sorted(range(len(ins)), key=lambda k: -ins[k]); oo = sorted(range(len(outs)), key=lambda k: -outs[k])
+    si, so = [ins[k] for k in oi], [outs[k] for k in oo]
+    for margin, hom in ((1.0005, 1.03), (1.01, 1.03), (1.0005, 1.1), (1.01, 1.1), (1.0005, 1e9)):
+        banned = set()
+        for _ in range(60):
+            groups = plan_groups(si, so, scale, margin, hom, banned)
+            if groups is None: break
+            bad = [(d['label'], i2 - i, j2 - j) for (i, i2, j, j2, d) in groups if not group_ok(d, si[i:i2], [v / scale for v in so[j:j2]])]
+            if bad: banned |= set(bad); continue                       # a design that cannot carry these rates with that many ports used: ask for another one
+            r = build_balanced(item, ins, outs, label, groups, oi, oo)
+            if r is not None: return r
+            break
+    print(f'  {item}: no balancer grouping passes ({len(ins)} in, {len(outs)} out), splitter rows used')
+    return distributor_bricks(item, ins, outs, label)
+
+
+_GOK = {}
+def group_ok(d, ins, outs):
+    """One balancer alone, first ports used: does every consumer get its demand from the producers' rates?"""
+    key = (d['label'], tuple(round(v, 2) for v in ins), tuple(round(v, 2) for v in outs))
+    if key not in _GOK:
+        res = BSIM.simulate(d['ents'], {(c, 0): v for c, v in zip(d['in_cols'], ins)}, {(c, d['H'] - 1): v for c, v in zip(d['out_cols'], outs)}, T=40.0, measure=15.0)
+        _GOK[key] = min(res[(c, d['H'] - 1)] / v for c, v in zip(d['out_cols'], outs) if v > 0) >= SIM_TOL
+    return _GOK[key]
+
+
+def build_balanced(item, ins, outs, label, groups, oi, oo):
+    scale = C['scale']
+    H = max(d['H'] for *_, d in groups); ents = []; cin, cout = [], []; x0 = 0
+    for (i, i2, j, j2, d) in groups:
+        for e in d['ents']:
+            e2 = _json.loads(_json.dumps(e)); e2['position']['x'] += x0; ents.append(e2)
+        cin += [x0 + c for c in d['in_cols'][:i2 - i]]
+        outc = [x0 + c for c in d['out_cols'][:j2 - j]]; cout += outc
+        for c in outc:
+            for y in range(d['H'], H): ents.append(dict(name=BELT, position=dict(x=c + .5, y=y + .5), direction=S))        # pull this group's outputs down to the module's bottom row
+        x0 += d['W']
+    col_in = [0] * len(ins); col_out = [0] * len(outs)
+    for k, c in enumerate(cin): col_in[oi[k]] = c
+    for k, c in enumerate(cout): col_out[oo[k]] = c
+    bp = bp_of(ents, label)
+    e1 = validate(bp, C['sizes']); r_ = check(bp, C['protos'], C['sizes'], C['recipes'], {})
+    outs_t = [v / scale for v in outs]
+    res = BSIM.simulate(bp['blueprint']['entities'], {(c, 0): v for c, v in zip(col_in, ins)}, {(c, H - 1): v for c, v in zip(col_out, outs_t)}, T=60.0, measure=20.0)
+    ratio = min(res[(c, H - 1)] / v for c, v in zip(col_out, outs_t) if v > 0)
+    if ratio < SIM_TOL or e1 or r_['errors']:
+        if os.environ.get('BAL_DEBUG'): print('   try', item, [(i2 - i, j2 - j, d['label'].split(' ')[0] + d['label'].split('[')[1][:5] if '[' in d['label'] else d['label'][:5]) for (i, i2, j, j2, d) in groups], 'ratio', round(ratio, 3), e1[:1], r_['errors'][:1], [(round(res[(c, H - 1)], 1), round(v, 1)) for c, v in zip(col_out, outs_t) if res[(c, H - 1)] < v * SIM_TOL])
+        return None
+    cnt = collections.Counter(e['name'] for e in ents)
+    rep = dict(item=item, inputs=len(ins), outputs=len(outs), input_columns=col_in, output_columns=col_out, width=x0, height=H, splitters=cnt[SPLIT], belts=cnt[BELT], undergrounds=cnt['bob-ultimate-underground-belt'],
+               supply=round(sum(ins), 2), demand=round(sum(outs), 2), maxflow=None, feasible=True, errors=e1 + r_['errors'], warnings=r_['warnings'], balancers=[d['label'] for *_, d in groups],
+               groups=[dict(inputs=[oi[k] for k in range(i, i2)], outputs=[oo[k] for k in range(j, j2)], design=d['label']) for (i, i2, j, j2, d) in groups],
+               sim=dict(T=60.0, demand_scale=round(1 / scale, 4), min_ratio=round(ratio, 4), delivered=[round(res[(c, H - 1)], 2) for c in col_out]), brick_rows=0, sim_pass=True)
+    return bp, rep

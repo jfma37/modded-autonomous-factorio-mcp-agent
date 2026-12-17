@@ -23,6 +23,24 @@ static std::vector<int32_t> PAR;
 static std::vector<uint8_t> KIND, CLOSED;
 static std::vector<uint32_t> STAMP;
 static uint32_t GEN = 0;
+// Would an underground span from (ax, ay) to (bx, by) overlap one of this path's own spans on the same line (same axis, same row or column)?
+static bool spanclash(int s, int W, int ax, int ay, int bx, int by) {
+    for (int i = 0; i < 160 && s >= 0; i++) {
+        int p = PAR[s];
+        if (p >= 0 && KIND[s] == 1) {
+            int px = (p / 4) % W, py = (p / 4) / W, sx = (s / 4) % W, sy = (s / 4) / W;
+            if (py == sy && ay == by && ay == py && std::max(std::min(px, sx), std::min(ax, bx)) <= std::min(std::max(px, sx), std::max(ax, bx))) return true;
+            if (px == sx && ax == bx && ax == px && std::max(std::min(py, sy), std::min(ay, by)) <= std::min(std::max(py, sy), std::max(ay, by))) return true;
+        }
+        s = p;
+    }
+    return false;
+}
+// Does the best path found so far to state s already stand on tile q (within its last 96 states)? Stops small spirals that cross the path itself.
+static bool onpath(int s, int q) {
+    for (int i = 0; i < 96 && s >= 0; i++) { if (s / 4 == q) return true; s = PAR[s]; }
+    return false;
+}
 
 extern "C" int route(int W, int H, const uint8_t* blk, const int32_t* owner,
                      const int32_t* occS, const int32_t* occH, const int32_t* occV,
@@ -62,8 +80,9 @@ extern "C" int route(int W, int H, const uint8_t* blk, const int32_t* owner,
         int q = qy * W + qx;
         if (!sok(q)) continue;
         float cq = cS(q);
+        bool qOn = onpath(s, q);
         // surface belt at q
-        for (int k = -1; k <= 1; k++) {
+        for (int k = -1; k <= 1 && !qOn; k++) {
             int g2 = (f + k + 4) % 4; int s2 = q * 4 + g2;
             float ng = g0 + cq + (k ? turn_pen : 0.0f);
             if (STAMP[s2] != GEN) { STAMP[s2] = GEN; CLOSED[s2] = 0; G[s2] = INFINITY; }
@@ -73,7 +92,7 @@ extern "C" int route(int W, int H, const uint8_t* blk, const int32_t* owner,
         const uint8_t axbit = (f == 1 || f == 3) ? 2 : 4;
         const int32_t* occU = (f == 1 || f == 3) ? occH : occV;
         const float* hU = (f == 1 || f == 3) ? hH : hV;
-        if (blk[q] & axbit) continue;
+        if (qOn || (blk[q] & axbit)) continue;
         float ucost = hU[q] + pres * ucf * (float)occU[q];
         for (int k = 1; k <= reach; k++) {
             int rx = qx + DX[f] * k, ry = qy + DY[f] * k;
@@ -81,7 +100,7 @@ extern "C" int route(int W, int H, const uint8_t* blk, const int32_t* owner,
             int r = ry * W + rx;
             if (blk[r] & axbit) break;
             ucost += hU[r] + pres * ucf * (float)occU[r];
-            if (k < 2 || !sok(r)) continue;
+            if (k < 2 || !sok(r) || onpath(s, r) || spanclash(s, W, qx, qy, rx, ry)) continue;
             int s2 = r * 4 + f;
             float ng = g0 + cq + cS(r) + ug_pen + ug_gap * (float)(k - 1) + ucost;
             if (STAMP[s2] != GEN) { STAMP[s2] = GEN; CLOSED[s2] = 0; G[s2] = INFINITY; }

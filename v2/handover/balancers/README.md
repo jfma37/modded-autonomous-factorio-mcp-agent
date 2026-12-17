@@ -1,0 +1,5 @@
+# Balancer library (2026-12-17)
+
+`balancers.json`: 112 balancer designs from the Belt Balancer Compendium (`belt balancing blueprint book.txt`, project files), turned to flow south, express belts / splitters / undergrounds renamed to the ultimate tier, with their input and output columns. Kept only designs that pass a simulation (one full input, last input, all inputs; outputs equal) and are not Lane / Unbalanced / Edge / Corner / Split / Inline variants. `genlib.py` rebuilds it from the book (`python3 genlib.py`, book path in `lib.py`; writes `balancers_all.json`, the filter is in the commit message of 2026-12-17: tags Lane, Unbalanced, Edge, Corner, Split, Mid, Side, Left, Inline, Weave out, all three tests >= 0.98).
+
+`../distlib.py` `distributor()` picks, per item, groups of these balancers (sorted by rate; a group's producers must cover its consumers, consumers in a group want within 3% of each other, else 10%); a group that fails its own simulation is banned and the plan is redone. `../balsim.py` is the generic (lane-blind) belt/splitter/underground simulator. The old splitter rows remain as `distributor_bricks` (fallback).

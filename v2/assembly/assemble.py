@@ -8,6 +8,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import model as Mo
 import place as Pl
+UG_PEN, UG_GAP = float(os.environ.get('UG_PEN', 3.0)), float(os.environ.get('UG_GAP', 1.0))      # underground belt: fixed + per tile passed under; at gap >= 1 a surface belt is never dearer than going under
+PTG_PEN, PTG_GAP = float(os.environ.get('PTG_PEN', 4.0)), float(os.environ.get('PTG_GAP', 1.0))   # same for pipe-to-ground
 from model import DIRV, OPP, BELT, UG, PTG, PIPE, IPIPE, EELOADER, LOADER, VOID, UG_REACH, PTG_REACH, ent_tiles
 
 D4 = [0, 4, 8, 12]                                   # 16-way directions of the router's 0..3
@@ -124,6 +126,26 @@ def perimeter(G):
 
 # ---------------------------------------------------------------- fluids
 def route_fluids(G, nets, blocks, log):
+    """Surface pipes first. A net that cannot get through (earlier nets walled it in) moves to the front and everything is routed again."""
+    import hashlib, pickle
+    key = hashlib.md5(G.blk.tobytes() + G.owner.tobytes() + repr([(n['id'], n['kind'], n['src'], n['dst']) for n in nets]).encode() + repr((PTG_PEN, PTG_GAP)).encode()).hexdigest()[:16]
+    cache = os.environ.get('FLUID_CACHE')                              # directory: a fluid routing that took minutes is reused when nothing before it changed
+    cf = os.path.join(cache, f'fluids_{key}.pkl') if cache else None
+    if cf and os.path.exists(cf):
+        out, own, blk, pax, ptg = pickle.load(open(cf, 'rb')); G.owner[:], G.blk[:] = own, blk; G.pax.update(pax); G.ptg_line.update(ptg); log(f'fluids: reused {cf}'); return out
+    snap = (G.owner.copy(), G.blk.copy(), {k: set(v) for k, v in G.pax.items()}, {k: set(v) for k, v in G.ptg_line.items()})
+    first = []
+    while True:
+        out = _route_fluids(G, nets, blocks, log, first)
+        miss = [n['id'] for n in nets if n['kind'] == 'fluid' and n['id'] not in out and n['id'] not in first]
+        if not miss or len(first) > 12:
+            if cf: pickle.dump((out, G.owner, G.blk, G.pax, G.ptg_line), open(cf, 'wb'))
+            return out
+        first += miss; log(f'fluid nets {miss} could not get through: routing them first and starting again')
+        G.owner[:], G.blk[:] = snap[0], snap[1]; G.pax.update({k: set(v) for k, v in snap[2].items()}); G.ptg_line.update({k: set(v) for k, v in snap[3].items()})
+
+
+def _route_fluids(G, nets, blocks, log, first=()):
     """Sequential A*: pieces are pipe-to-ground pairs (entrance travelling g, exit k <= 27 tiles further) and plain pipes at corners.
     A plain pipe (and the infinity pipe at the source) connects on all four sides, so none may touch another net's pipe or a static fluid connection."""
     fl = [n for n in nets if n['kind'] == 'fluid']
@@ -132,10 +154,10 @@ def route_fluids(G, nets, blocks, log):
     out = {}
     def sinkinfo(n):
         b = blocks[n['dst'][1]]; p = b.port(n['dst'][2]); return b.access(p)[0]
-    order = sorted(fl, key=lambda n: -min(sinkinfo(n)[0], G.W - 1 - sinkinfo(n)[0], sinkinfo(n)[1], G.H - 1 - sinkinfo(n)[1]))
+    order = sorted(fl, key=lambda n: (n['id'] not in first, first.index(n['id']) if n['id'] in first else 0, -min(sinkinfo(n)[0], G.W - 1 - sinkinfo(n)[0], sinkinfo(n)[1], G.H - 1 - sinkinfo(n)[1])))
     per = perimeter(G)
     for n in order:
-      goal = sinkinfo(n); nid = n['id']; avoid = set()
+      goal = sinkinfo(n); nid = n['id']; avoid = set(); pen, gap = PTG_PEN, PTG_GAP        # surface pipes first; cheap pipe-to-ground only for a net that cannot get through otherwise
       for attempt in range(6):
           def free(t):
               if not G.inside(*t) or t in used or t in avoid: return False
@@ -175,9 +197,10 @@ def route_fluids(G, nets, blocks, log):
                   r = (q[0] + vx * k, q[1] + vy * k)
                   if not G.inside(*r) or r in G.pax[ax] or r in G.ptg_line['H'] or r in G.ptg_line['V']: break
                   if not free(r) or r in G.pax['H'] or r in G.pax['V']: continue
-                  s2 = (r, d); g2 = g + 2.0 + 0.25 * (k - 1)
+                  s2 = (r, d); g2 = g + pen + gap * (k - 1)
                   if g2 < best.get(s2, 1e18): best[s2] = g2; par[s2] = (s, ('ptg', q)); heapq.heappush(openq, (g2 + h(r), g2, s2, 'ptg'))
           if found is None:
+              if (pen, gap) != (2.0, 0.25): pen, gap = 2.0, 0.25; log(f'fluid net {nid}: no surface route, allowing cheap pipe-to-ground'); continue
               log(f'fluid net {nid} {n["items"]} to {n["dst"][1]}: no route'); break
           # walk back
           pieces = []; s = found
@@ -278,7 +301,7 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
             m = 40; xs = [st[0][0], gx]; ys = [st[0][1], gy]
             box = (max(0, min(xs) - m), max(0, min(ys) - m), min(W - 1, max(xs) + m), min(H - 1, max(ys) + m))
         for attempt in range(2):
-            k = L.route(W, H, G.blk, G.owner, occS, occH, occV, hS, hH, hV, n['id'], pres, 0.15, 2.0, 0.6, 0.72, 1.0,
+            k = L.route(W, H, G.blk, G.owner, occS, occH, occV, hS, hH, hV, n['id'], pres, 0.15, UG_PEN, UG_GAP, 0.72, 1.0,
                         len(sc), starts, sc, gx, gy, gd, box[0], box[1], box[2], box[3], UG_REACH, out, out.size, 3000000)
             if k > 0: break
             box = (0, 0, W - 1, H - 1)

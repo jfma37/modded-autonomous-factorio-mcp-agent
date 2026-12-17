@@ -117,7 +117,7 @@ L += ['', 'Made = what the producer belts carry with every producing machine at 
       'Brick rows = the fewest splitter rows that pass both the max-flow check and the splitter simulation (0 = the belts are joined by merges only, or just passed through). Sim = the lowest share of its demand any output gets in the simulation.', '',
       '| Item | Belts in | Belts out | Brick rows | Size (w x h) | Splitters | Supply /s | Demand /s | Max flow /s | Sim | Feasible | Errors |', '|---|---|---|---|---|---|---|---|---|---|---|---|']
 for it, d in dists.items():
-    L.append(f"| {nm(it)} | {d['inputs']} | {d['outputs']} | {d['brick_rows']} | {d['width']} x {d['height']} | {d['splitters']} | {d['supply']:g} | {d['demand']:g} | {d['maxflow']:g} | {d['sim']['min_ratio']:.1%} | {'yes' if d['feasible'] and d['sim_pass'] else '**no**'} | {len(d['errors'])} |")
+    L.append(f"| {nm(it)} | {d['inputs']} | {d['outputs']} | {d['brick_rows']} | {d['width']} x {d['height']} | {d['splitters']} | {d['supply']:g} | {d['demand']:g} | {'-' if d['maxflow'] is None else format(d['maxflow'], 'g')} | {d['sim']['min_ratio']:.1%} | {'yes' if d['feasible'] and d['sim_pass'] else '**no**'} | {len(d['errors'])} |")
 L += ['', f"{len(dists)} distributors, {sum(d['splitters'] for d in dists.values())} splitters, {sum(d['belts'] for d in dists.values())} belt tiles, "
       f"{sum(d['width'] * d['height'] for d in dists.values())} tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; "
       'feasible = it passes all the demand.', '',
