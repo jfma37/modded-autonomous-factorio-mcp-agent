@@ -175,7 +175,66 @@ def render(out, ents, R, rep, setup, sizes, ext, S=2):
     img = img.crop((X0 * S, Y0 * S, X1 * S, Y1 * S)); out_img = Image.new('RGB', (W * S, H * S + 16), 'white'); out_img.paste(img, (0, 0))
     d = ImageDraw.Draw(out_img)
     d.text((4, H * S + 2), f'tesi v2 final assembly with stage 2, {W} x {H} tiles: ore fields north (brown), processing bands, factory south, plants west, water blue', fill=(0, 0, 0))
+    out_img = add_legend(out_img, ents, rep, setup)
     out_img.save(out + '.png'); print(out + '.png', out_img.size)
+
+
+def add_legend(pic, ents, rep, setup, LW=440):
+    """Legend column on the left, full height: areas (north to south), colours, processes."""
+    from PIL import Image, ImageDraw, ImageFont
+    try: F = ImageFont.truetype('DejaVuSans.ttf', 13); FB = ImageFont.truetype('DejaVuSans-Bold.ttf', 15)
+    except OSError: F = FB = ImageFont.load_default()
+    cnt = lambda *k: sum(1 for e in ents if any(x in e['name'] for x in k))
+    ex = lambda n: sum(1 for e in ents if e['name'] == n); nd, npj, npump = ex('bob-mining-drill-4'), ex('bob-pumpjack-3'), ex('offshore-pump')
+    leg = Image.new('RGB', (LW, pic.size[1]), (248, 248, 248)); d = ImageDraw.Draw(leg); d.line([(LW - 1, 0), (LW - 1, pic.size[1])], fill=(120, 120, 120))
+    y = [10]
+    def head(t): d.text((10, y[0]), t, fill=(0, 0, 0), font=FB); y[0] += 24
+    def line(t, sw=None, kind='box'):
+        if sw is not None:
+            if kind == 'line': d.line([(10, y[0] + 7), (30, y[0] + 7)], fill=sw, width=3)
+            else: d.rectangle([10, y[0] + 1, 30, y[0] + 13], fill=sw, outline=(80, 80, 80))
+        d.text((38, y[0]), t, fill=(0, 0, 0), font=F); y[0] += 19
+    def para(t, w=50):
+        import textwrap
+        for l in textwrap.wrap(t, w): d.text((10, y[0]), l, fill=(40, 40, 40), font=F); y[0] += 17
+        y[0] += 4
+    head('LEGEND'); para('Factorio network that makes 1.0 bob-robot-brain-4 per second from ore, water and crude oil. Flow runs north to south.')
+    y[0] += 4; head('AREAS (north to south)')
+    line('Ore fields: 10 infinite ore, stone and coal patches', (200, 170, 120))
+    line(f'  {nd} mining drills (brown), 8 speed modules each', (120, 80, 40))
+    line('Smelting band: ore to plates (copper, tin, iron, silver, gold)')
+    line('  and limestone, carbon, salt, pure water')
+    line('Chemistry and waterworks band: brine, chlorine, acids,')
+    line('  sodium hydroxide, alumina, silicon, titanium, steel')
+    line('Oil band and oil field: refining, cracking, sour gas')
+    line(f'  {npj} pumpjacks (brown) on 5 crude-oil spots', (120, 80, 40))
+    line('FACTORY (black box): the tested v2 assembly, unchanged', (0, 0, 0))
+    line('  cables, solder, wafers, resin and plastic, components,')
+    line('  boards, circuits, processing units, robot brain')
+    line('Steam plants (west, 3 blocks): coal boilers and turbines', (90, 90, 90))
+    line(f'Water: {npump} offshore pumps, blue strips', (120, 190, 240))
+    y[0] += 6; head('COLOURS AND SYMBOLS')
+    line('Grey square: production machine (factory and stage 2)', (165, 165, 165))
+    line('Yellow: inserter (moves items belt-machine-belt)', (215, 205, 120))
+    line('Orange: splitter / balancer (distributes one belt to many)', (240, 150, 40))
+    line('Pale blue-grey: belt tiles (ultimate transport belt)', (195, 205, 225))
+    line('Coloured lines: routed belts, one colour per item net', (200, 40, 160), 'line')
+    line('  (thin = underground span, thick = surface belt)')
+    line('Blue lines / squares: pipes and pipe-to-ground (fluids)', (40, 90, 230))
+    line('Dark blue: offshore pump or pump station', (0, 60, 160))
+    line('Dark grey block: boiler / steam turbine (power plant)', (90, 90, 90))
+    line('Red square: substation (power poles)', (220, 30, 30))
+    line('Black label: block or product name; black frame: factory')
+    y[0] += 6; head('PROCESSES')
+    para('1. Mining and pumping: drills put ore on belts, pumps fill pipes.')
+    para('2. Smelting and chemistry: ore, water and oil are turned into the 19 boundary items (plates, wafer inputs, fluids) by 1,993 machines chosen with a linear program.')
+    para('3. Factory: the 19 items go through 34 recipes in 26 blocks, with splitter distributors and lane packers, to 1.0 robot brain per second.')
+    para('4. Power: 3 coal plants (810 MW each) feed one network, about 1,840 MW at full output.')
+    y[0] += 4; head('STATUS')
+    para('Factory measured in the game at 1.000 /s (525 MW). Stage 2 is an offline design with 0 validation errors; it is not built in the game.')
+    out = Image.new('RGB', (LW + pic.size[0], pic.size[1]), 'white'); out.paste(leg, (0, 0)); out.paste(pic, (LW, 0))
+    if y[0] > pic.size[1]: print('WARNING: legend taller than picture', y[0], pic.size[1])
+    return out
 
 
 if __name__ == '__main__':
