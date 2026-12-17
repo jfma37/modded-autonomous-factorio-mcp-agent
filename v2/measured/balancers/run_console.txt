@@ -1,0 +1,24 @@
+warm 1 50 MW 469.1 ups 1272.9
+warm 2 52 MW 481.2 ups 740.2
+warm 3 54 MW 486.5 ups 1171.8
+warm 4 55 MW 487.5 ups 1190.5
+warm 5 55 MW 488.5 ups 1183.0
+warm 6 55 MW 490.4 ups 1174.1
+warm 7 50 MW 497.6 ups 1174.2
+warm 8 58 MW 511.7 ups 1121.5
+warm 9 59 MW 521.7 ups 1087.6
+window 1 brains 62 MW 523.2 coal_min 7 ups 1095.1
+window 10 brains 59 MW 526.8 coal_min 7 ups 1044.7
+window 20 brains 60 MW 526.4 coal_min 7 ups 1167.8
+window 30 brains 61 MW 525.9 coal_min 7 ups 1266.4
+window 40 brains 56 MW 523.5 coal_min 7 ups 1191.6
+window 50 brains 59 MW 521.4 coal_min 7 ups 1277.1
+window 60 brains 56 MW 521.6 coal_min 7 ups 1295.3
+window 70 brains 59 MW 520.6 coal_min 7 ups 1302.5
+window 80 brains 59 MW 519.7 coal_min 7 ups 1295.9
+window 90 brains 56 MW 518.8 coal_min 7 ups 1283.0
+window 100 brains 57 MW 518.0 coal_min 7 ups 1289.7
+window 110 brains 55 MW 515.7 coal_min 7 ups 1285.5
+window 120 brains 55 MW 505.2 coal_min 7 ups 1356.0
+{"gates": {"robot brain mean >= 0.995 /s": false, "no block of 10 windows below 0.98 /s": false, "every recipe at or above need (0.5% tolerance)": false, "no machine in no_power": true, "power below 805 MW": true}, "robot_brain_per_s": {"mean": 0.9765, "min_window": 0.9, "max_window": 1.0833, "min_10_window_block": 0.9417, "total": 7031}, "power_MW": {"mean": 521.3, "min": 505.2, "max": 529.8, "coal_min_in_boiler": 7}, "ups": {"mean": 1243, "min_window": 987.3, "wall_seconds_total": 391}}
+short: [('bob-advanced-processing-unit', 0.9765), ('bob-basic-circuit-board', 0.9911), ('bob-gilded-copper-cable', 0.9655), ('bob-integrated-electronics', 0.985), ('bob-multi-layer-circuit-board', 0.9754), ('bob-processing-electronics', 0.9655), ('bob-robot-brain-4', 0.9768), ('bob-silicon-wafer', 0.9876), ('bob-solder', 0.9843), ('bob-solder-alloy', 0.9843), ('bob-tinned-copper-cable', 0.9931), ('bob-wooden-board', 0.9918), ('copper-cable', 0.9923), ('cp-advanced-processing-board', 0.9655), ('cp-electronic-circuit-board', 0.9922), ('electronic-circuit', 0.9939), ('plastic-bar', 0.9927)] idle {'samples': 940320, 'not_working': 0.0632, 'why': {'full_output': 0.0472, 'item_ingredient_shortage': 0.0159}} low machines 206 hungry dist outputs 23

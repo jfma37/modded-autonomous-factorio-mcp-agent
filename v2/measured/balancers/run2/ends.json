@@ -1,0 +1,7271 @@
+[
+ {
+  "net": 513,
+  "x": 64,
+  "y": 351,
+  "items": [
+   "bob-titanium-plate"
+  ],
+  "rate": 17.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "7:processing_unit",
+  "dst_port": "in2"
+ },
+ {
+  "net": 514,
+  "x": 77,
+  "y": 351,
+  "items": [
+   "bob-titanium-plate"
+  ],
+  "rate": 16.0,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "7:processing_unit",
+  "dst_port": "in15"
+ },
+ {
+  "net": 542,
+  "x": 10,
+  "y": 351,
+  "items": [
+   "iron-plate"
+  ],
+  "rate": 62.4,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "7:electronic_circuit",
+  "dst_port": "in6"
+ },
+ {
+  "net": 543,
+  "x": 22,
+  "y": 351,
+  "items": [
+   "iron-plate"
+  ],
+  "rate": 46.8,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "7:electronic_circuit",
+  "dst_port": "in18"
+ },
+ {
+  "net": 478,
+  "x": 33,
+  "y": 344,
+  "items": [
+   "bob-aluminium-plate"
+  ],
+  "rate": 17.13,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack12@7:advanced_circuit:0",
+  "dst_port": "Q"
+ },
+ {
+  "net": 479,
+  "x": 42,
+  "y": 344,
+  "items": [
+   "bob-aluminium-plate"
+  ],
+  "rate": 17.13,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack12@7:advanced_circuit:13",
+  "dst_port": "Q"
+ },
+ {
+  "net": 480,
+  "x": 51,
+  "y": 344,
+  "items": [
+   "bob-aluminium-plate"
+  ],
+  "rate": 17.13,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack12@7:advanced_circuit:14",
+  "dst_port": "Q"
+ },
+ {
+  "net": 481,
+  "x": 60,
+  "y": 344,
+  "items": [
+   "bob-aluminium-plate"
+  ],
+  "rate": 15.81,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack13@7:advanced_circuit:27",
+  "dst_port": "Q"
+ },
+ {
+  "net": 484,
+  "x": 94,
+  "y": 344,
+  "items": [
+   "bob-gold-plate"
+  ],
+  "rate": 21.0,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack14@7:advanced_processing_unit:9",
+  "dst_port": "Q"
+ },
+ {
+  "net": 483,
+  "x": 136,
+  "y": 194,
+  "items": [
+   "bob-gold-plate"
+  ],
+  "rate": 37.8,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:multi_layer_board",
+  "dst_port": "in9"
+ },
+ {
+  "net": 497,
+  "x": 115,
+  "y": 194,
+  "items": [
+   "bob-silver-plate"
+  ],
+  "rate": 33.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:superior_board",
+  "dst_port": "in9"
+ },
+ {
+  "net": 511,
+  "x": 76,
+  "y": 194,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 33.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:circuit_board",
+  "dst_port": "in9"
+ },
+ {
+  "net": 512,
+  "x": 94,
+  "y": 194,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 33.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:circuit_board",
+  "dst_port": "in27"
+ },
+ {
+  "net": 538,
+  "x": 75,
+  "y": 194,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 33.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:circuit_board",
+  "dst_port": "in8"
+ },
+ {
+  "net": 539,
+  "x": 93,
+  "y": 194,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 33.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:circuit_board",
+  "dst_port": "in26"
+ },
+ {
+  "net": 540,
+  "x": 114,
+  "y": 194,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 33.6,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:superior_board",
+  "dst_port": "in8"
+ },
+ {
+  "net": 541,
+  "x": 135,
+  "y": 194,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 37.8,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "6:multi_layer_board",
+  "dst_port": "in8"
+ },
+ {
+  "net": 544,
+  "x": 154,
+  "y": 194,
+  "items": [
+   "steel-plate"
+  ],
+  "rate": 1.05,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "8:module_case",
+  "dst_port": "in6"
+ },
+ {
+  "net": 498,
+  "x": 11,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in4"
+ },
+ {
+  "net": 499,
+  "x": 20,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in13"
+ },
+ {
+  "net": 500,
+  "x": 29,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in22"
+ },
+ {
+  "net": 501,
+  "x": 38,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in31"
+ },
+ {
+  "net": 502,
+  "x": 47,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in40"
+ },
+ {
+  "net": 503,
+  "x": 56,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in49"
+ },
+ {
+  "net": 504,
+  "x": 65,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in58"
+ },
+ {
+  "net": 505,
+  "x": 74,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in67"
+ },
+ {
+  "net": 506,
+  "x": 83,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 31.98,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in76"
+ },
+ {
+  "net": 507,
+  "x": 94,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 50.56,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "2:solder_slice",
+  "dst_port": "in7"
+ },
+ {
+  "net": 508,
+  "x": 110,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 50.56,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "2:solder_slice",
+  "dst_port": "in23"
+ },
+ {
+  "net": 509,
+  "x": 126,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 50.56,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "2:solder_slice",
+  "dst_port": "in39"
+ },
+ {
+  "net": 510,
+  "x": 142,
+  "y": 72,
+  "items": [
+   "bob-tin-plate"
+  ],
+  "rate": 60.67,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "2:solder_slice",
+  "dst_port": "in55"
+ },
+ {
+  "net": 519,
+  "x": 10,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in3"
+ },
+ {
+  "net": 520,
+  "x": 19,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in12"
+ },
+ {
+  "net": 521,
+  "x": 28,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in21"
+ },
+ {
+  "net": 522,
+  "x": 37,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in30"
+ },
+ {
+  "net": 523,
+  "x": 46,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in39"
+ },
+ {
+  "net": 524,
+  "x": 55,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in48"
+ },
+ {
+  "net": 525,
+  "x": 64,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in57"
+ },
+ {
+  "net": 526,
+  "x": 73,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in66"
+ },
+ {
+  "net": 527,
+  "x": 82,
+  "y": 72,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 47.77,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1a:cable_slice_slice",
+  "dst_port": "in75"
+ },
+ {
+  "net": 493,
+  "x": 97,
+  "y": 67,
+  "items": [
+   "bob-silver-plate"
+  ],
+  "rate": 5.62,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack1@2:solder_slice:8",
+  "dst_port": "Q"
+ },
+ {
+  "net": 494,
+  "x": 109,
+  "y": 67,
+  "items": [
+   "bob-silver-plate"
+  ],
+  "rate": 5.62,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack1@2:solder_slice:24",
+  "dst_port": "Q"
+ },
+ {
+  "net": 495,
+  "x": 129,
+  "y": 67,
+  "items": [
+   "bob-silver-plate"
+  ],
+  "rate": 5.62,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack1@2:solder_slice:40",
+  "dst_port": "Q"
+ },
+ {
+  "net": 496,
+  "x": 145,
+  "y": 67,
+  "items": [
+   "bob-silver-plate"
+  ],
+  "rate": 6.74,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack2@2:solder_slice:56",
+  "dst_port": "Q"
+ },
+ {
+  "net": 534,
+  "x": 93,
+  "y": 67,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 5.62,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack1@2:solder_slice:8",
+  "dst_port": "P"
+ },
+ {
+  "net": 535,
+  "x": 113,
+  "y": 67,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 5.62,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack1@2:solder_slice:24",
+  "dst_port": "P"
+ },
+ {
+  "net": 536,
+  "x": 125,
+  "y": 67,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 5.62,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack1@2:solder_slice:40",
+  "dst_port": "P"
+ },
+ {
+  "net": 537,
+  "x": 141,
+  "y": 67,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 6.74,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "pack2@2:solder_slice:56",
+  "dst_port": "P"
+ },
+ {
+  "net": 529,
+  "x": 290,
+  "y": 21,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 63.69,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in15"
+ },
+ {
+  "net": 530,
+  "x": 301,
+  "y": 21,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 63.69,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in26"
+ },
+ {
+  "net": 531,
+  "x": 312,
+  "y": 21,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 63.69,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in37"
+ },
+ {
+  "net": 532,
+  "x": 323,
+  "y": 21,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 31.84,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in48"
+ },
+ {
+  "net": 533,
+  "x": 334,
+  "y": 21,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 7.96,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in59"
+ },
+ {
+  "net": 515,
+  "x": 244,
+  "y": 18,
+  "items": [
+   "coal"
+  ],
+  "rate": 11.92,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "4:slice4",
+  "dst_port": "in146"
+ },
+ {
+  "net": 516,
+  "x": 254,
+  "y": 18,
+  "items": [
+   "coal"
+  ],
+  "rate": 11.92,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "4:slice4",
+  "dst_port": "in156"
+ },
+ {
+  "net": 517,
+  "x": 257,
+  "y": 18,
+  "items": [
+   "coal"
+  ],
+  "rate": 11.92,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "4:slice4",
+  "dst_port": "in159"
+ },
+ {
+  "net": 518,
+  "x": 267,
+  "y": 18,
+  "items": [
+   "coal"
+  ],
+  "rate": 11.92,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "4:slice4",
+  "dst_port": "in169"
+ },
+ {
+  "net": 482,
+  "x": 279,
+  "y": 3,
+  "items": [
+   "bob-gold-plate"
+  ],
+  "rate": 25.2,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in4"
+ },
+ {
+  "net": 485,
+  "x": 206,
+  "y": 3,
+  "items": [
+   "bob-quartz"
+  ],
+  "rate": 26.25,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "4:slice4",
+  "dst_port": "in108"
+ },
+ {
+  "net": 486,
+  "x": 10,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 13.89,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in6"
+ },
+ {
+  "net": 487,
+  "x": 23,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 13.89,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in19"
+ },
+ {
+  "net": 488,
+  "x": 36,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 13.89,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in32"
+ },
+ {
+  "net": 489,
+  "x": 49,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 12.5,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in45"
+ },
+ {
+  "net": 490,
+  "x": 62,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 12.5,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in58"
+ },
+ {
+  "net": 491,
+  "x": 75,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 12.5,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in71"
+ },
+ {
+  "net": 492,
+  "x": 88,
+  "y": 3,
+  "items": [
+   "bob-silicon-plate"
+  ],
+  "rate": 15.12,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "3:wafer_slice",
+  "dst_port": "in84"
+ },
+ {
+  "net": 528,
+  "x": 278,
+  "y": 3,
+  "items": [
+   "copper-plate"
+  ],
+  "rate": 39.8,
+  "src": "boundary",
+  "src_port": null,
+  "dst": "1b:cable_slice_1b",
+  "dst_port": "in3"
+ },
+ {
+  "net": 463,
+  "x": 69,
+  "y": 388,
+  "items": [
+   "processing-unit"
+  ],
+  "rate": 4.4,
+  "src": "7:processing_unit",
+  "src_port": "out3",
+  "dst": "dist:processing-unit",
+  "dst_port": "i0"
+ },
+ {
+  "net": 464,
+  "x": 71,
+  "y": 388,
+  "items": [
+   "processing-unit"
+  ],
+  "rate": 4.0,
+  "src": "7:processing_unit",
+  "src_port": "out14",
+  "dst": "dist:processing-unit",
+  "dst_port": "i1"
+ },
+ {
+  "net": 46,
+  "x": 42,
+  "y": 385,
+  "items": [
+   "advanced-circuit"
+  ],
+  "rate": 8.56,
+  "src": "7:advanced_circuit",
+  "src_port": "out1",
+  "dst": "dist:advanced-circuit",
+  "dst_port": "i0"
+ },
+ {
+  "net": 47,
+  "x": 43,
+  "y": 385,
+  "items": [
+   "advanced-circuit"
+  ],
+  "rate": 8.56,
+  "src": "7:advanced_circuit",
+  "src_port": "out12",
+  "dst": "dist:advanced-circuit",
+  "dst_port": "i1"
+ },
+ {
+  "net": 48,
+  "x": 44,
+  "y": 385,
+  "items": [
+   "advanced-circuit"
+  ],
+  "rate": 8.56,
+  "src": "7:advanced_circuit",
+  "src_port": "out15",
+  "dst": "dist:advanced-circuit",
+  "dst_port": "i2"
+ },
+ {
+  "net": 49,
+  "x": 45,
+  "y": 385,
+  "items": [
+   "advanced-circuit"
+  ],
+  "rate": 7.91,
+  "src": "7:advanced_circuit",
+  "src_port": "out26",
+  "dst": "dist:advanced-circuit",
+  "dst_port": "i3"
+ },
+ {
+  "net": 51,
+  "x": 90,
+  "y": 367,
+  "items": [
+   "bob-advanced-processing-unit"
+  ],
+  "rate": 1.05,
+  "src": "7:advanced_processing_unit",
+  "src_port": "out3",
+  "dst": "dist:bob-advanced-processing-unit",
+  "dst_port": "i0"
+ },
+ {
+  "net": 52,
+  "x": 91,
+  "y": 367,
+  "items": [
+   "bob-advanced-processing-unit"
+  ],
+  "rate": 1.05,
+  "src": "7:advanced_processing_unit",
+  "src_port": "out14",
+  "dst": "dist:bob-advanced-processing-unit",
+  "dst_port": "i1"
+ },
+ {
+  "net": 428,
+  "x": 14,
+  "y": 364,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 31.2,
+  "src": "7:electronic_circuit",
+  "src_port": "out0",
+  "dst": "dist:electronic-circuit",
+  "dst_port": "i0"
+ },
+ {
+  "net": 429,
+  "x": 15,
+  "y": 364,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 31.2,
+  "src": "7:electronic_circuit",
+  "src_port": "out11",
+  "dst": "dist:electronic-circuit",
+  "dst_port": "i1"
+ },
+ {
+  "net": 430,
+  "x": 16,
+  "y": 364,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 23.4,
+  "src": "7:electronic_circuit",
+  "src_port": "out12",
+  "dst": "dist:electronic-circuit",
+  "dst_port": "i2"
+ },
+ {
+  "net": 431,
+  "x": 17,
+  "y": 364,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 23.4,
+  "src": "7:electronic_circuit",
+  "src_port": "out23",
+  "dst": "dist:electronic-circuit",
+  "dst_port": "i3"
+ },
+ {
+  "net": 40,
+  "x": 31,
+  "y": 351,
+  "items": [
+   "cp-advanced-circuit-board",
+   "bob-aluminium-plate"
+  ],
+  "rate": {
+   "cp-advanced-circuit-board": 17.129,
+   "bob-aluminium-plate": 17.129
+  },
+  "src": "pack12@7:advanced_circuit:0",
+  "src_port": "O",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in0"
+ },
+ {
+  "net": 41,
+  "x": 44,
+  "y": 351,
+  "items": [
+   "cp-advanced-circuit-board",
+   "bob-aluminium-plate"
+  ],
+  "rate": {
+   "cp-advanced-circuit-board": 17.129,
+   "bob-aluminium-plate": 17.129
+  },
+  "src": "pack12@7:advanced_circuit:13",
+  "src_port": "O",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in13"
+ },
+ {
+  "net": 42,
+  "x": 45,
+  "y": 351,
+  "items": [
+   "cp-advanced-circuit-board",
+   "bob-aluminium-plate"
+  ],
+  "rate": {
+   "cp-advanced-circuit-board": 17.129,
+   "bob-aluminium-plate": 17.129
+  },
+  "src": "pack12@7:advanced_circuit:14",
+  "src_port": "O",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in14"
+ },
+ {
+  "net": 43,
+  "x": 58,
+  "y": 351,
+  "items": [
+   "cp-advanced-circuit-board",
+   "bob-aluminium-plate"
+  ],
+  "rate": {
+   "cp-advanced-circuit-board": 15.812,
+   "bob-aluminium-plate": 15.812
+  },
+  "src": "pack13@7:advanced_circuit:27",
+  "src_port": "O",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in27"
+ },
+ {
+  "net": 44,
+  "x": 92,
+  "y": 351,
+  "items": [
+   "cp-advanced-processing-board",
+   "bob-gold-plate"
+  ],
+  "rate": {
+   "cp-advanced-processing-board": 18.9,
+   "bob-gold-plate": 21.0
+  },
+  "src": "pack14@7:advanced_processing_unit:9",
+  "src_port": "O",
+  "dst": "7:advanced_processing_unit",
+  "dst_port": "in9"
+ },
+ {
+  "net": 45,
+  "x": 111,
+  "y": 351,
+  "items": [
+   "processing-unit",
+   "bob-advanced-processing-unit"
+  ],
+  "rate": {
+   "processing-unit": 2.1,
+   "bob-advanced-processing-unit": 2.1
+  },
+  "src": "pack15@8:robot_brain_4:7",
+  "src_port": "O",
+  "dst": "8:robot_brain_4",
+  "dst_port": "in7"
+ },
+ {
+  "net": 50,
+  "x": 70,
+  "y": 351,
+  "items": [
+   "advanced-circuit"
+  ],
+  "rate": 33.6,
+  "src": "dist:advanced-circuit",
+  "src_port": "o0",
+  "dst": "7:processing_unit",
+  "dst_port": "in8"
+ },
+ {
+  "net": 192,
+  "x": 104,
+  "y": 351,
+  "items": [
+   "bob-module-case"
+  ],
+  "rate": 0.53,
+  "src": "dist:bob-module-case",
+  "src_port": "o0",
+  "dst": "8:robot_brain_4",
+  "dst_port": "in0"
+ },
+ {
+  "net": 193,
+  "x": 117,
+  "y": 351,
+  "items": [
+   "bob-module-case"
+  ],
+  "rate": 0.53,
+  "src": "dist:bob-module-case",
+  "src_port": "o1",
+  "dst": "8:robot_brain_4",
+  "dst_port": "in13"
+ },
+ {
+  "net": 303,
+  "x": 110,
+  "y": 351,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 5.25,
+  "src": "dist:bob-solder",
+  "src_port": "o23",
+  "dst": "8:robot_brain_4",
+  "dst_port": "in6"
+ },
+ {
+  "net": 380,
+  "x": 37,
+  "y": 351,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 68.52,
+  "src": "dist:copper-cable",
+  "src_port": "o5",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in6"
+ },
+ {
+  "net": 381,
+  "x": 51,
+  "y": 351,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 65.88,
+  "src": "dist:copper-cable",
+  "src_port": "o6",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in20"
+ },
+ {
+  "net": 417,
+  "x": 9,
+  "y": 351,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 62.4,
+  "src": "dist:cp-electronic-circuit-board",
+  "src_port": "o0",
+  "dst": "7:electronic_circuit",
+  "dst_port": "in5"
+ },
+ {
+  "net": 418,
+  "x": 21,
+  "y": 351,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 46.8,
+  "src": "dist:cp-electronic-circuit-board",
+  "src_port": "o1",
+  "dst": "7:electronic_circuit",
+  "dst_port": "in17"
+ },
+ {
+  "net": 427,
+  "x": 71,
+  "y": 351,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 33.6,
+  "src": "dist:cp-processing-board",
+  "src_port": "o0",
+  "dst": "7:processing_unit",
+  "dst_port": "in9"
+ },
+ {
+  "net": 432,
+  "x": 38,
+  "y": 351,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 34.26,
+  "src": "dist:electronic-circuit",
+  "src_port": "o0",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in7"
+ },
+ {
+  "net": 433,
+  "x": 52,
+  "y": 351,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 32.94,
+  "src": "dist:electronic-circuit",
+  "src_port": "o1",
+  "dst": "7:advanced_circuit",
+  "dst_port": "in21"
+ },
+ {
+  "net": 434,
+  "x": 91,
+  "y": 351,
+  "items": [
+   "electronic-circuit"
+  ],
+  "rate": 42.0,
+  "src": "dist:electronic-circuit",
+  "src_port": "o2",
+  "dst": "7:advanced_processing_unit",
+  "dst_port": "in8"
+ },
+ {
+  "net": 465,
+  "x": 85,
+  "y": 351,
+  "items": [
+   "processing-unit"
+  ],
+  "rate": 3.15,
+  "src": "dist:processing-unit",
+  "src_port": "o0",
+  "dst": "7:advanced_processing_unit",
+  "dst_port": "in2"
+ },
+ {
+  "net": 466,
+  "x": 98,
+  "y": 351,
+  "items": [
+   "processing-unit"
+  ],
+  "rate": 3.15,
+  "src": "dist:processing-unit",
+  "src_port": "o1",
+  "dst": "7:advanced_processing_unit",
+  "dst_port": "in15"
+ },
+ {
+  "net": 53,
+  "x": 113,
+  "y": 346,
+  "items": [
+   "bob-advanced-processing-unit"
+  ],
+  "rate": 2.1,
+  "src": "dist:bob-advanced-processing-unit",
+  "src_port": "o0",
+  "dst": "pack15@8:robot_brain_4:7",
+  "dst_port": "Q"
+ },
+ {
+  "net": 467,
+  "x": 109,
+  "y": 346,
+  "items": [
+   "processing-unit"
+  ],
+  "rate": 2.1,
+  "src": "dist:processing-unit",
+  "src_port": "o2",
+  "dst": "pack15@8:robot_brain_4:7",
+  "dst_port": "P"
+ },
+ {
+  "net": 390,
+  "x": 29,
+  "y": 344,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 17.13,
+  "src": "dist:cp-advanced-circuit-board",
+  "src_port": "o0",
+  "dst": "pack12@7:advanced_circuit:0",
+  "dst_port": "P"
+ },
+ {
+  "net": 391,
+  "x": 46,
+  "y": 344,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 17.13,
+  "src": "dist:cp-advanced-circuit-board",
+  "src_port": "o1",
+  "dst": "pack12@7:advanced_circuit:13",
+  "dst_port": "P"
+ },
+ {
+  "net": 392,
+  "x": 47,
+  "y": 344,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 17.13,
+  "src": "dist:cp-advanced-circuit-board",
+  "src_port": "o2",
+  "dst": "pack12@7:advanced_circuit:14",
+  "dst_port": "P"
+ },
+ {
+  "net": 393,
+  "x": 56,
+  "y": 344,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 15.81,
+  "src": "dist:cp-advanced-circuit-board",
+  "src_port": "o3",
+  "dst": "pack13@7:advanced_circuit:27",
+  "dst_port": "P"
+ },
+ {
+  "net": 402,
+  "x": 90,
+  "y": 344,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 18.9,
+  "src": "dist:cp-advanced-processing-board",
+  "src_port": "o0",
+  "dst": "pack14@7:advanced_processing_unit:9",
+  "dst_port": "P"
+ },
+ {
+  "net": 382,
+  "x": 128,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "6:cp_advanced_board",
+  "src_port": "out1",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 383,
+  "x": 132,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "6:cp_advanced_board",
+  "src_port": "out12",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 384,
+  "x": 129,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "6:cp_advanced_board",
+  "src_port": "out15",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 385,
+  "x": 133,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "6:cp_advanced_board",
+  "src_port": "out26",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 386,
+  "x": 130,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "6:cp_advanced_board",
+  "src_port": "out29",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i4"
+ },
+ {
+  "net": 387,
+  "x": 134,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "6:cp_advanced_board",
+  "src_port": "out40",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i5"
+ },
+ {
+  "net": 388,
+  "x": 131,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "6:cp_advanced_board",
+  "src_port": "out43",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i6"
+ },
+ {
+  "net": 389,
+  "x": 135,
+  "y": 326,
+  "items": [
+   "cp-advanced-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "6:cp_advanced_board",
+  "src_port": "out54",
+  "dst": "dist:cp-advanced-circuit-board",
+  "dst_port": "i7"
+ },
+ {
+  "net": 419,
+  "x": 188,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.8,
+  "src": "6:cp_processing_board",
+  "src_port": "out1",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 420,
+  "x": 190,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.0,
+  "src": "6:cp_processing_board",
+  "src_port": "out12",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 421,
+  "x": 189,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.8,
+  "src": "6:cp_processing_board",
+  "src_port": "out15",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 422,
+  "x": 191,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.0,
+  "src": "6:cp_processing_board",
+  "src_port": "out26",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 423,
+  "x": 192,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.0,
+  "src": "6:cp_processing_board",
+  "src_port": "out29",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i4"
+ },
+ {
+  "net": 424,
+  "x": 193,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.0,
+  "src": "6:cp_processing_board",
+  "src_port": "out40",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i5"
+ },
+ {
+  "net": 425,
+  "x": 194,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.0,
+  "src": "6:cp_processing_board",
+  "src_port": "out43",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i6"
+ },
+ {
+  "net": 426,
+  "x": 195,
+  "y": 315,
+  "items": [
+   "cp-processing-board"
+  ],
+  "rate": 4.0,
+  "src": "6:cp_processing_board",
+  "src_port": "out54",
+  "dst": "dist:cp-processing-board",
+  "dst_port": "i7"
+ },
+ {
+  "net": 403,
+  "x": 45,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out1",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 404,
+  "x": 46,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out12",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 405,
+  "x": 47,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out15",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 406,
+  "x": 48,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out26",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 407,
+  "x": 49,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out29",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i4"
+ },
+ {
+  "net": 408,
+  "x": 50,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out40",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i5"
+ },
+ {
+  "net": 409,
+  "x": 51,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out43",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i6"
+ },
+ {
+  "net": 410,
+  "x": 52,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out54",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i7"
+ },
+ {
+  "net": 411,
+  "x": 54,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out57",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i8"
+ },
+ {
+  "net": 412,
+  "x": 55,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out68",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i9"
+ },
+ {
+  "net": 413,
+  "x": 56,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out71",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i10"
+ },
+ {
+  "net": 414,
+  "x": 57,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out82",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i11"
+ },
+ {
+  "net": 415,
+  "x": 58,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out85",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i12"
+ },
+ {
+  "net": 416,
+  "x": 59,
+  "y": 310,
+  "items": [
+   "cp-electronic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:cp_electronic_board",
+  "src_port": "out96",
+  "dst": "dist:cp-electronic-circuit-board",
+  "dst_port": "i13"
+ },
+ {
+  "net": 394,
+  "x": 246,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out1",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 395,
+  "x": 247,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out12",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 396,
+  "x": 248,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out15",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 397,
+  "x": 249,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out26",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 398,
+  "x": 250,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out29",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i4"
+ },
+ {
+  "net": 399,
+  "x": 251,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out40",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i5"
+ },
+ {
+  "net": 400,
+  "x": 252,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out43",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i6"
+ },
+ {
+  "net": 401,
+  "x": 253,
+  "y": 309,
+  "items": [
+   "cp-advanced-processing-board"
+  ],
+  "rate": 2.36,
+  "src": "6:cp_advanced_processing_board",
+  "src_port": "out54",
+  "dst": "dist:cp-advanced-processing-board",
+  "dst_port": "i7"
+ },
+ {
+  "net": 4,
+  "x": 105,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.8,
+   "bob-solder": 8.8
+  },
+  "src": "pack3@6:cp_advanced_board:0",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in0"
+ },
+ {
+  "net": 5,
+  "x": 119,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.8,
+   "bob-solder": 8.8
+  },
+  "src": "pack3@6:cp_advanced_board:14",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in14"
+ },
+ {
+  "net": 6,
+  "x": 133,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.8,
+   "bob-solder": 8.8
+  },
+  "src": "pack3@6:cp_advanced_board:28",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in28"
+ },
+ {
+  "net": 7,
+  "x": 147,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.8,
+   "bob-solder": 8.8
+  },
+  "src": "pack3@6:cp_advanced_board:42",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in42"
+ },
+ {
+  "net": 8,
+  "x": 118,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.0,
+   "bob-solder": 8.0
+  },
+  "src": "pack4@6:cp_advanced_board:13",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in13"
+ },
+ {
+  "net": 9,
+  "x": 132,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.0,
+   "bob-solder": 8.0
+  },
+  "src": "pack4@6:cp_advanced_board:27",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in27"
+ },
+ {
+  "net": 10,
+  "x": 146,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.0,
+   "bob-solder": 8.0
+  },
+  "src": "pack4@6:cp_advanced_board:41",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in41"
+ },
+ {
+  "net": 11,
+  "x": 160,
+  "y": 295,
+  "items": [
+   "bob-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-circuit-board": 8.0,
+   "bob-solder": 8.0
+  },
+  "src": "pack4@6:cp_advanced_board:55",
+  "src_port": "O",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in55"
+ },
+ {
+  "net": 12,
+  "x": 171,
+  "y": 295,
+  "items": [
+   "bob-superior-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-superior-circuit-board": 8.8,
+   "bob-solder": 17.6
+  },
+  "src": "pack5@6:cp_processing_board:7",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in7"
+ },
+ {
+  "net": 13,
+  "x": 185,
+  "y": 295,
+  "items": [
+   "bob-superior-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-superior-circuit-board": 8.8,
+   "bob-solder": 17.6
+  },
+  "src": "pack5@6:cp_processing_board:21",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in21"
+ },
+ {
+  "net": 14,
+  "x": 164,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 19.2,
+   "bob-integrated-electronics": 28.8
+  },
+  "src": "pack6@6:cp_processing_board:0",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in0"
+ },
+ {
+  "net": 15,
+  "x": 178,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 19.2,
+   "bob-integrated-electronics": 28.8
+  },
+  "src": "pack6@6:cp_processing_board:14",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in14"
+ },
+ {
+  "net": 16,
+  "x": 177,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 16.0,
+   "bob-integrated-electronics": 24.0
+  },
+  "src": "pack7@6:cp_processing_board:13",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in13"
+ },
+ {
+  "net": 17,
+  "x": 191,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 16.0,
+   "bob-integrated-electronics": 24.0
+  },
+  "src": "pack7@6:cp_processing_board:27",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in27"
+ },
+ {
+  "net": 18,
+  "x": 192,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 16.0,
+   "bob-integrated-electronics": 24.0
+  },
+  "src": "pack7@6:cp_processing_board:28",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in28"
+ },
+ {
+  "net": 19,
+  "x": 205,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 16.0,
+   "bob-integrated-electronics": 24.0
+  },
+  "src": "pack7@6:cp_processing_board:41",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in41"
+ },
+ {
+  "net": 20,
+  "x": 206,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 16.0,
+   "bob-integrated-electronics": 24.0
+  },
+  "src": "pack7@6:cp_processing_board:42",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in42"
+ },
+ {
+  "net": 21,
+  "x": 219,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-basic-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 16.0,
+   "bob-integrated-electronics": 24.0
+  },
+  "src": "pack7@6:cp_processing_board:55",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in55"
+ },
+ {
+  "net": 22,
+  "x": 199,
+  "y": 295,
+  "items": [
+   "bob-superior-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-superior-circuit-board": 8.0,
+   "bob-solder": 16.0
+  },
+  "src": "pack8@6:cp_processing_board:35",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in35"
+ },
+ {
+  "net": 23,
+  "x": 213,
+  "y": 295,
+  "items": [
+   "bob-superior-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-superior-circuit-board": 8.0,
+   "bob-solder": 16.0
+  },
+  "src": "pack8@6:cp_processing_board:49",
+  "src_port": "O",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in49"
+ },
+ {
+  "net": 24,
+  "x": 229,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components",
+   "bob-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 28.35,
+   "bob-electronic-components": 28.35
+  },
+  "src": "pack9@6:cp_advanced_processing_board:6",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 25,
+  "x": 243,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components",
+   "bob-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 28.35,
+   "bob-electronic-components": 28.35
+  },
+  "src": "pack9@6:cp_advanced_processing_board:20",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in20"
+ },
+ {
+  "net": 26,
+  "x": 257,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components",
+   "bob-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 28.35,
+   "bob-electronic-components": 28.35
+  },
+  "src": "pack9@6:cp_advanced_processing_board:34",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in34"
+ },
+ {
+  "net": 27,
+  "x": 271,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components",
+   "bob-electronic-components"
+  ],
+  "rate": {
+   "bob-basic-electronic-components": 28.35,
+   "bob-electronic-components": 28.35
+  },
+  "src": "pack9@6:cp_advanced_processing_board:48",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in48"
+ },
+ {
+  "net": 28,
+  "x": 230,
+  "y": 295,
+  "items": [
+   "bob-multi-layer-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-multi-layer-circuit-board": 4.725,
+   "bob-solder": 18.9
+  },
+  "src": "pack10@6:cp_advanced_processing_board:7",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in7"
+ },
+ {
+  "net": 29,
+  "x": 244,
+  "y": 295,
+  "items": [
+   "bob-multi-layer-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-multi-layer-circuit-board": 4.725,
+   "bob-solder": 18.9
+  },
+  "src": "pack10@6:cp_advanced_processing_board:21",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in21"
+ },
+ {
+  "net": 30,
+  "x": 258,
+  "y": 295,
+  "items": [
+   "bob-multi-layer-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-multi-layer-circuit-board": 4.725,
+   "bob-solder": 18.9
+  },
+  "src": "pack10@6:cp_advanced_processing_board:35",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in35"
+ },
+ {
+  "net": 31,
+  "x": 272,
+  "y": 295,
+  "items": [
+   "bob-multi-layer-circuit-board",
+   "bob-solder"
+  ],
+  "rate": {
+   "bob-multi-layer-circuit-board": 4.725,
+   "bob-solder": 18.9
+  },
+  "src": "pack10@6:cp_advanced_processing_board:49",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in49"
+ },
+ {
+  "net": 32,
+  "x": 223,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:0",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in0"
+ },
+ {
+  "net": 33,
+  "x": 236,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:13",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in13"
+ },
+ {
+  "net": 34,
+  "x": 237,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:14",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in14"
+ },
+ {
+  "net": 35,
+  "x": 250,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:27",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in27"
+ },
+ {
+  "net": 36,
+  "x": 251,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:28",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in28"
+ },
+ {
+  "net": 37,
+  "x": 264,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:41",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in41"
+ },
+ {
+  "net": 38,
+  "x": 265,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:42",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in42"
+ },
+ {
+  "net": 39,
+  "x": 278,
+  "y": 295,
+  "items": [
+   "bob-integrated-electronics",
+   "bob-processing-electronics"
+  ],
+  "rate": {
+   "bob-integrated-electronics": 18.9,
+   "bob-processing-electronics": 9.45
+  },
+  "src": "pack11@6:cp_advanced_processing_board:55",
+  "src_port": "O",
+  "dst": "6:cp_advanced_processing_board",
+  "dst_port": "in55"
+ },
+ {
+  "net": 64,
+  "x": 4,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o0",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in0"
+ },
+ {
+  "net": 65,
+  "x": 17,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o1",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in13"
+ },
+ {
+  "net": 66,
+  "x": 18,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o2",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in14"
+ },
+ {
+  "net": 67,
+  "x": 31,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o3",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in27"
+ },
+ {
+  "net": 68,
+  "x": 32,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o4",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in28"
+ },
+ {
+  "net": 69,
+  "x": 45,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o5",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in41"
+ },
+ {
+  "net": 70,
+  "x": 46,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o6",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in42"
+ },
+ {
+  "net": 71,
+  "x": 59,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o7",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in55"
+ },
+ {
+  "net": 72,
+  "x": 60,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o8",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in56"
+ },
+ {
+  "net": 73,
+  "x": 73,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o9",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in69"
+ },
+ {
+  "net": 74,
+  "x": 74,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o10",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in70"
+ },
+ {
+  "net": 75,
+  "x": 87,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o11",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in83"
+ },
+ {
+  "net": 76,
+  "x": 88,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o12",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in84"
+ },
+ {
+  "net": 77,
+  "x": 101,
+  "y": 295,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "dist:bob-basic-circuit-board",
+  "src_port": "o13",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in97"
+ },
+ {
+  "net": 94,
+  "x": 10,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o0",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 95,
+  "x": 24,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o1",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in20"
+ },
+ {
+  "net": 96,
+  "x": 38,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o2",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in34"
+ },
+ {
+  "net": 97,
+  "x": 52,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o3",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in48"
+ },
+ {
+  "net": 98,
+  "x": 66,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o4",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in62"
+ },
+ {
+  "net": 99,
+  "x": 80,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o5",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in76"
+ },
+ {
+  "net": 100,
+  "x": 94,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 62.4,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o6",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in90"
+ },
+ {
+  "net": 101,
+  "x": 111,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o7",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 102,
+  "x": 125,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o8",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in20"
+ },
+ {
+  "net": 103,
+  "x": 139,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o9",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in34"
+ },
+ {
+  "net": 104,
+  "x": 153,
+  "y": 295,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o10",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in48"
+ },
+ {
+  "net": 141,
+  "x": 112,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o0",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in7"
+ },
+ {
+  "net": 142,
+  "x": 126,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o1",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in21"
+ },
+ {
+  "net": 143,
+  "x": 140,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o2",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in35"
+ },
+ {
+  "net": 144,
+  "x": 154,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 67.2,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o3",
+  "dst": "6:cp_advanced_board",
+  "dst_port": "in49"
+ },
+ {
+  "net": 145,
+  "x": 170,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 70.4,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o4",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 146,
+  "x": 184,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 70.4,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o5",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in20"
+ },
+ {
+  "net": 147,
+  "x": 198,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 64.0,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o6",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in34"
+ },
+ {
+  "net": 148,
+  "x": 212,
+  "y": 295,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 64.0,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o7",
+  "dst": "6:cp_processing_board",
+  "dst_port": "in48"
+ },
+ {
+  "net": 280,
+  "x": 11,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o0",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in7"
+ },
+ {
+  "net": 281,
+  "x": 25,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o1",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in21"
+ },
+ {
+  "net": 282,
+  "x": 39,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o2",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in35"
+ },
+ {
+  "net": 283,
+  "x": 53,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o3",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in49"
+ },
+ {
+  "net": 284,
+  "x": 67,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o4",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in63"
+ },
+ {
+  "net": 285,
+  "x": 81,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o5",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in77"
+ },
+ {
+  "net": 286,
+  "x": 95,
+  "y": 295,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-solder",
+  "src_port": "o6",
+  "dst": "6:cp_electronic_board",
+  "dst_port": "in91"
+ },
+ {
+  "net": 121,
+  "x": 103,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o0",
+  "dst": "pack3@6:cp_advanced_board:0",
+  "dst_port": "P"
+ },
+ {
+  "net": 122,
+  "x": 116,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o1",
+  "dst": "pack4@6:cp_advanced_board:13",
+  "dst_port": "P"
+ },
+ {
+  "net": 123,
+  "x": 125,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o2",
+  "dst": "pack3@6:cp_advanced_board:14",
+  "dst_port": "P"
+ },
+ {
+  "net": 124,
+  "x": 134,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o3",
+  "dst": "pack4@6:cp_advanced_board:27",
+  "dst_port": "P"
+ },
+ {
+  "net": 125,
+  "x": 135,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o4",
+  "dst": "pack3@6:cp_advanced_board:28",
+  "dst_port": "P"
+ },
+ {
+  "net": 126,
+  "x": 144,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o5",
+  "dst": "pack4@6:cp_advanced_board:41",
+  "dst_port": "P"
+ },
+ {
+  "net": 127,
+  "x": 153,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o6",
+  "dst": "pack3@6:cp_advanced_board:42",
+  "dst_port": "P"
+ },
+ {
+  "net": 128,
+  "x": 162,
+  "y": 289,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-circuit-board",
+  "src_port": "o7",
+  "dst": "pack4@6:cp_advanced_board:55",
+  "dst_port": "P"
+ },
+ {
+  "net": 287,
+  "x": 107,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-solder",
+  "src_port": "o7",
+  "dst": "pack3@6:cp_advanced_board:0",
+  "dst_port": "Q"
+ },
+ {
+  "net": 288,
+  "x": 120,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-solder",
+  "src_port": "o8",
+  "dst": "pack4@6:cp_advanced_board:13",
+  "dst_port": "Q"
+ },
+ {
+  "net": 289,
+  "x": 121,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-solder",
+  "src_port": "o9",
+  "dst": "pack3@6:cp_advanced_board:14",
+  "dst_port": "Q"
+ },
+ {
+  "net": 290,
+  "x": 130,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-solder",
+  "src_port": "o10",
+  "dst": "pack4@6:cp_advanced_board:27",
+  "dst_port": "Q"
+ },
+ {
+  "net": 291,
+  "x": 139,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-solder",
+  "src_port": "o11",
+  "dst": "pack3@6:cp_advanced_board:28",
+  "dst_port": "Q"
+ },
+ {
+  "net": 292,
+  "x": 148,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-solder",
+  "src_port": "o12",
+  "dst": "pack4@6:cp_advanced_board:41",
+  "dst_port": "Q"
+ },
+ {
+  "net": 293,
+  "x": 149,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-solder",
+  "src_port": "o13",
+  "dst": "pack3@6:cp_advanced_board:42",
+  "dst_port": "Q"
+ },
+ {
+  "net": 294,
+  "x": 158,
+  "y": 289,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-solder",
+  "src_port": "o14",
+  "dst": "pack4@6:cp_advanced_board:55",
+  "dst_port": "Q"
+ },
+ {
+  "net": 182,
+  "x": 225,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o8",
+  "dst": "pack11@6:cp_advanced_processing_board:0",
+  "dst_port": "P"
+ },
+ {
+  "net": 183,
+  "x": 244,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o9",
+  "dst": "pack11@6:cp_advanced_processing_board:13",
+  "dst_port": "P"
+ },
+ {
+  "net": 184,
+  "x": 245,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o10",
+  "dst": "pack11@6:cp_advanced_processing_board:14",
+  "dst_port": "P"
+ },
+ {
+  "net": 185,
+  "x": 264,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o11",
+  "dst": "pack11@6:cp_advanced_processing_board:27",
+  "dst_port": "P"
+ },
+ {
+  "net": 186,
+  "x": 265,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o12",
+  "dst": "pack11@6:cp_advanced_processing_board:28",
+  "dst_port": "P"
+ },
+ {
+  "net": 187,
+  "x": 284,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o13",
+  "dst": "pack11@6:cp_advanced_processing_board:41",
+  "dst_port": "P"
+ },
+ {
+  "net": 188,
+  "x": 285,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o14",
+  "dst": "pack11@6:cp_advanced_processing_board:42",
+  "dst_port": "P"
+ },
+ {
+  "net": 189,
+  "x": 304,
+  "y": 288,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o15",
+  "dst": "pack11@6:cp_advanced_processing_board:55",
+  "dst_port": "P"
+ },
+ {
+  "net": 196,
+  "x": 235,
+  "y": 288,
+  "items": [
+   "bob-multi-layer-circuit-board"
+  ],
+  "rate": 4.72,
+  "src": "dist:bob-multi-layer-circuit-board",
+  "src_port": "o0",
+  "dst": "pack10@6:cp_advanced_processing_board:7",
+  "dst_port": "P"
+ },
+ {
+  "net": 197,
+  "x": 259,
+  "y": 288,
+  "items": [
+   "bob-multi-layer-circuit-board"
+  ],
+  "rate": 4.72,
+  "src": "dist:bob-multi-layer-circuit-board",
+  "src_port": "o1",
+  "dst": "pack10@6:cp_advanced_processing_board:21",
+  "dst_port": "P"
+ },
+ {
+  "net": 198,
+  "x": 275,
+  "y": 288,
+  "items": [
+   "bob-multi-layer-circuit-board"
+  ],
+  "rate": 4.72,
+  "src": "dist:bob-multi-layer-circuit-board",
+  "src_port": "o2",
+  "dst": "pack10@6:cp_advanced_processing_board:35",
+  "dst_port": "P"
+ },
+ {
+  "net": 199,
+  "x": 299,
+  "y": 288,
+  "items": [
+   "bob-multi-layer-circuit-board"
+  ],
+  "rate": 4.72,
+  "src": "dist:bob-multi-layer-circuit-board",
+  "src_port": "o3",
+  "dst": "pack10@6:cp_advanced_processing_board:49",
+  "dst_port": "P"
+ },
+ {
+  "net": 212,
+  "x": 229,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o0",
+  "dst": "pack11@6:cp_advanced_processing_board:0",
+  "dst_port": "Q"
+ },
+ {
+  "net": 213,
+  "x": 240,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o1",
+  "dst": "pack11@6:cp_advanced_processing_board:13",
+  "dst_port": "Q"
+ },
+ {
+  "net": 214,
+  "x": 249,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o2",
+  "dst": "pack11@6:cp_advanced_processing_board:14",
+  "dst_port": "Q"
+ },
+ {
+  "net": 215,
+  "x": 260,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o3",
+  "dst": "pack11@6:cp_advanced_processing_board:27",
+  "dst_port": "Q"
+ },
+ {
+  "net": 216,
+  "x": 269,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o4",
+  "dst": "pack11@6:cp_advanced_processing_board:28",
+  "dst_port": "Q"
+ },
+ {
+  "net": 217,
+  "x": 280,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o5",
+  "dst": "pack11@6:cp_advanced_processing_board:41",
+  "dst_port": "Q"
+ },
+ {
+  "net": 218,
+  "x": 289,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o6",
+  "dst": "pack11@6:cp_advanced_processing_board:42",
+  "dst_port": "Q"
+ },
+ {
+  "net": 219,
+  "x": 300,
+  "y": 288,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-processing-electronics",
+  "src_port": "o7",
+  "dst": "pack11@6:cp_advanced_processing_board:55",
+  "dst_port": "Q"
+ },
+ {
+  "net": 295,
+  "x": 173,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 17.6,
+  "src": "dist:bob-solder",
+  "src_port": "o15",
+  "dst": "pack5@6:cp_processing_board:7",
+  "dst_port": "Q"
+ },
+ {
+  "net": 296,
+  "x": 185,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 17.6,
+  "src": "dist:bob-solder",
+  "src_port": "o16",
+  "dst": "pack5@6:cp_processing_board:21",
+  "dst_port": "Q"
+ },
+ {
+  "net": 297,
+  "x": 204,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-solder",
+  "src_port": "o17",
+  "dst": "pack8@6:cp_processing_board:35",
+  "dst_port": "Q"
+ },
+ {
+  "net": 298,
+  "x": 215,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-solder",
+  "src_port": "o18",
+  "dst": "pack8@6:cp_processing_board:49",
+  "dst_port": "Q"
+ },
+ {
+  "net": 299,
+  "x": 239,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-solder",
+  "src_port": "o19",
+  "dst": "pack10@6:cp_advanced_processing_board:7",
+  "dst_port": "Q"
+ },
+ {
+  "net": 300,
+  "x": 255,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-solder",
+  "src_port": "o20",
+  "dst": "pack10@6:cp_advanced_processing_board:21",
+  "dst_port": "Q"
+ },
+ {
+  "net": 301,
+  "x": 279,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-solder",
+  "src_port": "o21",
+  "dst": "pack10@6:cp_advanced_processing_board:35",
+  "dst_port": "Q"
+ },
+ {
+  "net": 302,
+  "x": 295,
+  "y": 288,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 18.9,
+  "src": "dist:bob-solder",
+  "src_port": "o22",
+  "dst": "pack10@6:cp_advanced_processing_board:49",
+  "dst_port": "Q"
+ },
+ {
+  "net": 306,
+  "x": 169,
+  "y": 288,
+  "items": [
+   "bob-superior-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-superior-circuit-board",
+  "src_port": "o0",
+  "dst": "pack5@6:cp_processing_board:7",
+  "dst_port": "P"
+ },
+ {
+  "net": 307,
+  "x": 189,
+  "y": 288,
+  "items": [
+   "bob-superior-circuit-board"
+  ],
+  "rate": 8.8,
+  "src": "dist:bob-superior-circuit-board",
+  "src_port": "o1",
+  "dst": "pack5@6:cp_processing_board:21",
+  "dst_port": "P"
+ },
+ {
+  "net": 308,
+  "x": 200,
+  "y": 288,
+  "items": [
+   "bob-superior-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-superior-circuit-board",
+  "src_port": "o2",
+  "dst": "pack8@6:cp_processing_board:35",
+  "dst_port": "P"
+ },
+ {
+  "net": 309,
+  "x": 219,
+  "y": 288,
+  "items": [
+   "bob-superior-circuit-board"
+  ],
+  "rate": 8.0,
+  "src": "dist:bob-superior-circuit-board",
+  "src_port": "o3",
+  "dst": "pack8@6:cp_processing_board:49",
+  "dst_port": "P"
+ },
+ {
+  "net": 105,
+  "x": 167,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 19.2,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o11",
+  "dst": "pack6@6:cp_processing_board:0",
+  "dst_port": "Q"
+ },
+ {
+  "net": 106,
+  "x": 179,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o12",
+  "dst": "pack7@6:cp_processing_board:13",
+  "dst_port": "Q"
+ },
+ {
+  "net": 107,
+  "x": 180,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 19.2,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o13",
+  "dst": "pack6@6:cp_processing_board:14",
+  "dst_port": "Q"
+ },
+ {
+  "net": 108,
+  "x": 190,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o14",
+  "dst": "pack7@6:cp_processing_board:27",
+  "dst_port": "Q"
+ },
+ {
+  "net": 109,
+  "x": 199,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o15",
+  "dst": "pack7@6:cp_processing_board:28",
+  "dst_port": "Q"
+ },
+ {
+  "net": 110,
+  "x": 205,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o16",
+  "dst": "pack7@6:cp_processing_board:41",
+  "dst_port": "Q"
+ },
+ {
+  "net": 111,
+  "x": 214,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o17",
+  "dst": "pack7@6:cp_processing_board:42",
+  "dst_port": "Q"
+ },
+ {
+  "net": 112,
+  "x": 220,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 16.0,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o18",
+  "dst": "pack7@6:cp_processing_board:55",
+  "dst_port": "Q"
+ },
+ {
+  "net": 113,
+  "x": 230,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o19",
+  "dst": "pack9@6:cp_advanced_processing_board:6",
+  "dst_port": "P"
+ },
+ {
+  "net": 114,
+  "x": 254,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o20",
+  "dst": "pack9@6:cp_advanced_processing_board:20",
+  "dst_port": "P"
+ },
+ {
+  "net": 115,
+  "x": 270,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o21",
+  "dst": "pack9@6:cp_advanced_processing_board:34",
+  "dst_port": "P"
+ },
+ {
+  "net": 116,
+  "x": 294,
+  "y": 287,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-basic-electronic-components",
+  "src_port": "o22",
+  "dst": "pack9@6:cp_advanced_processing_board:48",
+  "dst_port": "P"
+ },
+ {
+  "net": 149,
+  "x": 234,
+  "y": 287,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o8",
+  "dst": "pack9@6:cp_advanced_processing_board:6",
+  "dst_port": "Q"
+ },
+ {
+  "net": 150,
+  "x": 250,
+  "y": 287,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o9",
+  "dst": "pack9@6:cp_advanced_processing_board:20",
+  "dst_port": "Q"
+ },
+ {
+  "net": 151,
+  "x": 274,
+  "y": 287,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o10",
+  "dst": "pack9@6:cp_advanced_processing_board:34",
+  "dst_port": "Q"
+ },
+ {
+  "net": 152,
+  "x": 290,
+  "y": 287,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 28.35,
+  "src": "dist:bob-electronic-components",
+  "src_port": "o11",
+  "dst": "pack9@6:cp_advanced_processing_board:48",
+  "dst_port": "Q"
+ },
+ {
+  "net": 174,
+  "x": 163,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 28.8,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o0",
+  "dst": "pack6@6:cp_processing_board:0",
+  "dst_port": "P"
+ },
+ {
+  "net": 175,
+  "x": 175,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 24.0,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o1",
+  "dst": "pack7@6:cp_processing_board:13",
+  "dst_port": "P"
+ },
+ {
+  "net": 176,
+  "x": 184,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 28.8,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o2",
+  "dst": "pack6@6:cp_processing_board:14",
+  "dst_port": "P"
+ },
+ {
+  "net": 177,
+  "x": 194,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 24.0,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o3",
+  "dst": "pack7@6:cp_processing_board:27",
+  "dst_port": "P"
+ },
+ {
+  "net": 178,
+  "x": 195,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 24.0,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o4",
+  "dst": "pack7@6:cp_processing_board:28",
+  "dst_port": "P"
+ },
+ {
+  "net": 179,
+  "x": 209,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 24.0,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o5",
+  "dst": "pack7@6:cp_processing_board:41",
+  "dst_port": "P"
+ },
+ {
+  "net": 180,
+  "x": 210,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 24.0,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o6",
+  "dst": "pack7@6:cp_processing_board:42",
+  "dst_port": "P"
+ },
+ {
+  "net": 181,
+  "x": 224,
+  "y": 287,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 24.0,
+  "src": "dist:bob-integrated-electronics",
+  "src_port": "o7",
+  "dst": "pack7@6:cp_processing_board:55",
+  "dst_port": "P"
+ },
+ {
+  "net": 117,
+  "x": 81,
+  "y": 262,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 16.8,
+  "src": "6:circuit_board",
+  "src_port": "out3",
+  "dst": "dist:bob-circuit-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 118,
+  "x": 83,
+  "y": 262,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 16.8,
+  "src": "6:circuit_board",
+  "src_port": "out14",
+  "dst": "dist:bob-circuit-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 119,
+  "x": 85,
+  "y": 262,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 16.8,
+  "src": "6:circuit_board",
+  "src_port": "out21",
+  "dst": "dist:bob-circuit-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 120,
+  "x": 87,
+  "y": 262,
+  "items": [
+   "bob-circuit-board"
+  ],
+  "rate": 16.8,
+  "src": "6:circuit_board",
+  "src_port": "out32",
+  "dst": "dist:bob-circuit-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 304,
+  "x": 113,
+  "y": 261,
+  "items": [
+   "bob-superior-circuit-board"
+  ],
+  "rate": 16.8,
+  "src": "6:superior_board",
+  "src_port": "out3",
+  "dst": "dist:bob-superior-circuit-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 305,
+  "x": 115,
+  "y": 261,
+  "items": [
+   "bob-superior-circuit-board"
+  ],
+  "rate": 16.8,
+  "src": "6:superior_board",
+  "src_port": "out14",
+  "dst": "dist:bob-superior-circuit-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 194,
+  "x": 135,
+  "y": 234,
+  "items": [
+   "bob-multi-layer-circuit-board"
+  ],
+  "rate": 9.45,
+  "src": "6:multi_layer_board",
+  "src_port": "out3",
+  "dst": "dist:bob-multi-layer-circuit-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 195,
+  "x": 137,
+  "y": 234,
+  "items": [
+   "bob-multi-layer-circuit-board"
+  ],
+  "rate": 9.45,
+  "src": "6:multi_layer_board",
+  "src_port": "out14",
+  "dst": "dist:bob-multi-layer-circuit-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 54,
+  "x": 25,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out0",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 55,
+  "x": 26,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out11",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 56,
+  "x": 29,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out12",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 57,
+  "x": 30,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out23",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 58,
+  "x": 33,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out24",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i4"
+ },
+ {
+  "net": 59,
+  "x": 34,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out35",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i5"
+ },
+ {
+  "net": 60,
+  "x": 37,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out36",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i6"
+ },
+ {
+  "net": 61,
+  "x": 38,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 11.7,
+  "src": "6:basic_circuit_board",
+  "src_port": "out47",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i7"
+ },
+ {
+  "net": 62,
+  "x": 40,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:basic_circuit_board",
+  "src_port": "out48",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i8"
+ },
+ {
+  "net": 63,
+  "x": 41,
+  "y": 208,
+  "items": [
+   "bob-basic-circuit-board"
+  ],
+  "rate": 7.8,
+  "src": "6:basic_circuit_board",
+  "src_port": "out59",
+  "dst": "dist:bob-basic-circuit-board",
+  "dst_port": "i9"
+ },
+ {
+  "net": 190,
+  "x": 152,
+  "y": 202,
+  "items": [
+   "bob-module-case"
+  ],
+  "rate": 0.7,
+  "src": "8:module_case",
+  "src_port": "out0",
+  "dst": "dist:bob-module-case",
+  "dst_port": "i0"
+ },
+ {
+  "net": 191,
+  "x": 153,
+  "y": 202,
+  "items": [
+   "bob-module-case"
+  ],
+  "rate": 0.35,
+  "src": "8:module_case",
+  "src_port": "out11",
+  "dst": "dist:bob-module-case",
+  "dst_port": "i1"
+ },
+ {
+  "net": 155,
+  "x": 108,
+  "y": 194,
+  "items": [
+   "bob-fibreglass-board"
+  ],
+  "rate": 16.8,
+  "src": "dist:bob-fibreglass-board",
+  "src_port": "o0",
+  "dst": "6:superior_board",
+  "dst_port": "in2"
+ },
+ {
+  "net": 156,
+  "x": 121,
+  "y": 194,
+  "items": [
+   "bob-fibreglass-board"
+  ],
+  "rate": 16.8,
+  "src": "dist:bob-fibreglass-board",
+  "src_port": "o1",
+  "dst": "6:superior_board",
+  "dst_port": "in15"
+ },
+ {
+  "net": 157,
+  "x": 129,
+  "y": 194,
+  "items": [
+   "bob-fibreglass-board"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-fibreglass-board",
+  "src_port": "o2",
+  "dst": "6:multi_layer_board",
+  "dst_port": "in2"
+ },
+ {
+  "net": 158,
+  "x": 142,
+  "y": 194,
+  "items": [
+   "bob-fibreglass-board"
+  ],
+  "rate": 9.45,
+  "src": "dist:bob-fibreglass-board",
+  "src_port": "o3",
+  "dst": "6:multi_layer_board",
+  "dst_port": "in15"
+ },
+ {
+  "net": 204,
+  "x": 69,
+  "y": 194,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 16.8,
+  "src": "dist:bob-phenolic-board",
+  "src_port": "o0",
+  "dst": "6:circuit_board",
+  "dst_port": "in2"
+ },
+ {
+  "net": 205,
+  "x": 82,
+  "y": 194,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 16.8,
+  "src": "dist:bob-phenolic-board",
+  "src_port": "o1",
+  "dst": "6:circuit_board",
+  "dst_port": "in15"
+ },
+ {
+  "net": 206,
+  "x": 87,
+  "y": 194,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 16.8,
+  "src": "dist:bob-phenolic-board",
+  "src_port": "o2",
+  "dst": "6:circuit_board",
+  "dst_port": "in20"
+ },
+ {
+  "net": 207,
+  "x": 100,
+  "y": 194,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 16.8,
+  "src": "dist:bob-phenolic-board",
+  "src_port": "o3",
+  "dst": "6:circuit_board",
+  "dst_port": "in33"
+ },
+ {
+  "net": 350,
+  "x": 10,
+  "y": 194,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 23.4,
+  "src": "dist:bob-wooden-board",
+  "src_port": "o0",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 351,
+  "x": 22,
+  "y": 194,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 23.4,
+  "src": "dist:bob-wooden-board",
+  "src_port": "o1",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in18"
+ },
+ {
+  "net": 352,
+  "x": 34,
+  "y": 194,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 23.4,
+  "src": "dist:bob-wooden-board",
+  "src_port": "o2",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in30"
+ },
+ {
+  "net": 353,
+  "x": 46,
+  "y": 194,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 23.4,
+  "src": "dist:bob-wooden-board",
+  "src_port": "o3",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in42"
+ },
+ {
+  "net": 354,
+  "x": 58,
+  "y": 194,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 15.6,
+  "src": "dist:bob-wooden-board",
+  "src_port": "o4",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in54"
+ },
+ {
+  "net": 375,
+  "x": 9,
+  "y": 194,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 70.2,
+  "src": "dist:copper-cable",
+  "src_port": "o0",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in5"
+ },
+ {
+  "net": 376,
+  "x": 21,
+  "y": 194,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 70.2,
+  "src": "dist:copper-cable",
+  "src_port": "o1",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in17"
+ },
+ {
+  "net": 377,
+  "x": 33,
+  "y": 194,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 70.2,
+  "src": "dist:copper-cable",
+  "src_port": "o2",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in29"
+ },
+ {
+  "net": 378,
+  "x": 45,
+  "y": 194,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 70.2,
+  "src": "dist:copper-cable",
+  "src_port": "o3",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in41"
+ },
+ {
+  "net": 379,
+  "x": 57,
+  "y": 194,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 46.8,
+  "src": "dist:copper-cable",
+  "src_port": "o4",
+  "dst": "6:basic_circuit_board",
+  "dst_port": "in53"
+ },
+ {
+  "net": 462,
+  "x": 153,
+  "y": 194,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 1.05,
+  "src": "dist:plastic-bar",
+  "src_port": "o21",
+  "dst": "8:module_case",
+  "dst_port": "in5"
+ },
+ {
+  "net": 166,
+  "x": 219,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out3",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i0"
+ },
+ {
+  "net": 167,
+  "x": 220,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out14",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i1"
+ },
+ {
+  "net": 168,
+  "x": 221,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out21",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i2"
+ },
+ {
+  "net": 169,
+  "x": 225,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out32",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i3"
+ },
+ {
+  "net": 170,
+  "x": 228,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out39",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i4"
+ },
+ {
+  "net": 171,
+  "x": 229,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out50",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i5"
+ },
+ {
+  "net": 172,
+  "x": 218,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 47.57,
+  "src": "5:integrated_electronics",
+  "src_port": "out57",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i6"
+ },
+ {
+  "net": 173,
+  "x": 230,
+  "y": 178,
+  "items": [
+   "bob-integrated-electronics"
+  ],
+  "rate": 43.6,
+  "src": "5:integrated_electronics",
+  "src_port": "out68",
+  "dst": "dist:bob-integrated-electronics",
+  "dst_port": "i7"
+ },
+ {
+  "net": 129,
+  "x": 138,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 57.1,
+  "src": "5:electronic_components",
+  "src_port": "out1",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i0"
+ },
+ {
+  "net": 130,
+  "x": 139,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 57.1,
+  "src": "5:electronic_components",
+  "src_port": "out12",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i1"
+ },
+ {
+  "net": 131,
+  "x": 140,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 57.1,
+  "src": "5:electronic_components",
+  "src_port": "out15",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i2"
+ },
+ {
+  "net": 132,
+  "x": 141,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 57.1,
+  "src": "5:electronic_components",
+  "src_port": "out26",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i3"
+ },
+ {
+  "net": 133,
+  "x": 142,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 57.1,
+  "src": "5:electronic_components",
+  "src_port": "out29",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i4"
+ },
+ {
+  "net": 134,
+  "x": 143,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 57.1,
+  "src": "5:electronic_components",
+  "src_port": "out40",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i5"
+ },
+ {
+  "net": 135,
+  "x": 144,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 51.4,
+  "src": "5:electronic_components",
+  "src_port": "out43",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i6"
+ },
+ {
+  "net": 136,
+  "x": 145,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 51.4,
+  "src": "5:electronic_components",
+  "src_port": "out54",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i7"
+ },
+ {
+  "net": 137,
+  "x": 146,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 51.4,
+  "src": "5:electronic_components",
+  "src_port": "out57",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i8"
+ },
+ {
+  "net": 138,
+  "x": 147,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 51.4,
+  "src": "5:electronic_components",
+  "src_port": "out68",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i9"
+ },
+ {
+  "net": 139,
+  "x": 148,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 51.4,
+  "src": "5:electronic_components",
+  "src_port": "out71",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i10"
+ },
+ {
+  "net": 140,
+  "x": 149,
+  "y": 166,
+  "items": [
+   "bob-electronic-components"
+  ],
+  "rate": 51.4,
+  "src": "5:electronic_components",
+  "src_port": "out82",
+  "dst": "dist:bob-electronic-components",
+  "dst_port": "i11"
+ },
+ {
+  "net": 208,
+  "x": 279,
+  "y": 161,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 19.6,
+  "src": "5:processing_electronics",
+  "src_port": "out3",
+  "dst": "dist:bob-processing-electronics",
+  "dst_port": "i0"
+ },
+ {
+  "net": 209,
+  "x": 281,
+  "y": 161,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 19.6,
+  "src": "5:processing_electronics",
+  "src_port": "out14",
+  "dst": "dist:bob-processing-electronics",
+  "dst_port": "i1"
+ },
+ {
+  "net": 210,
+  "x": 283,
+  "y": 161,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 19.6,
+  "src": "5:processing_electronics",
+  "src_port": "out21",
+  "dst": "dist:bob-processing-electronics",
+  "dst_port": "i2"
+ },
+ {
+  "net": 211,
+  "x": 284,
+  "y": 161,
+  "items": [
+   "bob-processing-electronics"
+  ],
+  "rate": 16.8,
+  "src": "5:processing_electronics",
+  "src_port": "out32",
+  "dst": "dist:bob-processing-electronics",
+  "dst_port": "i3"
+ },
+ {
+  "net": 78,
+  "x": 38,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out0",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i0"
+ },
+ {
+  "net": 79,
+  "x": 39,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out11",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i1"
+ },
+ {
+  "net": 80,
+  "x": 40,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out12",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i2"
+ },
+ {
+  "net": 81,
+  "x": 41,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out23",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i3"
+ },
+ {
+  "net": 82,
+  "x": 42,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out24",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i4"
+ },
+ {
+  "net": 83,
+  "x": 45,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out35",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i5"
+ },
+ {
+  "net": 84,
+  "x": 46,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out36",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i6"
+ },
+ {
+  "net": 85,
+  "x": 47,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out47",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i7"
+ },
+ {
+  "net": 86,
+  "x": 48,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out48",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i8"
+ },
+ {
+  "net": 87,
+  "x": 49,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out59",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i9"
+ },
+ {
+  "net": 88,
+  "x": 50,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out60",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i10"
+ },
+ {
+  "net": 89,
+  "x": 51,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out71",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i11"
+ },
+ {
+  "net": 90,
+  "x": 54,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out72",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i12"
+ },
+ {
+  "net": 91,
+  "x": 55,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out83",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i13"
+ },
+ {
+  "net": 92,
+  "x": 56,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out84",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i14"
+ },
+ {
+  "net": 93,
+  "x": 57,
+  "y": 158,
+  "items": [
+   "bob-basic-electronic-components"
+  ],
+  "rate": 59.59,
+  "src": "5:basic_components",
+  "src_port": "out95",
+  "dst": "dist:bob-basic-electronic-components",
+  "dst_port": "i15"
+ },
+ {
+  "net": 161,
+  "x": 274,
+  "y": 135,
+  "items": [
+   "bob-gilded-copper-cable"
+  ],
+  "rate": 39.2,
+  "src": "dist:bob-gilded-copper-cable",
+  "src_port": "o0",
+  "dst": "5:processing_electronics",
+  "dst_port": "in9"
+ },
+ {
+  "net": 162,
+  "x": 292,
+  "y": 135,
+  "items": [
+   "bob-gilded-copper-cable"
+  ],
+  "rate": 36.4,
+  "src": "dist:bob-gilded-copper-cable",
+  "src_port": "o1",
+  "dst": "5:processing_electronics",
+  "dst_port": "in27"
+ },
+ {
+  "net": 238,
+  "x": 267,
+  "y": 135,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.92,
+  "src": "dist:bob-silicon-nitride",
+  "src_port": "o0",
+  "dst": "5:processing_electronics",
+  "dst_port": "in2"
+ },
+ {
+  "net": 239,
+  "x": 280,
+  "y": 135,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.92,
+  "src": "dist:bob-silicon-nitride",
+  "src_port": "o1",
+  "dst": "5:processing_electronics",
+  "dst_port": "in15"
+ },
+ {
+  "net": 240,
+  "x": 285,
+  "y": 135,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.92,
+  "src": "dist:bob-silicon-nitride",
+  "src_port": "o2",
+  "dst": "5:processing_electronics",
+  "dst_port": "in20"
+ },
+ {
+  "net": 241,
+  "x": 298,
+  "y": 135,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.36,
+  "src": "dist:bob-silicon-nitride",
+  "src_port": "o3",
+  "dst": "5:processing_electronics",
+  "dst_port": "in33"
+ },
+ {
+  "net": 260,
+  "x": 110,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 45.68,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o0",
+  "dst": "5:electronic_components",
+  "dst_port": "in7"
+ },
+ {
+  "net": 261,
+  "x": 124,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 45.68,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o1",
+  "dst": "5:electronic_components",
+  "dst_port": "in21"
+ },
+ {
+  "net": 262,
+  "x": 138,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 45.68,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o2",
+  "dst": "5:electronic_components",
+  "dst_port": "in35"
+ },
+ {
+  "net": 263,
+  "x": 152,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 41.12,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o3",
+  "dst": "5:electronic_components",
+  "dst_port": "in49"
+ },
+ {
+  "net": 264,
+  "x": 166,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 41.12,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o4",
+  "dst": "5:electronic_components",
+  "dst_port": "in63"
+ },
+ {
+  "net": 265,
+  "x": 180,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 41.12,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o5",
+  "dst": "5:electronic_components",
+  "dst_port": "in77"
+ },
+ {
+  "net": 266,
+  "x": 199,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 69.77,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o6",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in9"
+ },
+ {
+  "net": 267,
+  "x": 217,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 69.77,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o7",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in27"
+ },
+ {
+  "net": 268,
+  "x": 235,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 69.77,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o8",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in45"
+ },
+ {
+  "net": 269,
+  "x": 253,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 72.94,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o9",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in63"
+ },
+ {
+  "net": 270,
+  "x": 273,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 47.04,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o10",
+  "dst": "5:processing_electronics",
+  "dst_port": "in8"
+ },
+ {
+  "net": 271,
+  "x": 291,
+  "y": 135,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 43.68,
+  "src": "dist:bob-silicon-wafer",
+  "src_port": "o11",
+  "dst": "5:processing_electronics",
+  "dst_port": "in26"
+ },
+ {
+  "net": 328,
+  "x": 9,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o0",
+  "dst": "5:basic_components",
+  "dst_port": "in5"
+ },
+ {
+  "net": 329,
+  "x": 21,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o1",
+  "dst": "5:basic_components",
+  "dst_port": "in17"
+ },
+ {
+  "net": 330,
+  "x": 33,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o2",
+  "dst": "5:basic_components",
+  "dst_port": "in29"
+ },
+ {
+  "net": 331,
+  "x": 45,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o3",
+  "dst": "5:basic_components",
+  "dst_port": "in41"
+ },
+ {
+  "net": 332,
+  "x": 57,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o4",
+  "dst": "5:basic_components",
+  "dst_port": "in53"
+ },
+ {
+  "net": 333,
+  "x": 69,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o5",
+  "dst": "5:basic_components",
+  "dst_port": "in65"
+ },
+ {
+  "net": 334,
+  "x": 81,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o6",
+  "dst": "5:basic_components",
+  "dst_port": "in77"
+ },
+ {
+  "net": 335,
+  "x": 93,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 23.84,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o7",
+  "dst": "5:basic_components",
+  "dst_port": "in89"
+ },
+ {
+  "net": 336,
+  "x": 109,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 68.53,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o8",
+  "dst": "5:electronic_components",
+  "dst_port": "in6"
+ },
+ {
+  "net": 337,
+  "x": 123,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 68.53,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o9",
+  "dst": "5:electronic_components",
+  "dst_port": "in20"
+ },
+ {
+  "net": 338,
+  "x": 137,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 68.53,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o10",
+  "dst": "5:electronic_components",
+  "dst_port": "in34"
+ },
+ {
+  "net": 339,
+  "x": 151,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 61.67,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o11",
+  "dst": "5:electronic_components",
+  "dst_port": "in48"
+ },
+ {
+  "net": 340,
+  "x": 165,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 61.67,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o12",
+  "dst": "5:electronic_components",
+  "dst_port": "in62"
+ },
+ {
+  "net": 341,
+  "x": 179,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 61.67,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o13",
+  "dst": "5:electronic_components",
+  "dst_port": "in76"
+ },
+ {
+  "net": 342,
+  "x": 198,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 69.77,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o14",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in8"
+ },
+ {
+  "net": 343,
+  "x": 216,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 69.77,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o15",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in26"
+ },
+ {
+  "net": 344,
+  "x": 234,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 69.77,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o16",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in44"
+ },
+ {
+  "net": 345,
+  "x": 252,
+  "y": 135,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 72.94,
+  "src": "dist:bob-tinned-copper-cable",
+  "src_port": "o17",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in62"
+ },
+ {
+  "net": 359,
+  "x": 10,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o0",
+  "dst": "5:basic_components",
+  "dst_port": "in6"
+ },
+ {
+  "net": 360,
+  "x": 22,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o1",
+  "dst": "5:basic_components",
+  "dst_port": "in18"
+ },
+ {
+  "net": 361,
+  "x": 34,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o2",
+  "dst": "5:basic_components",
+  "dst_port": "in30"
+ },
+ {
+  "net": 362,
+  "x": 46,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o3",
+  "dst": "5:basic_components",
+  "dst_port": "in42"
+ },
+ {
+  "net": 363,
+  "x": 58,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o4",
+  "dst": "5:basic_components",
+  "dst_port": "in54"
+ },
+ {
+  "net": 364,
+  "x": 70,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o5",
+  "dst": "5:basic_components",
+  "dst_port": "in66"
+ },
+ {
+  "net": 365,
+  "x": 82,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o6",
+  "dst": "5:basic_components",
+  "dst_port": "in78"
+ },
+ {
+  "net": 366,
+  "x": 94,
+  "y": 135,
+  "items": [
+   "carbon"
+  ],
+  "rate": 11.92,
+  "src": "dist:carbon",
+  "src_port": "o7",
+  "dst": "5:basic_components",
+  "dst_port": "in90"
+ },
+ {
+  "net": 441,
+  "x": 103,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 11.42,
+  "src": "dist:plastic-bar",
+  "src_port": "o0",
+  "dst": "5:electronic_components",
+  "dst_port": "in0"
+ },
+ {
+  "net": 442,
+  "x": 116,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 11.42,
+  "src": "dist:plastic-bar",
+  "src_port": "o1",
+  "dst": "5:electronic_components",
+  "dst_port": "in13"
+ },
+ {
+  "net": 443,
+  "x": 117,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 11.42,
+  "src": "dist:plastic-bar",
+  "src_port": "o2",
+  "dst": "5:electronic_components",
+  "dst_port": "in14"
+ },
+ {
+  "net": 444,
+  "x": 130,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 11.42,
+  "src": "dist:plastic-bar",
+  "src_port": "o3",
+  "dst": "5:electronic_components",
+  "dst_port": "in27"
+ },
+ {
+  "net": 445,
+  "x": 131,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 11.42,
+  "src": "dist:plastic-bar",
+  "src_port": "o4",
+  "dst": "5:electronic_components",
+  "dst_port": "in28"
+ },
+ {
+  "net": 446,
+  "x": 144,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 11.42,
+  "src": "dist:plastic-bar",
+  "src_port": "o5",
+  "dst": "5:electronic_components",
+  "dst_port": "in41"
+ },
+ {
+  "net": 447,
+  "x": 145,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 10.28,
+  "src": "dist:plastic-bar",
+  "src_port": "o6",
+  "dst": "5:electronic_components",
+  "dst_port": "in42"
+ },
+ {
+  "net": 448,
+  "x": 158,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 10.28,
+  "src": "dist:plastic-bar",
+  "src_port": "o7",
+  "dst": "5:electronic_components",
+  "dst_port": "in55"
+ },
+ {
+  "net": 449,
+  "x": 159,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 10.28,
+  "src": "dist:plastic-bar",
+  "src_port": "o8",
+  "dst": "5:electronic_components",
+  "dst_port": "in56"
+ },
+ {
+  "net": 450,
+  "x": 172,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 10.28,
+  "src": "dist:plastic-bar",
+  "src_port": "o9",
+  "dst": "5:electronic_components",
+  "dst_port": "in69"
+ },
+ {
+  "net": 451,
+  "x": 173,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 10.28,
+  "src": "dist:plastic-bar",
+  "src_port": "o10",
+  "dst": "5:electronic_components",
+  "dst_port": "in70"
+ },
+ {
+  "net": 452,
+  "x": 186,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 10.28,
+  "src": "dist:plastic-bar",
+  "src_port": "o11",
+  "dst": "5:electronic_components",
+  "dst_port": "in83"
+ },
+ {
+  "net": 453,
+  "x": 192,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o12",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in2"
+ },
+ {
+  "net": 454,
+  "x": 205,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o13",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in15"
+ },
+ {
+  "net": 455,
+  "x": 210,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o14",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in20"
+ },
+ {
+  "net": 456,
+  "x": 223,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o15",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in33"
+ },
+ {
+  "net": 457,
+  "x": 228,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o16",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in38"
+ },
+ {
+  "net": 458,
+  "x": 241,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o17",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in51"
+ },
+ {
+  "net": 459,
+  "x": 246,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 9.51,
+  "src": "dist:plastic-bar",
+  "src_port": "o18",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in56"
+ },
+ {
+  "net": 460,
+  "x": 259,
+  "y": 135,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 8.72,
+  "src": "dist:plastic-bar",
+  "src_port": "o19",
+  "dst": "5:integrated_electronics",
+  "dst_port": "in69"
+ },
+ {
+  "net": 272,
+  "x": 107,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 38.17,
+  "src": "2:solder_slice",
+  "src_port": "out0",
+  "dst": "dist:bob-solder",
+  "dst_port": "i0"
+ },
+ {
+  "net": 273,
+  "x": 109,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 38.17,
+  "src": "2:solder_slice",
+  "src_port": "out15",
+  "dst": "dist:bob-solder",
+  "dst_port": "i1"
+ },
+ {
+  "net": 274,
+  "x": 112,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 38.17,
+  "src": "2:solder_slice",
+  "src_port": "out16",
+  "dst": "dist:bob-solder",
+  "dst_port": "i2"
+ },
+ {
+  "net": 275,
+  "x": 115,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 38.17,
+  "src": "2:solder_slice",
+  "src_port": "out31",
+  "dst": "dist:bob-solder",
+  "dst_port": "i3"
+ },
+ {
+  "net": 276,
+  "x": 120,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 38.17,
+  "src": "2:solder_slice",
+  "src_port": "out32",
+  "dst": "dist:bob-solder",
+  "dst_port": "i4"
+ },
+ {
+  "net": 277,
+  "x": 122,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 38.17,
+  "src": "2:solder_slice",
+  "src_port": "out47",
+  "dst": "dist:bob-solder",
+  "dst_port": "i5"
+ },
+ {
+  "net": 278,
+  "x": 125,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 47.71,
+  "src": "2:solder_slice",
+  "src_port": "out48",
+  "dst": "dist:bob-solder",
+  "dst_port": "i6"
+ },
+ {
+  "net": 279,
+  "x": 128,
+  "y": 117,
+  "items": [
+   "bob-solder"
+  ],
+  "rate": 47.71,
+  "src": "2:solder_slice",
+  "src_port": "out63",
+  "dst": "dist:bob-solder",
+  "dst_port": "i7"
+ },
+ {
+  "net": 310,
+  "x": 28,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out-3",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i0"
+ },
+ {
+  "net": 311,
+  "x": 29,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out-2",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i1"
+ },
+ {
+  "net": 312,
+  "x": 30,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out6",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i2"
+ },
+ {
+  "net": 313,
+  "x": 34,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out7",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i3"
+ },
+ {
+  "net": 314,
+  "x": 35,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out15",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i4"
+ },
+ {
+  "net": 315,
+  "x": 36,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out16",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i5"
+ },
+ {
+  "net": 316,
+  "x": 37,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out24",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i6"
+ },
+ {
+  "net": 317,
+  "x": 38,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out25",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i7"
+ },
+ {
+  "net": 318,
+  "x": 39,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out33",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i8"
+ },
+ {
+  "net": 319,
+  "x": 40,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out34",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i9"
+ },
+ {
+  "net": 320,
+  "x": 41,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out42",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i10"
+ },
+ {
+  "net": 321,
+  "x": 42,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out43",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i11"
+ },
+ {
+  "net": 322,
+  "x": 43,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out51",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i12"
+ },
+ {
+  "net": 323,
+  "x": 44,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out52",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i13"
+ },
+ {
+  "net": 324,
+  "x": 46,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out60",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i14"
+ },
+ {
+  "net": 325,
+  "x": 48,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out61",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i15"
+ },
+ {
+  "net": 326,
+  "x": 50,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out69",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i16"
+ },
+ {
+  "net": 327,
+  "x": 52,
+  "y": 114,
+  "items": [
+   "bob-tinned-copper-cable"
+  ],
+  "rate": 47.97,
+  "src": "1a:cable_slice_slice",
+  "src_port": "out70",
+  "dst": "dist:bob-tinned-copper-cable",
+  "dst_port": "i17"
+ },
+ {
+  "net": 200,
+  "x": 189,
+  "y": 81,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 22.4,
+  "src": "6:phenolic_board",
+  "src_port": "out0",
+  "dst": "dist:bob-phenolic-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 201,
+  "x": 190,
+  "y": 81,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 22.4,
+  "src": "6:phenolic_board",
+  "src_port": "out11",
+  "dst": "dist:bob-phenolic-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 202,
+  "x": 192,
+  "y": 81,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 11.2,
+  "src": "6:phenolic_board",
+  "src_port": "out12",
+  "dst": "dist:bob-phenolic-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 203,
+  "x": 193,
+  "y": 81,
+  "items": [
+   "bob-phenolic-board"
+  ],
+  "rate": 11.2,
+  "src": "6:phenolic_board",
+  "src_port": "out23",
+  "dst": "dist:bob-phenolic-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 346,
+  "x": 162,
+  "y": 81,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 31.2,
+  "src": "6:wooden_board",
+  "src_port": "out0",
+  "dst": "dist:bob-wooden-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 347,
+  "x": 163,
+  "y": 81,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 31.2,
+  "src": "6:wooden_board",
+  "src_port": "out10",
+  "dst": "dist:bob-wooden-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 348,
+  "x": 164,
+  "y": 81,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 31.2,
+  "src": "6:wooden_board",
+  "src_port": "out11",
+  "dst": "dist:bob-wooden-board",
+  "dst_port": "i2"
+ },
+ {
+  "net": 349,
+  "x": 167,
+  "y": 81,
+  "items": [
+   "bob-wooden-board"
+  ],
+  "rate": 15.6,
+  "src": "6:wooden_board",
+  "src_port": "out21",
+  "dst": "dist:bob-wooden-board",
+  "dst_port": "i3"
+ },
+ {
+  "net": 153,
+  "x": 211,
+  "y": 80,
+  "items": [
+   "bob-fibreglass-board"
+  ],
+  "rate": 26.25,
+  "src": "6:fibreglass_board",
+  "src_port": "out0",
+  "dst": "dist:bob-fibreglass-board",
+  "dst_port": "i0"
+ },
+ {
+  "net": 154,
+  "x": 212,
+  "y": 80,
+  "items": [
+   "bob-fibreglass-board"
+  ],
+  "rate": 26.25,
+  "src": "6:fibreglass_board",
+  "src_port": "out11",
+  "dst": "dist:bob-fibreglass-board",
+  "dst_port": "i1"
+ },
+ {
+  "net": 0,
+  "x": 95,
+  "y": 72,
+  "items": [
+   "copper-plate",
+   "bob-silver-plate"
+  ],
+  "rate": {
+   "copper-plate": 5.618,
+   "bob-silver-plate": 5.618
+  },
+  "src": "pack1@2:solder_slice:8",
+  "src_port": "O",
+  "dst": "2:solder_slice",
+  "dst_port": "in8"
+ },
+ {
+  "net": 1,
+  "x": 111,
+  "y": 72,
+  "items": [
+   "copper-plate",
+   "bob-silver-plate"
+  ],
+  "rate": {
+   "copper-plate": 5.618,
+   "bob-silver-plate": 5.618
+  },
+  "src": "pack1@2:solder_slice:24",
+  "src_port": "O",
+  "dst": "2:solder_slice",
+  "dst_port": "in24"
+ },
+ {
+  "net": 2,
+  "x": 127,
+  "y": 72,
+  "items": [
+   "copper-plate",
+   "bob-silver-plate"
+  ],
+  "rate": {
+   "copper-plate": 5.618,
+   "bob-silver-plate": 5.618
+  },
+  "src": "pack1@2:solder_slice:40",
+  "src_port": "O",
+  "dst": "2:solder_slice",
+  "dst_port": "in40"
+ },
+ {
+  "net": 3,
+  "x": 143,
+  "y": 72,
+  "items": [
+   "copper-plate",
+   "bob-silver-plate"
+  ],
+  "rate": {
+   "copper-plate": 6.742,
+   "bob-silver-plate": 6.742
+  },
+  "src": "pack2@2:solder_slice:56",
+  "src_port": "O",
+  "dst": "2:solder_slice",
+  "dst_port": "in56"
+ },
+ {
+  "net": 165,
+  "x": 212,
+  "y": 72,
+  "items": [
+   "bob-glass"
+  ],
+  "rate": 26.25,
+  "src": "dist:bob-glass",
+  "src_port": "o0",
+  "dst": "6:fibreglass_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 224,
+  "x": 88,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 7.63,
+  "src": "dist:bob-resin",
+  "src_port": "o0",
+  "dst": "2:solder_slice",
+  "dst_port": "in1"
+ },
+ {
+  "net": 225,
+  "x": 101,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 7.63,
+  "src": "dist:bob-resin",
+  "src_port": "o1",
+  "dst": "2:solder_slice",
+  "dst_port": "in14"
+ },
+ {
+  "net": 226,
+  "x": 104,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 7.63,
+  "src": "dist:bob-resin",
+  "src_port": "o2",
+  "dst": "2:solder_slice",
+  "dst_port": "in17"
+ },
+ {
+  "net": 227,
+  "x": 117,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 7.63,
+  "src": "dist:bob-resin",
+  "src_port": "o3",
+  "dst": "2:solder_slice",
+  "dst_port": "in30"
+ },
+ {
+  "net": 228,
+  "x": 120,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 7.63,
+  "src": "dist:bob-resin",
+  "src_port": "o4",
+  "dst": "2:solder_slice",
+  "dst_port": "in33"
+ },
+ {
+  "net": 229,
+  "x": 133,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 7.63,
+  "src": "dist:bob-resin",
+  "src_port": "o5",
+  "dst": "2:solder_slice",
+  "dst_port": "in46"
+ },
+ {
+  "net": 230,
+  "x": 136,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 9.54,
+  "src": "dist:bob-resin",
+  "src_port": "o6",
+  "dst": "2:solder_slice",
+  "dst_port": "in49"
+ },
+ {
+  "net": 231,
+  "x": 149,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 9.54,
+  "src": "dist:bob-resin",
+  "src_port": "o7",
+  "dst": "2:solder_slice",
+  "dst_port": "in62"
+ },
+ {
+  "net": 232,
+  "x": 185,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 22.4,
+  "src": "dist:bob-resin",
+  "src_port": "o8",
+  "dst": "6:phenolic_board",
+  "dst_port": "in6"
+ },
+ {
+  "net": 233,
+  "x": 197,
+  "y": 72,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 11.2,
+  "src": "dist:bob-resin",
+  "src_port": "o9",
+  "dst": "6:phenolic_board",
+  "dst_port": "in18"
+ },
+ {
+  "net": 461,
+  "x": 211,
+  "y": 72,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 26.25,
+  "src": "dist:plastic-bar",
+  "src_port": "o20",
+  "dst": "6:fibreglass_board",
+  "dst_port": "in5"
+ },
+ {
+  "net": 474,
+  "x": 159,
+  "y": 72,
+  "items": [
+   "wood"
+  ],
+  "rate": 31.2,
+  "src": "dist:wood",
+  "src_port": "o2",
+  "dst": "6:wooden_board",
+  "dst_port": "in5"
+ },
+ {
+  "net": 475,
+  "x": 170,
+  "y": 72,
+  "items": [
+   "wood"
+  ],
+  "rate": 23.4,
+  "src": "dist:wood",
+  "src_port": "o3",
+  "dst": "6:wooden_board",
+  "dst_port": "in16"
+ },
+ {
+  "net": 476,
+  "x": 184,
+  "y": 72,
+  "items": [
+   "wood"
+  ],
+  "rate": 22.4,
+  "src": "dist:wood",
+  "src_port": "o4",
+  "dst": "6:phenolic_board",
+  "dst_port": "in5"
+ },
+ {
+  "net": 477,
+  "x": 196,
+  "y": 72,
+  "items": [
+   "wood"
+  ],
+  "rate": 11.2,
+  "src": "dist:wood",
+  "src_port": "o5",
+  "dst": "6:phenolic_board",
+  "dst_port": "in17"
+ },
+ {
+  "net": 248,
+  "x": 52,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 55.56,
+  "src": "3:wafer_slice",
+  "src_port": "out0",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i0"
+ },
+ {
+  "net": 249,
+  "x": 53,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 55.56,
+  "src": "3:wafer_slice",
+  "src_port": "out12",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i1"
+ },
+ {
+  "net": 250,
+  "x": 54,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 55.56,
+  "src": "3:wafer_slice",
+  "src_port": "out13",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i2"
+ },
+ {
+  "net": 251,
+  "x": 55,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 55.56,
+  "src": "3:wafer_slice",
+  "src_port": "out25",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i3"
+ },
+ {
+  "net": 252,
+  "x": 56,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 55.56,
+  "src": "3:wafer_slice",
+  "src_port": "out26",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i4"
+ },
+ {
+  "net": 253,
+  "x": 57,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 55.56,
+  "src": "3:wafer_slice",
+  "src_port": "out38",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i5"
+ },
+ {
+  "net": 254,
+  "x": 59,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 50.0,
+  "src": "3:wafer_slice",
+  "src_port": "out39",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i6"
+ },
+ {
+  "net": 255,
+  "x": 61,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 50.0,
+  "src": "3:wafer_slice",
+  "src_port": "out51",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i7"
+ },
+ {
+  "net": 256,
+  "x": 62,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 50.0,
+  "src": "3:wafer_slice",
+  "src_port": "out52",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i8"
+ },
+ {
+  "net": 257,
+  "x": 63,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 50.0,
+  "src": "3:wafer_slice",
+  "src_port": "out64",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i9"
+ },
+ {
+  "net": 258,
+  "x": 64,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 50.0,
+  "src": "3:wafer_slice",
+  "src_port": "out65",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i10"
+ },
+ {
+  "net": 259,
+  "x": 65,
+  "y": 45,
+  "items": [
+   "bob-silicon-wafer"
+  ],
+  "rate": 50.0,
+  "src": "3:wafer_slice",
+  "src_port": "out77",
+  "dst": "dist:bob-silicon-wafer",
+  "dst_port": "i11"
+ },
+ {
+  "net": 435,
+  "x": 215,
+  "y": 42,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 40.25,
+  "src": "4:slice4",
+  "src_port": "out52",
+  "dst": "dist:plastic-bar",
+  "dst_port": "i0"
+ },
+ {
+  "net": 436,
+  "x": 219,
+  "y": 42,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 40.25,
+  "src": "4:slice4",
+  "src_port": "out67",
+  "dst": "dist:plastic-bar",
+  "dst_port": "i1"
+ },
+ {
+  "net": 437,
+  "x": 222,
+  "y": 42,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 40.25,
+  "src": "4:slice4",
+  "src_port": "out68",
+  "dst": "dist:plastic-bar",
+  "dst_port": "i2"
+ },
+ {
+  "net": 438,
+  "x": 226,
+  "y": 42,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 40.25,
+  "src": "4:slice4",
+  "src_port": "out83",
+  "dst": "dist:plastic-bar",
+  "dst_port": "i3"
+ },
+ {
+  "net": 439,
+  "x": 230,
+  "y": 42,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 33.54,
+  "src": "4:slice4",
+  "src_port": "out84",
+  "dst": "dist:plastic-bar",
+  "dst_port": "i4"
+ },
+ {
+  "net": 440,
+  "x": 235,
+  "y": 42,
+  "items": [
+   "plastic-bar"
+  ],
+  "rate": 33.54,
+  "src": "4:slice4",
+  "src_port": "out99",
+  "dst": "dist:plastic-bar",
+  "dst_port": "i5"
+ },
+ {
+  "net": 220,
+  "x": 185,
+  "y": 41,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 27.17,
+  "src": "4:slice4",
+  "src_port": "out0",
+  "dst": "dist:bob-resin",
+  "dst_port": "i0"
+ },
+ {
+  "net": 221,
+  "x": 186,
+  "y": 41,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 23.77,
+  "src": "4:slice4",
+  "src_port": "out12",
+  "dst": "dist:bob-resin",
+  "dst_port": "i1"
+ },
+ {
+  "net": 222,
+  "x": 191,
+  "y": 41,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 23.77,
+  "src": "4:slice4",
+  "src_port": "out13",
+  "dst": "dist:bob-resin",
+  "dst_port": "i2"
+ },
+ {
+  "net": 223,
+  "x": 195,
+  "y": 41,
+  "items": [
+   "bob-resin"
+  ],
+  "rate": 23.77,
+  "src": "4:slice4",
+  "src_port": "out25",
+  "dst": "dist:bob-resin",
+  "dst_port": "i3"
+ },
+ {
+  "net": 234,
+  "x": 199,
+  "y": 41,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 4.17,
+  "src": "4:slice4",
+  "src_port": "out117",
+  "dst": "dist:bob-silicon-nitride",
+  "dst_port": "i0"
+ },
+ {
+  "net": 235,
+  "x": 200,
+  "y": 41,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.65,
+  "src": "4:slice4",
+  "src_port": "out129",
+  "dst": "dist:bob-silicon-nitride",
+  "dst_port": "i1"
+ },
+ {
+  "net": 236,
+  "x": 201,
+  "y": 41,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.65,
+  "src": "4:slice4",
+  "src_port": "out130",
+  "dst": "dist:bob-silicon-nitride",
+  "dst_port": "i2"
+ },
+ {
+  "net": 237,
+  "x": 203,
+  "y": 41,
+  "items": [
+   "bob-silicon-nitride"
+  ],
+  "rate": 3.65,
+  "src": "4:slice4",
+  "src_port": "out142",
+  "dst": "dist:bob-silicon-nitride",
+  "dst_port": "i3"
+ },
+ {
+  "net": 355,
+  "x": 206,
+  "y": 41,
+  "items": [
+   "carbon"
+  ],
+  "rate": 23.84,
+  "src": "4:slice4",
+  "src_port": "out145",
+  "dst": "dist:carbon",
+  "dst_port": "i0"
+ },
+ {
+  "net": 356,
+  "x": 208,
+  "y": 41,
+  "items": [
+   "carbon"
+  ],
+  "rate": 23.84,
+  "src": "4:slice4",
+  "src_port": "out157",
+  "dst": "dist:carbon",
+  "dst_port": "i1"
+ },
+ {
+  "net": 357,
+  "x": 210,
+  "y": 41,
+  "items": [
+   "carbon"
+  ],
+  "rate": 23.84,
+  "src": "4:slice4",
+  "src_port": "out158",
+  "dst": "dist:carbon",
+  "dst_port": "i2"
+ },
+ {
+  "net": 358,
+  "x": 212,
+  "y": 41,
+  "items": [
+   "carbon"
+  ],
+  "rate": 23.84,
+  "src": "4:slice4",
+  "src_port": "out170",
+  "dst": "dist:carbon",
+  "dst_port": "i3"
+ },
+ {
+  "net": 468,
+  "x": 239,
+  "y": 41,
+  "items": [
+   "wood"
+  ],
+  "rate": 48.4,
+  "src": "4:slice4",
+  "src_port": "out28",
+  "dst": "dist:wood",
+  "dst_port": "i0"
+ },
+ {
+  "net": 469,
+  "x": 240,
+  "y": 41,
+  "items": [
+   "wood"
+  ],
+  "rate": 48.4,
+  "src": "4:slice4",
+  "src_port": "out38",
+  "dst": "dist:wood",
+  "dst_port": "i1"
+ },
+ {
+  "net": 470,
+  "x": 242,
+  "y": 41,
+  "items": [
+   "wood"
+  ],
+  "rate": 48.4,
+  "src": "4:slice4",
+  "src_port": "out39",
+  "dst": "dist:wood",
+  "dst_port": "i2"
+ },
+ {
+  "net": 471,
+  "x": 243,
+  "y": 41,
+  "items": [
+   "wood"
+  ],
+  "rate": 41.49,
+  "src": "4:slice4",
+  "src_port": "out49",
+  "dst": "dist:wood",
+  "dst_port": "i3"
+ },
+ {
+  "net": 163,
+  "x": 181,
+  "y": 40,
+  "items": [
+   "bob-glass"
+  ],
+  "rate": 13.75,
+  "src": "4:slice4",
+  "src_port": "out102",
+  "dst": "dist:bob-glass",
+  "dst_port": "i0"
+ },
+ {
+  "net": 164,
+  "x": 182,
+  "y": 40,
+  "items": [
+   "bob-glass"
+  ],
+  "rate": 12.5,
+  "src": "4:slice4",
+  "src_port": "out114",
+  "dst": "dist:bob-glass",
+  "dst_port": "i1"
+ },
+ {
+  "net": 242,
+  "x": 48,
+  "y": 40,
+  "items": [
+   "bob-silicon-powder"
+  ],
+  "rate": 7.56,
+  "src": "3:wafer_slice",
+  "src_port": "out78",
+  "dst": "dist:bob-silicon-powder",
+  "dst_port": "i0"
+ },
+ {
+  "net": 243,
+  "x": 50,
+  "y": 40,
+  "items": [
+   "bob-silicon-powder"
+  ],
+  "rate": 7.56,
+  "src": "3:wafer_slice",
+  "src_port": "out90",
+  "dst": "dist:bob-silicon-powder",
+  "dst_port": "i1"
+ },
+ {
+  "net": 367,
+  "x": 303,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out10",
+  "dst": "dist:copper-cable",
+  "dst_port": "i0"
+ },
+ {
+  "net": 368,
+  "x": 304,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out20",
+  "dst": "dist:copper-cable",
+  "dst_port": "i1"
+ },
+ {
+  "net": 369,
+  "x": 305,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out21",
+  "dst": "dist:copper-cable",
+  "dst_port": "i2"
+ },
+ {
+  "net": 370,
+  "x": 306,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out31",
+  "dst": "dist:copper-cable",
+  "dst_port": "i3"
+ },
+ {
+  "net": 371,
+  "x": 307,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out32",
+  "dst": "dist:copper-cable",
+  "dst_port": "i4"
+ },
+ {
+  "net": 372,
+  "x": 308,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out42",
+  "dst": "dist:copper-cable",
+  "dst_port": "i5"
+ },
+ {
+  "net": 373,
+  "x": 309,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 63.69,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out43",
+  "dst": "dist:copper-cable",
+  "dst_port": "i6"
+ },
+ {
+  "net": 374,
+  "x": 310,
+  "y": 37,
+  "items": [
+   "copper-cable"
+  ],
+  "rate": 15.92,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out54",
+  "dst": "dist:copper-cable",
+  "dst_port": "i7"
+ },
+ {
+  "net": 159,
+  "x": 299,
+  "y": 34,
+  "items": [
+   "bob-gilded-copper-cable"
+  ],
+  "rate": 37.8,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out-3",
+  "dst": "dist:bob-gilded-copper-cable",
+  "dst_port": "i0"
+ },
+ {
+  "net": 160,
+  "x": 301,
+  "y": 34,
+  "items": [
+   "bob-gilded-copper-cable"
+  ],
+  "rate": 37.8,
+  "src": "1b:cable_slice_1b",
+  "src_port": "out-2",
+  "dst": "dist:bob-gilded-copper-cable",
+  "dst_port": "i1"
+ },
+ {
+  "net": 244,
+  "x": 216,
+  "y": 12,
+  "items": [
+   "bob-silicon-powder"
+  ],
+  "rate": 4.17,
+  "src": "dist:bob-silicon-powder",
+  "src_port": "o0",
+  "dst": "4:slice4",
+  "dst_port": "in118"
+ },
+ {
+  "net": 245,
+  "x": 226,
+  "y": 12,
+  "items": [
+   "bob-silicon-powder"
+  ],
+  "rate": 3.65,
+  "src": "dist:bob-silicon-powder",
+  "src_port": "o1",
+  "dst": "4:slice4",
+  "dst_port": "in128"
+ },
+ {
+  "net": 246,
+  "x": 229,
+  "y": 12,
+  "items": [
+   "bob-silicon-powder"
+  ],
+  "rate": 3.65,
+  "src": "dist:bob-silicon-powder",
+  "src_port": "o2",
+  "dst": "4:slice4",
+  "dst_port": "in131"
+ },
+ {
+  "net": 247,
+  "x": 239,
+  "y": 12,
+  "items": [
+   "bob-silicon-powder"
+  ],
+  "rate": 3.65,
+  "src": "dist:bob-silicon-powder",
+  "src_port": "o3",
+  "dst": "4:slice4",
+  "dst_port": "in141"
+ },
+ {
+  "net": 472,
+  "x": 104,
+  "y": 12,
+  "items": [
+   "wood"
+  ],
+  "rate": 50.94,
+  "src": "dist:wood",
+  "src_port": "o0",
+  "dst": "4:slice4",
+  "dst_port": "in6"
+ },
+ {
+  "net": 473,
+  "x": 117,
+  "y": 12,
+  "items": [
+   "wood"
+  ],
+  "rate": 47.55,
+  "src": "dist:wood",
+  "src_port": "o1",
+  "dst": "4:slice4",
+  "dst_port": "in19"
+ }
+]

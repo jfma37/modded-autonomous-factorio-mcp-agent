@@ -1,0 +1,84 @@
+{
+ "started": "2026-12-17 21:40:26",
+ "blueprint": "v2/assembly/final.txt as committed (ba93cfc, main b72e9e0, md5 7e207dc49b29b94ca89c27db4f210a03)",
+ "backup": "factorio-testworld-v2-before-run-balancers + backup-2026-12-17-before-run-balancers.zip",
+ "before": {
+  "nauvis": {}
+ },
+ "tick_start": 6779485,
+ "clear": {
+  "left": {},
+  "failed": {}
+ },
+ "after_chunkgen": {
+  "left": {},
+  "failed": {}
+ },
+ "water_tiles_replaced": 60,
+ "ground": {
+  "tiles": {
+   "lab-dark-1": 119880,
+   "lab-dark-2": 119820
+  },
+  "water": 0,
+  "cliffs": 0,
+  "resources": 0,
+  "entities": 0
+ },
+ "build_attempts": [
+  {
+   "position": [
+    133.0,
+    198.5
+   ],
+   "ghosts": 52397,
+   "shift": [
+    0,
+    0.0
+   ]
+  }
+ ],
+ "import": {
+  "method": "build_blueprint(forced, raise_built) + revive(raise_revive)",
+  "position": [
+   133.0,
+   198.5
+  ],
+  "shift": [
+   0,
+   0
+  ],
+  "ghosts": 52397,
+  "revived": 52397,
+  "failed": []
+ },
+ "after": {
+  "nauvis": {
+   "bob-substation-4": 150,
+   "pipe": 3500,
+   "bob-steam-turbine-3": 90,
+   "pipe-to-ground": 750,
+   "bob-boiler-5": 90,
+   "infinity-pipe": 33,
+   "fast-inserter": 2603,
+   "bob-ultimate-transport-belt": 38815,
+   "bob-ultimate-underground-belt": 2432,
+   "ee-infinity-loader-chest": 70,
+   "ee-infinity-loader": 70,
+   "assembler-lamp": 1306,
+   "bob-assembling-machine-6": 165,
+   "bob-medium-electric-pole-4": 349,
+   "bob-electronics-machine-3": 964,
+   "bob-express-inserter": 223,
+   "long-bob-express-inserter": 108,
+   "bob-ultimate-splitter": 302,
+   "long-fast-inserter": 1540,
+   "bob-electric-chemical-mixing-furnace-2": 116,
+   "bob-copper-tungsten-pipe-to-ground": 32,
+   "mdrn-ultimate-loader": 2,
+   "void-chest": 2,
+   "bob-chemical-plant-4": 61
+  }
+ },
+ "tick_end": 6779485
+}

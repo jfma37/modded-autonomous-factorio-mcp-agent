@@ -1,0 +1,31 @@
+clear: {"left": {}, "failed": {}}
+ground: {'tiles': {'lab-dark-1': 119880, 'lab-dark-2': 119820}, 'water': 0, 'cliffs': 0, 'resources': 0, 'entities': 0}
+build at [133.0, 198.5] {'code': 0, 'ghosts': 52397, 'min_x': -72, 'min_y': 0.5} shift [0, 0.0]
+revived 2000 failed 0
+revived 4000 failed 0
+revived 6000 failed 0
+revived 8000 failed 0
+revived 10000 failed 0
+revived 12000 failed 0
+revived 14000 failed 0
+revived 16000 failed 0
+revived 18000 failed 0
+revived 20000 failed 0
+revived 22000 failed 0
+revived 24000 failed 0
+revived 26000 failed 0
+revived 28000 failed 0
+revived 30000 failed 0
+revived 32000 failed 0
+revived 34000 failed 0
+revived 36000 failed 0
+revived 38000 failed 0
+revived 40000 failed 0
+revived 42000 failed 0
+revived 44000 failed 0
+revived 46000 failed 0
+revived 48000 failed 0
+revived 50000 failed 0
+revived 52000 failed 0
+revived 52397 failed 0
+total after: 53773
