@@ -607,6 +607,13 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
     - Layout optimisation (compaction).
     - Export.
 
+14. **Balancer distributors, surface-first routing (2026-12-17).**
+    - **Why:** the first layout had undergrounds and splitter walls everywhere. Distributors now come from the Belt Balancer Compendium (ultimate tier, 112 tested designs) and belts and pipes stay on the surface unless they must cross.
+    - **Offline result:** factory 339 x 398 tiles (was 339 x 445), splitters 967 -> about 300, routed underground ends 4,596 -> about 2,300; 0 errors in every check.
+    - **Game result, factory:** run 1 0.9765 /s (solder balancers starved four belts, cause not found offline), after putting splitter rows back for solder, electronic components and processing unit: run 2 **0.9961 /s**, lowest 10-window block 0.9867.
+    - **Game result, stage 2:** steady state **1.005 /s** from minute 91, but a 75-minute start-up (run 7: 13 minutes). Cause from a live probe: at start alumina is idle, so the sodium hydroxide sink (sized for the 61 /s surplus) cannot take the 128 /s the brine electrolysers make; they block, chlorine runs dry and the hydrogen chloride, calcium chloride, silicon and titanium chains stall. Open limitation, not changed (a larger sink could starve alumina in steady state).
+    - **Lesson:** an offline lane simulation passing is not proof; the solder balancers passed it and still lost 4.5 % in the game.
+
 ![final2](final_s2.png)
 
 ---
