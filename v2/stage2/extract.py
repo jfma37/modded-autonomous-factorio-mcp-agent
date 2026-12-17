@@ -19,7 +19,8 @@ BELT, POLE, PIPE, PUMP = 'bob-ultimate-transport-belt', 'bob-medium-electric-pol
 DRILL, JACK, OFFSHORE, MODULE = 'bob-mining-drill-4', 'bob-pumpjack-3', 'offshore-pump', 'ee-super-speed-module'
 N, E, S, W = 0, 4, 8, 12
 DRILL_SLOTS, JACK_SLOTS, MOD_INV = 8, 5, 2                     # mining drill module inventory = 2 (Joseph's ore drilling.txt)
-OVERFLOW = ('bob-oxygen', 'bob-chlorine')      # fluids whose manifold drains its surplus (run 2: oxygen from electrolysis and nitrogen has no other sink; run 3: chlorine from brine electrolysis filled up and blocked the electrolysers)
+OVERFLOW = ('bob-oxygen', 'bob-chlorine', 'bob-hydrogen-sulfide')      # fluids whose manifold drains its surplus (run 2: oxygen from electrolysis and nitrogen has no other sink; run 3: chlorine from brine electrolysis filled up and blocked the electrolysers; run 6: hydrogen sulfide backed up
+                                                # from the sulfur block, blocked petroleum gas sweetening 8% and left factory feed 547 short of petroleum gas)
 VOID = 'bob-void-pump'
 LANE, OFFSHORE_RATE, PUMP_RATE = 37.5, 1200.0, 4800.0
 BELT_RATE = 58.0   # an ore belt with 2 drills (one per lane): measured in the game, a drill drops at most about 29.5 /s onto a free lane (blocked 12% of the time even there), not 37.5; run 4: 2 bauxite drills gave 59-60 /s

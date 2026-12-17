@@ -32,22 +32,22 @@
    "bottom": 430,
    "width": 400,
    "packers": 4,
-   "handovers": 7
+   "handovers": 8
   }
  ],
- "entities": 65322,
+ "entities": 65347,
  "counts": [
   [
    "bob-ultimate-transport-belt",
-   26614
+   26621
   ],
   [
    "bob-ultimate-underground-belt",
-   9752
+   9750
   ],
   [
    "pipe",
-   7935
+   7943
   ],
   [
    "fast-inserter",
@@ -58,12 +58,12 @@
    2744
   ],
   [
-   "bob-ultimate-splitter",
-   2291
+   "bob-copper-tungsten-pipe-to-ground",
+   2294
   ],
   [
-   "bob-copper-tungsten-pipe-to-ground",
-   2290
+   "bob-ultimate-splitter",
+   2291
   ],
   [
    "long-fast-inserter",
@@ -75,7 +75,7 @@
   ],
   [
    "bob-medium-electric-pole-4",
-   1069
+   1071
   ],
   [
    "bob-electronics-machine-3",
@@ -83,7 +83,7 @@
   ],
   [
    "bob-substation-4",
-   384
+   385
   ],
   [
    "bob-chemical-plant-4",
@@ -119,11 +119,11 @@
   ],
   [
    "bob-pump-4",
-   90
+   91
   ],
   [
    "bob-void-pump",
-   75
+   78
   ],
   [
    "bob-oil-refinery-4",
@@ -142,15 +142,15 @@
    5
   ],
   [
+   "bob-overflow-valve",
+   3
+  ],
+  [
    "mdrn-ultimate-loader",
    2
   ],
   [
    "void-chest",
-   2
-  ],
-  [
-   "bob-overflow-valve",
    2
   ],
   [
@@ -691,11 +691,11 @@
   "one_lane_groups": [
    "bob-ultimate-transport-belt#17392"
   ],
-  "belt_pieces": 38657,
+  "belt_pieces": 38662,
   "belt_groups": 138,
   "one_lane_fills": 1,
   "open_belt_ends_out_of_blueprint": 0,
-  "pipe_networks_with_machines": 26,
+  "pipe_networks_with_machines": 27,
   "longest_fluid_segment_tiles": 318,
   "inserters": 8176
  },
@@ -704,7 +704,7 @@
  "foreign_feeds": [],
  "pairing_errors": [],
  "extraction_errors": [],
- "nets": 391,
+ "nets": 392,
  "place": {
   "factory": [
    118,
@@ -1242,6 +1242,13 @@
    108,
    321,
    3,
+   5,
+   "manifold"
+  ],
+  "manif:bob-hydrogen-sulfide": [
+   139,
+   422,
+   4,
    5,
    "manifold"
   ],

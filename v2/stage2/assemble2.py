@@ -197,7 +197,7 @@ def build(sizes, protos, recipes, fnets, lp, log):
         sup, dem = sum(p[2] for p in P), sum(c[2] for c in Cn)
         if sup + 1e-6 < dem / SCALE: bal.append(f'{it}: supply {sup:.1f} < demand {dem / SCALE:.1f} at 1.0/s')
         kind = P[0][3]
-        if len(P) == 1 and len(Cn) == 1:
+        if len(P) == 1 and len(Cn) == 1 and not (kind != 'belt' and it in X.OVERFLOW):   # an overflow fluid always gets a manifold (its valve)
             net(kind if kind == 'belt' else 'fluid', [it], Cn[0][2], ('block', P[0][0], P[0][1]), ('block', Cn[0][0], Cn[0][1]), 'direct'); continue
         if kind == 'belt':
             bp, rep = DL.distributor(it, [p[2] for p in P], [c[2] for c in Cn], f'tesi v2 stage 2 distributor {it}')
