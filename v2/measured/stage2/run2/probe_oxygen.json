@@ -1,0 +1,137 @@
+[
+ {
+  "minute": 1,
+  "brains": 1,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.0802,
+  "MW": 243,
+  "crude_s": 128.5,
+  "oxygen_drained": 96509
+ },
+ {
+  "minute": 2,
+  "brains": 4,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.2973,
+  "MW": 488,
+  "crude_s": 681.5,
+  "oxygen_drained": 30908
+ },
+ {
+  "minute": 3,
+  "brains": 53,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.2026,
+  "MW": 670,
+  "crude_s": 917.4,
+  "oxygen_drained": 27752
+ },
+ {
+  "minute": 4,
+  "brains": 63,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.1894,
+  "MW": 738,
+  "crude_s": 998.2,
+  "oxygen_drained": 27582
+ },
+ {
+  "minute": 5,
+  "brains": 62,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.1874,
+  "MW": 843,
+  "crude_s": 975.9,
+  "oxygen_drained": 27593
+ },
+ {
+  "minute": 6,
+  "brains": 61,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.3106,
+  "MW": 928,
+  "crude_s": 955.0,
+  "oxygen_drained": 27586
+ },
+ {
+  "minute": 7,
+  "brains": 63,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 965,
+  "crude_s": 589.1,
+  "oxygen_drained": 27647
+ },
+ {
+  "minute": 8,
+  "brains": 47,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 986,
+  "crude_s": 585.6,
+  "oxygen_drained": 28320
+ },
+ {
+  "minute": 9,
+  "brains": 44,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 1044,
+  "crude_s": 584.7,
+  "oxygen_drained": 28348
+ },
+ {
+  "minute": 10,
+  "brains": 34,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 1078,
+  "crude_s": 587.3,
+  "oxygen_drained": 28824
+ },
+ {
+  "minute": 11,
+  "brains": 29,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 1048,
+  "crude_s": 583.1,
+  "oxygen_drained": 29004
+ },
+ {
+  "minute": 12,
+  "brains": 30,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 1000,
+  "crude_s": 588.5,
+  "oxygen_drained": 28955
+ },
+ {
+  "minute": 13,
+  "brains": 34,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 975,
+  "crude_s": 587.3,
+  "oxygen_drained": 28654
+ },
+ {
+  "minute": 14,
+  "brains": 35,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 937,
+  "crude_s": 582.3,
+  "oxygen_drained": 28810
+ },
+ {
+  "minute": 15,
+  "brains": 36,
+  "nitrogen": 10.5,
+  "silicon_nitride": 15.4667,
+  "MW": 864,
+  "crude_s": 588.0,
+  "oxygen_drained": 28707
+ }
+]

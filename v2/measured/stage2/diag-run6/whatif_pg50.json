@@ -1,0 +1,95 @@
+{
+ "inject_per_s": 50.0,
+ "minutes": [
+  {
+   "minute": 1,
+   "brains": 58,
+   "injected_per_s": 49.999998807906664,
+   "trunk_fill": 0.043292270268935826,
+   "seg547": 114.44026947021484,
+   "plastic_working": 0.924264705882353,
+   "plastic_pg_short": 0.012549019607843137
+  },
+  {
+   "minute": 2,
+   "brains": 58,
+   "injected_per_s": 49.999998807908334,
+   "trunk_fill": 0.04194413938897145,
+   "seg547": 117.3601188659668,
+   "plastic_working": 0.9229411764705883,
+   "plastic_pg_short": 0.010588235294117647
+  },
+  {
+   "minute": 3,
+   "brains": 59,
+   "injected_per_s": 49.99999880790668,
+   "trunk_fill": 0.041023094685317125,
+   "seg547": 110.59423065185547,
+   "plastic_working": 0.9210294117647059,
+   "plastic_pg_short": 0.009509803921568628
+  },
+  {
+   "minute": 4,
+   "brains": 61,
+   "injected_per_s": 49.99999880791165,
+   "trunk_fill": 0.04127960663174958,
+   "seg547": 112.32434844970703,
+   "plastic_working": 0.9260294117647059,
+   "plastic_pg_short": 0.011813725490196079
+  },
+  {
+   "minute": 5,
+   "brains": 59,
+   "injected_per_s": 49.99999880790001,
+   "trunk_fill": 0.04768070341718249,
+   "seg547": 121.70599746704102,
+   "plastic_working": 0.9203921568627451,
+   "plastic_pg_short": 0.010637254901960784
+  },
+  {
+   "minute": 6,
+   "brains": 60,
+   "injected_per_s": 49.99999880791668,
+   "trunk_fill": 0.041816986283881176,
+   "seg547": 123.50510025024414,
+   "plastic_working": 0.9225490196078432,
+   "plastic_pg_short": 0.00823529411764706
+  },
+  {
+   "minute": 7,
+   "brains": 59,
+   "injected_per_s": 49.99999880789995,
+   "trunk_fill": 0.04507672984527188,
+   "seg547": 126.92924118041992,
+   "plastic_working": 0.9216176470588235,
+   "plastic_pg_short": 0.007009803921568627
+  },
+  {
+   "minute": 8,
+   "brains": 60,
+   "injected_per_s": 49.99999880790001,
+   "trunk_fill": 0.04191608428955078,
+   "seg547": 107.91048812866211,
+   "plastic_working": 0.9246078431372549,
+   "plastic_pg_short": 0.00980392156862745
+  },
+  {
+   "minute": 9,
+   "brains": 59,
+   "injected_per_s": 49.99999880791668,
+   "trunk_fill": 0.038895150771828195,
+   "seg547": 109.63064956665039,
+   "plastic_working": 0.9227941176470589,
+   "plastic_pg_short": 0.009215686274509804
+  },
+  {
+   "minute": 10,
+   "brains": 60,
+   "injected_per_s": 49.99999880790001,
+   "trunk_fill": 0.04340974357971458,
+   "seg547": 114.29907989501953,
+   "plastic_working": 0.9208333333333333,
+   "plastic_pg_short": 0.010049019607843138
+  }
+ ]
+}

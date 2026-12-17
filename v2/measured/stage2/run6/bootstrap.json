@@ -1,0 +1,12 @@
+{
+ "coal_belt_tiles": 1212,
+ "belts": {
+  "belt_entities": 1212,
+  "coal_items": 4488
+ },
+ "boilers": {
+  "boilers": 270,
+  "coal": 54000,
+  "tick": 4660585
+ }
+}

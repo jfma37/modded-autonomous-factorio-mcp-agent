@@ -7,7 +7,7 @@ meter = Meter(r)
 print("machines", len(meter.machines), "drills", len(meter.drills), flush=True)
 lua(r, "game.speed=64")
 windows, fl = [], None
-OK = {"working", "item_ingredient_shortage", "fluid_ingredient_shortage", "no_input_fluid", "full_output", "no_power", "low_power"}
+OK = {"working", "item_ingredient_shortage", "fluid_ingredient_shortage", "no_input_fluid", "full_output", "no_power", "low_power", "no_ingredients"}  # no_ingredients = idle furnace-type machine (void pumps)
 for i in range(1, 11):
     w = meter.window()
     windows.append(w)
@@ -15,6 +15,8 @@ for i in range(1, 11):
     pl = {k: (v["coal"], v["lo"]) for k, v in w["plants"].items()}
     print("min", i, "MW demand", round(w["power"]["demand"], 1), "prod", round(w["power"]["production"], 1), "coal(sum,min) per plant", pl,
           "brains", w["brains"], "drills", w["drill_status"], "ups", w["ups"], dict(st), flush=True)
+    print("      O2", w["oxygen"], "nitrogen", w["status"].get("bob-nitrogen"), flush=True)
+    print("      Cl2", w["chlorine"], "alumina", w["status"].get("bob-alumina"), "brine-el", w["status"].get("bob-brine-electrolysis"), "NaOH sink/s", w["crafts_s"].get("bob-sodium-hydroxide-sink"), "belts", w["alumina_belts"], flush=True)
     if i == 5:
         fl = meter.fluids()
         print("minute 5: fluid inputs", fl["fluid_inputs"], "dry", len(fl["dry"]), "offshore", fl["offshore"], "pump4", fl["pump4"], "pumpjack", fl["pumpjack"], flush=True)

@@ -1,0 +1,104 @@
+{
+ "prototypes": {
+  "mining_speed": 8,
+  "radius": 2.49,
+  "modules": 8,
+  "energy_usage": 18333.333333333332,
+  "infinite": true,
+  "minimum": 60000,
+  "normal": 300000,
+  "depletion": 10,
+  "mining_time": 1,
+  "products": [
+   {
+    "independent_probability": 1,
+    "shared_probability": {
+     "min": 0,
+     "max": 1
+    },
+    "type": "item",
+    "name": "coal",
+    "amount": 1,
+    "affected_by_quality": true
+   }
+  ]
+ },
+ "results": [
+  {
+   "name": "amount8000_8mod",
+   "coal_in_60_s": 383,
+   "status": "1",
+   "speed_bonus": 20,
+   "effects": {
+    "speed": 20
+   },
+   "mining_target": "creative-mod_infinite-coal",
+   "target_amount": 8000,
+   "modules": 8,
+   "items_per_s": 6.38
+  },
+  {
+   "name": "amount60000_8mod",
+   "coal_in_60_s": 3041,
+   "status": "1",
+   "speed_bonus": 20,
+   "effects": {
+    "speed": 20
+   },
+   "mining_target": "creative-mod_infinite-coal",
+   "target_amount": 60000,
+   "modules": 8,
+   "items_per_s": 50.68
+  },
+  {
+   "name": "amount300000_8mod",
+   "coal_in_60_s": 15000,
+   "status": "1",
+   "speed_bonus": 20,
+   "effects": {
+    "speed": 20
+   },
+   "mining_target": "creative-mod_infinite-coal",
+   "target_amount": 295720,
+   "modules": 8,
+   "items_per_s": 250.0
+  },
+  {
+   "name": "amount3000000_8mod",
+   "coal_in_60_s": 151065,
+   "status": "1",
+   "speed_bonus": 20,
+   "effects": {
+    "speed": 20
+   },
+   "mining_target": "creative-mod_infinite-coal",
+   "target_amount": 2995790,
+   "modules": 8,
+   "items_per_s": 2517.75
+  },
+  {
+   "name": "amount8000_0mod",
+   "coal_in_60_s": 19,
+   "status": "1",
+   "speed_bonus": 0,
+   "effects": {},
+   "mining_target": "creative-mod_infinite-coal",
+   "target_amount": 8000,
+   "modules": 0,
+   "items_per_s": 0.32
+  },
+  {
+   "name": "amount8000_4mod",
+   "coal_in_60_s": 221,
+   "status": "1",
+   "speed_bonus": 10,
+   "effects": {
+    "speed": 10
+   },
+   "mining_target": "creative-mod_infinite-coal",
+   "target_amount": 8000,
+   "modules": 4,
+   "items_per_s": 3.68
+  }
+ ]
+}

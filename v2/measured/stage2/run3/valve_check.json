@@ -1,0 +1,3266 @@
+[
+ {
+  "tick": 4658634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 0.6022700667381287,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 116.23812317848206
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 0.6022700667381287,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 116.23812317848206
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4659234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 0.2943132519721985,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 56.802458345890045
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 0.2943132519721985,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 56.802458345890045
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4659834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.6010655164718628,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 309.0056558251381
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.6010655164718628,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 309.0056558251381
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4660434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.5136691331863403,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 292.13815170526505
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.5136691331863403,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 292.13815170526505
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4661034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.258602023124695,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 435.91020065546036
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.258602023124695,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 435.91020065546036
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4661634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.5136981010437012,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 292.1437402367592
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.5136981010437012,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 292.1437402367592
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4662234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.258602023124695,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 435.91020065546036
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.258602023124695,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 435.91020065546036
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4662834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.5136981010437012,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 292.1437402367592
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.5136981010437012,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 292.1437402367592
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4663434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.258602023124695,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 435.91020065546036
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.258602023124695,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 435.91020065546036
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4664034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.6034283638000488,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 309.46167731285095
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.6034283638000488,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 309.46167731285095
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4664634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.1368424892425537,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 412.41060996055603
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.1368424892425537,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 412.41060996055603
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4665234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.3985098004341125,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 269.9124028682709
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.3985098004341125,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 269.9124028682709
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4665834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.129569172859192,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 411.006858587265
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.129569172859192,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 411.006858587265
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4666434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.3740254044532776,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 265.18690848350525
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.3740254044532776,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 265.18690848350525
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4667034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.1304213404655457,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 411.17132925987244
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.1304213404655457,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 411.17132925987244
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4667634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.405829131603241,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 271.32502341270447
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.405829131603241,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 271.32502341270447
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4668234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.1611701250076294,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 417.1058347225189
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.1611701250076294,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 417.1058347225189
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4668834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.4536998271942139,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 280.5640676021576
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.4536998271942139,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 280.5640676021576
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4669434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.3213927149772644,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 448.0287942290306
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.3213927149772644,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 448.0287942290306
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4670034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.781028389930725,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 343.7384805083275
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.781028389930725,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 343.7384805083275
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4670634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.5174298882484436,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 485.86397260427475
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.5174298882484436,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 485.86397260427475
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4671234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.7911761403083801,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 345.69700330495834
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.7911761403083801,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 345.69700330495834
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4671834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.5493412017822266,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 492.0228585600853
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.5493412017822266,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 492.0228585600853
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4672434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.84220951795578,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 355.5464467406273
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.84220951795578,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 355.5464467406273
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4673034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.5962935090065002,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 501.08465284109116
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.5962935090065002,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 501.08465284109116
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4673634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.8530073761940002,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 357.6304253935814
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.8530073761940002,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 357.6304253935814
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4674234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.633875250816345,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 508.3379277586937
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.633875250816345,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 508.3379277586937
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4674834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.7737563252449036,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 342.33497709035873
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.7737563252449036,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 342.33497709035873
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4675434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.486508011817932,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 479.8960503935814
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.486508011817932,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 479.8960503935814
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4676034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.6902201175689697,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 326.21248334646225
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.6902201175689697,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 326.21248334646225
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4676634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.439620554447174,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 470.8467683196068
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.439620554447174,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 470.8467683196068
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4677234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.714798092842102,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 330.9560403227806
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.714798092842102,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 330.9560403227806
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4677834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.459095537662506,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 474.6054467558861
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.459095537662506,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 474.6054467558861
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4678434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.7335167527198792,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 334.5687398314476
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.7335167527198792,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 334.5687398314476
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4679034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.4571149945259094,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 474.2231950163841
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.4571149945259094,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 474.2231950163841
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4679634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.7050824165344238,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 329.0809068083763
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.7050824165344238,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 329.0809068083763
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4680234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.4377492666244507,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 470.48561185598373
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.4377492666244507,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 470.48561185598373
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4680834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.6902060508728027,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 326.20977491140366
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.6902060508728027,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 326.20977491140366
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4681434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.454245924949646,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 473.6694726347923
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.454245924949646,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 473.6694726347923
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4682034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.735106110572815,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 334.8754891753197
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.735106110572815,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 334.8754891753197
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4682634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.529993772506714,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 488.2888039946556
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.529993772506714,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 488.2888039946556
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4683234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 1.8661245703697205,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 360.1620492339134
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 1.8661245703697205,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 360.1620492339134
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4683834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 2.61502468585968,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 504.69976514577866
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 2.61502468585968,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 504.69976514577866
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4684434,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 8.494514882564545,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 1639.4413766264915
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 8.494514882564545,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 1639.4413766264915
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4685034,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 16.097073674201965,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 3106.735230386257
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 16.097073674201965,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 3106.735230386257
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4685634,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 21.405417144298553,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 4131.245509088039
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 21.405417144298553,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 4131.245509088039
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4686234,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 25.87216407060623,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 4993.327675759792
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 25.87216407060623,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 4993.327675759792
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ },
+ {
+  "tick": 4686834,
+  "valve": {
+   "dir": 4,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "fluid": [
+    {
+     "amount": 28.309832870960236,
+     "name": "bob-oxygen",
+     "cap": 19300,
+     "seg": 5463.797751367092
+    }
+   ],
+   "conn": [
+    {
+     "flow": "output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    },
+    {
+     "flow": "input-output",
+     "x": 295.5,
+     "y": 295.5,
+     "target": "pipe"
+    }
+   ]
+  },
+  "header": [
+   {
+    "amount": 28.309832870960236,
+    "name": "bob-oxygen",
+    "cap": 19300,
+    "seg": 5463.797751367092
+   }
+  ],
+  "out": [
+   {
+    "amount": 0,
+    "cap": 100,
+    "seg": 0
+   }
+  ],
+  "vp": [
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 294.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 297.5,
+    "y": 295.5
+   },
+   {
+    "status": "no_ingredients",
+    "fin": 0,
+    "fluid": 0,
+    "x": 296.5,
+    "y": 296.5
+   }
+  ]
+ }
+]

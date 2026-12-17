@@ -1,0 +1,298 @@
+{
+ "start_tick": 4696764,
+ "rows": [
+  {
+   "t": 5,
+   "prod": 695,
+   "dem": 695,
+   "boiler_coal": 10260,
+   "with_coal": 270,
+   "belt_coal": 6053,
+   "coal_mined": 537,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 10,
+   "prod": 647,
+   "dem": 647,
+   "boiler_coal": 7290,
+   "with_coal": 270,
+   "belt_coal": 6346,
+   "coal_mined": 1082,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 15,
+   "prod": 649,
+   "dem": 649,
+   "boiler_coal": 4554,
+   "with_coal": 270,
+   "belt_coal": 6795,
+   "coal_mined": 1635,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 20,
+   "prod": 671,
+   "dem": 671,
+   "boiler_coal": 3630,
+   "with_coal": 270,
+   "belt_coal": 6463,
+   "coal_mined": 2184,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 25,
+   "prod": 651,
+   "dem": 651,
+   "boiler_coal": 2895,
+   "with_coal": 270,
+   "belt_coal": 6918,
+   "coal_mined": 2695,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 30,
+   "prod": 484,
+   "dem": 484,
+   "boiler_coal": 2898,
+   "with_coal": 270,
+   "belt_coal": 6694,
+   "coal_mined": 3211,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 35,
+   "prod": 463,
+   "dem": 463,
+   "boiler_coal": 3036,
+   "with_coal": 270,
+   "belt_coal": 6565,
+   "coal_mined": 3784,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 40,
+   "prod": 481,
+   "dem": 481,
+   "boiler_coal": 2940,
+   "with_coal": 270,
+   "belt_coal": 6504,
+   "coal_mined": 4325,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 45,
+   "prod": 481,
+   "dem": 481,
+   "boiler_coal": 2627,
+   "with_coal": 270,
+   "belt_coal": 6723,
+   "coal_mined": 4873,
+   "coal_drills": {
+    "working": 15,
+    "waiting_for_space_in_destination": 1
+   }
+  },
+  {
+   "t": 50,
+   "prod": 485,
+   "dem": 485,
+   "boiler_coal": 2596,
+   "with_coal": 270,
+   "belt_coal": 6594,
+   "coal_mined": 5384,
+   "coal_drills": {
+    "working": 15,
+    "waiting_for_space_in_destination": 1
+   }
+  },
+  {
+   "t": 55,
+   "prod": 484,
+   "dem": 484,
+   "boiler_coal": 2050,
+   "with_coal": 270,
+   "belt_coal": 7018,
+   "coal_mined": 5895,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 60,
+   "prod": 473,
+   "dem": 473,
+   "boiler_coal": 2047,
+   "with_coal": 227,
+   "belt_coal": 6918,
+   "coal_mined": 6468,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 65,
+   "prod": 425,
+   "dem": 425,
+   "boiler_coal": 1752,
+   "with_coal": 218,
+   "belt_coal": 7234,
+   "coal_mined": 6952,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 70,
+   "prod": 432,
+   "dem": 432,
+   "boiler_coal": 1348,
+   "with_coal": 201,
+   "belt_coal": 7702,
+   "coal_mined": 7509,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 75,
+   "prod": 440,
+   "dem": 440,
+   "boiler_coal": 1054,
+   "with_coal": 186,
+   "belt_coal": 8131,
+   "coal_mined": 8071,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 80,
+   "prod": 529,
+   "dem": 529,
+   "boiler_coal": 958,
+   "with_coal": 128,
+   "belt_coal": 8184,
+   "coal_mined": 8580,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 85,
+   "prod": 555,
+   "dem": 555,
+   "boiler_coal": 644,
+   "with_coal": 97,
+   "belt_coal": 8579,
+   "coal_mined": 9101,
+   "coal_drills": {
+    "working": 15,
+    "waiting_for_space_in_destination": 1
+   }
+  },
+  {
+   "t": 90,
+   "prod": 613,
+   "dem": 613,
+   "boiler_coal": 464,
+   "with_coal": 81,
+   "belt_coal": 8860,
+   "coal_mined": 9634,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 95,
+   "prod": 600,
+   "dem": 600,
+   "boiler_coal": 242,
+   "with_coal": 49,
+   "belt_coal": 9167,
+   "coal_mined": 10159,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 100,
+   "prod": 605,
+   "dem": 605,
+   "boiler_coal": 61,
+   "with_coal": 20,
+   "belt_coal": 9596,
+   "coal_mined": 10712,
+   "coal_drills": {
+    "working": 15,
+    "waiting_for_space_in_destination": 1
+   }
+  },
+  {
+   "t": 105,
+   "prod": 615,
+   "dem": 615,
+   "boiler_coal": 2,
+   "with_coal": 1,
+   "belt_coal": 9987,
+   "coal_mined": 11209,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 110,
+   "prod": 633,
+   "dem": 633,
+   "boiler_coal": 28,
+   "with_coal": 4,
+   "belt_coal": 10309,
+   "coal_mined": 11716,
+   "coal_drills": {
+    "working": 15,
+    "waiting_for_space_in_destination": 1
+   }
+  },
+  {
+   "t": 115,
+   "prod": 621,
+   "dem": 621,
+   "boiler_coal": 76,
+   "with_coal": 11,
+   "belt_coal": 10617,
+   "coal_mined": 12265,
+   "coal_drills": {
+    "working": 16
+   }
+  },
+  {
+   "t": 120,
+   "prod": 597,
+   "dem": 597,
+   "boiler_coal": 119,
+   "with_coal": 18,
+   "belt_coal": 10787,
+   "coal_mined": 12770,
+   "coal_drills": {
+    "working": 16
+   }
+  }
+ ]
+}

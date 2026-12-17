@@ -1,0 +1,485 @@
+{
+ "void": "bob-hydrogen-sulfide",
+ "minutes": [
+  {
+   "minute": 1,
+   "brains": 62,
+   "voided_per_s": 1055.3871668249333,
+   "bob-robot-brain-4": {
+    "work": 0.829,
+    "blocked": 0.0,
+    "short": 0.171
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 1.0,
+    "blocked": 0.0,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.958,
+    "blocked": 0.0,
+    "short": 0.042
+   },
+   "plastic-bar": {
+    "work": 0.917,
+    "blocked": 0.083,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.998,
+    "blocked": 0.002,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.835,
+    "blocked": 0.165,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.53,
+    "blocked": 0.145,
+    "short": 0.325
+   }
+  },
+  {
+   "minute": 2,
+   "brains": 59,
+   "voided_per_s": 541.6098209113001,
+   "bob-robot-brain-4": {
+    "work": 0.83,
+    "blocked": 0.0,
+    "short": 0.17
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.997,
+    "blocked": 0.003,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.958,
+    "blocked": 0.0,
+    "short": 0.042
+   },
+   "plastic-bar": {
+    "work": 0.91,
+    "blocked": 0.09,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 1.0,
+    "blocked": 0.0,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.815,
+    "blocked": 0.185,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.522,
+    "blocked": 0.0,
+    "short": 0.478
+   }
+  },
+  {
+   "minute": 3,
+   "brains": 59,
+   "voided_per_s": 515.0976828842666,
+   "bob-robot-brain-4": {
+    "work": 0.828,
+    "blocked": 0.0,
+    "short": 0.172
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.952,
+    "blocked": 0.048,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.959,
+    "blocked": 0.0,
+    "short": 0.041
+   },
+   "plastic-bar": {
+    "work": 0.914,
+    "blocked": 0.086,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 1.0,
+    "blocked": 0.0,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.82,
+    "blocked": 0.18,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.493,
+    "blocked": 0.0,
+    "short": 0.507
+   }
+  },
+  {
+   "minute": 4,
+   "brains": 60,
+   "voided_per_s": 507.24824207633355,
+   "bob-robot-brain-4": {
+    "work": 0.833,
+    "blocked": 0.0,
+    "short": 0.167
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.942,
+    "blocked": 0.058,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.958,
+    "blocked": 0.0,
+    "short": 0.042
+   },
+   "plastic-bar": {
+    "work": 0.913,
+    "blocked": 0.087,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 1.0,
+    "blocked": 0.0,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.823,
+    "blocked": 0.177,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.485,
+    "blocked": 0.0,
+    "short": 0.515
+   }
+  },
+  {
+   "minute": 5,
+   "brains": 60,
+   "voided_per_s": 501.6996184179996,
+   "bob-robot-brain-4": {
+    "work": 0.847,
+    "blocked": 0.0,
+    "short": 0.153
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.938,
+    "blocked": 0.062,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.955,
+    "blocked": 0.0,
+    "short": 0.045
+   },
+   "plastic-bar": {
+    "work": 0.911,
+    "blocked": 0.089,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 1.0,
+    "blocked": 0.0,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.816,
+    "blocked": 0.184,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.487,
+    "blocked": 0.0,
+    "short": 0.513
+   }
+  },
+  {
+   "minute": 6,
+   "brains": 61,
+   "voided_per_s": 502.9374543805,
+   "bob-robot-brain-4": {
+    "work": 0.828,
+    "blocked": 0.0,
+    "short": 0.172
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.938,
+    "blocked": 0.062,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.957,
+    "blocked": 0.0,
+    "short": 0.043
+   },
+   "plastic-bar": {
+    "work": 0.913,
+    "blocked": 0.087,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.999,
+    "blocked": 0.001,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.821,
+    "blocked": 0.179,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.483,
+    "blocked": 0.0,
+    "short": 0.517
+   }
+  },
+  {
+   "minute": 7,
+   "brains": 61,
+   "voided_per_s": 505.7867753348333,
+   "bob-robot-brain-4": {
+    "work": 0.847,
+    "blocked": 0.0,
+    "short": 0.153
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.942,
+    "blocked": 0.058,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.947,
+    "blocked": 0.0,
+    "short": 0.053
+   },
+   "plastic-bar": {
+    "work": 0.912,
+    "blocked": 0.088,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.981,
+    "blocked": 0.019,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.854,
+    "blocked": 0.146,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.486,
+    "blocked": 0.0,
+    "short": 0.514
+   }
+  },
+  {
+   "minute": 8,
+   "brains": 59,
+   "voided_per_s": 503.34237224849977,
+   "bob-robot-brain-4": {
+    "work": 0.82,
+    "blocked": 0.0,
+    "short": 0.18
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.941,
+    "blocked": 0.059,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.944,
+    "blocked": 0.0,
+    "short": 0.056
+   },
+   "plastic-bar": {
+    "work": 0.91,
+    "blocked": 0.09,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.973,
+    "blocked": 0.027,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.873,
+    "blocked": 0.127,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.486,
+    "blocked": 0.0,
+    "short": 0.514
+   }
+  },
+  {
+   "minute": 9,
+   "brains": 61,
+   "voided_per_s": 507.34308094483373,
+   "bob-robot-brain-4": {
+    "work": 0.841,
+    "blocked": 0.0,
+    "short": 0.159
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.947,
+    "blocked": 0.053,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.949,
+    "blocked": 0.0,
+    "short": 0.051
+   },
+   "plastic-bar": {
+    "work": 0.916,
+    "blocked": 0.084,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.979,
+    "blocked": 0.021,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.863,
+    "blocked": 0.137,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.491,
+    "blocked": 0.0,
+    "short": 0.509
+   }
+  },
+  {
+   "minute": 10,
+   "brains": 58,
+   "voided_per_s": 478.5027740796669,
+   "bob-robot-brain-4": {
+    "work": 0.815,
+    "blocked": 0.0,
+    "short": 0.185
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.893,
+    "blocked": 0.107,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.924,
+    "blocked": 0.0,
+    "short": 0.076
+   },
+   "plastic-bar": {
+    "work": 0.854,
+    "blocked": 0.146,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.932,
+    "blocked": 0.068,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.928,
+    "blocked": 0.072,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.46,
+    "blocked": 0.0,
+    "short": 0.54
+   }
+  },
+  {
+   "minute": 11,
+   "brains": 61,
+   "voided_per_s": 394.61816952616596,
+   "bob-robot-brain-4": {
+    "work": 0.841,
+    "blocked": 0.0,
+    "short": 0.159
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.746,
+    "blocked": 0.254,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.789,
+    "blocked": 0.0,
+    "short": 0.211
+   },
+   "plastic-bar": {
+    "work": 0.667,
+    "blocked": 0.333,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.75,
+    "blocked": 0.25,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.993,
+    "blocked": 0.007,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.386,
+    "blocked": 0.0,
+    "short": 0.614
+   }
+  },
+  {
+   "minute": 12,
+   "brains": 60,
+   "voided_per_s": 275.1045822780007,
+   "bob-robot-brain-4": {
+    "work": 0.833,
+    "blocked": 0.0,
+    "short": 0.167
+   },
+   "bob-petroleum-gas-sweetening": {
+    "work": 0.537,
+    "blocked": 0.463,
+    "short": 0.0
+   },
+   "light-oil-cracking": {
+    "work": 0.535,
+    "blocked": 0.0,
+    "short": 0.465
+   },
+   "plastic-bar": {
+    "work": 0.478,
+    "blocked": 0.522,
+    "short": 0.0
+   },
+   "advanced-oil-processing": {
+    "work": 0.519,
+    "blocked": 0.481,
+    "short": 0.0
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "work": 0.647,
+    "blocked": 0.353,
+    "short": 0.0
+   },
+   "bob-sulfur-3": {
+    "work": 0.273,
+    "blocked": 0.0,
+    "short": 0.727
+   }
+  }
+ ]
+}

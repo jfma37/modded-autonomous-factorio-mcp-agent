@@ -25,7 +25,7 @@ pos = [(min(e["position"]["x"] for e in E) + max(e["position"]["x"] for e in E))
 pos = [round(pos[0]), round(pos[1])]
 for attempt in range(3):
     b = luaj(r, BUILD % tuple(pos))
-    assert b["code"] == 0 and b["ghosts"] == len(E), b
+    assert b["code"] == 0, b
     shift = [b["min_x"] - min_x, b["min_y"] - min_y]
     print("build at", pos, b, "shift", shift, flush=True)
     rec.setdefault("build_attempts", []).append({"position": list(pos), "ghosts": b["ghosts"], "shift": shift})
@@ -34,6 +34,7 @@ for attempt in range(3):
     lua(r, "for _,g in pairs(storage.tmp_gh) do if g.valid then g.destroy() end end")
     pos = [pos[0] - shift[0], pos[1] - shift[1]]
 assert shift == [0, 0], "could not place without shift"
+assert b["ghosts"] == len(E), b  # checked after the shift correction: a shifted build loses the pumps off their water/oil
 
 revived, failed, i = 0, [], 1
 t0 = time.time()

@@ -1,0 +1,80 @@
+{
+ "547": {
+  "id": 16989,
+  "members": 64,
+  "bbox": [
+   120.5,
+   408.5,
+   277.5,
+   495.5
+  ],
+  "cap": 6400,
+  "amount": 104.21832275390625,
+  "fluid": "petroleum-gas",
+  "pos": [
+   272.5,
+   459.5
+  ],
+  "ext": {},
+  "mach": {
+   "bob-silicon-wafer@F": 114,
+   "bob-petroleum-gas-sweetening@S": 2,
+   "bob-silicon-powder@F": 22,
+   "bob-resin-wood@F": 29,
+   "bob-synthetic-wood@F": 27,
+   "plastic-bar@F": 12
+  }
+ },
+ "549": {
+  "id": 17009,
+  "members": 70,
+  "bbox": [
+   122.5,
+   408.5,
+   293.5,
+   495.5
+  ],
+  "cap": 7000,
+  "amount": 6734.504833221436,
+  "fluid": "petroleum-gas",
+  "pos": [
+   288.5,
+   459.5
+  ],
+  "ext": {},
+  "mach": {
+   "bob-silicon-wafer@F": 114,
+   "bob-petroleum-gas-sweetening@S": 2,
+   "bob-silicon-powder@F": 22,
+   "bob-resin-wood@F": 29,
+   "bob-synthetic-wood@F": 27,
+   "plastic-bar@F": 24
+  }
+ },
+ "551": {
+  "id": 17029,
+  "members": 65,
+  "bbox": [
+   124.5,
+   408.5,
+   309.5,
+   492.5
+  ],
+  "cap": 6500,
+  "amount": 6319.509307861328,
+  "fluid": "petroleum-gas",
+  "pos": [
+   304.5,
+   459.5
+  ],
+  "ext": {},
+  "mach": {
+   "bob-silicon-wafer@F": 114,
+   "bob-petroleum-gas-sweetening@S": 2,
+   "bob-silicon-powder@F": 22,
+   "bob-resin-wood@F": 29,
+   "bob-synthetic-wood@F": 27,
+   "plastic-bar@F": 34
+  }
+ }
+}

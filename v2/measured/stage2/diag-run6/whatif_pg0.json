@@ -1,0 +1,32 @@
+{
+ "inject_per_s": 0.0,
+ "minutes": [
+  {
+   "minute": 1,
+   "brains": 61,
+   "injected_per_s": 0.0,
+   "trunk_fill": 0.04484129618349034,
+   "seg547": 109.6764030456543,
+   "plastic_working": 0.9081862745098039,
+   "plastic_pg_short": 0.029411764705882353
+  },
+  {
+   "minute": 2,
+   "brains": 57,
+   "injected_per_s": 0.0,
+   "trunk_fill": 0.03959531575831784,
+   "seg547": 106.61850357055664,
+   "plastic_working": 0.909607843137255,
+   "plastic_pg_short": 0.0275
+  },
+  {
+   "minute": 3,
+   "brains": 60,
+   "injected_per_s": 0.0,
+   "trunk_fill": 0.04273294548800939,
+   "seg547": 109.17480087280273,
+   "plastic_working": 0.9054901960784314,
+   "plastic_pg_short": 0.02872549019607843
+  }
+ ]
+}

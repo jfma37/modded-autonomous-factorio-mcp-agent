@@ -1,0 +1,2749 @@
+[
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_power",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_power",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_power",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_power",
+     "fin": 0
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_power",
+     "fin": 0
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_power",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_power",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_power",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_power",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.03922675969742112,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.0017741113994758169,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05797355519007828,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.006080584057962708,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.578019334305141,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.004325513162538019,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.9294800233083256,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "working",
+     "fin": 30.333333333333336
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 31.66666666666667
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "working",
+     "fin": 28.416666666666668
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.019889733650921528,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.5338472986625413,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.01545801609286463,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.00028211260751142333,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.022915365780211246,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.015458136924898436,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.011701676917798593,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fill": 0,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.022915365780211246,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.01820405439897017,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.007102851544396351,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.015458136924898436,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.030991003152095912,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05010695680218227,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.022915365780211246,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.034244026126283585,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05565636906078306,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.015458136924898436,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.03324093616369999,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05555677232600874,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.0218331947439004,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.0349697376020027,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.055886304787660046,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.014281716902218564,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.049661983721184015,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05699747922561937,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.021573705454771427,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.048673634095625445,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.058080615638676336,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.014246455917807774,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.04946298339150169,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05907657490443375,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.02157689701824288,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.050223946426853995,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.05849963588734805,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.014546932231693368,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08384976733814586,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.057346229032944826,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.02149880557160103,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08347065896698924,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.058721695719128955,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.01451128079004937,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08631201455087373,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.0642589017546783,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.02319320488038487,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08607158082904237,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.27775791581404413,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.017299542542527482,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08214334921403366,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.4840559407866608,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.025013679275337933,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.0829495363524466,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.6890862042671543,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 70
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "no_ingredients",
+     "fin": 72
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 68
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.01732955682028026,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08040514252402564,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.7998036905921112,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "working",
+     "fin": 80.08333333333333
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 93.25
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "working",
+     "fin": 70.33333333333333
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.025251499685941568,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.07359870130365545,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.7998432549430152,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 114
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 143.25
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 77
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.01787229936472409,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.06503192208030006,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.8003001685920408,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "working",
+     "fin": 147.33333333333334
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 193.25
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 84
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.024833687478335115,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.06674464948249587,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.7998438635165408,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 181
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 243.25000000000003
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 91
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.01813114055476264,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.07268763542175292,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.8007635799605968,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 209
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 293.25
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 96
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.02581427588200694,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.0795698593602036,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.7995676351856377,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 226
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 343.25000000000006
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 100
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.01842904744035911,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "x": 84.5,
+   "y": 316.5,
+   "dir": 4,
+   "fluid": "bob-chlorine",
+   "fill": 0.08110623793168502,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 85.5,
+     "y": 315.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 85.5,
+     "y": 317.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 86.5,
+     "y": 316.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  },
+  {
+   "x": 140.5,
+   "y": 423.5,
+   "dir": 4,
+   "fluid": "bob-hydrogen-sulfide",
+   "fill": 0.801541391878815,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 141.5,
+     "y": 422.5,
+     "status": "no_ingredients",
+     "fin": 236
+    },
+    {
+     "x": 142.5,
+     "y": 423.5,
+     "status": "working",
+     "fin": 393.25000000000006
+    },
+    {
+     "x": 141.5,
+     "y": 424.5,
+     "status": "no_ingredients",
+     "fin": 102
+    }
+   ]
+  },
+  {
+   "x": 297.5,
+   "y": 299.5,
+   "dir": 4,
+   "fluid": "bob-oxygen",
+   "fill": 0.025820555652623402,
+   "threshold": 0.800000011920929,
+   "mode": "overflow",
+   "pumps": [
+    {
+     "x": 298.5,
+     "y": 298.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 299.5,
+     "y": 299.5,
+     "status": "no_ingredients",
+     "fin": 0
+    },
+    {
+     "x": 298.5,
+     "y": 300.5,
+     "status": "no_ingredients",
+     "fin": 0
+    }
+   ]
+  }
+ ]
+]

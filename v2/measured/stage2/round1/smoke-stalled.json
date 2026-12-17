@@ -1,0 +1,7432 @@
+{
+ "gate": {
+  "one electric network": true,
+  "no machine in no_power after minute 3": false,
+  "power below 2430 MW": true,
+  "every fluid network filled after 5 min": false,
+  "no machine in other status": false,
+  "first robot brains delivered": false
+ },
+ "passed": false,
+ "fluids_minute_5": {
+  "fluid_inputs": 1063,
+  "dry": [
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 268.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 271.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 274.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 277.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 280.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 283.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 286.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 289.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 292.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 64.5,
+    "y": 295.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 268.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 271.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 274.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 277.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 280.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 283.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 286.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 268.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 271.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 274.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 277.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 280.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 283.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 286.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 289.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 75.5,
+    "y": 292.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 289.5
+   },
+   {
+    "fluid": "bob-brine",
+    "recipe": "bob-brine-electrolysis",
+    "x": 86.5,
+    "y": 292.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 243.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 246.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 249.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 252.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 255.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 243.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 246.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 249.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 252.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 255.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 258.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 261.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 264.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 267.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 270.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 273.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 276.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 279.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 282.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 285.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 288.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 258.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 261.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 264.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 267.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 270.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 273.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 276.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 279.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 282.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 285.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 288.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 291.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 294.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 297.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 300.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 100.5,
+    "y": 303.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 291.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 294.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 297.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 300.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-hydrogen-chloride",
+    "x": 110.5,
+    "y": 303.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 268.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 271.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 274.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 130.5,
+    "y": 277.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 268.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 271.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 142.5,
+    "y": 274.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 268.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 271.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-calcium-chloride",
+    "x": 154.5,
+    "y": 274.5
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 681
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 684
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 687
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 690
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 693
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 696
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 699
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 702
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 682
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 685
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 688
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 691
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 694
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 697
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 700
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 703
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 705
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 708
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 711
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 714
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 717
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 720
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 723
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 726
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 729
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 732
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 735
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 706
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 709
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 712
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 715
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 718
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 721
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 724
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 727
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 730
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 733
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 736
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 738
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 182,
+    "y": 741
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 739
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 188,
+    "y": 742
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 852
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 855
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 858
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 861
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 864
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 853
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 856
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 859
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 862
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 867
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 870
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 873
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 876
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 879
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 177,
+    "y": 882
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 865
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 868
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 871
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 874
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 877
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "processing-unit",
+    "x": 183,
+    "y": 880
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 681
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 684
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 687
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 690
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 693
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 696
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 699
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 702
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 682
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 685
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 688
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 691
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 694
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 697
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 700
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 703
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 681
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 684
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 687
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 690
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 693
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 696
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 699
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 702
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 705
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 708
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 711
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 714
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 717
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 720
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 723
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 726
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 729
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 732
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 735
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 706
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 709
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 712
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 715
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 718
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 721
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 724
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 727
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 730
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 733
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 736
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 705
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 708
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 711
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 714
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 717
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 720
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 723
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 726
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 729
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 732
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 735
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 738
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 200,
+    "y": 741
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 739
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-circuit-board",
+    "x": 206,
+    "y": 742
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 738
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 221,
+    "y": 741
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 682
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 685
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 688
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 691
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 694
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 697
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 700
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 703
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 681
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 684
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 687
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 690
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 693
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 696
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 699
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 702
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 682
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 685
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 688
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 691
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 694
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 697
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 700
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 703
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 706
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 709
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 712
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 715
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 718
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 721
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 724
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 727
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 730
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 733
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 736
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 705
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 708
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 711
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 242,
+    "y": 714
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 706
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 709
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 712
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-multi-layer-circuit-board",
+    "x": 248,
+    "y": 715
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 739
+   },
+   {
+    "fluid": "bob-ferric-chloride-solution",
+    "recipe": "bob-superior-circuit-board",
+    "x": 227,
+    "y": 742
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 238.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 241.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 244.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 247.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 250.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 253.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 256.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 259.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 262.5
+   },
+   {
+    "fluid": "bob-hydrogen-chloride",
+    "recipe": "bob-ferric-chloride-solution",
+    "x": 268.5,
+    "y": 265.5
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-sodium-hydroxide-sink",
+    "x": 275.5,
+    "y": 344.5
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-sodium-hydroxide-sink",
+    "x": 275.5,
+    "y": 347.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 262.5,
+    "y": 474.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 262.5,
+    "y": 477.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 262.5,
+    "y": 480.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 271.5,
+    "y": 475.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 271.5,
+    "y": 478.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 278.5,
+    "y": 474.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 278.5,
+    "y": 477.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 278.5,
+    "y": 480.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 287.5,
+    "y": 475.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 287.5,
+    "y": 478.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 262.5,
+    "y": 483.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 262.5,
+    "y": 486.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 262.5,
+    "y": 489.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 271.5,
+    "y": 481.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 271.5,
+    "y": 484.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 271.5,
+    "y": 487.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 271.5,
+    "y": 490.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 278.5,
+    "y": 483.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 278.5,
+    "y": 486.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 278.5,
+    "y": 489.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 287.5,
+    "y": 481.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 287.5,
+    "y": 484.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 287.5,
+    "y": 487.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 287.5,
+    "y": 490.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 294.5,
+    "y": 474.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 294.5,
+    "y": 477.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 294.5,
+    "y": 480.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 303.5,
+    "y": 475.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 303.5,
+    "y": 478.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 294.5,
+    "y": 483.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 294.5,
+    "y": 486.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 303.5,
+    "y": 481.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 303.5,
+    "y": 484.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "plastic-bar",
+    "x": 303.5,
+    "y": 487.5
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 623
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 626
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 629
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 632
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 635
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 638
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 624
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 627
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 630
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 633
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 636
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 639
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 641
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 644
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 647
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 650
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 305,
+    "y": 653
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 642
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 645
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 648
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 651
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 311,
+    "y": 654
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 623
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 626
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 629
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 632
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 635
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 638
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 624
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 627
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 630
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 633
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 636
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 639
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 623
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 626
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 629
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 632
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 635
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 638
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 624
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 627
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 630
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 633
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 636
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 639
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 641
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 644
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 647
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 650
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 323,
+    "y": 653
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 642
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 645
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 648
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 651
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 329,
+    "y": 654
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 641
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 644
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 647
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 650
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 341,
+    "y": 653
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 642
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 645
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 648
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 651
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 347,
+    "y": 654
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 343.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 345.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 344.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 347.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 346.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 349.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 348.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 351.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 350.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 353.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 352.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 355.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 354.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 357.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 356.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 359.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 358.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 361.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 360.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 363.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 362.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 365.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 364.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 367.5
+   },
+   {
+    "fluid": "steam",
+    "recipe": "void-steam",
+    "x": 380.5,
+    "y": 366.5
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 623
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 626
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 629
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 632
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 635
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 638
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 624
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 627
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 630
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 633
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 636
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 639
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 623
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 626
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 629
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 632
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 635
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 638
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 641
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 644
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 647
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 650
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 653
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 359,
+    "y": 656
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 642
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 645
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 648
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 651
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-integrated-electronics",
+    "x": 365,
+    "y": 654
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 380,
+    "y": 641
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 44.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 47.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 50.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 53.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 56.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 59.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 62.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 65.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 68.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 71.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 74.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 77.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 80.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 83.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 86.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 89.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 92.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 95.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 98.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 101.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 104.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 107.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 411.5,
+    "y": 110.5
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 624
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 627
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 630
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 633
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 636
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 639
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 623
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 626
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 629
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 632
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 635
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 638
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 404,
+    "y": 624
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 404,
+    "y": 627
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 404,
+    "y": 630
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 404,
+    "y": 633
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 404,
+    "y": 636
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 404,
+    "y": 639
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 386,
+    "y": 642
+   },
+   {
+    "fluid": "sulfuric-acid",
+    "recipe": "bob-processing-electronics",
+    "x": 398,
+    "y": 641
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 44.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 47.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 50.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 53.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 56.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 59.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 62.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 44.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 47.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 50.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 53.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 56.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 59.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 62.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 65.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 68.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 71.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 74.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 77.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 80.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 83.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 86.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 89.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 92.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 95.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 65.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 68.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 71.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 74.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 77.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 80.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 83.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 86.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 89.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 92.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 95.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 98.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 101.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 104.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 107.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 421.5,
+    "y": 110.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 98.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 101.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 104.5
+   },
+   {
+    "fluid": "bob-chlorine",
+    "recipe": "bob-gold-plate",
+    "x": 431.5,
+    "y": 107.5
+   }
+  ],
+  "offshore": {
+   "1": 17
+  },
+  "pump4": {
+   "60": 98
+  },
+  "pumpjack": {
+   "60": 4,
+   "38": 1
+  }
+ },
+ "statuses_total": {
+  "no_power": 197460,
+  "recipe_not_researched": 480
+ },
+ "windows": [
+  {
+   "tick": 4664364,
+   "ups": 1407,
+   "brains": 0,
+   "power": {
+    "demand": 0.18230366805555573,
+    "production": 0.18230367050673174
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.1148,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0182,
+    "bob-carbon-dioxide-oil-processing": 0.0042,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0321,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0151,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.1012,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0417,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0681,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0358,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0337,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0026,
+    "bob-nitric-oxide": 0.0026,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0149,
+    "bob-nitrogen": 0.0078,
+    "steel-plate": 0.0009,
+    "bob-nitrogen-dioxide": 0.0026,
+    "bob-hydrogen-peroxide": 0.0026,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0007,
+    "void-steam": 0.0,
+    "carbon": 0.0075,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0149,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0038,
+    "void-bob-hydrogen": 0.0159,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0209,
+    "bob-salt": 0.0775,
+    "bob-pure-water": 0.003
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.13,
+     "mean": 0.01,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.03,
+     "mean": 0.01,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.02,
+     "mean": 0.01,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.17,
+     "mean": 0.01,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.02,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.02,
+     "mean": 0.01,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.07,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4667964,
+   "ups": 1368,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4671564,
+   "ups": 1438,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4675164,
+   "ups": 1201,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4678764,
+   "ups": 1263,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4682364,
+   "ups": 1206,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4685964,
+   "ups": 1308,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4689564,
+   "ups": 1309,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4693164,
+   "ups": 1344,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  },
+  {
+   "tick": 4696764,
+   "ups": 1367,
+   "brains": 0,
+   "power": {
+    "demand": 0,
+    "production": 0
+   },
+   "networks": 1,
+   "crafts_s": {
+    "copper-plate": 0.0,
+    "bob-brine": 0.0,
+    "bob-brine-electrolysis": 0.0,
+    "advanced-oil-processing": 0.0,
+    "bob-carbon-dioxide-oil-processing": 0.0,
+    "bob-hydrogen-chloride": 0.0,
+    "light-oil-cracking": 0.0,
+    "bob-silicon-wafer": 0.0,
+    "copper-cable": 0.0,
+    "bob-tinned-copper-cable": 0.0,
+    "bob-basic-electronic-components": 0.0,
+    "bob-basic-circuit-board": 0.0,
+    "cp-electronic-circuit-board": 0.0,
+    "electronic-circuit": 0.0,
+    "bob-calcium-chloride": 0.0,
+    "bob-petroleum-gas-sweetening": 0.0,
+    "advanced-circuit": 0.0,
+    "bob-silicon-plate": 0.0,
+    "sulfur": 0.0,
+    "bob-sulfur-3": 0.0,
+    "bob-circuit-board": 0.0,
+    "processing-unit": 0.0,
+    "bob-tin-plate": 0.0,
+    "bob-titanium-plate": 0.0,
+    "bob-alumina": 0.0,
+    "bob-silicon-powder": 0.0,
+    "bob-resin-wood": 0.0,
+    "bob-solder-alloy": 0.0,
+    "bob-solder": 0.0,
+    "bob-electronic-components": 0.0,
+    "bob-superior-circuit-board": 0.0,
+    "cp-advanced-circuit-board": 0.0,
+    "bob-advanced-processing-unit": 0.0,
+    "bob-robot-brain-4": 0.0,
+    "bob-aluminium-plate": 0.0,
+    "sulfuric-acid": 0.0,
+    "bob-synthetic-wood": 0.0,
+    "bob-multi-layer-circuit-board": 0.0,
+    "bob-ferric-chloride-solution": 0.0,
+    "bob-sodium-hydroxide-sink": 0.0,
+    "plastic-bar": 0.0,
+    "bob-wooden-board": 0.0,
+    "bob-module-case": 0.0,
+    "cp-processing-board": 0.0,
+    "bob-water-electrolysis": 0.0,
+    "bob-liquid-air": 0.0,
+    "ammonia": 0.0,
+    "bob-nitric-oxide": 0.0,
+    "bob-glass": 0.0,
+    "bob-phenolic-board": 0.0,
+    "bob-fibreglass-board": 0.0,
+    "bob-integrated-electronics": 0.0,
+    "iron-plate": 0.0,
+    "bob-nitrogen": 0.0,
+    "steel-plate": 0.0,
+    "bob-nitrogen-dioxide": 0.0,
+    "bob-hydrogen-peroxide": 0.0,
+    "bob-silicon-nitride": 0.0,
+    "cp-advanced-processing-board": 0.0,
+    "bob-nitric-acid": 0.0,
+    "void-steam": 0.0,
+    "carbon": 0.0,
+    "bob-processing-electronics": 0.0,
+    "bob-silver-plate": 0.0,
+    "bob-gold-plate": 0.0,
+    "void-bob-carbon-dioxide": 0.0,
+    "void-bob-hydrogen": 0.0,
+    "bob-gilded-copper-cable": 0.0,
+    "bob-limestone": 0.0,
+    "bob-salt": 0.0,
+    "bob-pure-water": 0.0
+   },
+   "status": {
+    "copper-plate": {
+     "no_power": 4146
+    },
+    "bob-brine": {
+     "no_power": 114
+    },
+    "bob-brine-electrolysis": {
+     "no_power": 330
+    },
+    "advanced-oil-processing": {
+     "no_power": 210
+    },
+    "bob-carbon-dioxide-oil-processing": {
+     "no_power": 48
+    },
+    "bob-hydrogen-chloride": {
+     "no_power": 252
+    },
+    "light-oil-cracking": {
+     "no_power": 156
+    },
+    "bob-silicon-wafer": {
+     "no_power": 684
+    },
+    "copper-cable": {
+     "no_power": 528
+    },
+    "bob-tinned-copper-cable": {
+     "no_power": 216
+    },
+    "bob-basic-electronic-components": {
+     "no_power": 576
+    },
+    "bob-basic-circuit-board": {
+     "no_power": 168
+    },
+    "cp-electronic-circuit-board": {
+     "no_power": 168
+    },
+    "electronic-circuit": {
+     "no_power": 84
+    },
+    "bob-calcium-chloride": {
+     "no_power": 222
+    },
+    "bob-petroleum-gas-sweetening": {
+     "no_power": 132
+    },
+    "advanced-circuit": {
+     "no_power": 306
+    },
+    "bob-silicon-plate": {
+     "no_power": 264
+    },
+    "sulfur": {
+     "recipe_not_researched": 6
+    },
+    "bob-sulfur-3": {
+     "no_power": 42
+    },
+    "bob-circuit-board": {
+     "no_power": 504
+    },
+    "processing-unit": {
+     "no_power": 126
+    },
+    "bob-tin-plate": {
+     "no_power": 2724
+    },
+    "bob-titanium-plate": {
+     "no_power": 96
+    },
+    "bob-alumina": {
+     "no_power": 204
+    },
+    "bob-silicon-powder": {
+     "no_power": 132
+    },
+    "bob-resin-wood": {
+     "no_power": 174
+    },
+    "bob-solder-alloy": {
+     "no_power": 252
+    },
+    "bob-solder": {
+     "no_power": 204
+    },
+    "bob-electronic-components": {
+     "no_power": 684
+    },
+    "bob-superior-circuit-board": {
+     "no_power": 252
+    },
+    "cp-advanced-circuit-board": {
+     "no_power": 504
+    },
+    "bob-advanced-processing-unit": {
+     "no_power": 48
+    },
+    "bob-robot-brain-4": {
+     "no_power": 36
+    },
+    "bob-aluminium-plate": {
+     "no_power": 186
+    },
+    "sulfuric-acid": {
+     "recipe_not_researched": 42
+    },
+    "bob-synthetic-wood": {
+     "no_power": 162
+    },
+    "bob-multi-layer-circuit-board": {
+     "no_power": 144
+    },
+    "bob-ferric-chloride-solution": {
+     "no_power": 60
+    },
+    "bob-sodium-hydroxide-sink": {
+     "no_power": 12
+    },
+    "plastic-bar": {
+     "no_power": 204
+    },
+    "bob-wooden-board": {
+     "no_power": 42
+    },
+    "bob-module-case": {
+     "no_power": 18
+    },
+    "cp-processing-board": {
+     "no_power": 252
+    },
+    "bob-water-electrolysis": {
+     "no_power": 156
+    },
+    "bob-liquid-air": {
+     "no_power": 6
+    },
+    "ammonia": {
+     "no_power": 6
+    },
+    "bob-nitric-oxide": {
+     "no_power": 6
+    },
+    "bob-glass": {
+     "no_power": 126
+    },
+    "bob-phenolic-board": {
+     "no_power": 36
+    },
+    "bob-fibreglass-board": {
+     "no_power": 24
+    },
+    "bob-integrated-electronics": {
+     "no_power": 534
+    },
+    "iron-plate": {
+     "no_power": 648
+    },
+    "bob-nitrogen": {
+     "no_power": 18
+    },
+    "steel-plate": {
+     "no_power": 6
+    },
+    "bob-nitrogen-dioxide": {
+     "no_power": 6
+    },
+    "bob-hydrogen-peroxide": {
+     "no_power": 6
+    },
+    "bob-silicon-nitride": {
+     "no_power": 174
+    },
+    "cp-advanced-processing-board": {
+     "no_power": 144
+    },
+    "bob-nitric-acid": {
+     "no_power": 6
+    },
+    "void-steam": {
+     "no_power": 150
+    },
+    "carbon": {
+     "no_power": 294
+    },
+    "bob-processing-electronics": {
+     "no_power": 162
+    },
+    "bob-silver-plate": {
+     "no_power": 276
+    },
+    "bob-gold-plate": {
+     "no_power": 408
+    },
+    "void-bob-carbon-dioxide": {
+     "no_power": 144
+    },
+    "void-bob-hydrogen": {
+     "no_power": 120
+    },
+    "bob-gilded-copper-cable": {
+     "no_power": 24
+    },
+    "bob-limestone": {
+     "no_power": 444
+    },
+    "bob-salt": {
+     "no_power": 96
+    },
+    "bob-pure-water": {
+     "no_power": 60
+    }
+   },
+   "drill_status": {
+    "no_power": 456,
+    "waiting_for_space_in_destination": 12
+   },
+   "ore_per_drill": {
+    "creative-mod_infinite-copper-ore": {
+     "n": 24,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-quartz": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-rutile-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-bauxite-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-tin-ore": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-iron-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-silver-ore": {
+     "n": 2,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-bob-gold-ore": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-stone": {
+     "n": 4,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    },
+    "creative-mod_infinite-coal": {
+     "n": 16,
+     "total": 0.0,
+     "mean": 0.0,
+     "min": "-",
+     "max": "-"
+    }
+   },
+   "pumpjacks": {
+    "60": 4,
+    "38": 1
+   },
+   "plants": {
+    "1": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "2": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    },
+    "3": {
+     "n": 90,
+     "coal": 0,
+     "lo": 0,
+     "st": {
+      "59": 90
+     }
+    }
+   }
+  }
+ ]
+}

@@ -7,7 +7,7 @@ from common import *
 r = connect()
 lua(r, "game.tick_paused=true game.speed=1")
 info = luaj(r, """local p=prototypes.entity['bob-mining-drill-4'] local rp=prototypes.entity['creative-mod_infinite-coal']
-rcon.print(helpers.table_to_json({mining_speed=p.get_mining_speed and p.get_mining_speed() or p.mining_speed, radius=p.get_mining_drill_radius(), modules=p.module_inventory_size,
+rcon.print(helpers.table_to_json({mining_speed=p.mining_speed, radius=p.get_mining_drill_radius(), modules=p.module_inventory_size,
  energy_usage=p.get_max_energy_usage and p.get_max_energy_usage() or 0,
  infinite=rp.infinite_resource,minimum=rp.minimum_resource_amount,normal=rp.normal_resource_amount,depletion=rp.infinite_depletion_resource_amount,
  mining_time=rp.mineable_properties.mining_time,products=rp.mineable_properties.products}))""")
@@ -17,17 +17,18 @@ VARIANTS = [("amount8000_8mod", 8000, 8), ("amount60000_8mod", 60000, 8), ("amou
 lua(r, "storage.dt={}")
 for i, (name, amount, mods) in enumerate(VARIANTS):
     x0, y0 = 700 + 10 * i, 20
-    lua(r, """local s=game.surfaces.nauvis local f=game.forces.player
+    print(name, lua(r, """local s=game.surfaces.nauvis local f=game.forces.player
 s.request_to_generate_chunks({%d,%d},1) s.force_generate_chunk_requests()
 for x=%d,%d do for y=%d,%d do s.create_entity{name='creative-mod_infinite-coal',position={x+0.5,y+0.5},amount=%d,force='neutral'} end end
 local d=s.create_entity{name='bob-mining-drill-4',position={%f,%f},direction=defines.direction.north,force=f}
-local c=s.create_entity{name='steel-chest',position={%f,%f},force=f}
-local a=s.create_entity{name='ee-infinity-accumulator',position={%f,%f},force=f}
+local c=s.create_entity{name='steel-chest',position=d.drop_position,force=f}
+local a=s.create_entity{name='ee-infinity-accumulator-primary-output',position={%f,%f},force=f}
+a.electric_buffer_size=1e9 a.power_production=1e8 a.power_usage=0 a.energy=1e9
 local pole=s.create_entity{name='bob-medium-electric-pole-4',position={%f,%f},force=f}
 if %d>0 then d.get_module_inventory().insert{name='ee-super-speed-module',count=%d} end
 storage.dt[%d]={d=d,c=c,name=%r}
 rcon.print(helpers.table_to_json({drill=d.valid,chest=c.valid,acc=a and a.valid,pole=pole and pole.valid,out=d.drop_position}))""" % (
-        x0, y0, x0 - 2, x0 + 2, y0 - 2, y0 + 2, amount, x0 + 0.5, y0 + 0.5, x0 + 0.5, y0 - 2.5, x0 + 3.5, y0 + 0.5, x0 + 2.5, y0 + 3.5, mods, mods, i + 1, name))
+        x0, y0, x0 - 2, x0 + 2, y0 - 2, y0 + 2, amount, x0 + 0.5, y0 + 0.5, x0 + 3.5, y0 + 0.5, x0 + 2.5, y0 + 3.5, mods, mods, i + 1, name)))
 print("built", len(VARIANTS), "drills")
 res = {}
 for secs in range(1, 5):

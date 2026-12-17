@@ -1,0 +1,55 @@
+{
+ "inject_every_ticks": 6,
+ "minutes": [
+  {
+   "minute": 1,
+   "brains": 58,
+   "injected": 525
+  },
+  {
+   "minute": 2,
+   "brains": 58,
+   "injected": 525
+  },
+  {
+   "minute": 3,
+   "brains": 56,
+   "injected": 525
+  },
+  {
+   "minute": 4,
+   "brains": 62,
+   "injected": 525
+  },
+  {
+   "minute": 5,
+   "brains": 64,
+   "injected": 525
+  },
+  {
+   "minute": 6,
+   "brains": 63,
+   "injected": 525
+  },
+  {
+   "minute": 7,
+   "brains": 62,
+   "injected": 524
+  },
+  {
+   "minute": 8,
+   "brains": 65,
+   "injected": 525
+  },
+  {
+   "minute": 9,
+   "brains": 63,
+   "injected": 525
+  },
+  {
+   "minute": 10,
+   "brains": 61,
+   "injected": 524
+  }
+ ]
+}

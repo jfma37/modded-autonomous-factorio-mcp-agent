@@ -1,0 +1,346 @@
+
+=== window 1 ticks 3600 mined bauxite 60.25/s
+drills: [{'working': 0.871, 'waiting_for_space_in_destination': 0.129}, {'working': 0.88, 'waiting_for_space_in_destination': 0.12}]
+alumina crafts/s total 59.41 ; per machine min 0.03 max 2.00
+ ins 227.5 y234.5: 2.35 items/s, 2.35 swings/s, avg 1.00/swing, status {'working': 0.55, 'waiting_for_space_in_destination': 0.45} hist {1: 141}
+ ins 229.5 y234.5: 2.37 items/s, 2.37 swings/s, avg 1.00/swing, status {'working': 0.684, 'waiting_for_space_in_destination': 0.316} hist {1: 142}
+ ins 232.5 y234.5: 2.47 items/s, 2.47 swings/s, avg 1.00/swing, status {'working': 0.577, 'waiting_for_space_in_destination': 0.423} hist {1: 148}
+ ins 234.5 y234.5: 2.37 items/s, 2.37 swings/s, avg 1.00/swing, status {'working': 0.684, 'waiting_for_space_in_destination': 0.316} hist {1: 142}
+ ins 227.5 y235.5: 1.88 items/s, 1.88 swings/s, avg 1.00/swing, status {'working': 0.436, 'waiting_for_space_in_destination': 0.564} hist {1: 113}
+ ins 229.5 y235.5: 1.87 items/s, 1.87 swings/s, avg 1.00/swing, status {'working': 0.632, 'waiting_for_source_items': 0.002, 'waiting_for_space_in_destination': 0.366} hist {1: 112}
+ ins 232.5 y235.5: 1.78 items/s, 1.78 swings/s, avg 1.00/swing, status {'working': 0.414, 'waiting_for_space_in_destination': 0.586} hist {1: 107}
+ ins 234.5 y235.5: 1.88 items/s, 1.88 swings/s, avg 1.00/swing, status {'working': 0.641, 'waiting_for_source_items': 0.005, 'waiting_for_space_in_destination': 0.354} hist {1: 113}
+ flow drill_belt_231.5_y8.5        bauxite l1 29.37 l2 30.80 = 60.17 /s | other(NaOH) l1  0.00 l2  0.00
+ flow splitter_out_230.5_y14.5     bauxite l1 14.65 l2 15.40 = 30.05 /s | other(NaOH) l1  0.00 l2  0.00
+ flow splitter_out_231.5_y14.5     bauxite l1 14.67 l2 15.38 = 30.05 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_mid_229.5_y117.5          bauxite l1 14.53 l2 15.42 = 29.95 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_mid_235.5_y110.5          bauxite l1 14.57 l2 15.40 = 29.97 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_head_230.5_y233.5         bauxite l1 14.45 l2 15.28 = 29.73 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_head_235.5_y232.5         bauxite l1 14.43 l2 15.28 = 29.71 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_pick_230.5_y234.5         bauxite l1 10.83 l2  8.70 = 19.53 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_pick_235.5_y234.5         bauxite l1 10.67 l2  8.62 = 19.29 /s | other(NaOH) l1  0.00 l2  0.00
+ flow west_in_228.5_y237.5         bauxite l1  0.00 l2 29.68 = 29.68 /s | other(NaOH) l1 29.62 l2  0.00
+ flow west_in_228.5_y240.5         bauxite l1  0.00 l2 28.12 = 28.12 /s | other(NaOH) l1 28.42 l2  0.00
+ flow belt_233.5_y237.5            bauxite l1  0.00 l2 29.65 = 29.65 /s | other(NaOH) l1 29.68 l2  0.00
+ flow east_in_229.5_y241.5         bauxite l1  0.00 l2 27.68 = 27.68 /s | other(NaOH) l1 27.67 l2  0.00
+
+=== window 2 ticks 3600 mined bauxite 59.12/s
+drills: [{'working': 0.872, 'waiting_for_space_in_destination': 0.128}, {'working': 0.879, 'waiting_for_space_in_destination': 0.121}]
+alumina crafts/s total 59.92 ; per machine min 0.08 max 2.00
+ ins 227.5 y234.5: 2.43 items/s, 2.43 swings/s, avg 1.00/swing, status {'working': 0.569, 'waiting_for_space_in_destination': 0.431} hist {1: 146}
+ ins 229.5 y234.5: 2.35 items/s, 2.35 swings/s, avg 1.00/swing, status {'working': 0.686, 'waiting_for_space_in_destination': 0.314} hist {1: 141}
+ ins 232.5 y234.5: 2.53 items/s, 2.53 swings/s, avg 1.00/swing, status {'working': 0.592, 'waiting_for_space_in_destination': 0.408} hist {1: 152}
+ ins 234.5 y234.5: 2.37 items/s, 2.37 swings/s, avg 1.00/swing, status {'working': 0.684, 'waiting_for_space_in_destination': 0.316} hist {1: 142}
+ ins 227.5 y235.5: 1.85 items/s, 1.85 swings/s, avg 1.00/swing, status {'working': 0.432, 'waiting_for_space_in_destination': 0.568} hist {1: 111}
+ ins 229.5 y235.5: 1.93 items/s, 1.93 swings/s, avg 1.00/swing, status {'working': 0.634, 'waiting_for_source_items': 0.007, 'waiting_for_space_in_destination': 0.359} hist {1: 116}
+ ins 232.5 y235.5: 1.75 items/s, 1.75 swings/s, avg 1.00/swing, status {'working': 0.412, 'waiting_for_space_in_destination': 0.588} hist {1: 105}
+ ins 234.5 y235.5: 1.93 items/s, 1.93 swings/s, avg 1.00/swing, status {'working': 0.63, 'waiting_for_source_items': 0.009, 'waiting_for_space_in_destination': 0.361} hist {1: 116}
+ flow drill_belt_231.5_y8.5        bauxite l1 29.63 l2 29.60 = 59.23 /s | other(NaOH) l1  0.00 l2  0.00
+ flow splitter_out_230.5_y14.5     bauxite l1 14.80 l2 14.87 = 29.67 /s | other(NaOH) l1  0.00 l2  0.00
+ flow splitter_out_231.5_y14.5     bauxite l1 14.78 l2 14.85 = 29.63 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_mid_229.5_y117.5          bauxite l1 14.90 l2 14.95 = 29.85 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_mid_235.5_y110.5          bauxite l1 14.88 l2 14.97 = 29.85 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_head_230.5_y233.5         bauxite l1 14.88 l2 15.05 = 29.93 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_head_235.5_y232.5         bauxite l1 14.88 l2 15.05 = 29.93 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_pick_230.5_y234.5         bauxite l1 11.18 l2  8.78 = 19.96 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_pick_235.5_y234.5         bauxite l1 10.90 l2  8.70 = 19.60 /s | other(NaOH) l1  0.00 l2  0.00
+ flow west_in_228.5_y237.5         bauxite l1  0.00 l2 30.00 = 30.00 /s | other(NaOH) l1 30.00 l2  0.00
+ flow west_in_228.5_y240.5         bauxite l1  0.00 l2 28.37 = 28.37 /s | other(NaOH) l1 28.90 l2  0.00
+ flow belt_233.5_y237.5            bauxite l1  0.00 l2 29.97 = 29.97 /s | other(NaOH) l1 30.00 l2  0.00
+ flow east_in_229.5_y241.5         bauxite l1  0.00 l2 27.78 = 27.78 /s | other(NaOH) l1 27.93 l2  0.00
+
+=== window 3 ticks 3600 mined bauxite 58.43/s
+drills: [{'working': 0.876, 'waiting_for_space_in_destination': 0.124}, {'working': 0.882, 'waiting_for_space_in_destination': 0.118}]
+alumina crafts/s total 59.06 ; per machine min 0.08 max 2.00
+ ins 227.5 y234.5: 2.37 items/s, 2.37 swings/s, avg 1.00/swing, status {'working': 0.553, 'waiting_for_space_in_destination': 0.447} hist {1: 142}
+ ins 229.5 y234.5: 2.33 items/s, 2.33 swings/s, avg 1.00/swing, status {'working': 0.687, 'waiting_for_space_in_destination': 0.313} hist {1: 140}
+ ins 232.5 y234.5: 2.45 items/s, 2.45 swings/s, avg 1.00/swing, status {'working': 0.574, 'waiting_for_space_in_destination': 0.426} hist {1: 147}
+ ins 234.5 y234.5: 2.33 items/s, 2.33 swings/s, avg 1.00/swing, status {'working': 0.689, 'waiting_for_space_in_destination': 0.311} hist {1: 140}
+ ins 227.5 y235.5: 1.88 items/s, 1.88 swings/s, avg 1.00/swing, status {'working': 0.442, 'waiting_for_space_in_destination': 0.558} hist {1: 113}
+ ins 229.5 y235.5: 1.85 items/s, 1.85 swings/s, avg 1.00/swing, status {'working': 0.639, 'waiting_for_source_items': 0.005, 'waiting_for_space_in_destination': 0.356} hist {1: 111}
+ ins 232.5 y235.5: 1.77 items/s, 1.77 swings/s, avg 1.00/swing, status {'working': 0.412, 'waiting_for_space_in_destination': 0.588} hist {1: 106}
+ ins 234.5 y235.5: 1.85 items/s, 1.85 swings/s, avg 1.00/swing, status {'working': 0.654, 'waiting_for_source_items': 0.005, 'waiting_for_space_in_destination': 0.341} hist {1: 111}
+ flow drill_belt_231.5_y8.5        bauxite l1 28.90 l2 29.43 = 58.33 /s | other(NaOH) l1  0.00 l2  0.00
+ flow splitter_out_230.5_y14.5     bauxite l1 14.47 l2 14.67 = 29.14 /s | other(NaOH) l1  0.00 l2  0.00
+ flow splitter_out_231.5_y14.5     bauxite l1 14.45 l2 14.65 = 29.10 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_mid_229.5_y117.5          bauxite l1 14.60 l2 14.60 = 29.20 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_mid_235.5_y110.5          bauxite l1 14.58 l2 14.60 = 29.18 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_head_230.5_y233.5         bauxite l1 14.62 l2 14.60 = 29.22 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_head_235.5_y232.5         bauxite l1 14.62 l2 14.62 = 29.24 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A0_pick_230.5_y234.5         bauxite l1 10.98 l2  8.22 = 19.20 /s | other(NaOH) l1  0.00 l2  0.00
+ flow A1_pick_235.5_y234.5         bauxite l1 10.83 l2  8.15 = 18.98 /s | other(NaOH) l1  0.00 l2  0.00
+ flow west_in_228.5_y237.5         bauxite l1  0.00 l2 29.20 = 29.20 /s | other(NaOH) l1 29.72 l2  0.00
+ flow west_in_228.5_y240.5         bauxite l1  0.00 l2 27.65 = 27.65 /s | other(NaOH) l1 28.43 l2  0.00
+ flow belt_233.5_y237.5            bauxite l1  0.00 l2 29.27 = 29.27 /s | other(NaOH) l1 29.58 l2  0.00
+ flow east_in_229.5_y241.5         bauxite l1  0.00 l2 27.27 = 27.27 /s | other(NaOH) l1 27.58 l2  0.00
+
+## drill_to_splitter
+  [231.5, 5.5] L1 bx1.77 na0.00 | L2 bx1.92 na0.00
+  [231.5, 6.5] L1 bx3.18 na0.00 | L2 bx3.19 na0.00
+  [231.5, 7.5] L1 bx3.24 na0.00 | L2 bx3.21 na0.00
+  [231.5, 8.5] L1 bx3.06 na0.00 | L2 bx3.14 na0.00
+  [231.5, 9.5] L1 bx3.03 na0.00 | L2 bx3.10 na0.00
+  [231.5, 10.5] L1 bx3.22 na0.00 | L2 bx3.17 na0.00
+  [231.5, 11.5] L1 bx3.59 na0.00 | L2 bx1.23 na0.00
+  [230.5, 11.5] L1 bx1.26 na0.00 | L2 bx3.93 na0.00
+  [230.5, 12.5] L1 bx3.02 na0.00 | L2 bx3.23 na0.00
+
+## A0_to_packer_230.5
+  [230.5, 14.5] L1 bx1.54 na0.00 | L2 bx1.59 na0.00
+  [230.5, 15.5] L1 bx1.58 na0.00 | L2 bx1.61 na0.00
+  [230.5, 16.5] L1 bx1.58 na0.00 | L2 bx1.54 na0.00
+  [230.5, 17.5] L1 bx1.54 na0.00 | L2 bx1.58 na0.00
+  [230.5, 18.5] L1 bx1.53 na0.00 | L2 bx1.61 na0.00
+  [230.5, 19.5] L1 bx1.63 na0.00 | L2 bx1.57 na0.00
+  [230.5, 20.5] L1 bx1.58 na0.00 | L2 bx1.61 na0.00
+  [230.5, 21.5] L1 bx1.69 na0.00 | L2 bx0.71 na0.00
+  [229.5, 21.5] L1 bx0.71 na0.00 | L2 bx1.87 na0.00
+  [229.5, 22.5] L1 bx0.81 na0.00 | L2 bx0.79 na0.00 | L3 bx35.92 na0.00 | L4 bx36.68 na0.00
+  [229.5, 45.5] L1 bx0.81 na0.00 | L2 bx0.76 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 46.5] L1 bx0.68 na0.00 | L2 bx0.77 na0.00 | L3 bx36.02 na0.00 | L4 bx36.77 na0.00
+  [229.5, 69.5] L1 bx0.81 na0.00 | L2 bx0.83 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 70.5] L1 bx0.77 na0.00 | L2 bx0.82 na0.00 | L3 bx36.01 na0.00 | L4 bx36.67 na0.00
+  [229.5, 93.5] L1 bx0.81 na0.00 | L2 bx0.78 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 94.5] L1 bx0.80 na0.00 | L2 bx0.83 na0.00 | L3 bx35.92 na0.00 | L4 bx36.91 na0.00
+  [229.5, 117.5] L1 bx0.82 na0.00 | L2 bx0.81 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 118.5] L1 bx0.83 na0.00 | L2 bx0.79 na0.00 | L3 bx35.98 na0.00 | L4 bx36.67 na0.00
+  [229.5, 141.5] L1 bx0.85 na0.00 | L2 bx0.80 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 142.5] L1 bx0.78 na0.00 | L2 bx0.84 na0.00 | L3 bx34.25 na0.00 | L4 bx35.15 na0.00
+  [229.5, 164.5] L1 bx0.86 na0.00 | L2 bx0.87 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 165.5] L1 bx0.76 na0.00 | L2 bx0.81 na0.00 | L3 bx35.94 na0.00 | L4 bx36.74 na0.00
+  [229.5, 188.5] L1 bx0.84 na0.00 | L2 bx0.79 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 189.5] L1 bx0.77 na0.00 | L2 bx0.78 na0.00 | L3 bx34.31 na0.00 | L4 bx35.22 na0.00
+  [229.5, 211.5] L1 bx0.78 na0.00 | L2 bx0.78 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 212.5] L1 bx0.81 na0.00 | L2 bx0.84 na0.00 | L3 bx31.23 na0.00 | L4 bx31.97 na0.00
+  [229.5, 232.5] L1 bx0.78 na0.00 | L2 bx0.79 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [229.5, 233.5] L1 bx0.62 na0.00 | L2 bx1.78 na0.00
+  [230.5, 233.5] L1 bx1.82 na0.00 | L2 bx0.66 na0.00
+  [230.5, 234.5] L1 bx0.98 na0.00 | L2 bx0.80 na0.00
+  [230.5, 235.5] L1 bx1.14 na0.00 | L2 bx0.39 na0.00
+  [230.5, 236.5] L1 bx4.00 na0.00 | L2 bx4.00 na0.00
+
+## A1_to_packer_235.5
+  [231.5, 14.5] L1 bx1.52 na0.00 | L2 bx1.64 na0.00
+  [231.5, 15.5] L1 bx0.63 na0.00 | L2 bx1.74 na0.00
+  [232.5, 15.5] L1 bx1.59 na0.00 | L2 bx1.63 na0.00
+  [233.5, 15.5] L1 bx1.54 na0.00 | L2 bx1.56 na0.00
+  [234.5, 15.5] L1 bx1.58 na0.00 | L2 bx1.57 na0.00
+  [235.5, 15.5] L1 bx1.79 na0.00 | L2 bx0.63 na0.00
+  [235.5, 16.5] L1 bx0.81 na0.00 | L2 bx0.82 na0.00 | L3 bx34.38 na0.00 | L4 bx35.18 na0.00
+  [235.5, 38.5] L1 bx0.74 na0.00 | L2 bx0.85 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 39.5] L1 bx0.81 na0.00 | L2 bx0.85 na0.00 | L3 bx35.96 na0.00 | L4 bx36.56 na0.00
+  [235.5, 62.5] L1 bx0.82 na0.00 | L2 bx0.81 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 63.5] L1 bx0.84 na0.00 | L2 bx0.78 na0.00 | L3 bx35.92 na0.00 | L4 bx36.84 na0.00
+  [235.5, 86.5] L1 bx0.80 na0.00 | L2 bx0.81 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 87.5] L1 bx0.85 na0.00 | L2 bx0.77 na0.00 | L3 bx36.00 na0.00 | L4 bx36.81 na0.00
+  [235.5, 110.5] L1 bx0.74 na0.00 | L2 bx0.78 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 111.5] L1 bx0.77 na0.00 | L2 bx0.82 na0.00 | L3 bx36.03 na0.00 | L4 bx36.79 na0.00
+  [235.5, 134.5] L1 bx0.75 na0.00 | L2 bx0.81 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 135.5] L1 bx0.79 na0.00 | L2 bx0.78 na0.00 | L3 bx35.92 na0.00 | L4 bx36.78 na0.00
+  [235.5, 158.5] L1 bx0.77 na0.00 | L2 bx0.82 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 159.5] L1 bx0.82 na0.00 | L2 bx0.84 na0.00 | L3 bx35.93 na0.00 | L4 bx36.71 na0.00
+  [235.5, 182.5] L1 bx0.77 na0.00 | L2 bx0.81 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 183.5] L1 bx0.76 na0.00 | L2 bx0.75 na0.00 | L3 bx35.91 na0.00 | L4 bx36.86 na0.00
+  [235.5, 206.5] L1 bx0.81 na0.00 | L2 bx0.79 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 207.5] L1 bx1.54 na0.00 | L2 bx1.63 na0.00
+  [235.5, 208.5] L1 bx0.75 na0.00 | L2 bx0.82 na0.00 | L3 bx35.93 na0.00 | L4 bx36.65 na0.00
+  [235.5, 231.5] L1 bx0.84 na0.00 | L2 bx0.86 na0.00 | L3 bx0.00 na0.00 | L4 bx0.00 na0.00
+  [235.5, 232.5] L1 bx1.62 na0.00 | L2 bx1.59 na0.00
+  [235.5, 233.5] L1 bx1.48 na0.00 | L2 bx1.64 na0.00
+  [235.5, 234.5] L1 bx0.91 na0.00 | L2 bx0.74 na0.00
+  [235.5, 235.5] L1 bx1.17 na0.00 | L2 bx0.38 na0.00
+  [235.5, 236.5] L1 bx4.00 na0.00 | L2 bx4.00 na0.00
+
+## block_228.5
+  [228.5, 234.5] L1 bx0.00 na1.88 | L2 bx1.16 na0.00
+  [228.5, 235.5] L1 bx0.00 na3.56 | L2 bx2.82 na0.00
+  [228.5, 236.5] L1 bx0.00 na3.88 | L2 bx3.19 na0.00
+  [228.5, 237.5] L1 bx0.00 na3.94 | L2 bx3.12 na0.00
+  [228.5, 238.5] L1 bx0.00 na3.94 | L2 bx3.14 na0.00
+  [228.5, 239.5] L1 bx0.00 na3.94 | L2 bx3.14 na0.00
+  [228.5, 240.5] L1 bx0.00 na3.83 | L2 bx2.67 na0.00
+  [228.5, 241.5] L1 bx0.00 na3.51 | L2 bx2.79 na0.00
+  [228.5, 242.5] L1 bx0.00 na3.83 | L2 bx3.10 na0.00
+  [228.5, 243.5] L1 bx0.00 na3.96 | L2 bx3.13 na0.00
+  [228.5, 244.5] L1 bx0.00 na3.98 | L2 bx2.88 na0.00
+  [228.5, 245.5] L1 bx0.00 na3.71 | L2 bx2.39 na0.00
+  [228.5, 246.5] L1 bx0.00 na3.51 | L2 bx2.09 na0.00
+  [228.5, 247.5] L1 bx0.00 na3.97 | L2 bx3.06 na0.00
+  [228.5, 248.5] L1 bx0.00 na3.99 | L2 bx2.93 na0.00
+  [228.5, 249.5] L1 bx0.00 na3.83 | L2 bx2.23 na0.00
+  [228.5, 250.5] L1 bx0.00 na3.76 | L2 bx1.98 na0.00
+  [228.5, 251.5] L1 bx0.00 na3.96 | L2 bx2.20 na0.00
+  [228.5, 252.5] L1 bx0.00 na3.97 | L2 bx2.71 na0.00
+  [228.5, 253.5] L1 bx0.00 na4.00 | L2 bx2.58 na0.00
+  [228.5, 254.5] L1 bx0.00 na3.91 | L2 bx1.95 na0.00
+  [228.5, 255.5] L1 bx0.00 na3.70 | L2 bx1.11 na0.00
+  [228.5, 256.5] L1 bx0.00 na3.58 | L2 bx1.71 na0.00
+  [228.5, 257.5] L1 bx0.00 na3.93 | L2 bx2.45 na0.00
+  [228.5, 258.5] L1 bx0.00 na3.66 | L2 bx2.03 na0.00
+  [228.5, 259.5] L1 bx0.00 na3.99 | L2 bx1.35 na0.00
+  [228.5, 260.5] L1 bx0.00 na3.98 | L2 bx1.16 na0.00
+  [228.5, 261.5] L1 bx0.00 na3.93 | L2 bx1.69 na0.00
+  [228.5, 262.5] L1 bx0.00 na3.90 | L2 bx2.03 na0.00
+  [228.5, 263.5] L1 bx0.00 na3.99 | L2 bx1.84 na0.00
+  [228.5, 264.5] L1 bx0.00 na3.86 | L2 bx0.79 na0.00
+  [228.5, 265.5] L1 bx0.00 na3.95 | L2 bx0.77 na0.00
+  [228.5, 266.5] L1 bx0.00 na3.96 | L2 bx1.64 na0.00
+  [228.5, 267.5] L1 bx0.00 na3.82 | L2 bx1.23 na0.00
+  [228.5, 268.5] L1 bx0.00 na3.93 | L2 bx0.87 na0.00
+  [228.5, 269.5] L1 bx0.00 na3.99 | L2 bx0.58 na0.00
+  [228.5, 270.5] L1 bx0.00 na3.90 | L2 bx0.86 na0.00
+  [228.5, 271.5] L1 bx0.00 na3.99 | L2 bx1.19 na0.00
+  [228.5, 272.5] L1 bx0.00 na3.99 | L2 bx1.06 na0.00
+  [228.5, 273.5] L1 bx0.00 na3.88 | L2 bx0.44 na0.00
+  [228.5, 274.5] L1 bx0.00 na3.98 | L2 bx0.31 na0.00
+  [228.5, 275.5] L1 bx0.00 na3.98 | L2 bx0.78 na0.00
+  [228.5, 276.5] L1 bx0.00 na3.97 | L2 bx0.64 na0.00
+  [228.5, 277.5] L1 bx0.00 na4.00 | L2 bx0.37 na0.00
+  [228.5, 278.5] L1 bx0.00 na3.98 | L2 bx0.19 na0.00
+  [228.5, 279.5] L1 bx0.00 na3.89 | L2 bx0.13 na0.00
+  [228.5, 280.5] L1 bx0.00 na3.99 | L2 bx0.39 na0.00
+  [228.5, 281.5] L1 bx0.00 na4.00 | L2 bx0.30 na0.00
+  [228.5, 282.5] L1 bx0.00 na3.92 | L2 bx0.03 na0.00
+  [228.5, 283.5] L1 bx0.00 na3.98 | L2 bx0.02 na0.00
+  [228.5, 284.5] L1 bx0.00 na3.99 | L2 bx0.07 na0.00
+  [228.5, 285.5] L1 bx0.00 na3.98 | L2 bx0.04 na0.00
+  [228.5, 286.5] L1 bx0.00 na4.00 | L2 bx0.00 na0.00
+  [228.5, 287.5] L1 bx0.00 na4.00 | L2 bx0.00 na0.00
+  [228.5, 288.5] L1 bx0.00 na4.00 | L2 bx0.00 na0.00
+  [228.5, 289.5] L1 bx0.00 na4.00 | L2 bx4.00 na0.00
+  [228.5, 290.5] L1 bx0.00 na4.00 | L2 bx4.00 na0.00
+
+## belt_233.5_to_229.5
+  [233.5, 234.5] L1 bx0.00 na1.50 | L2 bx1.08 na0.00
+  [233.5, 235.5] L1 bx0.00 na3.06 | L2 bx2.74 na0.00
+  [233.5, 236.5] L1 bx0.00 na3.83 | L2 bx3.14 na0.00
+  [233.5, 237.5] L1 bx0.00 na3.92 | L2 bx3.03 na0.00
+  [233.5, 238.5] L1 bx0.00 na3.89 | L2 bx3.03 na0.00
+  [233.5, 239.5] L1 bx0.00 na4.57 | L2 bx1.33 na0.00
+  [232.5, 239.5] L1 bx0.00 na3.87 | L2 bx3.28 na0.00
+  [231.5, 239.5] L1 bx0.00 na3.93 | L2 bx3.33 na0.00
+  [230.5, 239.5] L1 bx0.00 na3.98 | L2 bx3.18 na0.00
+
+## block_229.5
+  [229.5, 239.5] L1 bx0.00 na1.78 | L2 bx3.68 na0.00
+  [229.5, 240.5] L1 bx0.00 na3.88 | L2 bx3.06 na0.00
+  [229.5, 241.5] L1 bx0.00 na3.78 | L2 bx2.96 na0.00
+  [229.5, 242.5] L1 bx0.00 na3.54 | L2 bx2.65 na0.00
+  [229.5, 243.5] L1 bx0.00 na3.52 | L2 bx2.38 na0.00
+  [229.5, 244.5] L1 bx0.00 na3.54 | L2 bx2.67 na0.00
+  [229.5, 245.5] L1 bx0.00 na3.73 | L2 bx3.04 na0.00
+  [229.5, 246.5] L1 bx0.00 na3.76 | L2 bx2.67 na0.00
+  [229.5, 247.5] L1 bx0.00 na3.77 | L2 bx2.17 na0.00
+  [229.5, 248.5] L1 bx0.00 na3.85 | L2 bx2.41 na0.00
+  [229.5, 249.5] L1 bx0.00 na3.88 | L2 bx2.56 na0.00
+  [229.5, 250.5] L1 bx0.00 na3.85 | L2 bx2.53 na0.00
+  [229.5, 251.5] L1 bx0.00 na3.92 | L2 bx1.76 na0.00
+  [229.5, 252.5] L1 bx0.00 na3.93 | L2 bx1.66 na0.00
+  [229.5, 253.5] L1 bx0.00 na3.80 | L2 bx2.09 na0.00
+  [229.5, 254.5] L1 bx0.00 na3.95 | L2 bx2.59 na0.00
+  [229.5, 255.5] L1 bx0.00 na3.92 | L2 bx2.42 na0.00
+  [229.5, 256.5] L1 bx0.00 na3.94 | L2 bx1.77 na0.00
+  [229.5, 257.5] L1 bx0.00 na3.90 | L2 bx1.40 na0.00
+  [229.5, 258.5] L1 bx0.00 na3.80 | L2 bx1.59 na0.00
+  [229.5, 259.5] L1 bx0.00 na3.99 | L2 bx2.17 na0.00
+  [229.5, 260.5] L1 bx0.00 na3.98 | L2 bx1.64 na0.00
+  [229.5, 261.5] L1 bx0.00 na3.88 | L2 bx0.88 na0.00
+  [229.5, 262.5] L1 bx0.00 na3.99 | L2 bx1.33 na0.00
+  [229.5, 263.5] L1 bx0.00 na4.00 | L2 bx1.89 na0.00
+  [229.5, 264.5] L1 bx0.00 na3.98 | L2 bx1.94 na0.00
+  [229.5, 265.5] L1 bx0.00 na3.99 | L2 bx0.70 na0.00
+  [229.5, 266.5] L1 bx0.00 na4.00 | L2 bx0.74 na0.00
+  [229.5, 267.5] L1 bx0.00 na3.94 | L2 bx1.21 na0.00
+  [229.5, 268.5] L1 bx0.00 na3.99 | L2 bx1.47 na0.00
+  [229.5, 269.5] L1 bx0.00 na4.00 | L2 bx1.18 na0.00
+  [229.5, 270.5] L1 bx0.00 na3.74 | L2 bx0.21 na0.00
+  [229.5, 271.5] L1 bx0.00 na3.99 | L2 bx0.73 na0.00
+  [229.5, 272.5] L1 bx0.00 na4.00 | L2 bx1.11 na0.00
+  [229.5, 273.5] L1 bx0.00 na3.95 | L2 bx1.06 na0.00
+  [229.5, 274.5] L1 bx0.00 na3.99 | L2 bx0.38 na0.00
+  [229.5, 275.5] L1 bx0.00 na4.00 | L2 bx0.20 na0.00
+  [229.5, 276.5] L1 bx0.00 na4.00 | L2 bx0.56 na0.00
+  [229.5, 277.5] L1 bx0.00 na4.00 | L2 bx0.43 na0.00
+  [229.5, 278.5] L1 bx0.00 na4.00 | L2 bx0.57 na0.00
+  [229.5, 279.5] L1 bx0.00 na3.96 | L2 bx0.11 na0.00
+  [229.5, 280.5] L1 bx0.00 na3.98 | L2 bx0.11 na0.00
+  [229.5, 281.5] L1 bx0.00 na4.00 | L2 bx0.27 na0.00
+  [229.5, 282.5] L1 bx0.00 na3.98 | L2 bx0.10 na0.00
+  [229.5, 283.5] L1 bx0.00 na4.00 | L2 bx0.05 na0.00
+  [229.5, 284.5] L1 bx0.00 na4.00 | L2 bx0.00 na0.00
+  [229.5, 285.5] L1 bx0.00 na3.98 | L2 bx0.02 na0.00
+  [229.5, 286.5] L1 bx0.00 na4.00 | L2 bx0.02 na0.00
+  [229.5, 287.5] L1 bx0.00 na4.00 | L2 bx0.01 na0.00
+  [229.5, 288.5] L1 bx0.00 na3.99 | L2 bx0.00 na0.00
+  [229.5, 289.5] L1 bx0.00 na4.00 | L2 bx4.00 na0.00
+  [229.5, 290.5] L1 bx0.00 na4.00 | L2 bx4.00 na0.00
+
+## naoh_feed_226.5
+  [226.5, 233.5] L1 bx0.00 na2.59 | L2 bx0.00 na1.94
+  [226.5, 234.5] L1 bx0.00 na1.88 | L2 bx0.00 na3.88
+  [226.5, 235.5] L1 bx0.00 na1.98 | L2 bx0.00 na3.96
+  [226.5, 236.5] L1 bx0.00 na4.00 | L2 bx0.00 na4.00
+
+## naoh_feed_231.5
+  [231.5, 230.5] L1 bx0.00 na2.67 | L2 bx0.00 na1.95
+  [231.5, 231.5] L1 bx0.00 na2.36 | L2 bx0.00 na4.00
+  [231.5, 232.5] L1 bx0.00 na2.40 | L2 bx0.00 na4.00
+  [231.5, 233.5] L1 bx0.00 na2.24 | L2 bx0.00 na4.00
+  [231.5, 234.5] L1 bx0.00 na1.67 | L2 bx0.00 na3.81
+  [231.5, 235.5] L1 bx0.00 na2.14 | L2 bx0.00 na3.98
+  [231.5, 236.5] L1 bx0.00 na4.00 | L2 bx0.00 na4.00
+== alumina machines per position (mean of 3 windows)
+x225.5 y241.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.98 NaOH_in_input 5.99 snaps_with_0_bauxite 0.00
+x225.5 y244.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 6.65 NaOH_in_input 7.01 snaps_with_0_bauxite 0.00
+x225.5 y247.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.92 NaOH_in_input 6.01 snaps_with_0_bauxite 0.00
+x225.5 y250.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 6.94 NaOH_in_input 6.99 snaps_with_0_bauxite 0.00
+x225.5 y253.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 7.00 NaOH_in_input 6.98 snaps_with_0_bauxite 0.00
+x225.5 y256.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.98 NaOH_in_input 6.01 snaps_with_0_bauxite 0.00
+x225.5 y259.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.56 NaOH_in_input 6.00 snaps_with_0_bauxite 0.00
+x225.5 y262.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 6.31 NaOH_in_input 6.85 snaps_with_0_bauxite 0.00
+x225.5 y265.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.32 NaOH_in_input 5.68 snaps_with_0_bauxite 0.00
+x225.5 y268.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.59 NaOH_in_input 5.93 snaps_with_0_bauxite 0.00
+x225.5 y271.5 crafts/s 1.99 shortage 0.004 bauxite_in_input 5.43 NaOH_in_input 6.59 snaps_with_0_bauxite 0.01
+x225.5 y274.5 crafts/s 1.99 shortage 0.004 bauxite_in_input 4.87 NaOH_in_input 6.02 snaps_with_0_bauxite 0.01
+x225.5 y277.5 crafts/s 1.95 shortage 0.025 bauxite_in_input 4.14 NaOH_in_input 6.58 snaps_with_0_bauxite 0.05
+x225.5 y280.5 crafts/s 1.85 shortage 0.074 bauxite_in_input 2.95 NaOH_in_input 6.02 snaps_with_0_bauxite 0.16
+x225.5 y283.5 crafts/s 1.28 shortage 0.362 bauxite_in_input 1.61 NaOH_in_input 6.36 snaps_with_0_bauxite 0.48
+x225.5 y286.5 crafts/s 0.52 shortage 0.739 bauxite_in_input 0.41 NaOH_in_input 6.88 snaps_with_0_bauxite 0.81
+x225.5 y289.5 crafts/s 0.14 shortage 0.928 bauxite_in_input 0.11 NaOH_in_input 5.16 snaps_with_0_bauxite 0.95
+x232.5 y241.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.74 NaOH_in_input 7.02 snaps_with_0_bauxite 0.00
+x232.5 y244.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 4.99 NaOH_in_input 6.00 snaps_with_0_bauxite 0.00
+x232.5 y247.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 6.01 NaOH_in_input 5.98 snaps_with_0_bauxite 0.00
+x232.5 y250.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.02 NaOH_in_input 6.03 snaps_with_0_bauxite 0.00
+x232.5 y253.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.01 NaOH_in_input 6.02 snaps_with_0_bauxite 0.00
+x232.5 y256.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 6.68 NaOH_in_input 6.66 snaps_with_0_bauxite 0.00
+x232.5 y259.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.66 NaOH_in_input 5.83 snaps_with_0_bauxite 0.00
+x232.5 y262.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 6.01 NaOH_in_input 5.99 snaps_with_0_bauxite 0.00
+x232.5 y265.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.17 NaOH_in_input 6.08 snaps_with_0_bauxite 0.00
+x232.5 y268.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.19 NaOH_in_input 6.02 snaps_with_0_bauxite 0.00
+x232.5 y271.5 crafts/s 2.00 shortage 0.000 bauxite_in_input 5.28 NaOH_in_input 5.91 snaps_with_0_bauxite 0.01
+x232.5 y274.5 crafts/s 1.97 shortage 0.017 bauxite_in_input 4.51 NaOH_in_input 6.06 snaps_with_0_bauxite 0.04
+x232.5 y277.5 crafts/s 1.99 shortage 0.003 bauxite_in_input 5.36 NaOH_in_input 6.83 snaps_with_0_bauxite 0.02
+x232.5 y280.5 crafts/s 1.87 shortage 0.066 bauxite_in_input 3.09 NaOH_in_input 6.25 snaps_with_0_bauxite 0.14
+x232.5 y283.5 crafts/s 1.33 shortage 0.333 bauxite_in_input 1.67 NaOH_in_input 6.27 snaps_with_0_bauxite 0.48
+x232.5 y286.5 crafts/s 0.49 shortage 0.757 bauxite_in_input 0.44 NaOH_in_input 6.04 snaps_with_0_bauxite 0.82
+x232.5 y289.5 crafts/s 0.09 shortage 0.956 bauxite_in_input 0.06 NaOH_in_input 6.73 snaps_with_0_bauxite 0.98
+total crafts/s 59.4635185185185
+225.5 17 crafts/s 29.73
+232.5 17 crafts/s 29.74
+
+== HCl
+ window 1 segments fill (mean,min,max): [(1.0, 1.0, 1), (0.851, 0.85, 0.853), (0.983, 0.977, 0.987)]
+    bob-hydrogen-chloride machines 42 crafts/s 130.22 {'working': 0.8897, 'full_output': 0.1103}
+    bob-calcium-chloride machines 37 crafts/s 115.50 {'working': 0.8919, 'full_output': 0.1081}
+    bob-ferric-chloride-solution machines 10 crafts/s 12.10 {'working': 0.8643, 'item_ingredient_shortage': 0.0061, 'full_output': 0.1296}
+    HCl fluid stats made/used per s: 29447850.0 / 29382975.0 (cumulative counters)
+ window 2 segments fill (mean,min,max): [(1.0, 1.0, 1), (0.852, 0.842, 0.858), (0.983, 0.978, 0.987)]
+    bob-hydrogen-chloride machines 42 crafts/s 129.85 {'working': 0.8869, 'full_output': 0.1131}
+    bob-calcium-chloride machines 37 crafts/s 115.00 {'working': 0.888, 'item_ingredient_shortage': 0.0015, 'full_output': 0.1105}
+    bob-ferric-chloride-solution machines 10 crafts/s 12.10 {'working': 0.8646, 'item_ingredient_shortage': 0.0061, 'full_output': 0.1294}
+    HCl fluid stats made/used per s: 29642600.0 / 29577260.0 (cumulative counters)
+ window 3 segments fill (mean,min,max): [(1.0, 1.0, 1), (0.853, 0.849, 0.86), (0.982, 0.978, 0.988)]
+    bob-hydrogen-chloride machines 42 crafts/s 128.90 {'working': 0.8802, 'full_output': 0.1198}
+    bob-calcium-chloride machines 37 crafts/s 113.95 {'working': 0.8798, 'item_ingredient_shortage': 0.0018, 'full_output': 0.1184}
+    bob-ferric-chloride-solution machines 10 crafts/s 12.04 {'working': 0.8601, 'item_ingredient_shortage': 0.0057, 'full_output': 0.1343}
+    HCl fluid stats made/used per s: 29835950.0 / 29769845.0 (cumulative counters)

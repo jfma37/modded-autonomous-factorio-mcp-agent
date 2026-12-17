@@ -1,0 +1,39 @@
+build at [286, 456] {'code': 0, 'ghosts': 65312, 'min_x': 4.5, 'min_y': 5.5} shift [0.0, 1.0]
+build at [286.0, 455.0] {'code': 0, 'ghosts': 65338, 'min_x': 4.5, 'min_y': 4.5} shift [0.0, 0.0]
+revived 2000 failed 0 0 s
+revived 4000 failed 0 0 s
+revived 6000 failed 0 0 s
+revived 8000 failed 0 0 s
+revived 10000 failed 0 0 s
+revived 12000 failed 0 1 s
+revived 14000 failed 0 1 s
+revived 16000 failed 0 1 s
+revived 18000 failed 0 1 s
+revived 20000 failed 0 1 s
+revived 22000 failed 0 1 s
+revived 24000 failed 0 1 s
+revived 26000 failed 0 1 s
+revived 28000 failed 0 1 s
+revived 30000 failed 0 1 s
+revived 32000 failed 0 1 s
+revived 34000 failed 0 2 s
+revived 36000 failed 0 2 s
+revived 38000 failed 0 2 s
+revived 40000 failed 0 2 s
+revived 42000 failed 0 2 s
+revived 44000 failed 0 2 s
+revived 46000 failed 0 2 s
+revived 48000 failed 0 2 s
+revived 50000 failed 0 2 s
+revived 52000 failed 0 2 s
+revived 54000 failed 0 2 s
+revived 56000 failed 0 2 s
+revived 58000 failed 0 2 s
+revived 60000 failed 0 2 s
+revived 62000 failed 0 2 s
+revived 64000 failed 0 2 s
+revived 65338 failed 0 3 s
+recipes enabled: ['sulfur', 'sulfuric-acid']
+modules: {'bob-mining-drill-4': {'entities': 100, 'full': 100, 'per': 8}, 'bob-pumpjack-3': {'entities': 5, 'full': 5, 'per': 5}}
+drill coverage: 100 drills, 0 with a gap or mixed ore
+total after: 70823 of 65338
