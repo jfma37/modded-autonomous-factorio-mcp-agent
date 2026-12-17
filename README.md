@@ -4,16 +4,17 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 
 | Headline KPI | Value | Source |
 |---|---|---|
-| Measured throughput, boundary-fed factory (fifth production run) | **1.000 /s** (target met over 2 game hours; lowest 10-window block 0.993 /s) | [v2/measured/final5/run.md](v2/measured/final5/run.md) |
-| Factory size (current build, 5% capacity buffer) | 339 x 445 = 150,855 tiles, 1,306 machines, 29,789 entities | [v2/assembly/final_kpi.md](v2/assembly/final_kpi.md) |
-| Factory power, measured | 525 MW at 1.000 /s, idle time 5.8% | [v2/measured/final5/run.md](v2/measured/final5/run.md) |
-| Full network from ore, water and oil (offline design) | 553 x 900 = 497,700 tiles, 3,299 production machines, about 1,840 MW, 0 validation errors | [v2/stage2/final_s2_kpi.md](v2/stage2/final_s2_kpi.md) |
+| Whole network from ore, water and crude oil, measured (stage 2, run 7) | **1.0047 /s** mean over 2 game hours (steady about 1.008 /s; lowest 10-window block 0.948 during the start-buffer drain) | [v2/measured/stage2/run7/run.md](v2/measured/stage2/run7/run.md) |
+| Whole network, power measured | 1,736 MW mean, 1,751 MW peak (about 1,730 MW per robot brain /s) | [v2/measured/stage2/run7/run.md](v2/measured/stage2/run7/run.md) |
+| Boundary-fed factory, measured | **1.000 /s** with the first layout (run 5, 525 MW, idle 5.8%); **0.9961 /s** with the balancer layout (run 2, mean, 10-block and power gates passed; the every-recipe-at-need check missed by up to 1.1% on 12 recipes; 523 MW, idle 6.1%) | [final5](v2/measured/final5/run.md), [balancers/run2](v2/measured/balancers/run2/run.md) |
+| Current build size (balancer layout, offline KPI) | Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 564 x 797 = 449,508 tiles, 134,019 entities, 3,308 production machines | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
 **Status and limits.**
-- The 1.000 /s result is measured in the game for the boundary-fed factory only (run 5).
-- Stage 2 (ore, water and oil extraction, 553 x 900 tiles, about 1,840 MW) is designed and validated offline with 0 errors. It has **not been built or run in the game**, so its throughput and power are design values, not measurements.
-- The factory is sized for 1.05 /s but delivers 1.000 /s. The 0.05 /s gap has **not been traced**; no gate depends on it.
+- The target is met in the game twice over: the boundary-fed factory (1.000 /s) and the whole network from ore, water and crude oil (1.0047 /s, run 7). Run 7 used the first-layout stage 2 build.
+- The current balancer-layout stage 2 reaches 1.005 /s only in steady state, from about minute 91. Its start-up took 75 minutes (a sodium hydroxide and chlorine stall), so the whole-run mean was 0.9364 /s and its gate failed. This is an open limitation, not fixed.
+- Crude oil in every stage 2 run was **topped up by script** (the five infinite spots are reset to 100% yield every 10 game seconds). That is a deliberate shortcut, see [section 4.7](#47-assumptions-and-deliberate-shortcuts).
+- The factory is sized for 1.05 /s but delivers 1.000 /s or less. The gap is **partly traced offline, not confirmed in the game**: see [v2/plan/gap-1.0-vs-1.05.md](v2/plan/gap-1.0-vs-1.05.md).
 
 ---
 
@@ -222,7 +223,7 @@ Switches happen at phase boundaries, not every turn, because each switch re-read
 
 - Demand is 862.8 plates/s.
 - One mixing furnace 2 makes 4 / 3.2 s = 1.25 plates/s, so 690.2 furnaces are needed and 691 are built.
-- They consume 862.8 ore/s: 12 belts at 75 /s, fed by 24 drills.
+- They consume 862.8 ore/s. A drill drops at most about 29.5 /s onto a lane (measured), so an ore belt with two drills carries 58 /s: 15 belts, fed by 30 drills.
 
 **Power.**
 
@@ -230,12 +231,12 @@ Switches happen at phase boundaries, not every turn, because each switch re-read
 |---|---|
 | Factory (measured in the fifth run at 1.000 /s) | 525 |
 | Stage 2 processing | 1,172 |
-| Stage 2 drills | 86 |
+| Stage 2 drills | 110 |
 | Stage 2 inserters | 48 |
-| Stage 2 pumps and pumpjacks | 9 |
-| **Total** | **about 1,840** |
+| Stage 2 pumps and pumpjacks | 13 |
+| **Total (design estimate)** | **about 1,870** |
 
-That needs 3 plants, each running at about 613 MW.
+That needs 3 plants, each running at about 623 MW. The game measured 1,736 MW mean and 1,751 MW peak in run 7 (the estimate is conservative by about 7%).
 
 ### 3.3 Full line-balancing tables
 
@@ -440,18 +441,20 @@ Extraction sized to the material balance (stage 2):
 
 | Raw material | Needed /s | Built | Capacity /s |
 |---|---|---|---|
-| Copper ore | 862.8 | 12 belts, 24 drills | 900 |
-| Tin ore | 567.4 | 8 belts, 16 drills | 600 |
-| Coal (processing and 3 plants) | 541.2 | 8 belts, 16 drills | 600 |
-| Iron ore | 148.2 | 2 belts, 4 drills | 150 |
-| Stone | 127.9 | 2 belts, 4 drills | 150 |
-| Quartz | 120.5 | 2 belts, 4 drills | 150 |
+| Copper ore | 862.8 | 15 belts, 30 drills | 1,125 |
+| Tin ore | 567.4 | 10 belts, 20 drills | 750 |
+| Coal (processing and 3 plants) | 541.2 | 10 belts, 20 drills | 750 |
+| Iron ore | 148.2 | 3 belts, 6 drills | 225 |
+| Stone | 127.9 | 3 belts, 6 drills | 225 |
+| Quartz | 120.5 | 3 belts, 6 drills | 225 |
 | Gold ore | 84.0 | 2 belts, 4 drills | 150 |
-| Bauxite ore | 67.2 | 1 belt, 2 drills | 75 |
+| Bauxite ore | 67.2 | 2 belts, 4 drills | 150 |
 | Silver ore | 57.2 | 1 belt, 2 drills | 75 |
 | Rutile ore | 33.6 | 1 belt, 2 drills | 75 |
 | Crude oil | 2,978 | 5 pumpjacks | 3,375 |
-| Water | 22,476 | 28 offshore pumps (10 for processing, 18 at the plants) | 33,600 |
+| Water | 22,476 | 21 offshore pumps (9 for processing, 12 at the plants) | 25,200 |
+
+An ore belt carries 58 /s (two drills, one per lane, about 29.5 /s per lane as measured), not the 75 /s belt limit, so belts and drills are sized on 58 /s.
 
 ---
 
@@ -502,7 +505,7 @@ Only two things cross between the halves: blueprint data going to the game, and 
 0. **Prerequisites.** Python 3 with `numpy`, and `g++` (the router and splitter simulation are compiled on first use). From the repo root, build the merged recipe file, which is not committed: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json`.
 1. **Planning data and slices.** Rebuild them with the commands in [v2/README.md](v2/README.md#rebuilding). The generators are deterministic, so the files come out identical.
 2. **Factory.** `cd v2/assembly && python3 assemble.py` (about 10 s) writes `final.json` and `final.txt` with 0 errors, then `python3 kpi.py`. Checked on 2026-12-13: the rebuilt `final.json` is byte-identical to the committed one.
-3. **Stage 2 (offline only).** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` (about 1 minute) and `kpi2.py`. The full commands are in [v2/stage2/README.md](v2/stage2/README.md). Checked on 2026-12-13: 38 blocks, 1,993 machines, 0 errors, `final_s2.json` byte-identical to the committed one.
+3. **Stage 2.** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` and `kpi2.py`. With the balancer layout the router takes about 45 minutes the first time (pipes about 25 minutes, belts about 18); set `FLUID_CACHE` to a directory to reuse the pipe routing on later runs. The full commands are in [v2/stage2/README.md](v2/stage2/README.md). The factory and stage 2 outputs must be byte-identical between runs; see [export/README.md](export/README.md) for the checks.
 4. **Deploy in the game.** Follow [v2/plan/final-assembly-setup.md](v2/plan/final-assembly-setup.md):
    1. backup save;
    2. clear the area;
@@ -549,6 +552,16 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
 | `agent/tools/testworld.py` | Server control and milestone recording with gates | A block is recorded only when it is validated, powered and at target |
 | `v2/token-tools/tok.py` | Token-aware reading of large files | A new thread starts at about 5,000 tokens of context instead of 30,000 to 60,000 |
 
+### 4.7 Assumptions and deliberate shortcuts
+
+These are stated so the results are not read as more than they are:
+
+- **Crude oil top-up (deliberate cheat).** The five crude-oil spots are infinite resources, but their yield falls with every pumpjack cycle, from 100% to a floor of 20% after about 2.5 game hours (run 1: 0.314 /s). In all later stage 2 runs a script (`v2/stage2/game/topup_crude.py`) resets any spot below 300,000 back to 300,000 every 10 game seconds (3,930 to 4,500 resets per run). The pumpjacks therefore deliver their design rate of 3,375 /s for the whole run, against 2,978 /s needed. The alternative was a larger starting amount; Joseph chose the script. **Consequence for the thesis:** crude oil is a constant-supply boundary, not a depleting field. A real field with declining yield would need more wells or a lower production target, and this model does not test that.
+- **Ore yield.** Ore patches are infinite variants at 60,000 per tile, which is the 20% yield floor, so they never deplete. Drill output (about 168 /s per drill with 8 speed modules) is far above the belt limit, so the yield level does not limit throughput.
+- **Water is unlimited** (offshore pumps), and the electricity comes from coal burnt in the game's own boilers, so the coal supply is part of the measured system.
+- **Start-up.** The stage 2 gate is a 2-hour mean, so a long start-up counts against it. Start buffers (coal pre-fill in the boilers, a bootstrap script) are part of the setup.
+- **Test equipment.** Slice tests use infinite sources and sinks, and one sink takes only about 58 /s per loader, so sinks are sized to the measured rate.
+
 ---
 
 ## 5. v2 test world, step by step
@@ -591,21 +604,27 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
     | 5 | **1.000 /s** | Target met; all 34 recipes at or above need, 525 MW, idle 5.8% | None needed |
 
 11. **Capacity buffer.** Every recipe was re-sized for 1.05 /s, about 5% spare machines: 1,306 machines, 339 x 445 tiles, 0 errors. The fourth run then exposed a lane imbalance at the lane packers; after the mirror fix the fifth run met the target (step 10).
-12. **Stage 2: supply from ore, water and oil (offline).** [v2/stage2/](v2/stage2/README.md)
+12. **Stage 2: supply from ore, water and oil.** Numbers below are the current balancer build (step 14); the first build had 78 drills, 28 pumps and 553 x 900 tiles. [v2/stage2/](v2/stage2/README.md)
     - **Factory:** the tested factory is kept unchanged.
     - **Supply:** its 98 boundary sources are replaced by:
-      - 10 infinite ore fields with 78 `bob-mining-drill-4` (8 super speed modules each);
+      - 10 infinite ore fields with 100 `bob-mining-drill-4` (8 super speed modules each);
       - 5 `bob-pumpjack-3`;
-      - 28 offshore pumps;
+      - 21 offshore pumps;
       - 1,993 max-tier processing machines chosen by linear program.
     - **Power:** 3 coal-fired steam plants.
     - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
-    - **Result:** 553 x 900 tiles, 0 errors in every check.
-13. **Next.**
-    - Stage 2 build and test in the game (rebuilt offline on the factory that passed run 5).
-    - Trace why output settles at 1.0 /s rather than the 1.05 /s design rate (optional, no gate depends on it).
-    - Layout optimisation (compaction).
-    - Export.
+    - **Result:** 564 x 797 tiles, 134,019 entities, 0 errors in every check. Game results: steps 13 and 14.
+13. **Stage 2 in the game (2026-12-14 to 2026-12-17).** Seven whole-chain runs of 2 game hours each. [Run 7 results](v2/measured/stage2/run7/run.md)
+
+    | Run | Output | Limited by | Fix that followed |
+    |---|---|---|---|
+    | 1 | 0.314 /s | Crude oil spots fell to the 20% yield floor | Crude top-up script (section 4.7) |
+    | 2 | 0.366 /s | Oxygen had no sink, nitrogen plants blocked | Oxygen overflow valve and void pumps |
+    | 3 | 0.526 /s | Alumina block (one input belt for two sides), chlorine with no sink | Alumina feed, chlorine valve |
+    | 4 | 0.943 /s | Ore belts sized at 75 /s; a drill drops only about 29.5 /s per lane | Ore belts sized at 58 /s, 100 drills |
+    | 5 | 0.982 /s | Iron feed short (53.3 of 62.4 /s) | Mirrored lane packers, lane-aware distributor check |
+    | 6 | 0.987 /s | Petroleum gas short, hydrogen sulfide backed up the sweetening plants | Hydrogen sulfide overflow valve and 3 void pumps |
+    | 7 | **1.0047 /s** | Target met: 1,736 MW mean, steady about 1.008 /s | None needed |
 
 14. **Balancer distributors, surface-first routing (2026-12-17).**
     - **Why:** the first layout had undergrounds and splitter walls everywhere. Distributors now come from the Belt Balancer Compendium (ultimate tier, 112 tested designs) and belts and pipes stay on the surface unless they must cross.
@@ -613,6 +632,11 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
     - **Game result, factory:** run 1 0.9765 /s (solder balancers starved four belts, cause not found offline), after putting splitter rows back for solder, electronic components and processing unit: run 2 **0.9961 /s**, lowest 10-window block 0.9867.
     - **Game result, stage 2:** steady state **1.005 /s** from minute 91, but a 75-minute start-up (run 7: 13 minutes). Cause from a live probe: at start alumina is idle, so the sodium hydroxide sink (sized for the 61 /s surplus) cannot take the 128 /s the brine electrolysers make; they block, chlorine runs dry and the hydrogen chloride, calcium chloride, silicon and titanium chains stall. Open limitation, not changed (a larger sink could starve alumina in steady state).
     - **Lesson:** an offline lane simulation passing is not proof; the solder balancers passed it and still lost 4.5 % in the game.
+15. **Remaining work.**
+    - Fix the stage 2 start-up (sodium hydroxide sink) so the whole-run mean passes the gate (optional).
+    - Confirm or reject the 1.0 /s vs 1.05 /s hypothesis in [v2/plan/gap-1.0-vs-1.05.md](v2/plan/gap-1.0-vs-1.05.md) with one in-game run.
+    - Layout optimisation: fewer undergrounds, compaction.
+    - Optional: a Power BI report on the exported data.
 
 ![final2](final_s2.png)
 

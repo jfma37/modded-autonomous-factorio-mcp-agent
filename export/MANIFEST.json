@@ -1,0 +1,113 @@
+{
+ "factory": {
+  "files": {
+   "v2/assembly/final.json": {
+    "md5": "d626e47dede1332e0dc393e453209782",
+    "bytes": 6101956
+   },
+   "v2/assembly/final.txt": {
+    "md5": "bba604b39f80ea5a08c49de2aa529430",
+    "bytes": 434045
+   },
+   "v2/assembly/final_kpi.md": {
+    "md5": "3f1ab342224f0d44b8352eb7701d0e1e",
+    "bytes": 7247
+   },
+   "v2/assembly/final_kpi.json": {
+    "md5": "fa755624be66fb58b6476162fc165b16",
+    "bytes": 9476
+   },
+   "v2/assembly/final.png": {
+    "md5": "20df6927c6836f0ac09a5b116d132c0d",
+    "bytes": 169830
+   }
+  },
+  "stats": {
+   "entities": 52319,
+   "machines": {
+    "electronics machine 3": 964,
+    "assembling machine 6": 165,
+    "mixing furnace 2": 116,
+    "chemical plant 4": 61
+   },
+   "machines_total": 1306,
+   "belt_tiles": 41077,
+   "splitters": 390,
+   "pipe_pieces": 4286,
+   "inserters": 4474,
+   "poles": 499,
+   "drills": 0,
+   "pumpjacks": 0,
+   "offshore_pumps": 0,
+   "width": 339,
+   "height": 398,
+   "tiles": 134922
+  },
+  "measured": {
+   "run": "balancers run 2 (current layout)",
+   "mean_per_s": 0.9961,
+   "lowest_10_block": 0.9867,
+   "power_mw_mean": 523.1,
+   "idle": "6.1%",
+   "source": "v2/measured/balancers/run2/run.md"
+  }
+ },
+ "whole_network": {
+  "files": {
+   "v2/stage2/final_s2.json": {
+    "md5": "1c412e1c67f4d88f9dc6133b18d494fc",
+    "bytes": 15094382
+   },
+   "v2/stage2/final_s2.txt": {
+    "md5": "e54c190fe7d15e966984a00eae231e68",
+    "bytes": 1090669
+   },
+   "v2/stage2/final_s2_kpi.md": {
+    "md5": "f7998adb3c260de78611e8dbd4876627",
+    "bytes": 3734
+   },
+   "v2/stage2/final_s2_kpi.json": {
+    "md5": "dc74c69ea7087c4edce8fec55f6066f4",
+    "bytes": 1943
+   },
+   "v2/stage2/final_s2.png": {
+    "md5": "c2642937c3fd3342f66b695d85eed6e1",
+    "bytes": 401873
+   }
+  },
+  "stats": {
+   "entities": 134019,
+   "machines": {
+    "electronics machine 3": 964,
+    "assembling machine 6": 165,
+    "mixing furnace 2": 1559,
+    "chemical plant 4": 316,
+    "electrolyser 5": 172,
+    "oil refinery 4": 43,
+    "distillery 5": 10,
+    "air pump 4": 1,
+    "void pump": 78
+   },
+   "machines_total": 3308,
+   "belt_tiles": 90669,
+   "splitters": 584,
+   "pipe_pieces": 29043,
+   "inserters": 8176,
+   "poles": 1418,
+   "drills": 100,
+   "pumpjacks": 5,
+   "offshore_pumps": 21,
+   "width": 564,
+   "height": 797,
+   "tiles": 449508
+  },
+  "measured": {
+   "run": "stage 2 run 7 (first-layout stage 2 build)",
+   "mean_per_s": 1.0047,
+   "lowest_10_block": 0.948,
+   "power_mw_mean": 1736.1,
+   "idle": "n/a",
+   "source": "v2/measured/stage2/run7/run.md"
+  }
+ }
+}
