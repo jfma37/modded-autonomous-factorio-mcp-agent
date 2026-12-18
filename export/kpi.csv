@@ -1,3 +1,3 @@
 deliverable,measured run,throughput /s (mean),lowest 10-window block /s,"power MW (mean, measured)",width,height,tiles2,entities,production machines,belt tiles,splitters,pipe pieces,inserters,poles and substations,drills,pumpjacks,offshore pumps
 factory,balancers run 2 (current layout),0.9961,0.9867,523.1,339,398,134922,52319,1306,41077,390,4286,4474,499,0,0,0
-whole_network,stage 2 run 7 (first-layout stage 2 build),1.0047,0.948,1736.1,564,797,449508,134019,3308,90669,584,29043,8176,1418,100,5,21
+whole_network,"stage 2 overflow run (current layout, cold start)",0.9636,0.81,1693.0,564,803,452892,134672,3308,91160,587,29155,8197,1422,100,5,21

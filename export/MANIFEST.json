@@ -55,28 +55,28 @@
  "whole_network": {
   "files": {
    "v2/stage2/final_s2.json": {
-    "md5": "1c412e1c67f4d88f9dc6133b18d494fc",
-    "bytes": 15094382
+    "md5": "72b16509702bad137d3b261012782c07",
+    "bytes": 15169259
    },
    "v2/stage2/final_s2.txt": {
-    "md5": "e54c190fe7d15e966984a00eae231e68",
-    "bytes": 1090669
+    "md5": "b4524f1a645a734fb3d26e017cc96a42",
+    "bytes": 1096501
    },
    "v2/stage2/final_s2_kpi.md": {
-    "md5": "f7998adb3c260de78611e8dbd4876627",
+    "md5": "9b78c374e296f52a7f48cf8b0ebdb110",
     "bytes": 3734
    },
    "v2/stage2/final_s2_kpi.json": {
-    "md5": "dc74c69ea7087c4edce8fec55f6066f4",
-    "bytes": 1943
+    "md5": "81d8165c0d5361c3cfcd15be6dbebae0",
+    "bytes": 2004
    },
    "v2/stage2/final_s2.png": {
-    "md5": "c2642937c3fd3342f66b695d85eed6e1",
-    "bytes": 401873
+    "md5": "adb5e09e74cfa7282864cd5ddf8eda6e",
+    "bytes": 402568
    }
   },
   "stats": {
-   "entities": 134019,
+   "entities": 134672,
    "machines": {
     "electronics machine 3": 964,
     "assembling machine 6": 165,
@@ -89,25 +89,25 @@
     "void pump": 78
    },
    "machines_total": 3308,
-   "belt_tiles": 90669,
-   "splitters": 584,
-   "pipe_pieces": 29043,
-   "inserters": 8176,
-   "poles": 1418,
+   "belt_tiles": 91160,
+   "splitters": 587,
+   "pipe_pieces": 29155,
+   "inserters": 8197,
+   "poles": 1422,
    "drills": 100,
    "pumpjacks": 5,
    "offshore_pumps": 21,
    "width": 564,
-   "height": 797,
-   "tiles": 449508
+   "height": 803,
+   "tiles": 452892
   },
   "measured": {
-   "run": "stage 2 run 7 (first-layout stage 2 build)",
-   "mean_per_s": 1.0047,
-   "lowest_10_block": 0.948,
-   "power_mw_mean": 1736.1,
+   "run": "stage 2 overflow run (current layout, cold start)",
+   "mean_per_s": 0.9636,
+   "lowest_10_block": 0.81,
+   "power_mw_mean": 1693.0,
    "idle": "n/a",
-   "source": "v2/measured/stage2/run7/run.md"
+   "source": "v2/measured/stage2/overflow/run.md"
   }
  }
 }
