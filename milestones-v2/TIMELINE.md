@@ -1,0 +1,43 @@
+# Milestones of the v2 world (factorio-testworld-v2)
+
+One line per save of the v2 world, oldest first. The narrative entries V1 to V19 (what each run measured, with commits) are in `milestones/TIMELINE.md`; this file exists so the server's check for a milestone entry per save (`milestones-v2/TIMELINE.md`) finds every snapshot.
+
+- 2026-12-12 03:04 | snapshot saved during the v2 tests | `factorio-testworld-v2-slice 3 wafers`
+- 2026-12-12 13:47 | snapshot saved during the v2 tests | `factorio-testworld-v2-slices test`
+- 2026-12-13 00:07 | backup copy before a run or a rebuild | `factorio-testworld-v2-before final assembly`
+- 2026-12-13 00:15 | snapshot saved during the v2 tests | `factorio-testworld-v2-final-assembly`
+- 2026-12-13 00:51 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-rerun`
+- 2026-12-13 01:02 | snapshot saved during the v2 tests | `factorio-testworld-v2-final-assembly-2`
+- 2026-12-13 01:24 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-rerun-3`
+- 2026-12-13 01:33 | snapshot saved during the v2 tests | `factorio-testworld-v2-final-assembly-3`
+- 2026-12-13 16:57 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-rerun-4`
+- 2026-12-13 17:04 | snapshot saved during the v2 tests | `factorio-testworld-v2-final-assembly-4`
+- 2026-12-13 17:23 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-rerun-5`
+- 2026-12-13 17:30 | fifth whole-factory run: 1.000 /s, every gate passed (see V8 in milestones/TIMELINE.md) | `factorio-testworld-v2-final-assembly-5`
+- 2026-12-13 23:58 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-stage2`
+- 2026-12-14 00:08 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-1`
+- 2026-12-14 01:03 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-stage2-2`
+- 2026-12-14 01:05 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-2`
+- 2026-12-14 01:08 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-s2`
+- 2026-12-14 01:18 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-run1`
+- 2026-12-14 01:28 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-s2-2`
+- 2026-12-14 01:34 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-run2`
+- 2026-12-14 01:42 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-3`
+- 2026-12-14 01:56 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-run3`
+- 2026-12-14 02:35 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-4`
+- 2026-12-14 02:48 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-run4`
+- 2026-12-17 08:03 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-5`
+- 2026-12-17 08:19 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-run5`
+- 2026-12-17 09:12 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-6`
+- 2026-12-17 09:24 | snapshot saved during the v2 tests | `factorio-testworld-v2-stage2-run6`
+- 2026-12-17 10:03 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-7`
+- 2026-12-17 10:15 | stage 2 run 7: 1.0047 /s mean, mean gate passed (see V16 in milestones/TIMELINE.md) | `factorio-testworld-v2-stage2-run7`
+- 2026-12-17 10:15 | backup copy before a run or a rebuild | `factorio-testworld-v2-backup`
+- 2026-12-17 10:34 | backup copy before a run or a rebuild | `factorio-testworld-v2-backup-2026-12-17-before-view`
+- 2026-12-17 21:38 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-balancers`
+- 2026-12-17 21:52 | balancer factory, factory-only run 1: 0.9765 /s, gates failed (solder distributor lane L congested) | `factorio-testworld-v2-balancers-run1`
+- 2026-12-18 00:00 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-s2-balancers`
+- 2026-12-18 00:04 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-balancers-2`
+- 2026-12-18 00:13 | balancer factory after the solder fix, factory-only run 2: 0.9961 /s mean, lowest 10-block 0.9867, mean and 10-block gates passed | `factorio-testworld-v2-balancers-run2`
+- 2026-12-18 00:13 | backup copy before a run or a rebuild | `factorio-testworld-v2-before-run-s2-balancers-2`
+- 2026-12-18 00:29 | stage 2 on the balancer factory, run 1: mean 0.9364 /s over 120 windows (slow start, 1.004 /s from window 46), gates failed | `factorio-testworld-v2-stage2-balancers-run1`
