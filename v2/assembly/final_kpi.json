@@ -18,9 +18,9 @@
   "blocks": {
    "block": 31083,
    "packer": 890,
-   "distributor": 2293
+   "distributor": 2317
   },
-  "occupied_tiles": 57920,
+  "occupied_tiles": 57968,
   "machine_tiles": 6934
  },
  "machines": {
@@ -338,16 +338,16 @@
   }
  ],
  "robot_brain_capacity": 1.2,
- "entities": 52276,
+ "entities": 52319,
  "counts": {
-  "bob-ultimate-transport-belt": 38725,
+  "bob-ultimate-transport-belt": 38701,
   "pipe": 3504,
   "fast-inserter": 2603,
-  "bob-ultimate-underground-belt": 2314,
+  "bob-ultimate-underground-belt": 2376,
   "long-fast-inserter": 1540,
   "bob-electronics-machine-3": 964,
   "pipe-to-ground": 750,
-  "bob-ultimate-splitter": 385,
+  "bob-ultimate-splitter": 390,
   "bob-medium-electric-pole-4": 349,
   "bob-express-inserter": 223,
   "bob-assembling-machine-6": 165,
@@ -365,14 +365,14 @@
  },
  "routed": {
   "ee-infinity-loader": 67,
-  "bob-ultimate-transport-belt": 27390,
-  "bob-ultimate-underground-belt": 2188,
+  "bob-ultimate-transport-belt": 27368,
+  "bob-ultimate-underground-belt": 2246,
   "infinity-pipe": 31,
   "pipe": 1752,
   "bob-copper-tungsten-pipe-to-ground": 32
  },
- "routed_belt_tiles": 29578,
- "routed_ug_span_tiles": 20168,
+ "routed_belt_tiles": 29614,
+ "routed_ug_span_tiles": 20389,
  "routed_pipe_tiles": 1815,
  "routed_ptg_span_tiles": 176,
  "inserters": {
@@ -404,7 +404,7 @@
  "checks": {
   "validate": 0,
   "connect_errors": 0,
-  "connect_warnings": 444,
+  "connect_warnings": 443,
   "wires": 0,
   "unpowered": 0,
   "foreign_feeds": 0,

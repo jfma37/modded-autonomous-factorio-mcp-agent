@@ -203,7 +203,7 @@ def distributor(item, ins, outs, label, lanes=None):
 
 
 LANE_TOL = 0.99
-SPREAD = os.environ.get('SPREAD', '1') != '0'           # spread the supply slack over all balancer groups (see _distributor)
+SPREAD = os.environ.get('SPREAD', '0') != '0'           # spread the supply slack over all balancer groups (see _distributor)
 MIN_GROUP_MARGIN = float(os.environ.get('MIN_GROUP_MARGIN', '0.02'))
 # Factory run with balancers (2026-12-17, v2/measured/balancers): the solder balancers passed every offline check (lane simulation 0.998) but the game gave 294.9 of
 # 309 /s (0.9765 brains/s overall); splitter rows passed run 5 (1.000). Items listed here keep splitter rows until the balancer shortfall is understood.
