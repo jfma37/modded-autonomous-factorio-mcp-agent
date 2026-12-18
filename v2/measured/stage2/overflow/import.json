@@ -1,0 +1,98 @@
+{
+ "started": "2026-12-18 12:40:00",
+ "blueprint": "v2/stage2/final_s2.txt",
+ "tick_start": 8420742,
+ "build_attempts": [
+  {
+   "position": [
+    286,
+    405
+   ],
+   "ghosts": 134672,
+   "shift": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "import": {
+  "ghosts": 134672,
+  "revived": 134672,
+  "failed": [],
+  "seconds": 5
+ },
+ "recipes_enabled": {},
+ "modules": {
+  "bob-mining-drill-4": {
+   "entities": 100,
+   "full": 100,
+   "per": 8
+  },
+  "bob-pumpjack-3": {
+   "entities": 5,
+   "full": 5,
+   "per": 5
+  },
+  "electric-incinerator": {
+   "entities": 21,
+   "full": 21,
+   "per": 1
+  }
+ },
+ "drill_coverage": {
+  "drills": 100,
+  "bad": {}
+ },
+ "offshore_pumps": {
+  "1": 21
+ },
+ "tick_end": 8420742,
+ "after": {
+  "nauvis": {
+   "fast-inserter": 6186,
+   "bob-ultimate-transport-belt": 87036,
+   "bob-medium-electric-pole-4": 1077,
+   "assembler-lamp": 3325,
+   "bob-electric-chemical-mixing-furnace-2": 1559,
+   "bob-substation-4": 345,
+   "bob-ultimate-underground-belt": 4124,
+   "pipe": 25889,
+   "offshore-pump": 21,
+   "bob-pump-4": 149,
+   "bob-copper-tungsten-pipe-to-ground": 522,
+   "bob-pumpjack-3": 5,
+   "crude-oil": 5,
+   "item-request-proxy": 126,
+   "pipe-to-ground": 2744,
+   "bob-steam-turbine-3": 270,
+   "bob-boiler-5": 270,
+   "creative-mod_infinite-copper-ore": 605,
+   "bob-mining-drill-4": 100,
+   "bob-chemical-plant-4": 316,
+   "bob-oil-refinery-4": 43,
+   "bob-ultimate-splitter": 587,
+   "bob-electrolyser-5": 172,
+   "bob-express-inserter": 303,
+   "electric-incinerator": 21,
+   "bob-overflow-valve": 3,
+   "bob-void-pump": 78,
+   "bob-assembling-machine-6": 165,
+   "bob-electronics-machine-3": 964,
+   "long-bob-express-inserter": 108,
+   "long-fast-inserter": 1600,
+   "creative-mod_infinite-bob-quartz": 125,
+   "creative-mod_infinite-bob-rutile-ore": 45,
+   "mdrn-ultimate-loader": 2,
+   "void-chest": 2,
+   "creative-mod_infinite-bob-bauxite-ore": 85,
+   "creative-mod_infinite-bob-tin-ore": 405,
+   "bob-air-pump-4": 1,
+   "creative-mod_infinite-iron-ore": 125,
+   "creative-mod_infinite-bob-silver-ore": 45,
+   "creative-mod_infinite-bob-gold-ore": 85,
+   "creative-mod_infinite-stone": 125,
+   "creative-mod_infinite-coal": 405,
+   "bob-distillery-5": 10
+  }
+ }
+}
