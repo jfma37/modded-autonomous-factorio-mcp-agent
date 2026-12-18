@@ -1,0 +1,33 @@
+machines 3329 drills 100
+min 1 MW demand 618.2 prod 618.2 coal(sum,min) per plant {'1': (23286, 129), '2': (12463, 129), '3': (1640, 132)} brains 0 drills {'working': 339, 'waiting_for_space_in_destination': 261} ups 1501 {'item_ingredient_shortage': 10081, 'working': 7979, 'fluid_ingredient_shortage': 1395, 'no_ingredients': 516, 'full_output': 3}
+      O2 {'made_s': 0.0, 'used_s': 0.0, 'voided_s': 0.0, 'header_fill': 0.008} nitrogen {'working': 18}
+      Cl2 {'voided_s': 0.0, 'header_fill': 0} alumina {'item_ingredient_shortage': 204} brine-el {'fluid_ingredient_shortage': 330} NaOH sink/s 0.0 belts {}
+min 2 MW demand 949.3 prod 949.3 coal(sum,min) per plant {'1': (14388, 70), '2': (7701, 70), '3': (1014, 77)} brains 0 drills {'waiting_for_space_in_destination': 334, 'working': 266} ups 1289 {'working': 11920, 'item_ingredient_shortage': 6692, 'fluid_ingredient_shortage': 761, 'no_ingredients': 406, 'full_output': 195}
+      O2 {'made_s': 621.2, 'used_s': 422.5, 'voided_s': 0.0, 'header_fill': 0.022} nitrogen {'working': 18}
+      Cl2 {'made_s': 0.0, 'used_s': 0.0, 'voided_s': 0.0, 'header_fill': 0.021} alumina {'item_ingredient_shortage': 186, 'working': 18} brine-el {'working': 169, 'fluid_ingredient_shortage': 161} NaOH sink/s 4.2833 belts {}
+min 3 MW demand 1090.5 prod 1090.5 coal(sum,min) per plant {'1': (4348, 8), '2': (2325, 8), '3': (302, 13)} brains 0 drills {'working': 204, 'waiting_for_space_in_destination': 396} ups 1224 {'working': 12405, 'full_output': 1587, 'item_ingredient_shortage': 5051, 'fluid_ingredient_shortage': 478, 'no_ingredients': 453}
+      O2 {'made_s': 621.2, 'used_s': 620.2, 'voided_s': 0.0, 'header_fill': 0.023} nitrogen {'working': 18}
+      Cl2 {'made_s': 2368.3, 'used_s': 1890.5, 'voided_s': 0.0, 'header_fill': 0.032} alumina {'working': 146, 'item_ingredient_shortage': 58} brine-el {'fluid_ingredient_shortage': 77, 'working': 253} NaOH sink/s 10.6 belts {}
+min 4 MW demand 1184.2 prod 1184.2 coal(sum,min) per plant {'1': (1644, 8), '2': (885, 8), '3': (126, 8)} brains 0 drills {'working': 214, 'waiting_for_space_in_destination': 386} ups 1186 {'working': 12384, 'full_output': 2541, 'item_ingredient_shortage': 4244, 'fluid_ingredient_shortage': 373, 'no_ingredients': 432}
+      O2 {'made_s': 621.2, 'used_s': 619.0, 'voided_s': 0.0, 'header_fill': 0.026} nitrogen {'working': 18}
+      Cl2 {'made_s': 3150.4, 'used_s': 2077.8, 'voided_s': 0.0, 'header_fill': 0.031} alumina {'working': 199, 'item_ingredient_shortage': 5} brine-el {'working': 325, 'fluid_ingredient_shortage': 5} NaOH sink/s 9.9833 belts {}
+min 5 MW demand 1132.0 prod 1132.0 coal(sum,min) per plant {'1': (1625, 7), '2': (875, 7), '3': (125, 8)} brains 0 drills {'waiting_for_space_in_destination': 407, 'working': 193} ups 1216 {'working': 11134, 'full_output': 4205, 'item_ingredient_shortage': 3938, 'fluid_ingredient_shortage': 321, 'no_ingredients': 376}
+      O2 {'made_s': 621.2, 'used_s': 621.5, 'voided_s': 0.0, 'header_fill': 0.026} nitrogen {'working': 18}
+      Cl2 {'made_s': 3168.8, 'used_s': 1755.9, 'voided_s': 0.0, 'header_fill': 0.066} alumina {'working': 204} brine-el {'working': 328, 'fluid_ingredient_shortage': 2} NaOH sink/s 10.7833 belts {}
+minute 5: fluid inputs 1072 dry 6 offshore {'1': 21} pump4 {'1': 149} pumpjack {'1': 2, '38': 3}
+min 6 MW demand 1108.4 prod 1108.4 coal(sum,min) per plant {'1': (1765, 7), '2': (945, 7), '3': (125, 7)} brains 2 drills {'waiting_for_space_in_destination': 438, 'working': 162} ups 1228 {'working': 9842, 'full_output': 6216, 'item_ingredient_shortage': 3429, 'fluid_ingredient_shortage': 174, 'no_ingredients': 313}
+      O2 {'made_s': 621.2, 'used_s': 497.8, 'voided_s': 0.0, 'header_fill': 0.026} nitrogen {'working': 18}
+      Cl2 {'made_s': 3172.1, 'used_s': 2431.0, 'voided_s': 0.0, 'header_fill': 0.141} alumina {'working': 204} brine-el {'working': 326, 'fluid_ingredient_shortage': 4} NaOH sink/s 10.1597 belts {}
+min 7 MW demand 1223.7 prod 1223.7 coal(sum,min) per plant {'1': (1965, 7), '2': (1049, 7), '3': (133, 8)} brains 5 drills {'waiting_for_space_in_destination': 411, 'working': 189} ups 1200 {'working': 10775, 'full_output': 6521, 'item_ingredient_shortage': 2251, 'fluid_ingredient_shortage': 180, 'no_ingredients': 247}
+      O2 {'made_s': 621.2, 'used_s': 407.3, 'voided_s': 0.0, 'header_fill': 0.254} nitrogen {'working': 18}
+      Cl2 {'made_s': 3172.5, 'used_s': 2792.5, 'voided_s': 160.4, 'header_fill': 0.822} alumina {'working': 204} brine-el {'working': 328, 'fluid_ingredient_shortage': 2} NaOH sink/s 6.75 belts {}
+min 8 MW demand 1453.4 prod 1453.4 coal(sum,min) per plant {'1': (1585, 7), '2': (848, 7), '3': (111, 7)} brains 7 drills {'waiting_for_space_in_destination': 400, 'working': 200} ups 1069 {'working': 14202, 'full_output': 4607, 'item_ingredient_shortage': 825, 'fluid_ingredient_shortage': 100, 'no_ingredients': 240}
+      O2 {'made_s': 621.2, 'used_s': 545.2, 'voided_s': 0.0, 'header_fill': 0.435} nitrogen {'working': 18}
+      Cl2 {'made_s': 3175.4, 'used_s': 3190.3, 'voided_s': 316.4, 'header_fill': 0.802} alumina {'working': 204} brine-el {'working': 327, 'fluid_ingredient_shortage': 3} NaOH sink/s 9.95 belts {}
+min 9 MW demand 1602.6 prod 1602.6 coal(sum,min) per plant {'1': (1770, 7), '2': (951, 7), '3': (132, 7)} brains 31 drills {'waiting_for_space_in_destination': 358, 'working': 242} ups 1008 {'working': 16439, 'full_output': 2638, 'item_ingredient_shortage': 494, 'fluid_ingredient_shortage': 174, 'no_ingredients': 229}
+      O2 {'made_s': 621.2, 'used_s': 578.6, 'voided_s': 0.0, 'header_fill': 0.536} nitrogen {'working': 18}
+      Cl2 {'made_s': 3173.8, 'used_s': 3182.4, 'voided_s': 236.7, 'header_fill': 0.8} alumina {'working': 204} brine-el {'working': 326, 'fluid_ingredient_shortage': 4} NaOH sink/s 11.4167 belts {}
+min 10 MW demand 1629.7 prod 1629.7 coal(sum,min) per plant {'1': (1858, 7), '2': (992, 7), '3': (126, 7)} brains 49 drills {'waiting_for_space_in_destination': 379, 'working': 221} ups 868 {'working': 16891, 'full_output': 2167, 'item_ingredient_shortage': 517, 'fluid_ingredient_shortage': 168, 'no_ingredients': 231}
+      O2 {'made_s': 621.2, 'used_s': 598.2, 'voided_s': 0.0, 'header_fill': 0.591} nitrogen {'working': 18}
+      Cl2 {'made_s': 3174.2, 'used_s': 3175.6, 'voided_s': 179.6, 'header_fill': 0.799} alumina {'working': 195, 'full_output': 9} brine-el {'working': 326, 'fluid_ingredient_shortage': 4} NaOH sink/s 12.1903 belts {}
+{'one electric network': True, 'no machine in no_power after minute 3': True, 'power below 2430 MW': True, 'every fluid network filled after 5 min': False, 'no machine in other status': True, 'first robot brains delivered': True}
