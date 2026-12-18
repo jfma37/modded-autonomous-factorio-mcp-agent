@@ -103,3 +103,13 @@ Rebuilt: 545 belt nets routed, 0 overused, 0 errors in every check; **29,789 ent
 ## Rules
 
 Work only inside `C:\projects\modded-bobs-automation-test` and the v2 world. Do not touch the old world's save, `blueprints\components\components automation blueprint book.txt` (unrelated local change) or `.git`. No deletions of files (the world clear in step 2 is about entities in the v2 world only, after the backup). Never write the RCON password into any file or message.
+
+## Run: balanced supply slack in the hand-overs (2026-12-18)
+
+Cap diagnostic (copy of the balancers-run2 world, 0.9872 /s): the shortage at the starved cp-advanced-circuit-board machines is bob-electronic-components (columns x 109, 123) or bob-basic-electronic-components plus bob-circuit-board (x 137, 151), only at the last machine of a column; the packed belt of pack3@28 and pack3@42 has an empty lane in 100% of the samples. Cause in the generator: `plan_groups` put consumers of equal rate into one balancer and a group's supply margin was 1.0005, so the 4 bob-circuit-board groups had 0.23 / 0.23 / 10.3 / 10.3% margin (basic-electronic-components 0.27% in 4 of 6 groups); a balancer cannot move items between groups.
+
+Change (`v2/handover/distlib.py`, env `SPREAD=0` restores the old plans, `MIN_GROUP_MARGIN` default 0.02): the old plan is built first; when its thinnest group is under 2% the generator tries mixed pairing (largest, smallest, 2nd largest ... in one balancer) with group margins 1.03, 1.02, 1.01, keeps the first plan that also passes the per-lane simulation, else the one with the best margin. Result: bob-circuit-board 0.23% -> 5.0%, bob-superior-circuit-board 0.23% -> 5.0%, bob-silicon-wafer -0.1% -> 3.1%, plastic-bar -2.6% -> 3.8%, bob-basic-electronic-components 0.27% -> 0.96% (best that passes the lane simulation). Splitter-row distributors (bob-electronic-components, bob-solder, processing-unit) unchanged. Machine count unchanged.
+
+Rebuilt factory: 339 x 398 (unchanged), 52,276 entities, 0 validate / connect / pairing / unpowered errors, `final.txt` md5 `4fcf0d5e14a1a9ae317a0aececcb629a`. Stage 2 (`final_s2`) embeds the OLD factory: if this change holds in the game, stage 2 must be rebuilt on it (about 55 min).
+
+Game run (needs Joseph's typed go): from the factory save used for balancers run 2, import the new `final.txt` the same way as in "Run 2", 2 h, compare with `v2/measured/balancers/` (0.9961) and `v2/measured/diag-cap` (0.9872): brains /s, cp-advanced-circuit-board, advanced-circuit, processing-unit and APU status, pack3@28 / pack3@42 lanes.

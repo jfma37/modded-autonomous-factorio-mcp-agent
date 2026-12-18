@@ -5565,6 +5565,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0625,
+   "order": "sorted",
    "file": "modules/dist_advanced_circuit.txt"
   },
   "bob-advanced-processing-unit": {
@@ -5614,6 +5616,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.067,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -5756,6 +5760,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_basic_circuit_board.txt"
   },
   "bob-basic-electronic-components": {
@@ -5942,6 +5948,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0096,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -5984,13 +5992,13 @@
    ],
    "output_columns": [
     0,
-    4,
-    1,
-    5,
+    7,
     2,
-    6,
+    5,
+    4,
     3,
-    7
+    6,
+    1
    ],
    "width": 8,
    "height": 3,
@@ -6016,7 +6024,7 @@
      ],
      "outputs": [
       0,
-      2
+      7
      ],
      "design": "1-2 [2x1] (UT)"
     },
@@ -6025,8 +6033,8 @@
       1
      ],
      "outputs": [
-      4,
-      6
+      2,
+      5
      ],
      "design": "1-2 [2x1] (UT)"
     },
@@ -6035,7 +6043,7 @@
       2
      ],
      "outputs": [
-      1,
+      4,
       3
      ],
      "design": "1-2 [2x1] (UT)"
@@ -6045,8 +6053,8 @@
       3
      ],
      "outputs": [
-      5,
-      7
+      6,
+      1
      ],
      "design": "1-2 [2x1] (UT)"
     }
@@ -6068,6 +6076,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.05,
+   "order": "mixed",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6221,6 +6231,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.28,
+   "order": "sorted",
    "file": "modules/dist_fibreglass_board.txt"
   },
   "bob-gilded-copper-cable": {
@@ -6281,6 +6293,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.2857,
+   "order": "sorted",
    "file": "modules/dist_gilded_copper_cable.txt"
   },
   "bob-glass": {
@@ -6330,6 +6344,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.05,
+   "order": "sorted",
    "file": "modules/dist_glass.txt"
   },
   "bob-integrated-electronics": {
@@ -6452,6 +6468,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0476,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6525,6 +6543,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.1887,
+   "order": "sorted",
    "file": "modules/dist_module_case.txt"
   },
   "bob-multi-layer-circuit-board": {
@@ -6591,6 +6611,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0678,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6672,6 +6694,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.3333,
+   "order": "sorted",
    "file": "modules/dist_phenolic_board.txt"
   },
   "bob-processing-electronics": {
@@ -6762,6 +6786,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0318,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6871,6 +6897,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0464,
+   "order": "sorted",
    "file": "modules/dist_resin.txt"
   },
   "bob-silicon-nitride": {
@@ -6943,6 +6971,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0476,
+   "order": "sorted",
    "file": "modules/dist_silicon_nitride.txt"
   },
   "bob-silicon-powder": {
@@ -7009,6 +7039,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0339,
+   "order": "sorted",
    "file": "modules/dist_silicon_powder.txt"
   },
   "bob-silicon-wafer": {
@@ -7023,60 +7055,65 @@
     4,
     5,
     7,
+    8,
     9,
     10,
     11,
-    12,
-    13
+    12
    ],
    "output_columns": [
-    6,
-    9,
-    10,
+    11,
     12,
-    13,
-    14,
+    10,
+    5,
+    3,
     1,
     2,
     4,
+    7,
     0,
-    5,
-    11
+    9,
+    8
    ],
-   "width": 15,
+   "width": 13,
    "height": 12,
-   "splitters": 19,
-   "belts": 109,
-   "undergrounds": 14,
+   "splitters": 14,
+   "belts": 113,
+   "undergrounds": 10,
    "supply": 638.4,
    "demand": 633.37,
    "maxflow": null,
    "feasible": true,
    "errors": [],
-   "warnings": [
-    "belt bob-ultimate-transport-belt#1 dead end at (3, 10) without pickup",
-    "belt bob-ultimate-transport-belt#62 dead end at (7, 3) without pickup"
-   ],
+   "warnings": [],
    "balancers": [
-    "4-4 [4x8] (UT)",
     "2-2 [2x1] (UT)",
-    "1-2 [2x1] (UT)",
+    "2-2 [2x1] (UT)",
+    "2-2 [2x1] (UT)",
     "6-6 [7x10] ([item=fast-transport-belt]+)"
    ],
    "groups": [
     {
      "inputs": [
       0,
-      1,
+      1
+     ],
+     "outputs": [
+      9,
+      5
+     ],
+     "design": "2-2 [2x1] (UT)"
+    },
+    {
+     "inputs": [
       2,
       3
      ],
      "outputs": [
-      9,
       6,
-      7
+      4
      ],
-     "design": "4-4 [4x8] (UT)"
+     "design": "2-2 [2x1] (UT)"
     },
     {
      "inputs": [
@@ -7084,22 +7121,14 @@
       5
      ],
      "outputs": [
-      8,
-      10
+      7,
+      3
      ],
      "design": "2-2 [2x1] (UT)"
     },
     {
      "inputs": [
-      6
-     ],
-     "outputs": [
-      0
-     ],
-     "design": "1-2 [2x1] (UT)"
-    },
-    {
-     "inputs": [
+      6,
       7,
       8,
       9,
@@ -7107,12 +7136,12 @@
       11
      ],
      "outputs": [
-      1,
-      2,
+      8,
       11,
-      3,
-      4,
-      5
+      10,
+      2,
+      0,
+      1
      ],
      "design": "6-6 [7x10] ([item=fast-transport-belt]+)"
     }
@@ -7138,6 +7167,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.031,
+   "order": "mixed",
    "file": "modules/dist_silicon_wafer.txt"
   },
   "bob-solder": {
@@ -7235,9 +7266,9 @@
    ],
    "output_columns": [
     0,
-    1,
     2,
-    3
+    3,
+    1
    ],
    "width": 4,
    "height": 3,
@@ -7261,7 +7292,7 @@
      ],
      "outputs": [
       0,
-      1
+      3
      ],
      "design": "1-2 [2x1] (UT)"
     },
@@ -7270,8 +7301,8 @@
       1
      ],
      "outputs": [
-      2,
-      3
+      1,
+      2
      ],
      "design": "1-2 [2x1] (UT)"
     }
@@ -7289,6 +7320,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.05,
+   "order": "mixed",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7480,6 +7513,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0222,
+   "order": "sorted",
    "file": "modules/dist_tinned_copper_cable.txt"
   },
   "bob-wooden-board": {
@@ -7555,6 +7590,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_wooden_board.txt"
   },
   "carbon": {
@@ -7653,6 +7690,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.057,
+   "order": "sorted",
    "file": "modules/dist_carbon.txt"
   },
   "copper-cable": {
@@ -7732,6 +7771,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0545,
+   "order": "sorted",
    "file": "modules/dist_copper_cable.txt"
   },
   "cp-advanced-circuit-board": {
@@ -7821,6 +7862,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0298,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7891,6 +7934,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0667,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7984,6 +8029,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_cp_electronic_circuit_board.txt"
   },
   "cp-processing-board": {
@@ -8045,6 +8092,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.05,
+   "order": "sorted",
    "file": "modules/dist_cp_processing_board.txt"
   },
   "electronic-circuit": {
@@ -8104,6 +8153,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_electronic_circuit.txt"
   },
   "plastic-bar": {
@@ -8111,41 +8162,41 @@
    "inputs": 6,
    "outputs": 22,
    "input_columns": [
-    1,
-    5,
-    8,
-    12,
-    16,
-    21
-   ],
-   "output_columns": [
-    1,
     3,
-    4,
-    5,
     6,
-    7,
-    8,
-    9,
     10,
-    11,
-    12,
-    13,
-    15,
     16,
     17,
-    18,
+    23
+   ],
+   "output_columns": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
     19,
-    20,
-    14,
+    22,
+    23,
     21,
-    0,
-    22
+    16,
+    14,
+    12,
+    10,
+    8,
+    6,
+    18,
+    4,
+    1,
+    2
    ],
    "width": 24,
    "height": 5,
    "splitters": 19,
-   "belts": 60,
+   "belts": 58,
    "undergrounds": 0,
    "supply": 238.0,
    "demand": 228.05,
@@ -8154,12 +8205,11 @@
    "errors": [],
    "warnings": [],
    "balancers": [
-    "1-2 [2x1] (UT)",
     "1-3 [4x4] (UT)",
     "1-4 [4x2] (UT)",
     "1-4 [4x2] (UT)",
-    "1-4 [4x2] (UT)",
-    "1-6 [6x4] (UT)"
+    "2-8 [8x3]",
+    "1-3 [4x4] (UT)"
    ],
    "groups": [
     {
@@ -8168,69 +8218,62 @@
      ],
      "outputs": [
       20,
+      21,
       0
      ],
-     "design": "1-2 [2x1] (UT)"
+     "design": "1-3 [4x4] (UT)"
     },
     {
      "inputs": [
       1
      ],
      "outputs": [
+      19,
       1,
-      2,
-      3
+      17,
+      2
      ],
-     "design": "1-3 [4x4] (UT)"
+     "design": "1-4 [4x2] (UT)"
     },
     {
      "inputs": [
       2
      ],
      "outputs": [
-      4,
-      5,
-      6,
-      7
+      16,
+      3,
+      15,
+      4
      ],
      "design": "1-4 [4x2] (UT)"
     },
     {
      "inputs": [
-      3
-     ],
-     "outputs": [
-      8,
-      9,
-      10,
-      11
-     ],
-     "design": "1-4 [4x2] (UT)"
-    },
-    {
-     "inputs": [
+      3,
       4
      ],
      "outputs": [
-      18,
-      12,
+      14,
+      5,
       13,
-      14
+      6,
+      12,
+      7,
+      18,
+      8
      ],
-     "design": "1-4 [4x2] (UT)"
+     "design": "2-8 [8x3]"
     },
     {
      "inputs": [
       5
      ],
      "outputs": [
-      15,
-      16,
-      17,
-      19,
-      21
+      11,
+      9,
+      10
      ],
-     "design": "1-6 [6x4] (UT)"
+     "design": "1-3 [4x4] (UT)"
     }
    ],
    "sim": {
@@ -8264,6 +8307,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0375,
+   "order": "mixed",
    "file": "modules/dist_plastic_bar.txt"
   },
   "processing-unit": {
@@ -8385,6 +8430,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0448,
+   "order": "sorted",
    "file": "modules/dist_wood.txt"
   }
  },

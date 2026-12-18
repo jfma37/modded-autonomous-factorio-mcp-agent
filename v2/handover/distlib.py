@@ -192,7 +192,7 @@ def distributor(item, ins, outs, label, lanes=None):
     """lanes: per consumer None (takes both lanes) or 0/1 (a lane packer that empties only that lane): the result is also simulated per lane and
     the splitter rows used when the balancer fails it (a balancer is lane-blind and may move items between lanes)."""
     if item in BRICK_ITEMS: return distributor_bricks(item, ins, outs, label)
-    r = _distributor(item, ins, outs, label)
+    r = _distributor(item, ins, outs, label, lanes)
     if lanes is None or all(l is None for l in lanes): return r
     bp, rep = r; rep['lane_sim'] = lane_sim(bp['blueprint']['entities'], rep, ins, outs, lanes)
     if rep['lane_sim']['min_ratio'] < LANE_TOL and rep.get('groups'):
@@ -203,6 +203,8 @@ def distributor(item, ins, outs, label, lanes=None):
 
 
 LANE_TOL = 0.99
+SPREAD = os.environ.get('SPREAD', '1') != '0'           # spread the supply slack over all balancer groups (see _distributor)
+MIN_GROUP_MARGIN = float(os.environ.get('MIN_GROUP_MARGIN', '0.02'))
 # Factory run with balancers (2026-12-17, v2/measured/balancers): the solder balancers passed every offline check (lane simulation 0.998) but the game gave 294.9 of
 # 309 /s (0.9765 brains/s overall); splitter rows passed run 5 (1.000). Items listed here keep splitter rows until the balancer shortfall is understood.
 BRICK_ITEMS = set(os.environ.get('BRICK_ITEMS', 'bob-solder').split(','))
@@ -238,13 +240,27 @@ def lane_sim(ents, rep, ins, outs, lanes):
     return dict(min_ratio=round(min(got[c] / v for c, v in need.items() if v > 0), 4), delivered=[round(got[c], 2) for c in rep['output_columns']])
 
 
-def _distributor(item, ins, outs, label):
+def _distributor(item, ins, outs, label, lanes=None):
     """Balancer-based distributor: groups of compendium balancers side by side (north-flowing designs turned to flow south); inputs enter at the top row,
     outputs leave at the bottom row. Producers and consumers are sorted by rate so that each balancer serves similar consumers; the ports are returned
     in the caller's order. Tries tighter supply margins and looser grouping until the simulation passes; falls back to splitter rows."""
-    scale = C['scale']; oi = sorted(range(len(ins)), key=lambda k: -ins[k]); oo = sorted(range(len(outs)), key=lambda k: -outs[k])
-    si, so = [ins[k] for k in oi], [outs[k] for k in oo]
-    for margin, hom in ((1.0005, 1.03), (1.01, 1.03), (1.0005, 1.1), (1.01, 1.1), (1.0005, 1e9)):
+    scale = C['scale']; oi = sorted(range(len(ins)), key=lambda k: -ins[k]); oo_sorted = sorted(range(len(outs)), key=lambda k: -outs[k])
+    # Consumer order: sorted (similar consumers share a balancer) or mixed (largest, smallest, 2nd largest, 2nd smallest ...: every balancer gets one big and one
+    # small consumer, so the supply slack is spread over all groups instead of piling up in one). A balancer cannot move items between groups, so a group with
+    # 0.2% margin starves under inserter jitter while its neighbour has 16% (game, 2026-12-18: bob-circuit-board pack3@28/@42).
+    oo_mixed = []; a, b = 0, len(oo_sorted) - 1
+    while a <= b:
+        oo_mixed.append(oo_sorted[a]); a += 1
+        if a <= b: oo_mixed.append(oo_sorted[b]); b -= 1
+    tiers = [(1.0005, 1.03, 'sorted'), (1.01, 1.03, 'sorted'), (1.0005, 1.1, 'sorted'), (1.01, 1.1, 'sorted'), (1.0005, 1e9, 'sorted')]
+    legacy_n = len(tiers)         # the old tiers are tried first; the spread tiers (mixed pairing, larger margin) only when the old plan leaves a group thinner than MIN_GROUP_MARGIN
+    tiers += [(m, h_, o) for m in (1.03, 1.02, 1.01) for h_, o in ((1.03, 'sorted'), (1e9, 'mixed'))] if SPREAD else []
+    best = None
+    n_ = 0
+    while n_ < len(tiers):
+        margin, hom, order = tiers[n_]; n_ += 1
+        oo = oo_sorted if order == 'sorted' else oo_mixed
+        si, so = [ins[k] for k in oi], [outs[k] for k in oo]
         banned = set()
         for _ in range(60):
             groups = plan_groups(si, so, scale, margin, hom, banned)
@@ -252,8 +268,20 @@ def _distributor(item, ins, outs, label):
             bad = [(d['label'], i2 - i, j2 - j) for (i, i2, j, j2, d) in groups if not group_ok(d, si[i:i2], [v / scale for v in so[j:j2]])]
             if bad: banned |= set(bad); continue                       # a design that cannot carry these rates with that many ports used: ask for another one
             r = build_balanced(item, ins, outs, label, groups, oi, oo)
-            if r is not None: return r
+            if r is None: break
+            gm = min(sum(si[i:i2]) / (sum(so[j:j2]) / scale) for (i, i2, j, j2, d) in groups) - 1
+            r[1]['group_margin'] = round(gm, 4); r[1]['order'] = order
+            if not SPREAD: return r
+            lok = True                                             # lane packers: the plan must also pass the per-lane simulation, else another pairing is tried
+            if lanes is not None and any(l is not None for l in lanes):
+                r[1]['lane_sim'] = lane_sim(r[0]['blueprint']['entities'], r[1], ins, outs, lanes); lok = r[1]['lane_sim']['min_ratio'] >= LANE_TOL
+            if lok and gm >= MIN_GROUP_MARGIN: return r
+            key = (lok, gm)
+            if best is None or key > best[2]: best = (r[0], r[1], key)
+            if n_ <= legacy_n: n_ = legacy_n               # legacy plan found with a thin group: skip the other legacy tiers, go on to the spread tiers
             break
+    if best is not None:
+        print(f'  {item}: best plan has group margin {best[1]["group_margin"]} (< {MIN_GROUP_MARGIN}), lane simulation ok {best[2][0]}'); return best[0], best[1]
     print(f'  {item}: no balancer grouping passes ({len(ins)} in, {len(outs)} out), splitter rows used')
     return distributor_bricks(item, ins, outs, label)
 
