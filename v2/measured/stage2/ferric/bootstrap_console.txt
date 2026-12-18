@@ -1,0 +1,1 @@
+bootstrap: {'coal_belt_tiles': 9485, 'belts': {'belt_entities': 9485, 'coal_items': 19334}, 'boilers': {'boilers': 270, 'coal': 54000, 'tick': 8763172}}

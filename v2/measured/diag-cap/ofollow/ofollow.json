@@ -1,0 +1,2251 @@
+{
+ "entities": 53695,
+ "samples": 180,
+ "recipes": {
+  "cp-advanced-circuit-board": {
+   "machines": 84,
+   "short_share": 0.05,
+   "missing_share_of_shortage": {
+    "bob-electronic-components": 0.709,
+    "bob-basic-electronic-components": 0.25,
+    "bob-circuit-board": 0.044
+   },
+   "machines_detail": [
+    {
+     "x": 109,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 109,
+     "y": 314,
+     "short_share": 0.011,
+     "working": 0.989,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 109,
+     "y": 317,
+     "short_share": 0.472,
+     "working": 0.528,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 109,
+     "y": 319,
+     "short_share": 0.822,
+     "working": 0.178,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 115,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 314,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 115,
+     "y": 317,
+     "short_share": 0.117,
+     "working": 0.883,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 123,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 123,
+     "y": 314,
+     "short_share": 0.017,
+     "working": 0.983,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 123,
+     "y": 317,
+     "short_share": 0.578,
+     "working": 0.422,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 123,
+     "y": 319,
+     "short_share": 0.778,
+     "working": 0.222,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 129,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 314,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 129,
+     "y": 317,
+     "short_share": 0.183,
+     "working": 0.817,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 137,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 314,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 137,
+     "y": 317,
+     "short_share": 0.017,
+     "working": 0.983,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.333,
+      "bob-circuit-board": 0.667
+     }
+    },
+    {
+     "x": 137,
+     "y": 319,
+     "short_share": 0.389,
+     "working": 0.611,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.629,
+      "bob-circuit-board": 0.4
+     }
+    },
+    {
+     "x": 143,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 143,
+     "y": 314,
+     "short_share": 0.006,
+     "working": 0.994,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 143,
+     "y": 317,
+     "short_share": 0.183,
+     "working": 0.817,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 151,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 314,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 151,
+     "y": 317,
+     "short_share": 0.022,
+     "working": 0.978,
+     "missing_share_of_shortage": {
+      "bob-circuit-board": 0.75,
+      "bob-basic-electronic-components": 0.25
+     }
+    },
+    {
+     "x": 151,
+     "y": 319,
+     "short_share": 0.439,
+     "working": 0.561,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 1.0
+     }
+    },
+    {
+     "x": 157,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 308,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 310,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 312,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 314,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 157,
+     "y": 317,
+     "short_share": 0.167,
+     "working": 0.833,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 1.0
+     }
+    }
+   ]
+  },
+  "advanced-circuit": {
+   "machines": 51,
+   "short_share": 0.0662,
+   "missing_share_of_shortage": {
+    "cp-advanced-circuit-board": 1.0
+   },
+   "machines_detail": [
+    {
+     "x": 35,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 360,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 362,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 364,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 366,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 368,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 35,
+     "y": 370,
+     "short_share": 0.006,
+     "working": 0.994,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 35,
+     "y": 373,
+     "short_share": 0.039,
+     "working": 0.961,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 35,
+     "y": 375,
+     "short_share": 0.128,
+     "working": 0.872,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 35,
+     "y": 377,
+     "short_share": 0.444,
+     "working": 0.556,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 35,
+     "y": 379,
+     "short_share": 0.867,
+     "working": 0.133,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 41,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 360,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 362,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 364,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 366,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 368,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 370,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 41,
+     "y": 373,
+     "short_share": 0.022,
+     "working": 0.978,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 41,
+     "y": 375,
+     "short_share": 0.067,
+     "working": 0.933,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 41,
+     "y": 377,
+     "short_share": 0.211,
+     "working": 0.789,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 41,
+     "y": 379,
+     "short_share": 0.544,
+     "working": 0.456,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 49,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 360,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 362,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 364,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 366,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 368,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 370,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 49,
+     "y": 373,
+     "short_share": 0.017,
+     "working": 0.983,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 49,
+     "y": 375,
+     "short_share": 0.033,
+     "working": 0.967,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 49,
+     "y": 377,
+     "short_share": 0.211,
+     "working": 0.789,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 49,
+     "y": 379,
+     "short_share": 0.578,
+     "working": 0.422,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 55,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 360,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 362,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 364,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 366,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 368,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 55,
+     "y": 370,
+     "short_share": 0.006,
+     "working": 0.994,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 55,
+     "y": 373,
+     "short_share": 0.022,
+     "working": 0.978,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 55,
+     "y": 375,
+     "short_share": 0.05,
+     "working": 0.95,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 55,
+     "y": 377,
+     "short_share": 0.133,
+     "working": 0.867,
+     "missing_share_of_shortage": {
+      "cp-advanced-circuit-board": 1.0
+     }
+    }
+   ]
+  },
+  "processing-unit": {
+   "machines": 21,
+   "short_share": 0.0548,
+   "missing_share_of_shortage": {
+    "advanced-circuit": 1.0
+   },
+   "machines_detail": [
+    {
+     "x": 68,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 356,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 359,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 362,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 365,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 368,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 371,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 374,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 377,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 68,
+     "y": 380,
+     "short_share": 0.028,
+     "working": 0.972,
+     "missing_share_of_shortage": {
+      "advanced-circuit": 1.0
+     }
+    },
+    {
+     "x": 68,
+     "y": 383,
+     "short_share": 0.706,
+     "working": 0.294,
+     "missing_share_of_shortage": {
+      "advanced-circuit": 1.0
+     }
+    },
+    {
+     "x": 74,
+     "y": 354,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 360,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 363,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 366,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 369,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 372,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 375,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 378,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 74,
+     "y": 381,
+     "short_share": 0.417,
+     "working": 0.583,
+     "missing_share_of_shortage": {
+      "advanced-circuit": 1.0
+     }
+    }
+   ]
+  },
+  "bob-advanced-processing-unit": {
+   "machines": 8,
+   "short_share": 0.0743,
+   "missing_share_of_shortage": {
+    "electronic-circuit": 1.0
+   },
+   "machines_detail": [
+    {
+     "x": 89,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 89,
+     "y": 356,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 89,
+     "y": 359,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 89,
+     "y": 362,
+     "short_share": 0.261,
+     "working": 0.739,
+     "missing_share_of_shortage": {
+      "electronic-circuit": 1.0
+     }
+    },
+    {
+     "x": 95,
+     "y": 354,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 95,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 95,
+     "y": 360,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 95,
+     "y": 363,
+     "short_share": 0.333,
+     "working": 0.667,
+     "missing_share_of_shortage": {
+      "electronic-circuit": 1.0
+     }
+    }
+   ]
+  },
+  "electronic-circuit": {
+   "machines": 14,
+   "short_share": 0.0802,
+   "missing_share_of_shortage": {
+    "cp-electronic-circuit-board": 1.0
+   },
+   "machines_detail": [
+    {
+     "x": 7,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 7,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 7,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 7,
+     "y": 359,
+     "short_share": 0.217,
+     "working": 0.783,
+     "missing_share_of_shortage": {
+      "cp-electronic-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 13,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 13,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 13,
+     "y": 357,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 13,
+     "y": 359,
+     "short_share": 0.433,
+     "working": 0.567,
+     "missing_share_of_shortage": {
+      "cp-electronic-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 19,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 19,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 19,
+     "y": 357,
+     "short_share": 0.394,
+     "working": 0.606,
+     "missing_share_of_shortage": {
+      "cp-electronic-circuit-board": 1.0
+     }
+    },
+    {
+     "x": 25,
+     "y": 353,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 25,
+     "y": 355,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 25,
+     "y": 357,
+     "short_share": 0.078,
+     "working": 0.922,
+     "missing_share_of_shortage": {
+      "cp-electronic-circuit-board": 1.0
+     }
+    }
+   ]
+  },
+  "cp-processing-board": {
+   "machines": 42,
+   "short_share": 0.0185,
+   "missing_share_of_shortage": {
+    "bob-basic-electronic-components": 0.564,
+    "bob-electronic-components": 0.8,
+    "bob-integrated-electronics": 0.721,
+    "bob-solder": 0.157,
+    "bob-superior-circuit-board": 0.064
+   },
+   "machines_detail": [
+    {
+     "x": 168,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 168,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 168,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 168,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 168,
+     "y": 306,
+     "short_share": 0.061,
+     "working": 0.878,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.818,
+      "bob-electronic-components": 0.818,
+      "bob-integrated-electronics": 0.545
+     }
+    },
+    {
+     "x": 168,
+     "y": 308,
+     "short_share": 0.067,
+     "working": 0.633,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.833,
+      "bob-electronic-components": 0.75,
+      "bob-integrated-electronics": 0.417,
+      "bob-solder": 0.333
+     }
+    },
+    {
+     "x": 174,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 174,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 174,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 174,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 174,
+     "y": 306,
+     "short_share": 0.05,
+     "working": 0.583,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 0.444,
+      "bob-integrated-electronics": 0.778
+     }
+    },
+    {
+     "x": 182,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 182,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 182,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 182,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 182,
+     "y": 306,
+     "short_share": 0.139,
+     "working": 0.822,
+     "missing_share_of_shortage": {
+      "bob-integrated-electronics": 0.96,
+      "bob-electronic-components": 0.72,
+      "bob-basic-electronic-components": 0.48,
+      "bob-solder": 0.08,
+      "bob-superior-circuit-board": 0.04
+     }
+    },
+    {
+     "x": 182,
+     "y": 308,
+     "short_share": 0.133,
+     "working": 0.678,
+     "missing_share_of_shortage": {
+      "bob-integrated-electronics": 0.833,
+      "bob-basic-electronic-components": 0.458,
+      "bob-electronic-components": 0.875,
+      "bob-solder": 0.208,
+      "bob-superior-circuit-board": 0.083
+     }
+    },
+    {
+     "x": 188,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 188,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 188,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 188,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 188,
+     "y": 306,
+     "short_share": 0.094,
+     "working": 0.639,
+     "missing_share_of_shortage": {
+      "bob-solder": 0.176,
+      "bob-basic-electronic-components": 0.706,
+      "bob-electronic-components": 0.706,
+      "bob-integrated-electronics": 0.647,
+      "bob-superior-circuit-board": 0.059
+     }
+    },
+    {
+     "x": 196,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 196,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 196,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 196,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 196,
+     "y": 306,
+     "short_share": 0.094,
+     "working": 0.85,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.647,
+      "bob-electronic-components": 0.941,
+      "bob-integrated-electronics": 0.588,
+      "bob-solder": 0.235,
+      "bob-superior-circuit-board": 0.235
+     }
+    },
+    {
+     "x": 202,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 202,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 202,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 202,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 202,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 210,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 210,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 210,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 210,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 210,
+     "y": 306,
+     "short_share": 0.139,
+     "working": 0.833,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 0.92,
+      "bob-integrated-electronics": 0.72,
+      "bob-basic-electronic-components": 0.56,
+      "bob-solder": 0.16,
+      "bob-superior-circuit-board": 0.04
+     }
+    },
+    {
+     "x": 216,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 216,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 216,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 216,
+     "y": 304,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 216,
+     "y": 306,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    }
+   ]
+  },
+  "cp-advanced-processing-board": {
+   "machines": 24,
+   "short_share": 0.0187,
+   "missing_share_of_shortage": {
+    "bob-basic-electronic-components": 0.531,
+    "bob-integrated-electronics": 0.136,
+    "bob-processing-electronics": 0.481,
+    "bob-solder": 0.185,
+    "bob-electronic-components": 0.444,
+    "bob-multi-layer-circuit-board": 0.049
+   },
+   "machines_detail": [
+    {
+     "x": 227,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 227,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 227,
+     "y": 301,
+     "short_share": 0.161,
+     "working": 0.561,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.862,
+      "bob-integrated-electronics": 0.172,
+      "bob-processing-electronics": 0.345,
+      "bob-solder": 0.138,
+      "bob-electronic-components": 0.138,
+      "bob-multi-layer-circuit-board": 0.103
+     }
+    },
+    {
+     "x": 233,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 233,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 233,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 241,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 241,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 241,
+     "y": 301,
+     "short_share": 0.1,
+     "working": 0.622,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 0.889,
+      "bob-processing-electronics": 0.778,
+      "bob-solder": 0.389,
+      "bob-basic-electronic-components": 0.056,
+      "bob-integrated-electronics": 0.056
+     }
+    },
+    {
+     "x": 247,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 247,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 247,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 255,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 255,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 255,
+     "y": 301,
+     "short_share": 0.106,
+     "working": 0.583,
+     "missing_share_of_shortage": {
+      "bob-basic-electronic-components": 0.895,
+      "bob-processing-electronics": 0.421,
+      "bob-solder": 0.105,
+      "bob-electronic-components": 0.053,
+      "bob-integrated-electronics": 0.158,
+      "bob-multi-layer-circuit-board": 0.053
+     }
+    },
+    {
+     "x": 261,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 261,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 261,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 269,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 269,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 269,
+     "y": 301,
+     "short_share": 0.083,
+     "working": 0.544,
+     "missing_share_of_shortage": {
+      "bob-electronic-components": 1.0,
+      "bob-processing-electronics": 0.467,
+      "bob-solder": 0.133,
+      "bob-integrated-electronics": 0.133
+     }
+    },
+    {
+     "x": 275,
+     "y": 297,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 275,
+     "y": 299,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    },
+    {
+     "x": 275,
+     "y": 301,
+     "short_share": 0.0,
+     "working": 1.0,
+     "missing_share_of_shortage": {}
+    }
+   ]
+  }
+ },
+ "columns": {
+  "109": {
+   "machines": 11,
+   "short_share": 0.119,
+   "missing_share_of_shortage": {
+    "bob-electronic-components": 1.0
+   },
+   "first": {
+    "x": 109,
+    "y": 297,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "middle": {
+    "x": 109,
+    "y": 308,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "last": {
+    "x": 109,
+    "y": 319,
+    "short_share": 0.822,
+    "working": 0.178,
+    "missing_share_of_shortage": {
+     "bob-electronic-components": 1.0
+    }
+   }
+  },
+  "123": {
+   "machines": 11,
+   "short_share": 0.125,
+   "missing_share_of_shortage": {
+    "bob-electronic-components": 1.0
+   },
+   "first": {
+    "x": 123,
+    "y": 297,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "middle": {
+    "x": 123,
+    "y": 308,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "last": {
+    "x": 123,
+    "y": 319,
+    "short_share": 0.778,
+    "working": 0.222,
+    "missing_share_of_shortage": {
+     "bob-electronic-components": 1.0
+    }
+   }
+  },
+  "137": {
+   "machines": 11,
+   "short_share": 0.037,
+   "missing_share_of_shortage": {
+    "bob-basic-electronic-components": 0.616,
+    "bob-circuit-board": 0.411
+   },
+   "first": {
+    "x": 137,
+    "y": 297,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "middle": {
+    "x": 137,
+    "y": 308,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "last": {
+    "x": 137,
+    "y": 319,
+    "short_share": 0.389,
+    "working": 0.611,
+    "missing_share_of_shortage": {
+     "bob-basic-electronic-components": 0.629,
+     "bob-circuit-board": 0.4
+    }
+   }
+  },
+  "151": {
+   "machines": 11,
+   "short_share": 0.042,
+   "missing_share_of_shortage": {
+    "bob-circuit-board": 0.036,
+    "bob-basic-electronic-components": 0.964
+   },
+   "first": {
+    "x": 151,
+    "y": 297,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "middle": {
+    "x": 151,
+    "y": 308,
+    "short_share": 0.0,
+    "working": 1.0,
+    "missing_share_of_shortage": {}
+   },
+   "last": {
+    "x": 151,
+    "y": 319,
+    "short_share": 0.439,
+    "working": 0.561,
+    "missing_share_of_shortage": {
+     "bob-basic-electronic-components": 1.0
+    }
+   }
+  }
+ },
+ "belts": {
+  "109": [
+   {
+    "dst_port": "in0",
+    "x": 105,
+    "y": 295,
+    "src": "pack3@6:cp_advanced_board:0",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in6",
+    "x": 111,
+    "y": 295,
+    "src": "dist:bob-basic-electronic-components",
+    "lane1_mean": 4.68,
+    "lane2_mean": 1.81,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in7",
+    "x": 112,
+    "y": 295,
+    "src": "dist:bob-electronic-components",
+    "lane1_mean": 1.42,
+    "lane2_mean": 3.74,
+    "lane1_empty": 0.017,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in13",
+    "x": 118,
+    "y": 295,
+    "src": "pack4@6:cp_advanced_board:13",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   }
+  ],
+  "123": [
+   {
+    "dst_port": "in14",
+    "x": 119,
+    "y": 295,
+    "src": "pack3@6:cp_advanced_board:14",
+    "lane1_mean": 3.98,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in20",
+    "x": 125,
+    "y": 295,
+    "src": "dist:bob-basic-electronic-components",
+    "lane1_mean": 4.91,
+    "lane2_mean": 1.66,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in21",
+    "x": 126,
+    "y": 295,
+    "src": "dist:bob-electronic-components",
+    "lane1_mean": 3.36,
+    "lane2_mean": 3.31,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in27",
+    "x": 132,
+    "y": 295,
+    "src": "pack4@6:cp_advanced_board:27",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   }
+  ],
+  "137": [
+   {
+    "dst_port": "in28",
+    "x": 133,
+    "y": 295,
+    "src": "pack3@6:cp_advanced_board:28",
+    "lane1_mean": 0.0,
+    "lane2_mean": 4.99,
+    "lane1_empty": 1.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in34",
+    "x": 139,
+    "y": 295,
+    "src": "dist:bob-basic-electronic-components",
+    "lane1_mean": 4.4,
+    "lane2_mean": 1.26,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in35",
+    "x": 140,
+    "y": 295,
+    "src": "dist:bob-electronic-components",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in41",
+    "x": 146,
+    "y": 295,
+    "src": "pack4@6:cp_advanced_board:41",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   }
+  ],
+  "151": [
+   {
+    "dst_port": "in42",
+    "x": 147,
+    "y": 295,
+    "src": "pack3@6:cp_advanced_board:42",
+    "lane1_mean": 1.99,
+    "lane2_mean": 0.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 1.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in48",
+    "x": 153,
+    "y": 295,
+    "src": "dist:bob-basic-electronic-components",
+    "lane1_mean": 3.23,
+    "lane2_mean": 3.51,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in49",
+    "x": 154,
+    "y": 295,
+    "src": "dist:bob-electronic-components",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   },
+   {
+    "dst_port": "in55",
+    "x": 160,
+    "y": 295,
+    "src": "pack4@6:cp_advanced_board:55",
+    "lane1_mean": 4.0,
+    "lane2_mean": 4.0,
+    "lane1_empty": 0.0,
+    "lane2_empty": 0.0,
+    "both_empty": 0.0
+   }
+  ]
+ }
+}

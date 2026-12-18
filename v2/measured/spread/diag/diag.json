@@ -1,0 +1,3712 @@
+{
+ "warmup": [
+  {
+   "minute": 1,
+   "brains": 59,
+   "MW": 520.1
+  }
+ ],
+ "warm_reached": true,
+ "brains_per_window": [
+  58,
+  58,
+  57,
+  60,
+  59,
+  57,
+  59,
+  58,
+  58,
+  58,
+  58,
+  58,
+  58,
+  58,
+  58,
+  57,
+  56,
+  59,
+  59,
+  59,
+  59,
+  58,
+  62,
+  59,
+  59,
+  59,
+  60,
+  59,
+  60,
+  59
+ ],
+ "brains_mean_per_s": 0.9755555555555555,
+ "samples_per_machine": 180,
+ "machines": {
+  "bob-robot-brain-4": [
+   {
+    "x": 108,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 114,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 108,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 114,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 108,
+    "y": 357,
+    "item_ingredient_shortage": 0.978,
+    "working": 0.022
+   },
+   {
+    "x": 114,
+    "y": 357,
+    "working": 0.844,
+    "item_ingredient_shortage": 0.156
+   }
+  ],
+  "bob-advanced-processing-unit": [
+   {
+    "x": 89,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 95,
+    "y": 354,
+    "working": 1.0
+   },
+   {
+    "x": 89,
+    "y": 356,
+    "working": 1.0
+   },
+   {
+    "x": 95,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 89,
+    "y": 359,
+    "working": 1.0
+   },
+   {
+    "x": 95,
+    "y": 360,
+    "working": 1.0
+   },
+   {
+    "x": 89,
+    "y": 362,
+    "item_ingredient_shortage": 0.25,
+    "working": 0.75
+   },
+   {
+    "x": 95,
+    "y": 363,
+    "working": 0.539,
+    "item_ingredient_shortage": 0.461
+   }
+  ],
+  "processing-unit": [
+   {
+    "x": 68,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 354,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 356,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 359,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 360,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 362,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 363,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 365,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 366,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 368,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 369,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 371,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 372,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 374,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 375,
+    "working": 0.756,
+    "full_output": 0.244
+   },
+   {
+    "x": 68,
+    "y": 377,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 378,
+    "working": 1.0
+   },
+   {
+    "x": 68,
+    "y": 380,
+    "working": 1.0
+   },
+   {
+    "x": 74,
+    "y": 381,
+    "working": 0.239,
+    "item_ingredient_shortage": 0.089,
+    "full_output": 0.672
+   },
+   {
+    "x": 68,
+    "y": 383,
+    "working": 0.744,
+    "item_ingredient_shortage": 0.256
+   }
+  ],
+  "advanced-circuit": [
+   {
+    "x": 35,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 360,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 360,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 360,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 360,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 362,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 362,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 362,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 362,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 364,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 364,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 364,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 364,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 366,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 366,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 366,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 366,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 368,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 368,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 368,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 368,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 370,
+    "working": 1.0
+   },
+   {
+    "x": 41,
+    "y": 370,
+    "working": 0.994,
+    "item_ingredient_shortage": 0.006
+   },
+   {
+    "x": 49,
+    "y": 370,
+    "working": 1.0
+   },
+   {
+    "x": 55,
+    "y": 370,
+    "working": 1.0
+   },
+   {
+    "x": 35,
+    "y": 373,
+    "working": 0.978,
+    "item_ingredient_shortage": 0.022
+   },
+   {
+    "x": 41,
+    "y": 373,
+    "working": 1.0
+   },
+   {
+    "x": 49,
+    "y": 373,
+    "working": 0.994,
+    "item_ingredient_shortage": 0.006
+   },
+   {
+    "x": 55,
+    "y": 373,
+    "working": 0.989,
+    "item_ingredient_shortage": 0.011
+   },
+   {
+    "x": 35,
+    "y": 375,
+    "working": 0.978,
+    "item_ingredient_shortage": 0.022
+   },
+   {
+    "x": 41,
+    "y": 375,
+    "working": 0.767,
+    "item_ingredient_shortage": 0.022,
+    "full_output": 0.211
+   },
+   {
+    "x": 49,
+    "y": 375,
+    "working": 0.967,
+    "item_ingredient_shortage": 0.033
+   },
+   {
+    "x": 55,
+    "y": 375,
+    "working": 0.772,
+    "item_ingredient_shortage": 0.078,
+    "full_output": 0.15
+   },
+   {
+    "x": 35,
+    "y": 377,
+    "working": 0.683,
+    "item_ingredient_shortage": 0.144,
+    "full_output": 0.172
+   },
+   {
+    "x": 41,
+    "y": 377,
+    "working": 0.917,
+    "item_ingredient_shortage": 0.083
+   },
+   {
+    "x": 49,
+    "y": 377,
+    "working": 0.689,
+    "item_ingredient_shortage": 0.144,
+    "full_output": 0.167
+   },
+   {
+    "x": 55,
+    "y": 377,
+    "working": 0.906,
+    "item_ingredient_shortage": 0.094
+   },
+   {
+    "x": 35,
+    "y": 379,
+    "item_ingredient_shortage": 0.289,
+    "working": 0.711
+   },
+   {
+    "x": 41,
+    "y": 379,
+    "working": 0.256,
+    "item_ingredient_shortage": 0.289,
+    "full_output": 0.456
+   },
+   {
+    "x": 49,
+    "y": 379,
+    "item_ingredient_shortage": 0.383,
+    "working": 0.617
+   }
+  ],
+  "electronic-circuit": [
+   {
+    "x": 7,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 13,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 19,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 25,
+    "y": 353,
+    "working": 1.0
+   },
+   {
+    "x": 7,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 13,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 19,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 25,
+    "y": 355,
+    "working": 1.0
+   },
+   {
+    "x": 7,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 13,
+    "y": 357,
+    "working": 1.0
+   },
+   {
+    "x": 19,
+    "y": 357,
+    "item_ingredient_shortage": 0.322,
+    "working": 0.678
+   },
+   {
+    "x": 25,
+    "y": 357,
+    "working": 0.817,
+    "item_ingredient_shortage": 0.183
+   },
+   {
+    "x": 7,
+    "y": 359,
+    "item_ingredient_shortage": 0.183,
+    "working": 0.817
+   },
+   {
+    "x": 13,
+    "y": 359,
+    "working": 0.567,
+    "item_ingredient_shortage": 0.433
+   }
+  ],
+  "cp-advanced-circuit-board": [
+   {
+    "x": 109,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 308,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 310,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 312,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 129,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 137,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 143,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 314,
+    "working": 1.0
+   },
+   {
+    "x": 109,
+    "y": 317,
+    "working": 0.828,
+    "item_ingredient_shortage": 0.172
+   },
+   {
+    "x": 115,
+    "y": 317,
+    "working": 0.9,
+    "item_ingredient_shortage": 0.1
+   },
+   {
+    "x": 123,
+    "y": 317,
+    "working": 0.733,
+    "item_ingredient_shortage": 0.267
+   },
+   {
+    "x": 129,
+    "y": 317,
+    "working": 0.761,
+    "item_ingredient_shortage": 0.239
+   },
+   {
+    "x": 137,
+    "y": 317,
+    "working": 0.967,
+    "item_ingredient_shortage": 0.033
+   },
+   {
+    "x": 143,
+    "y": 317,
+    "working": 0.733,
+    "item_ingredient_shortage": 0.267
+   },
+   {
+    "x": 151,
+    "y": 317,
+    "working": 0.978,
+    "item_ingredient_shortage": 0.022
+   },
+   {
+    "x": 157,
+    "y": 317,
+    "working": 0.783,
+    "item_ingredient_shortage": 0.217
+   },
+   {
+    "x": 109,
+    "y": 319,
+    "item_ingredient_shortage": 0.606,
+    "working": 0.394
+   },
+   {
+    "x": 123,
+    "y": 319,
+    "item_ingredient_shortage": 0.444,
+    "working": 0.556
+   },
+   {
+    "x": 137,
+    "y": 319,
+    "working": 0.517,
+    "item_ingredient_shortage": 0.483
+   },
+   {
+    "x": 151,
+    "y": 319,
+    "working": 0.506,
+    "item_ingredient_shortage": 0.494
+   }
+  ],
+  "cp-processing-board": [
+   {
+    "x": 168,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 174,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 182,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 188,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 196,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 202,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 210,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 216,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 168,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 174,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 182,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 188,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 196,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 202,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 210,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 216,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 168,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 174,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 182,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 188,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 196,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 202,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 210,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 216,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 168,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 174,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 182,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 188,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 196,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 202,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 210,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 216,
+    "y": 304,
+    "working": 1.0
+   },
+   {
+    "x": 168,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 174,
+    "y": 306,
+    "full_output": 0.511,
+    "working": 0.478,
+    "item_ingredient_shortage": 0.011
+   },
+   {
+    "x": 182,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 188,
+    "y": 306,
+    "full_output": 0.494,
+    "working": 0.472,
+    "item_ingredient_shortage": 0.033
+   },
+   {
+    "x": 196,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 202,
+    "y": 306,
+    "working": 0.933,
+    "full_output": 0.05,
+    "item_ingredient_shortage": 0.017
+   },
+   {
+    "x": 210,
+    "y": 306,
+    "working": 1.0
+   },
+   {
+    "x": 216,
+    "y": 306,
+    "working": 0.972,
+    "full_output": 0.022,
+    "item_ingredient_shortage": 0.006
+   },
+   {
+    "x": 168,
+    "y": 308,
+    "full_output": 0.489,
+    "item_ingredient_shortage": 0.039,
+    "working": 0.472
+   },
+   {
+    "x": 182,
+    "y": 308,
+    "full_output": 0.55,
+    "working": 0.4,
+    "item_ingredient_shortage": 0.05
+   }
+  ],
+  "cp-advanced-processing-board": [
+   {
+    "x": 227,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 233,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 241,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 247,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 255,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 261,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 269,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 275,
+    "y": 297,
+    "working": 1.0
+   },
+   {
+    "x": 227,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 233,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 241,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 247,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 255,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 261,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 269,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 275,
+    "y": 299,
+    "working": 1.0
+   },
+   {
+    "x": 227,
+    "y": 301,
+    "working": 0.544,
+    "full_output": 0.367,
+    "item_ingredient_shortage": 0.089
+   },
+   {
+    "x": 233,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 241,
+    "y": 301,
+    "working": 0.483,
+    "full_output": 0.4,
+    "item_ingredient_shortage": 0.117
+   },
+   {
+    "x": 247,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 255,
+    "y": 301,
+    "working": 0.506,
+    "full_output": 0.4,
+    "item_ingredient_shortage": 0.094
+   },
+   {
+    "x": 261,
+    "y": 301,
+    "working": 1.0
+   },
+   {
+    "x": 269,
+    "y": 301,
+    "working": 0.517,
+    "full_output": 0.4,
+    "item_ingredient_shortage": 0.083
+   },
+   {
+    "x": 275,
+    "y": 301,
+    "working": 1.0
+   }
+  ],
+  "bob-circuit-board": [
+   {
+    "x": 73,
+    "y": 196,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 196,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 197,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 197,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 199,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 199,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 200,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 200,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 202,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 202,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 203,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 203,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 205,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 205,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 206,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 206,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 208,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 208,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 209,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 209,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 211,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 211,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 212,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 212,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 214,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 214,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 215,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 215,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 217,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 217,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 218,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 218,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 220,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 220,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 221,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 221,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 223,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 223,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 224,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 224,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 226,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 226,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 227,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 227,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 229,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 229,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 230,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 230,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 232,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 232,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 233,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 233,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 235,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 235,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 236,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 236,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 238,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 238,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 239,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 239,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 241,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 241,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 242,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 242,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 244,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 244,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 245,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 245,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 247,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 247,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 248,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 248,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 250,
+    "full_output": 0.139,
+    "working": 0.861
+   },
+   {
+    "x": 91,
+    "y": 250,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 251,
+    "working": 0.939,
+    "item_ingredient_shortage": 0.006,
+    "full_output": 0.056
+   },
+   {
+    "x": 97,
+    "y": 251,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 253,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 253,
+    "working": 1.0
+   },
+   {
+    "x": 79,
+    "y": 254,
+    "working": 1.0
+   },
+   {
+    "x": 97,
+    "y": 254,
+    "working": 1.0
+   },
+   {
+    "x": 73,
+    "y": 256,
+    "full_output": 0.917,
+    "working": 0.083
+   },
+   {
+    "x": 91,
+    "y": 256,
+    "full_output": 0.678,
+    "working": 0.322
+   },
+   {
+    "x": 79,
+    "y": 257,
+    "full_output": 0.861,
+    "working": 0.139
+   },
+   {
+    "x": 97,
+    "y": 257,
+    "working": 0.35,
+    "full_output": 0.65
+   }
+  ],
+  "bob-superior-circuit-board": [
+   {
+    "x": 112,
+    "y": 196,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 197,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 199,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 200,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 202,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 203,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 205,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 206,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 208,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 209,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 211,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 212,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 214,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 215,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 217,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 218,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 220,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 221,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 223,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 224,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 226,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 227,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 229,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 230,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 232,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 233,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 235,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 236,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 238,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 239,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 241,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 242,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 244,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 245,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 247,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 248,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 250,
+    "working": 0.978,
+    "full_output": 0.017,
+    "item_ingredient_shortage": 0.006
+   },
+   {
+    "x": 118,
+    "y": 251,
+    "working": 0.922,
+    "full_output": 0.056,
+    "item_ingredient_shortage": 0.022
+   },
+   {
+    "x": 112,
+    "y": 253,
+    "working": 1.0
+   },
+   {
+    "x": 118,
+    "y": 254,
+    "working": 1.0
+   },
+   {
+    "x": 112,
+    "y": 256,
+    "full_output": 0.978,
+    "working": 0.022
+   },
+   {
+    "x": 118,
+    "y": 257,
+    "full_output": 0.978,
+    "working": 0.022
+   }
+  ],
+  "bob-multi-layer-circuit-board": [
+   {
+    "x": 133,
+    "y": 196,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 197,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 199,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 200,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 202,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 203,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 205,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 206,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 208,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 209,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 211,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 212,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 214,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 215,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 217,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 218,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 220,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 221,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 223,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 224,
+    "working": 1.0
+   },
+   {
+    "x": 133,
+    "y": 226,
+    "working": 0.439,
+    "full_output": 0.522,
+    "item_ingredient_shortage": 0.039
+   },
+   {
+    "x": 139,
+    "y": 227,
+    "working": 0.478,
+    "full_output": 0.506,
+    "item_ingredient_shortage": 0.017
+   },
+   {
+    "x": 133,
+    "y": 229,
+    "working": 0.483,
+    "full_output": 0.456,
+    "item_ingredient_shortage": 0.061
+   },
+   {
+    "x": 139,
+    "y": 230,
+    "working": 0.489,
+    "full_output": 0.5,
+    "item_ingredient_shortage": 0.011
+   }
+  ],
+  "bob-module-case": [
+   {
+    "x": 151,
+    "y": 196,
+    "working": 1.0
+   },
+   {
+    "x": 157,
+    "y": 196,
+    "working": 1.0
+   },
+   {
+    "x": 151,
+    "y": 198,
+    "working": 1.0
+   }
+  ],
+  "bob-solder": [
+   {
+    "x": 91,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 99,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 107,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 131,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 147,
+    "y": 78,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 85,
+    "working": 1.0
+   },
+   {
+    "x": 99,
+    "y": 85,
+    "working": 0.9,
+    "item_ingredient_shortage": 0.1
+   },
+   {
+    "x": 107,
+    "y": 85,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 85,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 85,
+    "working": 1.0
+   },
+   {
+    "x": 131,
+    "y": 85,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 85,
+    "item_ingredient_shortage": 0.144,
+    "working": 0.856
+   },
+   {
+    "x": 147,
+    "y": 85,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 92,
+    "working": 1.0
+   },
+   {
+    "x": 99,
+    "y": 92,
+    "working": 0.95,
+    "item_ingredient_shortage": 0.05
+   },
+   {
+    "x": 107,
+    "y": 92,
+    "working": 1.0
+   },
+   {
+    "x": 115,
+    "y": 92,
+    "working": 0.694,
+    "full_output": 0.294,
+    "item_ingredient_shortage": 0.011
+   },
+   {
+    "x": 123,
+    "y": 92,
+    "working": 1.0
+   },
+   {
+    "x": 131,
+    "y": 92,
+    "working": 1.0
+   },
+   {
+    "x": 139,
+    "y": 92,
+    "working": 1.0
+   },
+   {
+    "x": 147,
+    "y": 92,
+    "working": 1.0
+   },
+   {
+    "x": 91,
+    "y": 99,
+    "working": 0.4,
+    "full_output": 0.522,
+    "item_ingredient_shortage": 0.078
+   },
+   {
+    "x": 99,
+    "y": 99,
+    "working": 1.0
+   },
+   {
+    "x": 107,
+    "y": 99,
+    "working": 0.444,
+    "full_output": 0.522,
+    "item_ingredient_shortage": 0.033
+   },
+   {
+    "x": 115,
+    "y": 99,
+    "working": 1.0
+   },
+   {
+    "x": 123,
+    "y": 99,
+    "working": 1.0
+   },
+   {
+    "x": 131,
+    "y": 99,
+    "full_output": 0.561,
+    "working": 0.406,
+    "item_ingredient_shortage": 0.033
+   },
+   {
+    "x": 139,
+    "y": 99,
+    "working": 0.989,
+    "item_ingredient_shortage": 0.011
+   },
+   {
+    "x": 147,
+    "y": 99,
+    "working": 0.961,
+    "item_ingredient_shortage": 0.039
+   },
+   {
+    "x": 139,
+    "y": 106,
+    "working": 0.694,
+    "full_output": 0.267,
+    "item_ingredient_shortage": 0.039
+   },
+   {
+    "x": 147,
+    "y": 106,
+    "working": 0.683,
+    "full_output": 0.283,
+    "item_ingredient_shortage": 0.033
+   }
+  ]
+ },
+ "belts": [
+  {
+   "net": 513,
+   "x": 64,
+   "y": 351,
+   "src": "boundary",
+   "dst": "7:processing_unit",
+   "port": "in2",
+   "rate": 17.6,
+   "items": [
+    "bob-titanium-plate"
+   ],
+   "lane1_mean": 5.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 514,
+   "x": 77,
+   "y": 351,
+   "src": "boundary",
+   "dst": "7:processing_unit",
+   "port": "in15",
+   "rate": 16.0,
+   "items": [
+    "bob-titanium-plate"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 542,
+   "x": 10,
+   "y": 351,
+   "src": "boundary",
+   "dst": "7:electronic_circuit",
+   "port": "in6",
+   "rate": 62.4,
+   "items": [
+    "iron-plate"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 543,
+   "x": 22,
+   "y": 351,
+   "src": "boundary",
+   "dst": "7:electronic_circuit",
+   "port": "in18",
+   "rate": 46.8,
+   "items": [
+    "iron-plate"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 544,
+   "x": 154,
+   "y": 194,
+   "src": "boundary",
+   "dst": "8:module_case",
+   "port": "in6",
+   "rate": 1.05,
+   "items": [
+    "steel-plate"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 40,
+   "x": 31,
+   "y": 351,
+   "src": "pack12@7:advanced_circuit:0",
+   "dst": "7:advanced_circuit",
+   "port": "in0",
+   "rate": {
+    "cp-advanced-circuit-board": 17.129,
+    "bob-aluminium-plate": 17.129
+   },
+   "items": [
+    "cp-advanced-circuit-board",
+    "bob-aluminium-plate"
+   ],
+   "lane1_mean": 1.86,
+   "lane2_mean": 3.89,
+   "empty_share": 0.0
+  },
+  {
+   "net": 41,
+   "x": 44,
+   "y": 351,
+   "src": "pack12@7:advanced_circuit:13",
+   "dst": "7:advanced_circuit",
+   "port": "in13",
+   "rate": {
+    "cp-advanced-circuit-board": 17.129,
+    "bob-aluminium-plate": 17.129
+   },
+   "items": [
+    "cp-advanced-circuit-board",
+    "bob-aluminium-plate"
+   ],
+   "lane1_mean": 3.96,
+   "lane2_mean": 2.49,
+   "empty_share": 0.0
+  },
+  {
+   "net": 42,
+   "x": 45,
+   "y": 351,
+   "src": "pack12@7:advanced_circuit:14",
+   "dst": "7:advanced_circuit",
+   "port": "in14",
+   "rate": {
+    "cp-advanced-circuit-board": 17.129,
+    "bob-aluminium-plate": 17.129
+   },
+   "items": [
+    "cp-advanced-circuit-board",
+    "bob-aluminium-plate"
+   ],
+   "lane1_mean": 1.97,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 43,
+   "x": 58,
+   "y": 351,
+   "src": "pack13@7:advanced_circuit:27",
+   "dst": "7:advanced_circuit",
+   "port": "in27",
+   "rate": {
+    "cp-advanced-circuit-board": 15.812,
+    "bob-aluminium-plate": 15.812
+   },
+   "items": [
+    "cp-advanced-circuit-board",
+    "bob-aluminium-plate"
+   ],
+   "lane1_mean": 1.94,
+   "lane2_mean": 3.91,
+   "empty_share": 0.006
+  },
+  {
+   "net": 44,
+   "x": 92,
+   "y": 351,
+   "src": "pack14@7:advanced_processing_unit:9",
+   "dst": "7:advanced_processing_unit",
+   "port": "in9",
+   "rate": {
+    "cp-advanced-processing-board": 18.9,
+    "bob-gold-plate": 21.0
+   },
+   "items": [
+    "cp-advanced-processing-board",
+    "bob-gold-plate"
+   ],
+   "lane1_mean": 3.99,
+   "lane2_mean": 3.97,
+   "empty_share": 0.0
+  },
+  {
+   "net": 45,
+   "x": 111,
+   "y": 351,
+   "src": "pack15@8:robot_brain_4:7",
+   "dst": "8:robot_brain_4",
+   "port": "in7",
+   "rate": {
+    "processing-unit": 2.1,
+    "bob-advanced-processing-unit": 2.1
+   },
+   "items": [
+    "processing-unit",
+    "bob-advanced-processing-unit"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 0.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 50,
+   "x": 70,
+   "y": 351,
+   "src": "dist:advanced-circuit",
+   "dst": "7:processing_unit",
+   "port": "in8",
+   "rate": 33.6,
+   "items": [
+    "advanced-circuit"
+   ],
+   "lane1_mean": 3.44,
+   "lane2_mean": 0.72,
+   "empty_share": 0.0
+  },
+  {
+   "net": 192,
+   "x": 104,
+   "y": 351,
+   "src": "dist:bob-module-case",
+   "dst": "8:robot_brain_4",
+   "port": "in0",
+   "rate": 0.53,
+   "items": [
+    "bob-module-case"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 5.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 193,
+   "x": 117,
+   "y": 351,
+   "src": "dist:bob-module-case",
+   "dst": "8:robot_brain_4",
+   "port": "in13",
+   "rate": 0.53,
+   "items": [
+    "bob-module-case"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 0.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 303,
+   "x": 110,
+   "y": 351,
+   "src": "dist:bob-solder",
+   "dst": "8:robot_brain_4",
+   "port": "in6",
+   "rate": 5.25,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 380,
+   "x": 37,
+   "y": 351,
+   "src": "dist:copper-cable",
+   "dst": "7:advanced_circuit",
+   "port": "in6",
+   "rate": 68.52,
+   "items": [
+    "copper-cable"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 381,
+   "x": 51,
+   "y": 351,
+   "src": "dist:copper-cable",
+   "dst": "7:advanced_circuit",
+   "port": "in20",
+   "rate": 65.88,
+   "items": [
+    "copper-cable"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 417,
+   "x": 9,
+   "y": 351,
+   "src": "dist:cp-electronic-circuit-board",
+   "dst": "7:electronic_circuit",
+   "port": "in5",
+   "rate": 62.4,
+   "items": [
+    "cp-electronic-circuit-board"
+   ],
+   "lane1_mean": 1.88,
+   "lane2_mean": 1.39,
+   "empty_share": 0.0
+  },
+  {
+   "net": 418,
+   "x": 21,
+   "y": 351,
+   "src": "dist:cp-electronic-circuit-board",
+   "dst": "7:electronic_circuit",
+   "port": "in17",
+   "rate": 46.8,
+   "items": [
+    "cp-electronic-circuit-board"
+   ],
+   "lane1_mean": 1.27,
+   "lane2_mean": 1.16,
+   "empty_share": 0.033
+  },
+  {
+   "net": 427,
+   "x": 71,
+   "y": 351,
+   "src": "dist:cp-processing-board",
+   "dst": "7:processing_unit",
+   "port": "in9",
+   "rate": 33.6,
+   "items": [
+    "cp-processing-board"
+   ],
+   "lane1_mean": 1.98,
+   "lane2_mean": 3.12,
+   "empty_share": 0.0
+  },
+  {
+   "net": 432,
+   "x": 38,
+   "y": 351,
+   "src": "dist:electronic-circuit",
+   "dst": "7:advanced_circuit",
+   "port": "in7",
+   "rate": 34.26,
+   "items": [
+    "electronic-circuit"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 433,
+   "x": 52,
+   "y": 351,
+   "src": "dist:electronic-circuit",
+   "dst": "7:advanced_circuit",
+   "port": "in21",
+   "rate": 32.94,
+   "items": [
+    "electronic-circuit"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 434,
+   "x": 91,
+   "y": 351,
+   "src": "dist:electronic-circuit",
+   "dst": "7:advanced_processing_unit",
+   "port": "in8",
+   "rate": 42.0,
+   "items": [
+    "electronic-circuit"
+   ],
+   "lane1_mean": 2.67,
+   "lane2_mean": 0.81,
+   "empty_share": 0.006
+  },
+  {
+   "net": 465,
+   "x": 85,
+   "y": 351,
+   "src": "dist:processing-unit",
+   "dst": "7:advanced_processing_unit",
+   "port": "in2",
+   "rate": 3.15,
+   "items": [
+    "processing-unit"
+   ],
+   "lane1_mean": 0.73,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 466,
+   "x": 98,
+   "y": 351,
+   "src": "dist:processing-unit",
+   "dst": "7:advanced_processing_unit",
+   "port": "in15",
+   "rate": 3.15,
+   "items": [
+    "processing-unit"
+   ],
+   "lane1_mean": 5.0,
+   "lane2_mean": 1.86,
+   "empty_share": 0.0
+  },
+  {
+   "net": 53,
+   "x": 113,
+   "y": 346,
+   "src": "dist:bob-advanced-processing-unit",
+   "dst": "pack15@8:robot_brain_4:7",
+   "port": "Q",
+   "rate": 2.1,
+   "items": [
+    "bob-advanced-processing-unit"
+   ],
+   "lane1_mean": 0.01,
+   "lane2_mean": 0.0,
+   "empty_share": 0.989
+  },
+  {
+   "net": 467,
+   "x": 109,
+   "y": 346,
+   "src": "dist:processing-unit",
+   "dst": "pack15@8:robot_brain_4:7",
+   "port": "P",
+   "rate": 2.1,
+   "items": [
+    "processing-unit"
+   ],
+   "lane1_mean": 1.49,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 390,
+   "x": 29,
+   "y": 344,
+   "src": "dist:cp-advanced-circuit-board",
+   "dst": "pack12@7:advanced_circuit:0",
+   "port": "P",
+   "rate": 17.13,
+   "items": [
+    "cp-advanced-circuit-board"
+   ],
+   "lane1_mean": 0.07,
+   "lane2_mean": 2.04,
+   "empty_share": 0.0
+  },
+  {
+   "net": 391,
+   "x": 46,
+   "y": 344,
+   "src": "dist:cp-advanced-circuit-board",
+   "dst": "pack12@7:advanced_circuit:13",
+   "port": "P",
+   "rate": 17.13,
+   "items": [
+    "cp-advanced-circuit-board"
+   ],
+   "lane1_mean": 2.16,
+   "lane2_mean": 2.14,
+   "empty_share": 0.0
+  },
+  {
+   "net": 392,
+   "x": 47,
+   "y": 344,
+   "src": "dist:cp-advanced-circuit-board",
+   "dst": "pack12@7:advanced_circuit:14",
+   "port": "P",
+   "rate": 17.13,
+   "items": [
+    "cp-advanced-circuit-board"
+   ],
+   "lane1_mean": 0.63,
+   "lane2_mean": 2.21,
+   "empty_share": 0.0
+  },
+  {
+   "net": 393,
+   "x": 56,
+   "y": 344,
+   "src": "dist:cp-advanced-circuit-board",
+   "dst": "pack13@7:advanced_circuit:27",
+   "port": "P",
+   "rate": 15.81,
+   "items": [
+    "cp-advanced-circuit-board"
+   ],
+   "lane1_mean": 3.26,
+   "lane2_mean": 0.56,
+   "empty_share": 0.0
+  },
+  {
+   "net": 4,
+   "x": 105,
+   "y": 295,
+   "src": "pack3@6:cp_advanced_board:0",
+   "dst": "6:cp_advanced_board",
+   "port": "in0",
+   "rate": {
+    "bob-circuit-board": 8.8,
+    "bob-solder": 8.8
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 5,
+   "x": 119,
+   "y": 295,
+   "src": "pack3@6:cp_advanced_board:14",
+   "dst": "6:cp_advanced_board",
+   "port": "in14",
+   "rate": {
+    "bob-circuit-board": 8.8,
+    "bob-solder": 8.8
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 6,
+   "x": 133,
+   "y": 295,
+   "src": "pack3@6:cp_advanced_board:28",
+   "dst": "6:cp_advanced_board",
+   "port": "in28",
+   "rate": {
+    "bob-circuit-board": 8.8,
+    "bob-solder": 8.8
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 1.99,
+   "lane2_mean": 5.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 7,
+   "x": 147,
+   "y": 295,
+   "src": "pack3@6:cp_advanced_board:42",
+   "dst": "6:cp_advanced_board",
+   "port": "in42",
+   "rate": {
+    "bob-circuit-board": 8.8,
+    "bob-solder": 8.8
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 1.87,
+   "lane2_mean": 4.84,
+   "empty_share": 0.0
+  },
+  {
+   "net": 8,
+   "x": 118,
+   "y": 295,
+   "src": "pack4@6:cp_advanced_board:13",
+   "dst": "6:cp_advanced_board",
+   "port": "in13",
+   "rate": {
+    "bob-circuit-board": 8.0,
+    "bob-solder": 8.0
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 9,
+   "x": 132,
+   "y": 295,
+   "src": "pack4@6:cp_advanced_board:27",
+   "dst": "6:cp_advanced_board",
+   "port": "in27",
+   "rate": {
+    "bob-circuit-board": 8.0,
+    "bob-solder": 8.0
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 3.98,
+   "lane2_mean": 3.96,
+   "empty_share": 0.0
+  },
+  {
+   "net": 10,
+   "x": 146,
+   "y": 295,
+   "src": "pack4@6:cp_advanced_board:41",
+   "dst": "6:cp_advanced_board",
+   "port": "in41",
+   "rate": {
+    "bob-circuit-board": 8.0,
+    "bob-solder": 8.0
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 11,
+   "x": 160,
+   "y": 295,
+   "src": "pack4@6:cp_advanced_board:55",
+   "dst": "6:cp_advanced_board",
+   "port": "in55",
+   "rate": {
+    "bob-circuit-board": 8.0,
+    "bob-solder": 8.0
+   },
+   "items": [
+    "bob-circuit-board",
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 3.98,
+   "empty_share": 0.0
+  },
+  {
+   "net": 101,
+   "x": 111,
+   "y": 295,
+   "src": "dist:bob-basic-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in6",
+   "rate": 67.2,
+   "items": [
+    "bob-basic-electronic-components"
+   ],
+   "lane1_mean": 3.88,
+   "lane2_mean": 1.5,
+   "empty_share": 0.0
+  },
+  {
+   "net": 102,
+   "x": 125,
+   "y": 295,
+   "src": "dist:bob-basic-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in20",
+   "rate": 67.2,
+   "items": [
+    "bob-basic-electronic-components"
+   ],
+   "lane1_mean": 4.82,
+   "lane2_mean": 1.55,
+   "empty_share": 0.0
+  },
+  {
+   "net": 103,
+   "x": 139,
+   "y": 295,
+   "src": "dist:bob-basic-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in34",
+   "rate": 67.2,
+   "items": [
+    "bob-basic-electronic-components"
+   ],
+   "lane1_mean": 1.84,
+   "lane2_mean": 1.76,
+   "empty_share": 0.0
+  },
+  {
+   "net": 104,
+   "x": 153,
+   "y": 295,
+   "src": "dist:bob-basic-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in48",
+   "rate": 67.2,
+   "items": [
+    "bob-basic-electronic-components"
+   ],
+   "lane1_mean": 3.29,
+   "lane2_mean": 3.76,
+   "empty_share": 0.0
+  },
+  {
+   "net": 141,
+   "x": 112,
+   "y": 295,
+   "src": "dist:bob-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in7",
+   "rate": 67.2,
+   "items": [
+    "bob-electronic-components"
+   ],
+   "lane1_mean": 3.66,
+   "lane2_mean": 3.27,
+   "empty_share": 0.0
+  },
+  {
+   "net": 142,
+   "x": 126,
+   "y": 295,
+   "src": "dist:bob-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in21",
+   "rate": 67.2,
+   "items": [
+    "bob-electronic-components"
+   ],
+   "lane1_mean": 3.64,
+   "lane2_mean": 3.27,
+   "empty_share": 0.0
+  },
+  {
+   "net": 143,
+   "x": 140,
+   "y": 295,
+   "src": "dist:bob-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in35",
+   "rate": 67.2,
+   "items": [
+    "bob-electronic-components"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 144,
+   "x": 154,
+   "y": 295,
+   "src": "dist:bob-electronic-components",
+   "dst": "6:cp_advanced_board",
+   "port": "in49",
+   "rate": 67.2,
+   "items": [
+    "bob-electronic-components"
+   ],
+   "lane1_mean": 1.9,
+   "lane2_mean": 4.48,
+   "empty_share": 0.0
+  },
+  {
+   "net": 280,
+   "x": 11,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in7",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 1.86,
+   "lane2_mean": 5.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 281,
+   "x": 25,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in21",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 4.72,
+   "empty_share": 0.0
+  },
+  {
+   "net": 282,
+   "x": 39,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in35",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 283,
+   "x": 53,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in49",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 284,
+   "x": 67,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in63",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 4.86,
+   "empty_share": 0.0
+  },
+  {
+   "net": 285,
+   "x": 81,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in77",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 286,
+   "x": 95,
+   "y": 295,
+   "src": "dist:bob-solder",
+   "dst": "6:cp_electronic_board",
+   "port": "in91",
+   "rate": 15.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 1.96,
+   "lane2_mean": 5.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 121,
+   "x": 103,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack3@6:cp_advanced_board:0",
+   "port": "P",
+   "rate": 8.8,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 3.78,
+   "lane2_mean": 1.99,
+   "empty_share": 0.0
+  },
+  {
+   "net": 122,
+   "x": 116,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack4@6:cp_advanced_board:13",
+   "port": "P",
+   "rate": 8.0,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 4.94,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 123,
+   "x": 125,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack3@6:cp_advanced_board:14",
+   "port": "P",
+   "rate": 8.8,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 2.81,
+   "empty_share": 0.0
+  },
+  {
+   "net": 124,
+   "x": 134,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack4@6:cp_advanced_board:27",
+   "port": "P",
+   "rate": 8.0,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 5.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 125,
+   "x": 135,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack3@6:cp_advanced_board:28",
+   "port": "P",
+   "rate": 8.8,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 3.16,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 126,
+   "x": 144,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack4@6:cp_advanced_board:41",
+   "port": "P",
+   "rate": 8.0,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 4.91,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 127,
+   "x": 153,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack3@6:cp_advanced_board:42",
+   "port": "P",
+   "rate": 8.8,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 3.34,
+   "empty_share": 0.0
+  },
+  {
+   "net": 128,
+   "x": 162,
+   "y": 289,
+   "src": "dist:bob-circuit-board",
+   "dst": "pack4@6:cp_advanced_board:55",
+   "port": "P",
+   "rate": 8.0,
+   "items": [
+    "bob-circuit-board"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 287,
+   "x": 107,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack3@6:cp_advanced_board:0",
+   "port": "Q",
+   "rate": 8.8,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 288,
+   "x": 120,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack4@6:cp_advanced_board:13",
+   "port": "Q",
+   "rate": 8.0,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 289,
+   "x": 121,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack3@6:cp_advanced_board:14",
+   "port": "Q",
+   "rate": 8.8,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 290,
+   "x": 130,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack4@6:cp_advanced_board:27",
+   "port": "Q",
+   "rate": 8.0,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 291,
+   "x": 139,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack3@6:cp_advanced_board:28",
+   "port": "Q",
+   "rate": 8.8,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 5.0,
+   "lane2_mean": 0.97,
+   "empty_share": 0.0
+  },
+  {
+   "net": 292,
+   "x": 148,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack4@6:cp_advanced_board:41",
+   "port": "Q",
+   "rate": 8.0,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 1.52,
+   "empty_share": 0.0
+  },
+  {
+   "net": 293,
+   "x": 149,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack3@6:cp_advanced_board:42",
+   "port": "Q",
+   "rate": 8.8,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.22,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 294,
+   "x": 158,
+   "y": 289,
+   "src": "dist:bob-solder",
+   "dst": "pack4@6:cp_advanced_board:55",
+   "port": "Q",
+   "rate": 8.0,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.82,
+   "lane2_mean": 1.99,
+   "empty_share": 0.0
+  },
+  {
+   "net": 295,
+   "x": 173,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack5@6:cp_processing_board:7",
+   "port": "Q",
+   "rate": 17.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 5.0,
+   "lane2_mean": 1.84,
+   "empty_share": 0.0
+  },
+  {
+   "net": 296,
+   "x": 185,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack5@6:cp_processing_board:21",
+   "port": "Q",
+   "rate": 17.6,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 297,
+   "x": 204,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack8@6:cp_processing_board:35",
+   "port": "Q",
+   "rate": 16.0,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 298,
+   "x": 215,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack8@6:cp_processing_board:49",
+   "port": "Q",
+   "rate": 16.0,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 299,
+   "x": 239,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack10@6:cp_advanced_processing_board:7",
+   "port": "Q",
+   "rate": 18.9,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 300,
+   "x": 255,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack10@6:cp_advanced_processing_board:21",
+   "port": "Q",
+   "rate": 18.9,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 301,
+   "x": 279,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack10@6:cp_advanced_processing_board:35",
+   "port": "Q",
+   "rate": 18.9,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 302,
+   "x": 295,
+   "y": 288,
+   "src": "dist:bob-solder",
+   "dst": "pack10@6:cp_advanced_processing_board:49",
+   "port": "Q",
+   "rate": 18.9,
+   "items": [
+    "bob-solder"
+   ],
+   "lane1_mean": 4.0,
+   "lane2_mean": 4.0,
+   "empty_share": 0.0
+  },
+  {
+   "net": 462,
+   "x": 153,
+   "y": 194,
+   "src": "dist:plastic-bar",
+   "dst": "8:module_case",
+   "port": "in5",
+   "rate": 1.05,
+   "items": [
+    "plastic-bar"
+   ],
+   "lane1_mean": 2.0,
+   "lane2_mean": 2.0,
+   "empty_share": 0.0
+  }
+ ],
+ "brain_assemblers": [
+  {
+   "x": 108,
+   "y": 353,
+   "ingredients_needed": {
+    "bob-solder": 5,
+    "processing-unit": 2,
+    "bob-advanced-processing-unit": 2,
+    "bob-module-case": 1
+   },
+   "samples": 180,
+   "short_any_status": {},
+   "short_while_item_shortage": {},
+   "status": {
+    "working": 180
+   }
+  },
+  {
+   "x": 114,
+   "y": 353,
+   "ingredients_needed": {
+    "bob-solder": 5,
+    "processing-unit": 2,
+    "bob-advanced-processing-unit": 2,
+    "bob-module-case": 1
+   },
+   "samples": 180,
+   "short_any_status": {},
+   "short_while_item_shortage": {},
+   "status": {
+    "working": 180
+   }
+  },
+  {
+   "x": 108,
+   "y": 355,
+   "ingredients_needed": {
+    "bob-solder": 5,
+    "processing-unit": 2,
+    "bob-advanced-processing-unit": 2,
+    "bob-module-case": 1
+   },
+   "samples": 180,
+   "short_any_status": {
+    "bob-advanced-processing-unit": 1
+   },
+   "short_while_item_shortage": {},
+   "status": {
+    "working": 180
+   }
+  },
+  {
+   "x": 114,
+   "y": 355,
+   "ingredients_needed": {
+    "bob-solder": 5,
+    "processing-unit": 2,
+    "bob-advanced-processing-unit": 2,
+    "bob-module-case": 1
+   },
+   "samples": 180,
+   "short_any_status": {},
+   "short_while_item_shortage": {},
+   "status": {
+    "working": 180
+   }
+  },
+  {
+   "x": 108,
+   "y": 357,
+   "ingredients_needed": {
+    "bob-solder": 5,
+    "processing-unit": 2,
+    "bob-advanced-processing-unit": 2,
+    "bob-module-case": 1
+   },
+   "samples": 180,
+   "short_any_status": {
+    "bob-advanced-processing-unit": 180
+   },
+   "short_while_item_shortage": {
+    "bob-advanced-processing-unit": 176
+   },
+   "status": {
+    "item_ingredient_shortage": 176,
+    "working": 4
+   }
+  },
+  {
+   "x": 114,
+   "y": 357,
+   "ingredients_needed": {
+    "bob-solder": 5,
+    "processing-unit": 2,
+    "bob-advanced-processing-unit": 2,
+    "bob-module-case": 1
+   },
+   "samples": 180,
+   "short_any_status": {
+    "bob-advanced-processing-unit": 114
+   },
+   "short_while_item_shortage": {
+    "bob-advanced-processing-unit": 28
+   },
+   "status": {
+    "working": 152,
+    "item_ingredient_shortage": 28
+   }
+  }
+ ]
+}

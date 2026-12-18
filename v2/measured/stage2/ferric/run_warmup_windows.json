@@ -1,0 +1,6566 @@
+[
+ {
+  "oxygen": {
+   "made_s": 621.2,
+   "used_s": 594.0,
+   "voided_s": 0.0,
+   "header_fill": 0.756
+  },
+  "chlorine": {
+   "made_s": 3175.4,
+   "used_s": 3177.4,
+   "voided_s": 178.7,
+   "header_fill": 0.8
+  },
+  "h2s": {
+   "made_s": 927.8,
+   "used_s": 925.0,
+   "voided_s": 0.0,
+   "header_fill": 0.047
+  },
+  "alumina_belts": {
+   "bob-sodium-hydroxide x=236.5 lane1": 3,
+   "bob-sodium-hydroxide x=236.5 lane2": 7,
+   "bob-sodium-hydroxide x=236.5 lane3": 92,
+   "bob-sodium-hydroxide x=236.5 lane4": 92,
+   "bob-sodium-hydroxide x=221.5 lane1": 4,
+   "bob-sodium-hydroxide x=221.5 lane2": 4,
+   "bob-sodium-hydroxide x=223.5 lane1": 4,
+   "bob-sodium-hydroxide x=223.5 lane2": 4,
+   "bob-sodium-hydroxide x=222.5 lane1": 4,
+   "bob-sodium-hydroxide x=222.5 lane2": 4,
+   "bob-sodium-hydroxide x=225.5 lane1": 4,
+   "bob-sodium-hydroxide x=225.5 lane2": 4,
+   "bob-sodium-hydroxide x=224.5 lane1": 4,
+   "bob-sodium-hydroxide x=224.5 lane2": 4,
+   "bob-sodium-hydroxide x=227.5 lane1": 4,
+   "bob-sodium-hydroxide x=227.5 lane2": 4,
+   "bob-sodium-hydroxide x=226.5 lane1": 4,
+   "bob-sodium-hydroxide x=226.5 lane2": 4,
+   "bob-sodium-hydroxide x=229.5 lane1": 4,
+   "bob-sodium-hydroxide x=229.5 lane2": 4,
+   "bob-sodium-hydroxide x=228.5 lane1": 4,
+   "bob-sodium-hydroxide x=228.5 lane2": 4,
+   "bob-sodium-hydroxide x=231.5 lane1": 4,
+   "bob-sodium-hydroxide x=231.5 lane2": 4,
+   "bob-sodium-hydroxide x=230.5 lane1": 4,
+   "bob-sodium-hydroxide x=230.5 lane2": 4,
+   "bob-sodium-hydroxide x=233.5 lane1": 4,
+   "bob-sodium-hydroxide x=233.5 lane2": 4,
+   "bob-sodium-hydroxide x=232.5 lane1": 4,
+   "bob-sodium-hydroxide x=232.5 lane2": 4,
+   "bob-sodium-hydroxide x=235.5 lane1": 4,
+   "bob-sodium-hydroxide x=235.5 lane2": 4,
+   "bob-sodium-hydroxide x=234.5 lane1": 4,
+   "bob-sodium-hydroxide x=234.5 lane2": 4
+  },
+  "fluid_levels": {
+   "water": {
+    "max": 0.996,
+    "min": 0.817,
+    "fill": 0.949,
+    "segments": 19
+   },
+   "crude-oil": {
+    "max": 0.999,
+    "min": 0.895,
+    "fill": 0.916,
+    "segments": 3
+   },
+   "steam": {
+    "max": 0.997,
+    "min": 0.0,
+    "fill": 0.942,
+    "segments": 82
+   },
+   "bob-brine": {
+    "max": 0.006,
+    "min": 0.006,
+    "fill": 0.006,
+    "segments": 1
+   },
+   "bob-pure-water": {
+    "max": 0.997,
+    "min": 0.934,
+    "fill": 0.963,
+    "segments": 4
+   },
+   "bob-hydrogen": {
+    "max": 0.999,
+    "min": 0.01,
+    "fill": 0.36,
+    "segments": 5
+   },
+   "bob-chlorine": {
+    "max": 0.989,
+    "min": 0.8,
+    "fill": 0.953,
+    "segments": 7
+   },
+   "heavy-oil": {
+    "max": 0.916,
+    "min": 0.008,
+    "fill": 0.213,
+    "segments": 3
+   },
+   "light-oil": {
+    "max": 0.06,
+    "min": 0.008,
+    "fill": 0.039,
+    "segments": 2
+   },
+   "bob-sour-gas": {
+    "max": 0.996,
+    "min": 0.937,
+    "fill": 0.978,
+    "segments": 2
+   },
+   "bob-carbon-dioxide": {
+    "max": 0.985,
+    "min": 0.013,
+    "fill": 0.49,
+    "segments": 4
+   },
+   "bob-hydrogen-chloride": {
+    "max": 0.972,
+    "min": 0.018,
+    "fill": 0.413,
+    "segments": 3
+   },
+   "bob-ferric-chloride-solution": {
+    "max": 0.996,
+    "min": 0.003,
+    "fill": 0.561,
+    "segments": 15
+   },
+   "petroleum-gas": {
+    "max": 0.999,
+    "min": 0.966,
+    "fill": 0.977,
+    "segments": 5
+   },
+   "bob-hydrogen-sulfide": {
+    "max": 0.047,
+    "min": 0.015,
+    "fill": 0.027,
+    "segments": 2
+   },
+   "bob-oxygen": {
+    "max": 1.0,
+    "min": 0.756,
+    "fill": 0.901,
+    "segments": 6
+   },
+   "sulfuric-acid": {
+    "max": 1.0,
+    "min": 0.002,
+    "fill": 0.658,
+    "segments": 18
+   },
+   "bob-nitric-acid": {
+    "max": 0.404,
+    "min": 0.0,
+    "fill": 0.232,
+    "segments": 6
+   },
+   "bob-liquid-air": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "ammonia": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen": {
+    "max": 1.0,
+    "min": 0.994,
+    "fill": 0.996,
+    "segments": 4
+   },
+   "bob-nitric-oxide": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen-dioxide": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-hydrogen-peroxide": {
+    "max": 0.005,
+    "min": 0.005,
+    "fill": 0.005,
+    "segments": 1
+   }
+  },
+  "fluid_flows": {
+   "water": {
+    "made_s": 10676.4,
+    "used_s": 10676.8
+   },
+   "crude-oil": {
+    "made_s": 2552.0,
+    "used_s": 2551.7
+   },
+   "steam": {
+    "made_s": 11091.8,
+    "used_s": 11092.2
+   },
+   "bob-brine": {
+    "made_s": 1270.8,
+    "used_s": 1270.2
+   },
+   "bob-pure-water": {
+    "made_s": 1728.5,
+    "used_s": 1725.8
+   },
+   "bob-hydrogen": {
+    "made_s": 3431.5,
+    "used_s": 3431.3
+   },
+   "bob-chlorine": {
+    "made_s": 3175.4,
+    "used_s": 3177.4
+   },
+   "heavy-oil": {
+    "made_s": 833.9,
+    "used_s": 760.7
+   },
+   "light-oil": {
+    "made_s": 1120.2,
+    "used_s": 1121.0
+   },
+   "bob-sour-gas": {
+    "made_s": 1235.4,
+    "used_s": 1237.0
+   },
+   "bob-carbon-dioxide": {
+    "made_s": 3127.5,
+    "used_s": 3129.2
+   },
+   "bob-hydrogen-chloride": {
+    "made_s": 3675.0,
+    "used_s": 3675.2
+   },
+   "bob-ferric-chloride-solution": {
+    "made_s": 910.0,
+    "used_s": 616.2
+   },
+   "petroleum-gas": {
+    "made_s": 1982.3,
+    "used_s": 1998.3
+   },
+   "bob-hydrogen-sulfide": {
+    "made_s": 927.8,
+    "used_s": 925.0
+   },
+   "bob-oxygen": {
+    "made_s": 621.2,
+    "used_s": 594.0
+   },
+   "sulfuric-acid": {
+    "made_s": 981.7,
+    "used_s": 581.2
+   },
+   "bob-nitric-acid": {
+    "made_s": 28.0,
+    "used_s": 5.4
+   },
+   "bob-liquid-air": {
+    "made_s": 261.7,
+    "used_s": 262.5
+   },
+   "ammonia": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen": {
+    "made_s": 210.0,
+    "used_s": 198.0
+   },
+   "bob-nitric-oxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen-dioxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-hydrogen-peroxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   }
+  },
+  "tick": 8802772,
+  "ups": 995,
+  "brains": 38,
+  "power": {
+   "demand": 1625.2370710333332,
+   "production": 1625.237069667626
+  },
+  "networks": 1,
+  "crafts_s": {
+   "copper-plate": 726.4094,
+   "bob-brine": 127.073,
+   "advanced-oil-processing": 19.9224,
+   "bob-brine-electrolysis": 127.0139,
+   "item-bob-sodium-hydroxide-incineration": 52.1921,
+   "void-bob-chlorine": 7.15,
+   "bob-carbon-dioxide-oil-processing": 5.6,
+   "bob-hydrogen-chloride": 147.0,
+   "light-oil-cracking": 37.3523,
+   "bob-silicon-wafer": 70.6516,
+   "copper-cable": 584.0211,
+   "bob-tinned-copper-cable": 234.99,
+   "bob-basic-electronic-components": 79.4764,
+   "bob-basic-circuit-board": 86.0889,
+   "cp-electronic-circuit-board": 88.1711,
+   "electronic-circuit": 87.6289,
+   "bob-calcium-chloride": 125.1576,
+   "bob-petroleum-gas-sweetening": 61.8718,
+   "void-bob-hydrogen-sulfide": 0.0,
+   "advanced-circuit": 32.6118,
+   "bob-silicon-plate": 46.6259,
+   "sulfur": 3.5,
+   "bob-sulfur-3": 18.5091,
+   "bob-circuit-board": 59.7253,
+   "processing-unit": 4.9969,
+   "bob-tin-plate": 459.3119,
+   "bob-titanium-plate": 15.6848,
+   "bob-silicon-powder": 15.3913,
+   "bob-resin-wood": 83.6711,
+   "bob-solder-alloy": 19.2166,
+   "bob-solder": 52.7411,
+   "bob-electronic-components": 106.9606,
+   "bob-advanced-processing-unit": 1.0975,
+   "bob-alumina": 62.2244,
+   "bob-aluminium-plate": 32.0283,
+   "sulfuric-acid": 19.654,
+   "bob-synthetic-wood": 76.014,
+   "bob-superior-circuit-board": 25.0049,
+   "bob-multi-layer-circuit-board": 19.2,
+   "cp-advanced-circuit-board": 66.8727,
+   "bob-robot-brain-4": 0.6126,
+   "bob-ferric-chloride-solution": 18.2,
+   "bob-sodium-hydroxide-sink": 12.8597,
+   "plastic-bar": 94.6558,
+   "bob-wooden-board": 43.1855,
+   "bob-module-case": 1.2,
+   "cp-processing-board": 21.302,
+   "bob-water-electrolysis": 45.5,
+   "bob-liquid-air": 2.6208,
+   "void-bob-oxygen": 0.0,
+   "ammonia": 1.4,
+   "bob-nitric-oxide": 1.4,
+   "bob-glass": 20.3295,
+   "bob-phenolic-board": 26.6111,
+   "bob-integrated-electronics": 56.5149,
+   "iron-plate": 112.7371,
+   "bob-nitrogen": 10.5,
+   "steel-plate": 1.25,
+   "bob-nitrogen-dioxide": 1.4,
+   "bob-hydrogen-peroxide": 3.5,
+   "bob-silicon-nitride": 14.6966,
+   "bob-fibreglass-board": 22.23,
+   "cp-advanced-processing-board": 16.1166,
+   "bob-nitric-acid": 1.4,
+   "void-steam": 25.7069,
+   "carbon": 86.4122,
+   "bob-silver-plate": 57.5,
+   "bob-gold-plate": 71.4302,
+   "void-bob-carbon-dioxide": 113.9611,
+   "void-bob-hydrogen": 93.6,
+   "bob-gilded-copper-cable": 24.2255,
+   "bob-processing-electronics": 14.527,
+   "bob-limestone": 125.09,
+   "bob-salt": 128.0,
+   "bob-pure-water": 17.1099
+  },
+  "status": {
+   "copper-plate": {
+    "working": 3476,
+    "full_output": 670
+   },
+   "bob-brine": {
+    "working": 108,
+    "item_ingredient_shortage": 6
+   },
+   "advanced-oil-processing": {
+    "working": 177,
+    "full_output": 33
+   },
+   "bob-brine-electrolysis": {
+    "working": 329,
+    "fluid_ingredient_shortage": 1
+   },
+   "item-bob-sodium-hydroxide-incineration": {
+    "working": 87,
+    "no_ingredients": 39
+   },
+   "void-bob-chlorine": {
+    "no_ingredients": 10,
+    "working": 8
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "working": 48
+   },
+   "bob-hydrogen-chloride": {
+    "working": 252
+   },
+   "light-oil-cracking": {
+    "working": 127,
+    "fluid_ingredient_shortage": 29
+   },
+   "bob-silicon-wafer": {
+    "working": 607,
+    "item_ingredient_shortage": 17,
+    "full_output": 60
+   },
+   "copper-cable": {
+    "working": 430,
+    "item_ingredient_shortage": 14,
+    "full_output": 84
+   },
+   "bob-tinned-copper-cable": {
+    "working": 176,
+    "full_output": 38,
+    "item_ingredient_shortage": 2
+   },
+   "bob-basic-electronic-components": {
+    "working": 476,
+    "full_output": 96,
+    "item_ingredient_shortage": 4
+   },
+   "bob-basic-circuit-board": {
+    "working": 127,
+    "full_output": 39,
+    "item_ingredient_shortage": 2
+   },
+   "cp-electronic-circuit-board": {
+    "working": 131,
+    "item_ingredient_shortage": 10,
+    "full_output": 27
+   },
+   "electronic-circuit": {
+    "working": 63,
+    "full_output": 19,
+    "item_ingredient_shortage": 2
+   },
+   "bob-calcium-chloride": {
+    "working": 220,
+    "fluid_ingredient_shortage": 2
+   },
+   "bob-petroleum-gas-sweetening": {
+    "working": 117,
+    "full_output": 15
+   },
+   "void-bob-hydrogen-sulfide": {
+    "no_ingredients": 18
+   },
+   "advanced-circuit": {
+    "working": 291,
+    "item_ingredient_shortage": 2,
+    "full_output": 13
+   },
+   "bob-silicon-plate": {
+    "working": 256,
+    "item_ingredient_shortage": 8
+   },
+   "sulfur": {
+    "working": 6
+   },
+   "bob-sulfur-3": {
+    "working": 32,
+    "fluid_ingredient_shortage": 8,
+    "full_output": 2
+   },
+   "bob-circuit-board": {
+    "working": 446,
+    "item_ingredient_shortage": 46,
+    "full_output": 12
+   },
+   "processing-unit": {
+    "working": 76,
+    "item_ingredient_shortage": 50
+   },
+   "bob-tin-plate": {
+    "working": 2207,
+    "full_output": 516,
+    "item_ingredient_shortage": 1
+   },
+   "bob-titanium-plate": {
+    "working": 87,
+    "item_ingredient_shortage": 9
+   },
+   "bob-silicon-powder": {
+    "working": 132
+   },
+   "bob-resin-wood": {
+    "working": 146,
+    "item_ingredient_shortage": 28
+   },
+   "bob-solder-alloy": {
+    "full_output": 39,
+    "working": 209,
+    "item_ingredient_shortage": 4
+   },
+   "bob-solder": {
+    "working": 153,
+    "full_output": 47,
+    "item_ingredient_shortage": 4
+   },
+   "bob-electronic-components": {
+    "working": 557,
+    "full_output": 122,
+    "item_ingredient_shortage": 5
+   },
+   "bob-advanced-processing-unit": {
+    "working": 23,
+    "item_ingredient_shortage": 25
+   },
+   "bob-alumina": {
+    "working": 190,
+    "full_output": 14
+   },
+   "bob-aluminium-plate": {
+    "working": 174,
+    "full_output": 8,
+    "item_ingredient_shortage": 4
+   },
+   "sulfuric-acid": {
+    "working": 35,
+    "item_ingredient_shortage": 7
+   },
+   "bob-synthetic-wood": {
+    "working": 135,
+    "full_output": 21,
+    "fluid_ingredient_shortage": 6
+   },
+   "bob-superior-circuit-board": {
+    "working": 191,
+    "item_ingredient_shortage": 61
+   },
+   "bob-multi-layer-circuit-board": {
+    "working": 144
+   },
+   "cp-advanced-circuit-board": {
+    "working": 500,
+    "item_ingredient_shortage": 4
+   },
+   "bob-robot-brain-4": {
+    "working": 17,
+    "item_ingredient_shortage": 19
+   },
+   "bob-ferric-chloride-solution": {
+    "working": 78
+   },
+   "bob-sodium-hydroxide-sink": {
+    "fluid_ingredient_shortage": 9,
+    "working": 3
+   },
+   "plastic-bar": {
+    "working": 163,
+    "full_output": 41
+   },
+   "bob-wooden-board": {
+    "item_ingredient_shortage": 3,
+    "full_output": 4,
+    "working": 35
+   },
+   "bob-module-case": {
+    "working": 18
+   },
+   "cp-processing-board": {
+    "working": 166,
+    "item_ingredient_shortage": 86
+   },
+   "bob-water-electrolysis": {
+    "working": 156
+   },
+   "bob-liquid-air": {
+    "working": 3,
+    "full_output": 3
+   },
+   "void-bob-oxygen": {
+    "no_ingredients": 18
+   },
+   "ammonia": {
+    "full_output": 6
+   },
+   "bob-nitric-oxide": {
+    "full_output": 6
+   },
+   "bob-glass": {
+    "working": 102,
+    "full_output": 24
+   },
+   "bob-phenolic-board": {
+    "item_ingredient_shortage": 13,
+    "working": 17,
+    "full_output": 6
+   },
+   "bob-integrated-electronics": {
+    "working": 424,
+    "full_output": 83,
+    "item_ingredient_shortage": 27
+   },
+   "iron-plate": {
+    "working": 540,
+    "full_output": 108
+   },
+   "bob-nitrogen": {
+    "working": 18
+   },
+   "steel-plate": {
+    "working": 6
+   },
+   "bob-nitrogen-dioxide": {
+    "working": 6
+   },
+   "bob-hydrogen-peroxide": {
+    "working": 6
+   },
+   "bob-silicon-nitride": {
+    "working": 168,
+    "item_ingredient_shortage": 6
+   },
+   "bob-fibreglass-board": {
+    "full_output": 5,
+    "item_ingredient_shortage": 2,
+    "working": 17
+   },
+   "cp-advanced-processing-board": {
+    "working": 118,
+    "item_ingredient_shortage": 26
+   },
+   "bob-nitric-acid": {
+    "working": 6
+   },
+   "void-steam": {
+    "no_ingredients": 119,
+    "working": 31
+   },
+   "carbon": {
+    "working": 266,
+    "full_output": 28
+   },
+   "bob-silver-plate": {
+    "working": 276
+   },
+   "bob-gold-plate": {
+    "working": 346,
+    "full_output": 62
+   },
+   "void-bob-carbon-dioxide": {
+    "working": 126,
+    "no_ingredients": 18
+   },
+   "void-bob-hydrogen": {
+    "working": 105,
+    "no_ingredients": 15
+   },
+   "bob-gilded-copper-cable": {
+    "working": 20,
+    "full_output": 4
+   },
+   "bob-processing-electronics": {
+    "working": 157,
+    "item_ingredient_shortage": 5
+   },
+   "bob-limestone": {
+    "working": 428,
+    "full_output": 15,
+    "item_ingredient_shortage": 1
+   },
+   "bob-salt": {
+    "working": 96
+   },
+   "bob-pure-water": {
+    "working": 60
+   }
+  },
+  "drill_status": {
+   "working": 271,
+   "waiting_for_space_in_destination": 329
+  },
+  "crude_low_before_topup": 293290,
+  "crude_spot_resets": 30,
+  "crude_reset_calls": 6,
+  "crude_s": 2551.8,
+  "ore_per_drill": {
+   "creative-mod_infinite-copper-ore": {
+    "n": 30,
+    "total": 724.37,
+    "mean": 24.15,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "n": 6,
+    "total": 114.05,
+    "mean": 19.01,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "n": 2,
+    "total": 30.75,
+    "mean": 15.38,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "n": 4,
+    "total": 62.63,
+    "mean": 15.66,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "n": 20,
+    "total": 462.05,
+    "mean": 23.1,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-iron-ore": {
+    "n": 6,
+    "total": 131.3,
+    "mean": 21.88,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "n": 2,
+    "total": 57.02,
+    "mean": 28.51,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "n": 4,
+    "total": 71.1,
+    "mean": 17.77,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-stone": {
+    "n": 6,
+    "total": 124.82,
+    "mean": 20.8,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-coal": {
+    "n": 20,
+    "total": 491.38,
+    "mean": 24.57,
+    "min": "-",
+    "max": "-"
+   }
+  },
+  "ore_status": {
+   "creative-mod_infinite-copper-ore": {
+    "working": 98,
+    "waiting_for_space_in_destination": 82
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "waiting_for_space_in_destination": 28,
+    "working": 8
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "working": 10,
+    "waiting_for_space_in_destination": 2
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "working": 12,
+    "waiting_for_space_in_destination": 12
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "waiting_for_space_in_destination": 82,
+    "working": 38
+   },
+   "creative-mod_infinite-iron-ore": {
+    "waiting_for_space_in_destination": 23,
+    "working": 13
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "waiting_for_space_in_destination": 8,
+    "working": 4
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "waiting_for_space_in_destination": 19,
+    "working": 5
+   },
+   "creative-mod_infinite-stone": {
+    "working": 21,
+    "waiting_for_space_in_destination": 15
+   },
+   "creative-mod_infinite-coal": {
+    "waiting_for_space_in_destination": 58,
+    "working": 62
+   }
+  },
+  "type_status": {
+   "bob-electric-chemical-mixing-furnace-2": {
+    "working": 7882,
+    "full_output": 1461,
+    "item_ingredient_shortage": 11
+   },
+   "bob-chemical-plant-4": {
+    "working": 1740,
+    "item_ingredient_shortage": 14,
+    "fluid_ingredient_shortage": 54,
+    "full_output": 106
+   },
+   "bob-oil-refinery-4": {
+    "working": 225,
+    "full_output": 33
+   },
+   "bob-electrolyser-5": {
+    "working": 1002,
+    "item_ingredient_shortage": 21,
+    "full_output": 8,
+    "fluid_ingredient_shortage": 1
+   },
+   "electric-incinerator": {
+    "working": 87,
+    "no_ingredients": 39
+   },
+   "bob-void-pump": {
+    "no_ingredients": 198,
+    "working": 270
+   },
+   "bob-assembling-machine-6": {
+    "working": 885,
+    "item_ingredient_shortage": 45,
+    "full_output": 60
+   },
+   "bob-electronics-machine-3": {
+    "working": 4773,
+    "item_ingredient_shortage": 412,
+    "full_output": 599
+   },
+   "bob-air-pump-4": {
+    "working": 3,
+    "full_output": 3
+   },
+   "bob-distillery-5": {
+    "working": 60
+   }
+  },
+  "coal_belts": {
+   "trunk": 82411,
+   "p1": 4603,
+   "p2": 2739,
+   "p3": 1381
+  },
+  "ore_belts": {
+   "creative-mod_infinite-bob-quartz": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-coal": {
+    "tiles": 50,
+    "lane1_per_tile": 2.98,
+    "lane2_per_tile": 2.9
+   },
+   "creative-mod_infinite-copper-ore": {
+    "tiles": 95,
+    "lane1_per_tile": 3.01,
+    "lane2_per_tile": 3.07
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "tiles": 54,
+    "lane1_per_tile": 3.02,
+    "lane2_per_tile": 3.02
+   },
+   "creative-mod_infinite-iron-ore": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.93
+   },
+   "creative-mod_infinite-stone": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.47
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.0
+   }
+  },
+  "unpowered": [],
+  "pumpjacks": {
+   "1": 2,
+   "38": 3
+  },
+  "extras": [
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   }
+  ],
+  "iron_furnaces": {
+   "343.5,45.5": {
+    "working": 6
+   },
+   "343.5,48.5": {
+    "working": 6
+   },
+   "343.5,51.5": {
+    "working": 6
+   },
+   "343.5,54.5": {
+    "working": 6
+   },
+   "343.5,57.5": {
+    "working": 6
+   },
+   "343.5,60.5": {
+    "working": 6
+   },
+   "343.5,63.5": {
+    "working": 6
+   },
+   "349.5,45.5": {
+    "working": 6
+   },
+   "349.5,48.5": {
+    "working": 6
+   },
+   "349.5,51.5": {
+    "working": 6
+   },
+   "349.5,54.5": {
+    "working": 6
+   },
+   "349.5,57.5": {
+    "working": 6
+   },
+   "349.5,60.5": {
+    "working": 6
+   },
+   "349.5,63.5": {
+    "working": 6
+   },
+   "343.5,66.5": {
+    "working": 6
+   },
+   "343.5,69.5": {
+    "working": 6
+   },
+   "343.5,72.5": {
+    "working": 6
+   },
+   "343.5,75.5": {
+    "working": 6
+   },
+   "343.5,78.5": {
+    "working": 6
+   },
+   "343.5,81.5": {
+    "working": 6
+   },
+   "343.5,84.5": {
+    "working": 6
+   },
+   "343.5,87.5": {
+    "working": 6
+   },
+   "343.5,90.5": {
+    "working": 6
+   },
+   "343.5,93.5": {
+    "working": 6
+   },
+   "343.5,96.5": {
+    "working": 6
+   },
+   "349.5,66.5": {
+    "working": 6
+   },
+   "349.5,69.5": {
+    "working": 6
+   },
+   "349.5,72.5": {
+    "working": 6
+   },
+   "349.5,75.5": {
+    "working": 6
+   },
+   "349.5,78.5": {
+    "working": 6
+   },
+   "349.5,81.5": {
+    "working": 6
+   },
+   "349.5,84.5": {
+    "working": 6
+   },
+   "349.5,87.5": {
+    "working": 6
+   },
+   "349.5,90.5": {
+    "working": 6
+   },
+   "349.5,93.5": {
+    "working": 6
+   },
+   "349.5,96.5": {
+    "working": 6
+   },
+   "356.5,45.5": {
+    "working": 6
+   },
+   "356.5,48.5": {
+    "working": 6
+   },
+   "356.5,51.5": {
+    "working": 6
+   },
+   "356.5,54.5": {
+    "working": 6
+   },
+   "356.5,57.5": {
+    "working": 6
+   },
+   "356.5,60.5": {
+    "working": 6
+   },
+   "356.5,63.5": {
+    "working": 6
+   },
+   "362.5,45.5": {
+    "working": 6
+   },
+   "362.5,48.5": {
+    "working": 6
+   },
+   "362.5,51.5": {
+    "working": 6
+   },
+   "362.5,54.5": {
+    "working": 6
+   },
+   "362.5,57.5": {
+    "working": 6
+   },
+   "362.5,60.5": {
+    "working": 6
+   },
+   "362.5,63.5": {
+    "working": 6
+   },
+   "369.5,45.5": {
+    "working": 6
+   },
+   "369.5,48.5": {
+    "working": 6
+   },
+   "369.5,51.5": {
+    "working": 6
+   },
+   "369.5,54.5": {
+    "working": 6
+   },
+   "369.5,57.5": {
+    "working": 6
+   },
+   "369.5,60.5": {
+    "working": 6
+   },
+   "369.5,63.5": {
+    "working": 6
+   },
+   "375.5,45.5": {
+    "working": 6
+   },
+   "375.5,48.5": {
+    "working": 6
+   },
+   "375.5,51.5": {
+    "working": 6
+   },
+   "375.5,54.5": {
+    "working": 6
+   },
+   "375.5,57.5": {
+    "working": 6
+   },
+   "375.5,60.5": {
+    "working": 6
+   },
+   "375.5,63.5": {
+    "working": 6
+   },
+   "356.5,66.5": {
+    "working": 6
+   },
+   "356.5,69.5": {
+    "working": 6
+   },
+   "356.5,72.5": {
+    "working": 6
+   },
+   "356.5,75.5": {
+    "working": 6
+   },
+   "356.5,78.5": {
+    "working": 6
+   },
+   "356.5,81.5": {
+    "working": 6
+   },
+   "356.5,84.5": {
+    "working": 6
+   },
+   "356.5,87.5": {
+    "working": 6
+   },
+   "356.5,90.5": {
+    "working": 6
+   },
+   "356.5,93.5": {
+    "working": 5,
+    "full_output": 1
+   },
+   "356.5,96.5": {
+    "working": 4,
+    "full_output": 2
+   },
+   "362.5,66.5": {
+    "working": 6
+   },
+   "362.5,69.5": {
+    "working": 6
+   },
+   "362.5,72.5": {
+    "working": 6
+   },
+   "362.5,75.5": {
+    "working": 6
+   },
+   "362.5,78.5": {
+    "working": 6
+   },
+   "362.5,81.5": {
+    "working": 6
+   },
+   "362.5,84.5": {
+    "working": 6
+   },
+   "362.5,87.5": {
+    "working": 6
+   },
+   "362.5,90.5": {
+    "working": 6
+   },
+   "362.5,93.5": {
+    "working": 5,
+    "full_output": 1
+   },
+   "362.5,96.5": {
+    "working": 5,
+    "full_output": 1
+   },
+   "369.5,66.5": {
+    "working": 6
+   },
+   "369.5,69.5": {
+    "working": 6
+   },
+   "369.5,72.5": {
+    "working": 3,
+    "full_output": 3
+   },
+   "369.5,75.5": {
+    "full_output": 6
+   },
+   "369.5,78.5": {
+    "full_output": 6
+   },
+   "369.5,81.5": {
+    "full_output": 6
+   },
+   "369.5,84.5": {
+    "full_output": 6
+   },
+   "369.5,87.5": {
+    "full_output": 6
+   },
+   "369.5,90.5": {
+    "full_output": 6
+   },
+   "369.5,93.5": {
+    "full_output": 6
+   },
+   "369.5,96.5": {
+    "full_output": 6
+   },
+   "375.5,66.5": {
+    "working": 6
+   },
+   "375.5,69.5": {
+    "working": 2,
+    "full_output": 4
+   },
+   "375.5,72.5": {
+    "working": 6
+   },
+   "375.5,75.5": {
+    "full_output": 6
+   },
+   "375.5,78.5": {
+    "full_output": 6
+   },
+   "375.5,81.5": {
+    "full_output": 6
+   },
+   "375.5,84.5": {
+    "full_output": 6
+   },
+   "375.5,87.5": {
+    "full_output": 6
+   },
+   "375.5,90.5": {
+    "full_output": 6
+   },
+   "375.5,93.5": {
+    "full_output": 6
+   },
+   "375.5,96.5": {
+    "full_output": 6
+   }
+  },
+  "plants": {
+   "1": {
+    "n": 168,
+    "coal": 1600,
+    "lo": 7,
+    "st": {
+     "1": 168
+    }
+   },
+   "2": {
+    "n": 90,
+    "coal": 856,
+    "lo": 7,
+    "st": {
+     "1": 90
+    }
+   },
+   "3": {
+    "n": 12,
+    "coal": 112,
+    "lo": 7,
+    "st": {
+     "1": 12
+    }
+   }
+  }
+ },
+ {
+  "oxygen": {
+   "made_s": 620.3,
+   "used_s": 617.8,
+   "voided_s": 0.0,
+   "header_fill": 0.764
+  },
+  "chlorine": {
+   "made_s": 3175.4,
+   "used_s": 3177.9,
+   "voided_s": 131.0,
+   "header_fill": 0.8
+  },
+  "h2s": {
+   "made_s": 972.8,
+   "used_s": 972.5,
+   "voided_s": 0.0,
+   "header_fill": 0.052
+  },
+  "alumina_belts": {
+   "bob-sodium-hydroxide x=236.5 lane1": 3,
+   "bob-sodium-hydroxide x=236.5 lane2": 7,
+   "bob-sodium-hydroxide x=236.5 lane3": 92,
+   "bob-sodium-hydroxide x=236.5 lane4": 92,
+   "bob-sodium-hydroxide x=221.5 lane1": 4,
+   "bob-sodium-hydroxide x=221.5 lane2": 4,
+   "bob-sodium-hydroxide x=223.5 lane1": 4,
+   "bob-sodium-hydroxide x=223.5 lane2": 4,
+   "bob-sodium-hydroxide x=222.5 lane1": 4,
+   "bob-sodium-hydroxide x=222.5 lane2": 4,
+   "bob-sodium-hydroxide x=225.5 lane1": 4,
+   "bob-sodium-hydroxide x=225.5 lane2": 4,
+   "bob-sodium-hydroxide x=224.5 lane1": 4,
+   "bob-sodium-hydroxide x=224.5 lane2": 4,
+   "bob-sodium-hydroxide x=227.5 lane1": 4,
+   "bob-sodium-hydroxide x=227.5 lane2": 4,
+   "bob-sodium-hydroxide x=226.5 lane1": 4,
+   "bob-sodium-hydroxide x=226.5 lane2": 4,
+   "bob-sodium-hydroxide x=229.5 lane1": 4,
+   "bob-sodium-hydroxide x=229.5 lane2": 4,
+   "bob-sodium-hydroxide x=228.5 lane1": 4,
+   "bob-sodium-hydroxide x=228.5 lane2": 4,
+   "bob-sodium-hydroxide x=231.5 lane1": 4,
+   "bob-sodium-hydroxide x=231.5 lane2": 4,
+   "bob-sodium-hydroxide x=230.5 lane1": 4,
+   "bob-sodium-hydroxide x=230.5 lane2": 4,
+   "bob-sodium-hydroxide x=233.5 lane1": 4,
+   "bob-sodium-hydroxide x=233.5 lane2": 4,
+   "bob-sodium-hydroxide x=232.5 lane1": 4,
+   "bob-sodium-hydroxide x=232.5 lane2": 4,
+   "bob-sodium-hydroxide x=235.5 lane1": 4,
+   "bob-sodium-hydroxide x=235.5 lane2": 4,
+   "bob-sodium-hydroxide x=234.5 lane1": 4,
+   "bob-sodium-hydroxide x=234.5 lane2": 4
+  },
+  "fluid_levels": {
+   "water": {
+    "max": 0.996,
+    "min": 0.811,
+    "fill": 0.948,
+    "segments": 19
+   },
+   "crude-oil": {
+    "max": 0.999,
+    "min": 0.891,
+    "fill": 0.913,
+    "segments": 3
+   },
+   "steam": {
+    "max": 0.997,
+    "min": 0.003,
+    "fill": 0.943,
+    "segments": 82
+   },
+   "bob-brine": {
+    "max": 0.006,
+    "min": 0.006,
+    "fill": 0.006,
+    "segments": 1
+   },
+   "bob-pure-water": {
+    "max": 0.997,
+    "min": 0.935,
+    "fill": 0.963,
+    "segments": 4
+   },
+   "bob-hydrogen": {
+    "max": 0.999,
+    "min": 0.01,
+    "fill": 0.36,
+    "segments": 5
+   },
+   "bob-chlorine": {
+    "max": 0.989,
+    "min": 0.8,
+    "fill": 0.953,
+    "segments": 7
+   },
+   "heavy-oil": {
+    "max": 0.985,
+    "min": 0.028,
+    "fill": 0.246,
+    "segments": 3
+   },
+   "light-oil": {
+    "max": 0.062,
+    "min": 0.008,
+    "fill": 0.04,
+    "segments": 2
+   },
+   "bob-sour-gas": {
+    "max": 0.996,
+    "min": 0.932,
+    "fill": 0.977,
+    "segments": 2
+   },
+   "bob-carbon-dioxide": {
+    "max": 0.985,
+    "min": 0.014,
+    "fill": 0.491,
+    "segments": 4
+   },
+   "bob-hydrogen-chloride": {
+    "max": 0.972,
+    "min": 0.018,
+    "fill": 0.413,
+    "segments": 3
+   },
+   "bob-ferric-chloride-solution": {
+    "max": 0.996,
+    "min": 0.003,
+    "fill": 0.597,
+    "segments": 15
+   },
+   "petroleum-gas": {
+    "max": 1.0,
+    "min": 0.965,
+    "fill": 0.976,
+    "segments": 5
+   },
+   "bob-hydrogen-sulfide": {
+    "max": 0.052,
+    "min": 0.016,
+    "fill": 0.029,
+    "segments": 2
+   },
+   "bob-oxygen": {
+    "max": 1.0,
+    "min": 0.764,
+    "fill": 0.903,
+    "segments": 6
+   },
+   "sulfuric-acid": {
+    "max": 1.0,
+    "min": 0.001,
+    "fill": 0.707,
+    "segments": 18
+   },
+   "bob-nitric-acid": {
+    "max": 0.436,
+    "min": 0.0,
+    "fill": 0.25,
+    "segments": 6
+   },
+   "bob-liquid-air": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "ammonia": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen": {
+    "max": 1.0,
+    "min": 0.995,
+    "fill": 0.996,
+    "segments": 4
+   },
+   "bob-nitric-oxide": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen-dioxide": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-hydrogen-peroxide": {
+    "max": 0.005,
+    "min": 0.005,
+    "fill": 0.005,
+    "segments": 1
+   }
+  },
+  "fluid_flows": {
+   "water": {
+    "made_s": 10888.6,
+    "used_s": 10897.8
+   },
+   "crude-oil": {
+    "made_s": 2652.6,
+    "used_s": 2655.0
+   },
+   "steam": {
+    "made_s": 11271.9,
+    "used_s": 11271.9
+   },
+   "bob-brine": {
+    "made_s": 1269.7,
+    "used_s": 1270.2
+   },
+   "bob-pure-water": {
+    "made_s": 1726.8,
+    "used_s": 1724.8
+   },
+   "bob-hydrogen": {
+    "made_s": 3432.0,
+    "used_s": 3431.6
+   },
+   "bob-chlorine": {
+    "made_s": 3175.4,
+    "used_s": 3177.9
+   },
+   "heavy-oil": {
+    "made_s": 859.8,
+    "used_s": 805.2
+   },
+   "light-oil": {
+    "made_s": 1166.8,
+    "used_s": 1164.0
+   },
+   "bob-sour-gas": {
+    "made_s": 1292.2,
+    "used_s": 1297.0
+   },
+   "bob-carbon-dioxide": {
+    "made_s": 3130.8,
+    "used_s": 3128.8
+   },
+   "bob-hydrogen-chloride": {
+    "made_s": 3675.0,
+    "used_s": 3675.6
+   },
+   "bob-ferric-chloride-solution": {
+    "made_s": 910.0,
+    "used_s": 634.4
+   },
+   "petroleum-gas": {
+    "made_s": 2074.7,
+    "used_s": 2094.3
+   },
+   "bob-hydrogen-sulfide": {
+    "made_s": 972.8,
+    "used_s": 972.5
+   },
+   "bob-oxygen": {
+    "made_s": 620.3,
+    "used_s": 617.8
+   },
+   "sulfuric-acid": {
+    "made_s": 1030.0,
+    "used_s": 640.4
+   },
+   "bob-nitric-acid": {
+    "made_s": 28.0,
+    "used_s": 6.0
+   },
+   "bob-liquid-air": {
+    "made_s": 258.3,
+    "used_s": 257.9
+   },
+   "ammonia": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen": {
+    "made_s": 206.3,
+    "used_s": 200.5
+   },
+   "bob-nitric-oxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen-dioxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-hydrogen-peroxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   }
+  },
+  "tick": 8806372,
+  "ups": 973,
+  "brains": 31,
+  "power": {
+   "demand": 1644.3482052333336,
+   "production": 1644.3482045124838
+  },
+  "networks": 1,
+  "crafts_s": {
+   "copper-plate": 730.091,
+   "bob-brine": 126.9875,
+   "advanced-oil-processing": 20.9315,
+   "bob-brine-electrolysis": 127.0005,
+   "item-bob-sodium-hydroxide-incineration": 48.2861,
+   "void-bob-chlorine": 5.2417,
+   "bob-carbon-dioxide-oil-processing": 5.6,
+   "bob-hydrogen-chloride": 147.0,
+   "light-oil-cracking": 38.8337,
+   "bob-silicon-wafer": 70.1723,
+   "copper-cable": 596.2089,
+   "bob-tinned-copper-cable": 255.6666,
+   "bob-basic-electronic-components": 80.8017,
+   "bob-basic-circuit-board": 81.2356,
+   "cp-electronic-circuit-board": 81.2767,
+   "electronic-circuit": 78.3767,
+   "bob-calcium-chloride": 125.1508,
+   "bob-petroleum-gas-sweetening": 64.8019,
+   "void-bob-hydrogen-sulfide": 0.0,
+   "advanced-circuit": 27.3524,
+   "bob-silicon-plate": 46.6596,
+   "sulfur": 3.5,
+   "bob-sulfur-3": 19.4187,
+   "bob-circuit-board": 55.8747,
+   "processing-unit": 6.6978,
+   "bob-tin-plate": 475.8028,
+   "bob-titanium-plate": 15.5945,
+   "bob-silicon-powder": 15.4,
+   "bob-resin-wood": 84.57,
+   "bob-solder-alloy": 19.8051,
+   "bob-solder": 54.8467,
+   "bob-electronic-components": 118.9485,
+   "bob-advanced-processing-unit": 1.1867,
+   "bob-alumina": 63.2939,
+   "bob-aluminium-plate": 31.3728,
+   "sulfuric-acid": 20.5872,
+   "bob-synthetic-wood": 80.4685,
+   "bob-superior-circuit-board": 32.6782,
+   "bob-multi-layer-circuit-board": 19.2,
+   "cp-advanced-circuit-board": 65.8044,
+   "bob-robot-brain-4": 0.5401,
+   "bob-ferric-chloride-solution": 18.2,
+   "bob-sodium-hydroxide-sink": 15.4903,
+   "plastic-bar": 99.4549,
+   "bob-wooden-board": 40.6834,
+   "bob-module-case": 1.2,
+   "cp-processing-board": 31.318,
+   "bob-water-electrolysis": 45.5,
+   "bob-liquid-air": 2.5833,
+   "void-bob-oxygen": 0.0,
+   "ammonia": 1.4,
+   "bob-nitric-oxide": 1.4,
+   "bob-glass": 24.8673,
+   "bob-phenolic-board": 25.6022,
+   "bob-integrated-electronics": 61.2289,
+   "iron-plate": 102.4702,
+   "bob-nitrogen": 10.3233,
+   "steel-plate": 1.25,
+   "bob-nitrogen-dioxide": 1.4,
+   "bob-hydrogen-peroxide": 3.5,
+   "bob-silicon-nitride": 14.9396,
+   "bob-fibreglass-board": 25.9033,
+   "cp-advanced-processing-board": 16.0585,
+   "bob-nitric-acid": 1.4,
+   "void-steam": 30.9264,
+   "carbon": 87.5511,
+   "bob-silver-plate": 57.5,
+   "bob-gold-plate": 71.5122,
+   "void-bob-carbon-dioxide": 113.9389,
+   "void-bob-hydrogen": 93.5931,
+   "bob-gilded-copper-cable": 24.12,
+   "bob-processing-electronics": 14.5124,
+   "bob-limestone": 125.2353,
+   "bob-salt": 128.0,
+   "bob-pure-water": 17.1015
+  },
+  "status": {
+   "copper-plate": {
+    "working": 3515,
+    "full_output": 631
+   },
+   "bob-brine": {
+    "working": 109,
+    "item_ingredient_shortage": 5
+   },
+   "advanced-oil-processing": {
+    "full_output": 32,
+    "working": 178
+   },
+   "bob-brine-electrolysis": {
+    "working": 329,
+    "fluid_ingredient_shortage": 1
+   },
+   "item-bob-sodium-hydroxide-incineration": {
+    "working": 83,
+    "no_ingredients": 43
+   },
+   "void-bob-chlorine": {
+    "no_ingredients": 11,
+    "working": 7
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "working": 48
+   },
+   "bob-hydrogen-chloride": {
+    "working": 252
+   },
+   "light-oil-cracking": {
+    "working": 138,
+    "fluid_ingredient_shortage": 18
+   },
+   "bob-silicon-wafer": {
+    "working": 615,
+    "full_output": 60,
+    "item_ingredient_shortage": 9
+   },
+   "copper-cable": {
+    "working": 448,
+    "full_output": 70,
+    "item_ingredient_shortage": 10
+   },
+   "bob-tinned-copper-cable": {
+    "working": 190,
+    "full_output": 22,
+    "item_ingredient_shortage": 4
+   },
+   "bob-basic-electronic-components": {
+    "working": 466,
+    "full_output": 102,
+    "item_ingredient_shortage": 8
+   },
+   "bob-basic-circuit-board": {
+    "working": 133,
+    "full_output": 35
+   },
+   "cp-electronic-circuit-board": {
+    "working": 136,
+    "full_output": 26,
+    "item_ingredient_shortage": 6
+   },
+   "electronic-circuit": {
+    "working": 65,
+    "full_output": 18,
+    "item_ingredient_shortage": 1
+   },
+   "bob-calcium-chloride": {
+    "working": 220,
+    "fluid_ingredient_shortage": 2
+   },
+   "bob-petroleum-gas-sweetening": {
+    "working": 114,
+    "full_output": 18
+   },
+   "void-bob-hydrogen-sulfide": {
+    "no_ingredients": 18
+   },
+   "advanced-circuit": {
+    "working": 248,
+    "full_output": 57,
+    "item_ingredient_shortage": 1
+   },
+   "bob-silicon-plate": {
+    "working": 256,
+    "item_ingredient_shortage": 8
+   },
+   "sulfur": {
+    "working": 6
+   },
+   "bob-sulfur-3": {
+    "working": 39,
+    "full_output": 2,
+    "fluid_ingredient_shortage": 1
+   },
+   "bob-circuit-board": {
+    "working": 414,
+    "item_ingredient_shortage": 75,
+    "full_output": 15
+   },
+   "processing-unit": {
+    "working": 101,
+    "item_ingredient_shortage": 25
+   },
+   "bob-tin-plate": {
+    "working": 2290,
+    "full_output": 434
+   },
+   "bob-titanium-plate": {
+    "working": 85,
+    "item_ingredient_shortage": 11
+   },
+   "bob-silicon-powder": {
+    "working": 132
+   },
+   "bob-resin-wood": {
+    "working": 145,
+    "item_ingredient_shortage": 29
+   },
+   "bob-solder-alloy": {
+    "full_output": 48,
+    "working": 201,
+    "item_ingredient_shortage": 3
+   },
+   "bob-solder": {
+    "working": 167,
+    "full_output": 33,
+    "item_ingredient_shortage": 4
+   },
+   "bob-electronic-components": {
+    "working": 633,
+    "full_output": 50,
+    "item_ingredient_shortage": 1
+   },
+   "bob-advanced-processing-unit": {
+    "working": 28,
+    "item_ingredient_shortage": 20
+   },
+   "bob-alumina": {
+    "working": 188,
+    "full_output": 16
+   },
+   "bob-aluminium-plate": {
+    "working": 173,
+    "full_output": 12,
+    "item_ingredient_shortage": 1
+   },
+   "sulfuric-acid": {
+    "working": 35,
+    "item_ingredient_shortage": 7
+   },
+   "bob-synthetic-wood": {
+    "working": 137,
+    "fluid_ingredient_shortage": 2,
+    "full_output": 23
+   },
+   "bob-superior-circuit-board": {
+    "working": 245,
+    "item_ingredient_shortage": 7
+   },
+   "bob-multi-layer-circuit-board": {
+    "working": 144
+   },
+   "cp-advanced-circuit-board": {
+    "working": 495,
+    "item_ingredient_shortage": 9
+   },
+   "bob-robot-brain-4": {
+    "working": 18,
+    "item_ingredient_shortage": 18
+   },
+   "bob-ferric-chloride-solution": {
+    "working": 78
+   },
+   "bob-sodium-hydroxide-sink": {
+    "fluid_ingredient_shortage": 9,
+    "working": 3
+   },
+   "plastic-bar": {
+    "working": 169,
+    "full_output": 35
+   },
+   "bob-wooden-board": {
+    "working": 34,
+    "full_output": 6,
+    "item_ingredient_shortage": 2
+   },
+   "bob-module-case": {
+    "working": 18
+   },
+   "cp-processing-board": {
+    "working": 236,
+    "item_ingredient_shortage": 16
+   },
+   "bob-water-electrolysis": {
+    "working": 156
+   },
+   "bob-liquid-air": {
+    "full_output": 3,
+    "working": 3
+   },
+   "void-bob-oxygen": {
+    "no_ingredients": 18
+   },
+   "ammonia": {
+    "full_output": 6
+   },
+   "bob-nitric-oxide": {
+    "full_output": 6
+   },
+   "bob-glass": {
+    "working": 120,
+    "full_output": 6
+   },
+   "bob-phenolic-board": {
+    "working": 16,
+    "item_ingredient_shortage": 14,
+    "full_output": 6
+   },
+   "bob-integrated-electronics": {
+    "working": 464,
+    "full_output": 44,
+    "item_ingredient_shortage": 26
+   },
+   "iron-plate": {
+    "working": 487,
+    "full_output": 161
+   },
+   "bob-nitrogen": {
+    "working": 16,
+    "full_output": 2
+   },
+   "steel-plate": {
+    "working": 6
+   },
+   "bob-nitrogen-dioxide": {
+    "working": 6
+   },
+   "bob-hydrogen-peroxide": {
+    "working": 6
+   },
+   "bob-silicon-nitride": {
+    "working": 166,
+    "item_ingredient_shortage": 8
+   },
+   "bob-fibreglass-board": {
+    "working": 20,
+    "full_output": 4
+   },
+   "cp-advanced-processing-board": {
+    "working": 117,
+    "item_ingredient_shortage": 27
+   },
+   "bob-nitric-acid": {
+    "working": 6
+   },
+   "void-steam": {
+    "working": 33,
+    "no_ingredients": 117
+   },
+   "carbon": {
+    "working": 255,
+    "full_output": 34,
+    "item_ingredient_shortage": 5
+   },
+   "bob-silver-plate": {
+    "working": 276
+   },
+   "bob-gold-plate": {
+    "working": 340,
+    "full_output": 68
+   },
+   "void-bob-carbon-dioxide": {
+    "working": 127,
+    "no_ingredients": 17
+   },
+   "void-bob-hydrogen": {
+    "working": 108,
+    "no_ingredients": 12
+   },
+   "bob-gilded-copper-cable": {
+    "working": 19,
+    "full_output": 5
+   },
+   "bob-processing-electronics": {
+    "working": 147,
+    "item_ingredient_shortage": 15
+   },
+   "bob-limestone": {
+    "working": 429,
+    "full_output": 13,
+    "item_ingredient_shortage": 2
+   },
+   "bob-salt": {
+    "working": 96
+   },
+   "bob-pure-water": {
+    "working": 60
+   }
+  },
+  "drill_status": {
+   "waiting_for_space_in_destination": 338,
+   "working": 262
+  },
+  "crude_low_before_topup": 293300,
+  "crude_spot_resets": 30,
+  "crude_reset_calls": 6,
+  "crude_s": 2652.3,
+  "ore_per_drill": {
+   "creative-mod_infinite-copper-ore": {
+    "n": 30,
+    "total": 730.88,
+    "mean": 24.36,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "n": 6,
+    "total": 118.6,
+    "mean": 19.77,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "n": 2,
+    "total": 31.77,
+    "mean": 15.88,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "n": 4,
+    "total": 63.07,
+    "mean": 15.77,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "n": 20,
+    "total": 476.5,
+    "mean": 23.82,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-iron-ore": {
+    "n": 6,
+    "total": 119.3,
+    "mean": 19.88,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "n": 2,
+    "total": 57.53,
+    "mean": 28.77,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "n": 4,
+    "total": 71.6,
+    "mean": 17.9,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-stone": {
+    "n": 6,
+    "total": 125.3,
+    "mean": 20.88,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-coal": {
+    "n": 20,
+    "total": 499.13,
+    "mean": 24.96,
+    "min": "-",
+    "max": "-"
+   }
+  },
+  "ore_status": {
+   "creative-mod_infinite-copper-ore": {
+    "waiting_for_space_in_destination": 87,
+    "working": 93
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "waiting_for_space_in_destination": 25,
+    "working": 11
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "working": 9,
+    "waiting_for_space_in_destination": 3
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "working": 12,
+    "waiting_for_space_in_destination": 12
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "waiting_for_space_in_destination": 75,
+    "working": 45
+   },
+   "creative-mod_infinite-iron-ore": {
+    "working": 15,
+    "waiting_for_space_in_destination": 21
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "waiting_for_space_in_destination": 8,
+    "working": 4
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "working": 5,
+    "waiting_for_space_in_destination": 19
+   },
+   "creative-mod_infinite-stone": {
+    "waiting_for_space_in_destination": 16,
+    "working": 20
+   },
+   "creative-mod_infinite-coal": {
+    "waiting_for_space_in_destination": 72,
+    "working": 48
+   }
+  },
+  "type_status": {
+   "bob-electric-chemical-mixing-furnace-2": {
+    "working": 7940,
+    "full_output": 1398,
+    "item_ingredient_shortage": 16
+   },
+   "bob-chemical-plant-4": {
+    "working": 1763,
+    "item_ingredient_shortage": 14,
+    "fluid_ingredient_shortage": 32,
+    "full_output": 105
+   },
+   "bob-oil-refinery-4": {
+    "full_output": 32,
+    "working": 226
+   },
+   "bob-electrolyser-5": {
+    "working": 999,
+    "item_ingredient_shortage": 20,
+    "full_output": 12,
+    "fluid_ingredient_shortage": 1
+   },
+   "electric-incinerator": {
+    "working": 83,
+    "no_ingredients": 43
+   },
+   "bob-void-pump": {
+    "no_ingredients": 193,
+    "working": 275
+   },
+   "bob-assembling-machine-6": {
+    "working": 892,
+    "full_output": 60,
+    "item_ingredient_shortage": 38
+   },
+   "bob-electronics-machine-3": {
+    "working": 5002,
+    "full_output": 493,
+    "item_ingredient_shortage": 289
+   },
+   "bob-air-pump-4": {
+    "full_output": 3,
+    "working": 3
+   },
+   "bob-distillery-5": {
+    "working": 60
+   }
+  },
+  "coal_belts": {
+   "trunk": 82389,
+   "p1": 4600,
+   "p2": 2736,
+   "p3": 1377
+  },
+  "ore_belts": {
+   "creative-mod_infinite-bob-quartz": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-coal": {
+    "tiles": 50,
+    "lane1_per_tile": 2.92,
+    "lane2_per_tile": 2.82
+   },
+   "creative-mod_infinite-copper-ore": {
+    "tiles": 95,
+    "lane1_per_tile": 2.99,
+    "lane2_per_tile": 3.01
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "tiles": 54,
+    "lane1_per_tile": 2.98,
+    "lane2_per_tile": 2.94
+   },
+   "creative-mod_infinite-iron-ore": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-stone": {
+    "tiles": 15,
+    "lane1_per_tile": 2.93,
+    "lane2_per_tile": 2.6
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.8
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 0.8
+   }
+  },
+  "unpowered": [],
+  "pumpjacks": {
+   "1": 2,
+   "38": 3
+  },
+  "extras": [
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   }
+  ],
+  "iron_furnaces": {
+   "343.5,45.5": {
+    "working": 6
+   },
+   "343.5,48.5": {
+    "working": 6
+   },
+   "343.5,51.5": {
+    "working": 6
+   },
+   "343.5,54.5": {
+    "working": 6
+   },
+   "343.5,57.5": {
+    "working": 6
+   },
+   "343.5,60.5": {
+    "working": 6
+   },
+   "343.5,63.5": {
+    "working": 6
+   },
+   "349.5,45.5": {
+    "working": 6
+   },
+   "349.5,48.5": {
+    "working": 6
+   },
+   "349.5,51.5": {
+    "working": 6
+   },
+   "349.5,54.5": {
+    "working": 6
+   },
+   "349.5,57.5": {
+    "working": 6
+   },
+   "349.5,60.5": {
+    "working": 6
+   },
+   "349.5,63.5": {
+    "working": 6
+   },
+   "343.5,66.5": {
+    "working": 6
+   },
+   "343.5,69.5": {
+    "working": 6
+   },
+   "343.5,72.5": {
+    "working": 6
+   },
+   "343.5,75.5": {
+    "working": 6
+   },
+   "343.5,78.5": {
+    "working": 6
+   },
+   "343.5,81.5": {
+    "working": 6
+   },
+   "343.5,84.5": {
+    "working": 6
+   },
+   "343.5,87.5": {
+    "working": 6
+   },
+   "343.5,90.5": {
+    "working": 6
+   },
+   "343.5,93.5": {
+    "working": 6
+   },
+   "343.5,96.5": {
+    "working": 6
+   },
+   "349.5,66.5": {
+    "working": 6
+   },
+   "349.5,69.5": {
+    "working": 6
+   },
+   "349.5,72.5": {
+    "working": 6
+   },
+   "349.5,75.5": {
+    "working": 6
+   },
+   "349.5,78.5": {
+    "working": 6
+   },
+   "349.5,81.5": {
+    "working": 6
+   },
+   "349.5,84.5": {
+    "working": 6
+   },
+   "349.5,87.5": {
+    "working": 6
+   },
+   "349.5,90.5": {
+    "working": 6
+   },
+   "349.5,93.5": {
+    "working": 6
+   },
+   "349.5,96.5": {
+    "working": 6
+   },
+   "356.5,45.5": {
+    "working": 6
+   },
+   "356.5,48.5": {
+    "working": 6
+   },
+   "356.5,51.5": {
+    "working": 6
+   },
+   "356.5,54.5": {
+    "working": 6
+   },
+   "356.5,57.5": {
+    "working": 6
+   },
+   "356.5,60.5": {
+    "working": 6
+   },
+   "356.5,63.5": {
+    "working": 6
+   },
+   "362.5,45.5": {
+    "working": 6
+   },
+   "362.5,48.5": {
+    "working": 6
+   },
+   "362.5,51.5": {
+    "working": 6
+   },
+   "362.5,54.5": {
+    "working": 6
+   },
+   "362.5,57.5": {
+    "working": 6
+   },
+   "362.5,60.5": {
+    "working": 6
+   },
+   "362.5,63.5": {
+    "working": 6
+   },
+   "369.5,45.5": {
+    "working": 6
+   },
+   "369.5,48.5": {
+    "working": 6
+   },
+   "369.5,51.5": {
+    "working": 6
+   },
+   "369.5,54.5": {
+    "working": 6
+   },
+   "369.5,57.5": {
+    "working": 6
+   },
+   "369.5,60.5": {
+    "working": 6
+   },
+   "369.5,63.5": {
+    "working": 6
+   },
+   "375.5,45.5": {
+    "working": 6
+   },
+   "375.5,48.5": {
+    "working": 6
+   },
+   "375.5,51.5": {
+    "working": 6
+   },
+   "375.5,54.5": {
+    "working": 6
+   },
+   "375.5,57.5": {
+    "working": 6
+   },
+   "375.5,60.5": {
+    "working": 6
+   },
+   "375.5,63.5": {
+    "working": 6
+   },
+   "356.5,66.5": {
+    "working": 6
+   },
+   "356.5,69.5": {
+    "working": 6
+   },
+   "356.5,72.5": {
+    "working": 6
+   },
+   "356.5,75.5": {
+    "working": 6
+   },
+   "356.5,78.5": {
+    "working": 6
+   },
+   "356.5,81.5": {
+    "working": 5,
+    "full_output": 1
+   },
+   "356.5,84.5": {
+    "working": 3,
+    "full_output": 3
+   },
+   "356.5,87.5": {
+    "working": 1,
+    "full_output": 5
+   },
+   "356.5,90.5": {
+    "full_output": 6
+   },
+   "356.5,93.5": {
+    "full_output": 6
+   },
+   "356.5,96.5": {
+    "full_output": 6
+   },
+   "362.5,66.5": {
+    "working": 6
+   },
+   "362.5,69.5": {
+    "working": 6
+   },
+   "362.5,72.5": {
+    "working": 6
+   },
+   "362.5,75.5": {
+    "working": 6
+   },
+   "362.5,78.5": {
+    "working": 6
+   },
+   "362.5,81.5": {
+    "working": 3,
+    "full_output": 3
+   },
+   "362.5,84.5": {
+    "working": 5,
+    "full_output": 1
+   },
+   "362.5,87.5": {
+    "full_output": 6
+   },
+   "362.5,90.5": {
+    "working": 1,
+    "full_output": 5
+   },
+   "362.5,93.5": {
+    "full_output": 6
+   },
+   "362.5,96.5": {
+    "full_output": 6
+   },
+   "369.5,66.5": {
+    "working": 6
+   },
+   "369.5,69.5": {
+    "working": 6
+   },
+   "369.5,72.5": {
+    "full_output": 6
+   },
+   "369.5,75.5": {
+    "full_output": 6
+   },
+   "369.5,78.5": {
+    "full_output": 6
+   },
+   "369.5,81.5": {
+    "full_output": 6
+   },
+   "369.5,84.5": {
+    "full_output": 6
+   },
+   "369.5,87.5": {
+    "full_output": 6
+   },
+   "369.5,90.5": {
+    "full_output": 6
+   },
+   "369.5,93.5": {
+    "full_output": 6
+   },
+   "369.5,96.5": {
+    "full_output": 6
+   },
+   "375.5,66.5": {
+    "working": 6
+   },
+   "375.5,69.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "375.5,72.5": {
+    "working": 6
+   },
+   "375.5,75.5": {
+    "full_output": 6
+   },
+   "375.5,78.5": {
+    "full_output": 6
+   },
+   "375.5,81.5": {
+    "full_output": 6
+   },
+   "375.5,84.5": {
+    "full_output": 6
+   },
+   "375.5,87.5": {
+    "full_output": 6
+   },
+   "375.5,90.5": {
+    "full_output": 6
+   },
+   "375.5,93.5": {
+    "full_output": 6
+   },
+   "375.5,96.5": {
+    "full_output": 6
+   }
+  },
+  "plants": {
+   "1": {
+    "n": 168,
+    "coal": 1892,
+    "lo": 7,
+    "st": {
+     "1": 168
+    }
+   },
+   "2": {
+    "n": 90,
+    "coal": 1016,
+    "lo": 7,
+    "st": {
+     "1": 90
+    }
+   },
+   "3": {
+    "n": 12,
+    "coal": 140,
+    "lo": 9,
+    "st": {
+     "1": 12
+    }
+   }
+  }
+ },
+ {
+  "oxygen": {
+   "made_s": 619.1,
+   "used_s": 628.2,
+   "voided_s": 0.0,
+   "header_fill": 0.742
+  },
+  "chlorine": {
+   "made_s": 3173.8,
+   "used_s": 3175.8,
+   "voided_s": 104.9,
+   "header_fill": 0.799
+  },
+  "h2s": {
+   "made_s": 993.0,
+   "used_s": 993.3,
+   "voided_s": 0.0,
+   "header_fill": 0.051
+  },
+  "alumina_belts": {
+   "bob-sodium-hydroxide x=236.5 lane1": 3,
+   "bob-sodium-hydroxide x=236.5 lane2": 7,
+   "bob-sodium-hydroxide x=236.5 lane3": 92,
+   "bob-sodium-hydroxide x=236.5 lane4": 92,
+   "bob-sodium-hydroxide x=221.5 lane1": 4,
+   "bob-sodium-hydroxide x=221.5 lane2": 4,
+   "bob-sodium-hydroxide x=223.5 lane1": 4,
+   "bob-sodium-hydroxide x=223.5 lane2": 4,
+   "bob-sodium-hydroxide x=222.5 lane1": 4,
+   "bob-sodium-hydroxide x=222.5 lane2": 4,
+   "bob-sodium-hydroxide x=225.5 lane1": 4,
+   "bob-sodium-hydroxide x=225.5 lane2": 4,
+   "bob-sodium-hydroxide x=224.5 lane1": 4,
+   "bob-sodium-hydroxide x=224.5 lane2": 4,
+   "bob-sodium-hydroxide x=227.5 lane1": 4,
+   "bob-sodium-hydroxide x=227.5 lane2": 4,
+   "bob-sodium-hydroxide x=226.5 lane1": 4,
+   "bob-sodium-hydroxide x=226.5 lane2": 4,
+   "bob-sodium-hydroxide x=229.5 lane1": 4,
+   "bob-sodium-hydroxide x=229.5 lane2": 4,
+   "bob-sodium-hydroxide x=228.5 lane1": 4,
+   "bob-sodium-hydroxide x=228.5 lane2": 4,
+   "bob-sodium-hydroxide x=231.5 lane1": 4,
+   "bob-sodium-hydroxide x=231.5 lane2": 4,
+   "bob-sodium-hydroxide x=230.5 lane1": 4,
+   "bob-sodium-hydroxide x=230.5 lane2": 4,
+   "bob-sodium-hydroxide x=233.5 lane1": 4,
+   "bob-sodium-hydroxide x=233.5 lane2": 4,
+   "bob-sodium-hydroxide x=232.5 lane1": 4,
+   "bob-sodium-hydroxide x=232.5 lane2": 4,
+   "bob-sodium-hydroxide x=235.5 lane1": 4,
+   "bob-sodium-hydroxide x=235.5 lane2": 4,
+   "bob-sodium-hydroxide x=234.5 lane1": 4,
+   "bob-sodium-hydroxide x=234.5 lane2": 4
+  },
+  "fluid_levels": {
+   "water": {
+    "max": 0.995,
+    "min": 0.806,
+    "fill": 0.948,
+    "segments": 19
+   },
+   "crude-oil": {
+    "max": 0.999,
+    "min": 0.878,
+    "fill": 0.904,
+    "segments": 3
+   },
+   "steam": {
+    "max": 0.997,
+    "min": 0.002,
+    "fill": 0.942,
+    "segments": 82
+   },
+   "bob-brine": {
+    "max": 0.006,
+    "min": 0.006,
+    "fill": 0.006,
+    "segments": 1
+   },
+   "bob-pure-water": {
+    "max": 0.997,
+    "min": 0.935,
+    "fill": 0.963,
+    "segments": 4
+   },
+   "bob-hydrogen": {
+    "max": 0.999,
+    "min": 0.01,
+    "fill": 0.36,
+    "segments": 5
+   },
+   "bob-chlorine": {
+    "max": 0.989,
+    "min": 0.799,
+    "fill": 0.952,
+    "segments": 7
+   },
+   "heavy-oil": {
+    "max": 0.981,
+    "min": 0.03,
+    "fill": 0.275,
+    "segments": 3
+   },
+   "light-oil": {
+    "max": 0.066,
+    "min": 0.009,
+    "fill": 0.043,
+    "segments": 2
+   },
+   "bob-sour-gas": {
+    "max": 0.996,
+    "min": 0.933,
+    "fill": 0.977,
+    "segments": 2
+   },
+   "bob-carbon-dioxide": {
+    "max": 0.985,
+    "min": 0.013,
+    "fill": 0.49,
+    "segments": 4
+   },
+   "bob-hydrogen-chloride": {
+    "max": 0.972,
+    "min": 0.018,
+    "fill": 0.413,
+    "segments": 3
+   },
+   "bob-ferric-chloride-solution": {
+    "max": 0.996,
+    "min": 0.003,
+    "fill": 0.63,
+    "segments": 15
+   },
+   "petroleum-gas": {
+    "max": 0.999,
+    "min": 0.963,
+    "fill": 0.975,
+    "segments": 5
+   },
+   "bob-hydrogen-sulfide": {
+    "max": 0.051,
+    "min": 0.016,
+    "fill": 0.029,
+    "segments": 2
+   },
+   "bob-oxygen": {
+    "max": 1.0,
+    "min": 0.742,
+    "fill": 0.895,
+    "segments": 6
+   },
+   "sulfuric-acid": {
+    "max": 1.0,
+    "min": 0.001,
+    "fill": 0.755,
+    "segments": 18
+   },
+   "bob-nitric-acid": {
+    "max": 0.466,
+    "min": 0.0,
+    "fill": 0.267,
+    "segments": 6
+   },
+   "bob-liquid-air": {
+    "max": 0.999,
+    "min": 0.999,
+    "fill": 0.999,
+    "segments": 1
+   },
+   "ammonia": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen": {
+    "max": 1.0,
+    "min": 0.995,
+    "fill": 0.996,
+    "segments": 4
+   },
+   "bob-nitric-oxide": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen-dioxide": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-hydrogen-peroxide": {
+    "max": 0.005,
+    "min": 0.005,
+    "fill": 0.005,
+    "segments": 1
+   }
+  },
+  "fluid_flows": {
+   "water": {
+    "made_s": 11062.3,
+    "used_s": 11066.4
+   },
+   "crude-oil": {
+    "made_s": 2711.2,
+    "used_s": 2718.3
+   },
+   "steam": {
+    "made_s": 11617.6,
+    "used_s": 11617.5
+   },
+   "bob-brine": {
+    "made_s": 1269.5,
+    "used_s": 1269.5
+   },
+   "bob-pure-water": {
+    "made_s": 1725.1,
+    "used_s": 1724.5
+   },
+   "bob-hydrogen": {
+    "made_s": 3431.3,
+    "used_s": 3430.9
+   },
+   "bob-chlorine": {
+    "made_s": 3173.8,
+    "used_s": 3175.8
+   },
+   "heavy-oil": {
+    "made_s": 875.6,
+    "used_s": 840.0
+   },
+   "light-oil": {
+    "made_s": 1195.2,
+    "used_s": 1192.0
+   },
+   "bob-sour-gas": {
+    "made_s": 1327.1,
+    "used_s": 1324.0
+   },
+   "bob-carbon-dioxide": {
+    "made_s": 3138.3,
+    "used_s": 3141.7
+   },
+   "bob-hydrogen-chloride": {
+    "made_s": 3675.0,
+    "used_s": 3675.6
+   },
+   "bob-ferric-chloride-solution": {
+    "made_s": 910.0,
+    "used_s": 624.3
+   },
+   "petroleum-gas": {
+    "made_s": 2117.3,
+    "used_s": 2139.0
+   },
+   "bob-hydrogen-sulfide": {
+    "made_s": 993.0,
+    "used_s": 993.3
+   },
+   "bob-oxygen": {
+    "made_s": 619.1,
+    "used_s": 628.2
+   },
+   "sulfuric-acid": {
+    "made_s": 1058.3,
+    "used_s": 682.4
+   },
+   "bob-nitric-acid": {
+    "made_s": 28.0,
+    "used_s": 8.3
+   },
+   "bob-liquid-air": {
+    "made_s": 251.7,
+    "used_s": 251.7
+   },
+   "ammonia": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen": {
+    "made_s": 201.3,
+    "used_s": 201.1
+   },
+   "bob-nitric-oxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen-dioxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-hydrogen-peroxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   }
+  },
+  "tick": 8809972,
+  "ups": 977,
+  "brains": 44,
+  "power": {
+   "demand": 1688.5280969666667,
+   "production": 1688.5280991995623
+  },
+  "networks": 1,
+  "crafts_s": {
+   "copper-plate": 767.5903,
+   "bob-brine": 126.9306,
+   "advanced-oil-processing": 21.5237,
+   "bob-brine-electrolysis": 126.9624,
+   "item-bob-sodium-hydroxide-incineration": 45.1676,
+   "void-bob-chlorine": 4.1958,
+   "bob-carbon-dioxide-oil-processing": 5.6,
+   "bob-hydrogen-chloride": 147.0,
+   "light-oil-cracking": 39.7367,
+   "bob-silicon-wafer": 73.0444,
+   "copper-cable": 627.4211,
+   "bob-tinned-copper-cable": 263.6466,
+   "bob-basic-electronic-components": 85.3649,
+   "bob-basic-circuit-board": 89.59,
+   "cp-electronic-circuit-board": 95.1611,
+   "electronic-circuit": 94.7544,
+   "bob-calcium-chloride": 125.1527,
+   "bob-petroleum-gas-sweetening": 66.2245,
+   "void-bob-hydrogen-sulfide": 0.0,
+   "advanced-circuit": 31.2298,
+   "bob-silicon-plate": 46.5543,
+   "sulfur": 3.5,
+   "bob-sulfur-3": 19.8694,
+   "bob-circuit-board": 53.2878,
+   "processing-unit": 8.0638,
+   "bob-tin-plate": 499.9726,
+   "bob-titanium-plate": 15.6221,
+   "bob-silicon-powder": 15.4,
+   "bob-resin-wood": 97.6564,
+   "bob-solder-alloy": 20.947,
+   "bob-solder": 57.8589,
+   "bob-electronic-components": 122.6042,
+   "bob-advanced-processing-unit": 1.6633,
+   "bob-alumina": 63.8867,
+   "bob-aluminium-plate": 32.2345,
+   "sulfuric-acid": 21.1921,
+   "bob-synthetic-wood": 83.9728,
+   "bob-superior-circuit-board": 33.0815,
+   "bob-multi-layer-circuit-board": 19.2,
+   "cp-advanced-circuit-board": 64.8787,
+   "bob-robot-brain-4": 0.7376,
+   "bob-ferric-chloride-solution": 18.2,
+   "bob-sodium-hydroxide-sink": 18.05,
+   "plastic-bar": 101.6979,
+   "bob-wooden-board": 44.6411,
+   "bob-module-case": 1.2,
+   "cp-processing-board": 32.4949,
+   "bob-water-electrolysis": 45.5,
+   "bob-liquid-air": 2.5139,
+   "void-bob-oxygen": 0.0,
+   "ammonia": 1.4,
+   "bob-nitric-oxide": 1.4,
+   "bob-glass": 25.0,
+   "bob-phenolic-board": 30.7378,
+   "bob-integrated-electronics": 63.0084,
+   "iron-plate": 113.1101,
+   "bob-nitrogen": 10.0549,
+   "steel-plate": 1.25,
+   "bob-nitrogen-dioxide": 1.4,
+   "bob-hydrogen-peroxide": 3.5,
+   "bob-silicon-nitride": 14.9687,
+   "bob-fibreglass-board": 26.0,
+   "cp-advanced-processing-board": 16.2593,
+   "bob-nitric-acid": 1.4,
+   "void-steam": 36.1055,
+   "carbon": 89.5089,
+   "bob-silver-plate": 57.5,
+   "bob-gold-plate": 72.2108,
+   "void-bob-carbon-dioxide": 114.468,
+   "void-bob-hydrogen": 93.5903,
+   "bob-gilded-copper-cable": 24.4144,
+   "bob-processing-electronics": 14.681,
+   "bob-limestone": 125.5333,
+   "bob-salt": 128.0,
+   "bob-pure-water": 17.1009
+  },
+  "status": {
+   "copper-plate": {
+    "working": 3696,
+    "full_output": 443,
+    "item_ingredient_shortage": 7
+   },
+   "bob-brine": {
+    "working": 110,
+    "item_ingredient_shortage": 4
+   },
+   "advanced-oil-processing": {
+    "working": 185,
+    "full_output": 25
+   },
+   "bob-brine-electrolysis": {
+    "working": 330
+   },
+   "item-bob-sodium-hydroxide-incineration": {
+    "working": 77,
+    "no_ingredients": 49
+   },
+   "void-bob-chlorine": {
+    "no_ingredients": 14,
+    "working": 4
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "working": 48
+   },
+   "bob-hydrogen-chloride": {
+    "working": 252
+   },
+   "light-oil-cracking": {
+    "fluid_ingredient_shortage": 16,
+    "working": 140
+   },
+   "bob-silicon-wafer": {
+    "working": 634,
+    "full_output": 39,
+    "item_ingredient_shortage": 11
+   },
+   "copper-cable": {
+    "working": 479,
+    "item_ingredient_shortage": 5,
+    "full_output": 44
+   },
+   "bob-tinned-copper-cable": {
+    "working": 203,
+    "full_output": 13
+   },
+   "bob-basic-electronic-components": {
+    "working": 519,
+    "full_output": 55,
+    "item_ingredient_shortage": 2
+   },
+   "bob-basic-circuit-board": {
+    "working": 134,
+    "full_output": 30,
+    "item_ingredient_shortage": 4
+   },
+   "cp-electronic-circuit-board": {
+    "item_ingredient_shortage": 3,
+    "working": 141,
+    "full_output": 24
+   },
+   "electronic-circuit": {
+    "working": 65,
+    "item_ingredient_shortage": 7,
+    "full_output": 12
+   },
+   "bob-calcium-chloride": {
+    "working": 221,
+    "fluid_ingredient_shortage": 1
+   },
+   "bob-petroleum-gas-sweetening": {
+    "working": 112,
+    "full_output": 20
+   },
+   "void-bob-hydrogen-sulfide": {
+    "no_ingredients": 18
+   },
+   "advanced-circuit": {
+    "working": 283,
+    "full_output": 21,
+    "item_ingredient_shortage": 2
+   },
+   "bob-silicon-plate": {
+    "working": 256,
+    "item_ingredient_shortage": 8
+   },
+   "sulfur": {
+    "working": 6
+   },
+   "bob-sulfur-3": {
+    "working": 39,
+    "fluid_ingredient_shortage": 3
+   },
+   "bob-circuit-board": {
+    "working": 400,
+    "item_ingredient_shortage": 86,
+    "full_output": 18
+   },
+   "processing-unit": {
+    "working": 122,
+    "item_ingredient_shortage": 4
+   },
+   "bob-tin-plate": {
+    "working": 2398,
+    "full_output": 324,
+    "item_ingredient_shortage": 2
+   },
+   "bob-titanium-plate": {
+    "working": 85,
+    "item_ingredient_shortage": 11
+   },
+   "bob-silicon-powder": {
+    "working": 132
+   },
+   "bob-resin-wood": {
+    "working": 166,
+    "item_ingredient_shortage": 8
+   },
+   "bob-solder-alloy": {
+    "item_ingredient_shortage": 6,
+    "working": 217,
+    "full_output": 29
+   },
+   "bob-solder": {
+    "working": 175,
+    "full_output": 22,
+    "item_ingredient_shortage": 7
+   },
+   "bob-electronic-components": {
+    "working": 644,
+    "full_output": 38,
+    "item_ingredient_shortage": 2
+   },
+   "bob-advanced-processing-unit": {
+    "working": 36,
+    "item_ingredient_shortage": 12
+   },
+   "bob-alumina": {
+    "working": 194,
+    "full_output": 10
+   },
+   "bob-aluminium-plate": {
+    "working": 178,
+    "full_output": 6,
+    "item_ingredient_shortage": 2
+   },
+   "sulfuric-acid": {
+    "working": 35,
+    "item_ingredient_shortage": 7
+   },
+   "bob-synthetic-wood": {
+    "working": 144,
+    "full_output": 18
+   },
+   "bob-superior-circuit-board": {
+    "working": 247,
+    "item_ingredient_shortage": 5
+   },
+   "bob-multi-layer-circuit-board": {
+    "working": 144
+   },
+   "cp-advanced-circuit-board": {
+    "working": 486,
+    "item_ingredient_shortage": 18
+   },
+   "bob-robot-brain-4": {
+    "working": 22,
+    "item_ingredient_shortage": 14
+   },
+   "bob-ferric-chloride-solution": {
+    "working": 78
+   },
+   "bob-sodium-hydroxide-sink": {
+    "fluid_ingredient_shortage": 8,
+    "working": 4
+   },
+   "plastic-bar": {
+    "working": 178,
+    "full_output": 26
+   },
+   "bob-wooden-board": {
+    "full_output": 8,
+    "item_ingredient_shortage": 2,
+    "working": 32
+   },
+   "bob-module-case": {
+    "working": 18
+   },
+   "cp-processing-board": {
+    "working": 241,
+    "item_ingredient_shortage": 11
+   },
+   "bob-water-electrolysis": {
+    "working": 156
+   },
+   "bob-liquid-air": {
+    "full_output": 2,
+    "working": 4
+   },
+   "void-bob-oxygen": {
+    "no_ingredients": 18
+   },
+   "ammonia": {
+    "full_output": 6
+   },
+   "bob-nitric-oxide": {
+    "full_output": 6
+   },
+   "bob-glass": {
+    "working": 120,
+    "full_output": 6
+   },
+   "bob-phenolic-board": {
+    "working": 24,
+    "full_output": 6,
+    "item_ingredient_shortage": 6
+   },
+   "bob-integrated-electronics": {
+    "working": 477,
+    "full_output": 28,
+    "item_ingredient_shortage": 29
+   },
+   "iron-plate": {
+    "working": 541,
+    "full_output": 107
+   },
+   "bob-nitrogen": {
+    "working": 18
+   },
+   "steel-plate": {
+    "working": 6
+   },
+   "bob-nitrogen-dioxide": {
+    "working": 6
+   },
+   "bob-hydrogen-peroxide": {
+    "working": 6
+   },
+   "bob-silicon-nitride": {
+    "working": 171,
+    "item_ingredient_shortage": 3
+   },
+   "bob-fibreglass-board": {
+    "working": 18,
+    "item_ingredient_shortage": 1,
+    "full_output": 5
+   },
+   "cp-advanced-processing-board": {
+    "working": 117,
+    "item_ingredient_shortage": 27
+   },
+   "bob-nitric-acid": {
+    "working": 6
+   },
+   "void-steam": {
+    "no_ingredients": 108,
+    "working": 42
+   },
+   "carbon": {
+    "working": 265,
+    "full_output": 25,
+    "item_ingredient_shortage": 4
+   },
+   "bob-silver-plate": {
+    "working": 276
+   },
+   "bob-gold-plate": {
+    "working": 349,
+    "full_output": 59
+   },
+   "void-bob-carbon-dioxide": {
+    "working": 129,
+    "no_ingredients": 15
+   },
+   "void-bob-hydrogen": {
+    "working": 103,
+    "no_ingredients": 17
+   },
+   "bob-gilded-copper-cable": {
+    "working": 15,
+    "full_output": 8,
+    "item_ingredient_shortage": 1
+   },
+   "bob-processing-electronics": {
+    "working": 152,
+    "item_ingredient_shortage": 10
+   },
+   "bob-limestone": {
+    "working": 429,
+    "item_ingredient_shortage": 2,
+    "full_output": 13
+   },
+   "bob-salt": {
+    "working": 96
+   },
+   "bob-pure-water": {
+    "working": 57,
+    "full_output": 3
+   }
+  },
+  "drill_status": {
+   "working": 272,
+   "waiting_for_space_in_destination": 328
+  },
+  "crude_low_before_topup": 293280,
+  "crude_spot_resets": 30,
+  "crude_reset_calls": 6,
+  "crude_s": 2711.3,
+  "ore_per_drill": {
+   "creative-mod_infinite-copper-ore": {
+    "n": 30,
+    "total": 771.43,
+    "mean": 25.71,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "n": 6,
+    "total": 117.67,
+    "mean": 19.61,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "n": 2,
+    "total": 31.12,
+    "mean": 15.56,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "n": 4,
+    "total": 64.02,
+    "mean": 16.0,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "n": 20,
+    "total": 502.0,
+    "mean": 25.1,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-iron-ore": {
+    "n": 6,
+    "total": 132.1,
+    "mean": 22.02,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "n": 2,
+    "total": 57.82,
+    "mean": 28.91,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "n": 4,
+    "total": 72.3,
+    "mean": 18.07,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-stone": {
+    "n": 6,
+    "total": 125.75,
+    "mean": 20.96,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-coal": {
+    "n": 20,
+    "total": 510.15,
+    "mean": 25.51,
+    "min": "-",
+    "max": "-"
+   }
+  },
+  "ore_status": {
+   "creative-mod_infinite-copper-ore": {
+    "working": 93,
+    "waiting_for_space_in_destination": 87
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "waiting_for_space_in_destination": 25,
+    "working": 11
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "working": 11,
+    "waiting_for_space_in_destination": 1
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "waiting_for_space_in_destination": 18,
+    "working": 6
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "working": 42,
+    "waiting_for_space_in_destination": 78
+   },
+   "creative-mod_infinite-iron-ore": {
+    "waiting_for_space_in_destination": 22,
+    "working": 14
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "waiting_for_space_in_destination": 10,
+    "working": 2
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "waiting_for_space_in_destination": 18,
+    "working": 6
+   },
+   "creative-mod_infinite-stone": {
+    "working": 15,
+    "waiting_for_space_in_destination": 21
+   },
+   "creative-mod_infinite-coal": {
+    "working": 72,
+    "waiting_for_space_in_destination": 48
+   }
+  },
+  "type_status": {
+   "bob-electric-chemical-mixing-furnace-2": {
+    "working": 8329,
+    "full_output": 1003,
+    "item_ingredient_shortage": 22
+   },
+   "bob-chemical-plant-4": {
+    "working": 1784,
+    "item_ingredient_shortage": 13,
+    "fluid_ingredient_shortage": 28,
+    "full_output": 89
+   },
+   "bob-oil-refinery-4": {
+    "working": 233,
+    "full_output": 25
+   },
+   "bob-electrolyser-5": {
+    "working": 1005,
+    "item_ingredient_shortage": 21,
+    "full_output": 6
+   },
+   "electric-incinerator": {
+    "working": 77,
+    "no_ingredients": 49
+   },
+   "bob-void-pump": {
+    "no_ingredients": 190,
+    "working": 278
+   },
+   "bob-assembling-machine-6": {
+    "working": 932,
+    "full_output": 39,
+    "item_ingredient_shortage": 19
+   },
+   "bob-electronics-machine-3": {
+    "working": 5194,
+    "full_output": 332,
+    "item_ingredient_shortage": 258
+   },
+   "bob-air-pump-4": {
+    "full_output": 2,
+    "working": 4
+   },
+   "bob-distillery-5": {
+    "working": 57,
+    "full_output": 3
+   }
+  },
+  "coal_belts": {
+   "trunk": 82384,
+   "p1": 4601,
+   "p2": 2737,
+   "p3": 1378
+  },
+  "ore_belts": {
+   "creative-mod_infinite-bob-quartz": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-coal": {
+    "tiles": 50,
+    "lane1_per_tile": 2.8,
+    "lane2_per_tile": 2.92
+   },
+   "creative-mod_infinite-copper-ore": {
+    "tiles": 95,
+    "lane1_per_tile": 2.94,
+    "lane2_per_tile": 3.05
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "tiles": 54,
+    "lane1_per_tile": 3.06,
+    "lane2_per_tile": 3.04
+   },
+   "creative-mod_infinite-iron-ore": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.8
+   },
+   "creative-mod_infinite-stone": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.6
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.8
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.8
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 1.6,
+    "lane2_per_tile": 1.0
+   }
+  },
+  "unpowered": [],
+  "pumpjacks": {
+   "1": 3,
+   "38": 2
+  },
+  "extras": [
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   }
+  ],
+  "iron_furnaces": {
+   "343.5,45.5": {
+    "working": 6
+   },
+   "343.5,48.5": {
+    "working": 6
+   },
+   "343.5,51.5": {
+    "working": 6
+   },
+   "343.5,54.5": {
+    "working": 6
+   },
+   "343.5,57.5": {
+    "working": 6
+   },
+   "343.5,60.5": {
+    "working": 6
+   },
+   "343.5,63.5": {
+    "working": 6
+   },
+   "349.5,45.5": {
+    "working": 6
+   },
+   "349.5,48.5": {
+    "working": 6
+   },
+   "349.5,51.5": {
+    "working": 6
+   },
+   "349.5,54.5": {
+    "working": 6
+   },
+   "349.5,57.5": {
+    "working": 6
+   },
+   "349.5,60.5": {
+    "working": 6
+   },
+   "349.5,63.5": {
+    "working": 6
+   },
+   "343.5,66.5": {
+    "working": 6
+   },
+   "343.5,69.5": {
+    "working": 6
+   },
+   "343.5,72.5": {
+    "working": 6
+   },
+   "343.5,75.5": {
+    "working": 6
+   },
+   "343.5,78.5": {
+    "working": 6
+   },
+   "343.5,81.5": {
+    "working": 6
+   },
+   "343.5,84.5": {
+    "working": 6
+   },
+   "343.5,87.5": {
+    "working": 6
+   },
+   "343.5,90.5": {
+    "working": 6
+   },
+   "343.5,93.5": {
+    "working": 6
+   },
+   "343.5,96.5": {
+    "working": 6
+   },
+   "349.5,66.5": {
+    "working": 6
+   },
+   "349.5,69.5": {
+    "working": 6
+   },
+   "349.5,72.5": {
+    "working": 6
+   },
+   "349.5,75.5": {
+    "working": 6
+   },
+   "349.5,78.5": {
+    "working": 6
+   },
+   "349.5,81.5": {
+    "working": 6
+   },
+   "349.5,84.5": {
+    "working": 6
+   },
+   "349.5,87.5": {
+    "working": 6
+   },
+   "349.5,90.5": {
+    "working": 6
+   },
+   "349.5,93.5": {
+    "working": 6
+   },
+   "349.5,96.5": {
+    "working": 6
+   },
+   "356.5,45.5": {
+    "working": 6
+   },
+   "356.5,48.5": {
+    "working": 6
+   },
+   "356.5,51.5": {
+    "working": 6
+   },
+   "356.5,54.5": {
+    "working": 6
+   },
+   "356.5,57.5": {
+    "working": 6
+   },
+   "356.5,60.5": {
+    "working": 6
+   },
+   "356.5,63.5": {
+    "working": 6
+   },
+   "362.5,45.5": {
+    "working": 6
+   },
+   "362.5,48.5": {
+    "working": 6
+   },
+   "362.5,51.5": {
+    "working": 6
+   },
+   "362.5,54.5": {
+    "working": 6
+   },
+   "362.5,57.5": {
+    "working": 6
+   },
+   "362.5,60.5": {
+    "working": 6
+   },
+   "362.5,63.5": {
+    "working": 6
+   },
+   "369.5,45.5": {
+    "working": 6
+   },
+   "369.5,48.5": {
+    "working": 6
+   },
+   "369.5,51.5": {
+    "working": 6
+   },
+   "369.5,54.5": {
+    "working": 6
+   },
+   "369.5,57.5": {
+    "working": 6
+   },
+   "369.5,60.5": {
+    "working": 6
+   },
+   "369.5,63.5": {
+    "working": 6
+   },
+   "375.5,45.5": {
+    "working": 6
+   },
+   "375.5,48.5": {
+    "working": 6
+   },
+   "375.5,51.5": {
+    "working": 6
+   },
+   "375.5,54.5": {
+    "working": 6
+   },
+   "375.5,57.5": {
+    "working": 6
+   },
+   "375.5,60.5": {
+    "working": 6
+   },
+   "375.5,63.5": {
+    "working": 6
+   },
+   "356.5,66.5": {
+    "working": 6
+   },
+   "356.5,69.5": {
+    "working": 6
+   },
+   "356.5,72.5": {
+    "working": 6
+   },
+   "356.5,75.5": {
+    "working": 6
+   },
+   "356.5,78.5": {
+    "working": 6
+   },
+   "356.5,81.5": {
+    "working": 6
+   },
+   "356.5,84.5": {
+    "working": 6
+   },
+   "356.5,87.5": {
+    "working": 6
+   },
+   "356.5,90.5": {
+    "full_output": 1,
+    "working": 5
+   },
+   "356.5,93.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "356.5,96.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "362.5,66.5": {
+    "working": 6
+   },
+   "362.5,69.5": {
+    "working": 6
+   },
+   "362.5,72.5": {
+    "working": 6
+   },
+   "362.5,75.5": {
+    "working": 6
+   },
+   "362.5,78.5": {
+    "working": 6
+   },
+   "362.5,81.5": {
+    "working": 6
+   },
+   "362.5,84.5": {
+    "working": 6
+   },
+   "362.5,87.5": {
+    "full_output": 1,
+    "working": 5
+   },
+   "362.5,90.5": {
+    "working": 6
+   },
+   "362.5,93.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "362.5,96.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "369.5,66.5": {
+    "working": 6
+   },
+   "369.5,69.5": {
+    "working": 6
+   },
+   "369.5,72.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "369.5,75.5": {
+    "full_output": 4,
+    "working": 2
+   },
+   "369.5,78.5": {
+    "full_output": 6
+   },
+   "369.5,81.5": {
+    "full_output": 6
+   },
+   "369.5,84.5": {
+    "full_output": 6
+   },
+   "369.5,87.5": {
+    "full_output": 6
+   },
+   "369.5,90.5": {
+    "full_output": 6
+   },
+   "369.5,93.5": {
+    "full_output": 6
+   },
+   "369.5,96.5": {
+    "full_output": 6
+   },
+   "375.5,66.5": {
+    "working": 6
+   },
+   "375.5,69.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "375.5,72.5": {
+    "working": 6
+   },
+   "375.5,75.5": {
+    "full_output": 6
+   },
+   "375.5,78.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "375.5,81.5": {
+    "full_output": 6
+   },
+   "375.5,84.5": {
+    "full_output": 6
+   },
+   "375.5,87.5": {
+    "full_output": 6
+   },
+   "375.5,90.5": {
+    "full_output": 6
+   },
+   "375.5,93.5": {
+    "full_output": 6
+   },
+   "375.5,96.5": {
+    "full_output": 6
+   }
+  },
+  "plants": {
+   "1": {
+    "n": 168,
+    "coal": 1608,
+    "lo": 7,
+    "st": {
+     "1": 168
+    }
+   },
+   "2": {
+    "n": 90,
+    "coal": 865,
+    "lo": 7,
+    "st": {
+     "1": 90
+    }
+   },
+   "3": {
+    "n": 12,
+    "coal": 122,
+    "lo": 7,
+    "st": {
+     "1": 12
+    }
+   }
+  }
+ },
+ {
+  "oxygen": {
+   "made_s": 619.2,
+   "used_s": 641.1,
+   "voided_s": 0.0,
+   "header_fill": 0.69
+  },
+  "chlorine": {
+   "made_s": 3175.4,
+   "used_s": 3174.7,
+   "voided_s": 73.1,
+   "header_fill": 0.799
+  },
+  "h2s": {
+   "made_s": 1020.2,
+   "used_s": 1019.2,
+   "voided_s": 0.0,
+   "header_fill": 0.05
+  },
+  "alumina_belts": {
+   "bob-sodium-hydroxide x=236.5 lane1": 3,
+   "bob-sodium-hydroxide x=236.5 lane2": 6,
+   "bob-sodium-hydroxide x=236.5 lane3": 92,
+   "bob-sodium-hydroxide x=236.5 lane4": 92,
+   "bob-sodium-hydroxide x=221.5 lane1": 4,
+   "bob-sodium-hydroxide x=221.5 lane2": 4,
+   "bob-sodium-hydroxide x=223.5 lane1": 4,
+   "bob-sodium-hydroxide x=223.5 lane2": 4,
+   "bob-sodium-hydroxide x=222.5 lane1": 4,
+   "bob-sodium-hydroxide x=222.5 lane2": 4,
+   "bob-sodium-hydroxide x=225.5 lane1": 4,
+   "bob-sodium-hydroxide x=225.5 lane2": 4,
+   "bob-sodium-hydroxide x=224.5 lane1": 4,
+   "bob-sodium-hydroxide x=224.5 lane2": 4,
+   "bob-sodium-hydroxide x=227.5 lane1": 4,
+   "bob-sodium-hydroxide x=227.5 lane2": 4,
+   "bob-sodium-hydroxide x=226.5 lane1": 4,
+   "bob-sodium-hydroxide x=226.5 lane2": 4,
+   "bob-sodium-hydroxide x=229.5 lane1": 4,
+   "bob-sodium-hydroxide x=229.5 lane2": 4,
+   "bob-sodium-hydroxide x=228.5 lane1": 4,
+   "bob-sodium-hydroxide x=228.5 lane2": 4,
+   "bob-sodium-hydroxide x=231.5 lane1": 4,
+   "bob-sodium-hydroxide x=231.5 lane2": 4,
+   "bob-sodium-hydroxide x=230.5 lane1": 4,
+   "bob-sodium-hydroxide x=230.5 lane2": 4,
+   "bob-sodium-hydroxide x=233.5 lane1": 4,
+   "bob-sodium-hydroxide x=233.5 lane2": 4,
+   "bob-sodium-hydroxide x=232.5 lane1": 4,
+   "bob-sodium-hydroxide x=232.5 lane2": 4,
+   "bob-sodium-hydroxide x=235.5 lane1": 4,
+   "bob-sodium-hydroxide x=235.5 lane2": 4,
+   "bob-sodium-hydroxide x=234.5 lane1": 4,
+   "bob-sodium-hydroxide x=234.5 lane2": 4
+  },
+  "fluid_levels": {
+   "water": {
+    "max": 0.995,
+    "min": 0.806,
+    "fill": 0.947,
+    "segments": 19
+   },
+   "crude-oil": {
+    "max": 0.999,
+    "min": 0.896,
+    "fill": 0.917,
+    "segments": 3
+   },
+   "steam": {
+    "max": 0.997,
+    "min": 0.001,
+    "fill": 0.942,
+    "segments": 82
+   },
+   "bob-brine": {
+    "max": 0.006,
+    "min": 0.006,
+    "fill": 0.006,
+    "segments": 1
+   },
+   "bob-pure-water": {
+    "max": 0.997,
+    "min": 0.935,
+    "fill": 0.963,
+    "segments": 4
+   },
+   "bob-hydrogen": {
+    "max": 0.999,
+    "min": 0.01,
+    "fill": 0.36,
+    "segments": 5
+   },
+   "bob-chlorine": {
+    "max": 0.989,
+    "min": 0.799,
+    "fill": 0.952,
+    "segments": 7
+   },
+   "heavy-oil": {
+    "max": 0.982,
+    "min": 0.026,
+    "fill": 0.297,
+    "segments": 3
+   },
+   "light-oil": {
+    "max": 0.06,
+    "min": 0.008,
+    "fill": 0.039,
+    "segments": 2
+   },
+   "bob-sour-gas": {
+    "max": 0.996,
+    "min": 0.934,
+    "fill": 0.977,
+    "segments": 2
+   },
+   "bob-carbon-dioxide": {
+    "max": 0.985,
+    "min": 0.014,
+    "fill": 0.491,
+    "segments": 4
+   },
+   "bob-hydrogen-chloride": {
+    "max": 0.972,
+    "min": 0.018,
+    "fill": 0.413,
+    "segments": 3
+   },
+   "bob-ferric-chloride-solution": {
+    "max": 0.996,
+    "min": 0.003,
+    "fill": 0.656,
+    "segments": 15
+   },
+   "petroleum-gas": {
+    "max": 0.999,
+    "min": 0.963,
+    "fill": 0.975,
+    "segments": 5
+   },
+   "bob-hydrogen-sulfide": {
+    "max": 0.05,
+    "min": 0.016,
+    "fill": 0.028,
+    "segments": 2
+   },
+   "bob-oxygen": {
+    "max": 1.0,
+    "min": 0.69,
+    "fill": 0.875,
+    "segments": 6
+   },
+   "sulfuric-acid": {
+    "max": 1.0,
+    "min": 0.01,
+    "fill": 0.804,
+    "segments": 18
+   },
+   "bob-nitric-acid": {
+    "max": 0.493,
+    "min": 0.0,
+    "fill": 0.282,
+    "segments": 6
+   },
+   "bob-liquid-air": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "ammonia": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen": {
+    "max": 1.0,
+    "min": 0.995,
+    "fill": 0.996,
+    "segments": 4
+   },
+   "bob-nitric-oxide": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen-dioxide": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-hydrogen-peroxide": {
+    "max": 0.005,
+    "min": 0.005,
+    "fill": 0.005,
+    "segments": 1
+   }
+  },
+  "fluid_flows": {
+   "water": {
+    "made_s": 11206.4,
+    "used_s": 11208.2
+   },
+   "crude-oil": {
+    "made_s": 2774.9,
+    "used_s": 2768.3
+   },
+   "steam": {
+    "made_s": 11818.5,
+    "used_s": 11819.2
+   },
+   "bob-brine": {
+    "made_s": 1270.7,
+    "used_s": 1270.2
+   },
+   "bob-pure-water": {
+    "made_s": 1730.1,
+    "used_s": 1725.5
+   },
+   "bob-hydrogen": {
+    "made_s": 3431.2,
+    "used_s": 3432.6
+   },
+   "bob-chlorine": {
+    "made_s": 3175.4,
+    "used_s": 3174.7
+   },
+   "heavy-oil": {
+    "made_s": 888.1,
+    "used_s": 861.7
+   },
+   "light-oil": {
+    "made_s": 1217.8,
+    "used_s": 1223.0
+   },
+   "bob-sour-gas": {
+    "made_s": 1354.6,
+    "used_s": 1360.3
+   },
+   "bob-carbon-dioxide": {
+    "made_s": 3122.5,
+    "used_s": 3120.0
+   },
+   "bob-hydrogen-chloride": {
+    "made_s": 3675.0,
+    "used_s": 3673.9
+   },
+   "bob-ferric-chloride-solution": {
+    "made_s": 910.0,
+    "used_s": 667.6
+   },
+   "petroleum-gas": {
+    "made_s": 2174.7,
+    "used_s": 2193.0
+   },
+   "bob-hydrogen-sulfide": {
+    "made_s": 1020.2,
+    "used_s": 1019.2
+   },
+   "bob-oxygen": {
+    "made_s": 619.2,
+    "used_s": 641.1
+   },
+   "sulfuric-acid": {
+    "made_s": 1085.0,
+    "used_s": 699.7
+   },
+   "bob-nitric-acid": {
+    "made_s": 28.0,
+    "used_s": 9.8
+   },
+   "bob-liquid-air": {
+    "made_s": 251.7,
+    "used_s": 252.5
+   },
+   "ammonia": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen": {
+    "made_s": 202.0,
+    "used_s": 202.1
+   },
+   "bob-nitric-oxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen-dioxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-hydrogen-peroxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   }
+  },
+  "tick": 8813572,
+  "ups": 965,
+  "brains": 53,
+  "power": {
+   "demand": 1714.6588057333333,
+   "production": 1714.6588089425425
+  },
+  "networks": 1,
+  "crafts_s": {
+   "copper-plate": 789.0469,
+   "bob-brine": 127.0625,
+   "advanced-oil-processing": 22.2003,
+   "bob-brine-electrolysis": 127.03,
+   "item-bob-sodium-hydroxide-incineration": 41.7968,
+   "void-bob-chlorine": 2.9222,
+   "bob-carbon-dioxide-oil-processing": 5.6,
+   "bob-hydrogen-chloride": 147.0,
+   "light-oil-cracking": 40.724,
+   "bob-silicon-wafer": 73.753,
+   "copper-cable": 637.8744,
+   "bob-tinned-copper-cable": 265.8822,
+   "bob-basic-electronic-components": 87.3914,
+   "bob-basic-circuit-board": 92.3378,
+   "cp-electronic-circuit-board": 99.6933,
+   "electronic-circuit": 101.5222,
+   "bob-calcium-chloride": 125.158,
+   "bob-petroleum-gas-sweetening": 68.0121,
+   "void-bob-hydrogen-sulfide": 0.0,
+   "advanced-circuit": 32.0528,
+   "bob-silicon-plate": 46.6169,
+   "sulfur": 3.5,
+   "bob-sulfur-3": 20.4146,
+   "bob-circuit-board": 62.5738,
+   "processing-unit": 8.1362,
+   "bob-tin-plate": 512.4191,
+   "bob-titanium-plate": 15.6361,
+   "bob-silicon-powder": 15.4,
+   "bob-resin-wood": 97.9921,
+   "bob-solder-alloy": 21.442,
+   "bob-solder": 58.8695,
+   "bob-electronic-components": 122.9231,
+   "bob-advanced-processing-unit": 1.9359,
+   "bob-alumina": 65.8311,
+   "bob-aluminium-plate": 32.9163,
+   "sulfuric-acid": 21.6658,
+   "bob-synthetic-wood": 86.1757,
+   "bob-superior-circuit-board": 32.5276,
+   "bob-multi-layer-circuit-board": 19.2,
+   "cp-advanced-circuit-board": 64.8313,
+   "bob-robot-brain-4": 0.8972,
+   "bob-ferric-chloride-solution": 18.2,
+   "bob-sodium-hydroxide-sink": 19.393,
+   "plastic-bar": 104.3904,
+   "bob-wooden-board": 46.2555,
+   "bob-module-case": 1.2,
+   "cp-processing-board": 32.354,
+   "bob-water-electrolysis": 45.5,
+   "bob-liquid-air": 2.5194,
+   "void-bob-oxygen": 0.0,
+   "ammonia": 1.4,
+   "bob-nitric-oxide": 1.4,
+   "bob-glass": 25.1167,
+   "bob-phenolic-board": 32.08,
+   "bob-integrated-electronics": 63.7105,
+   "iron-plate": 119.2521,
+   "bob-nitrogen": 10.1078,
+   "steel-plate": 1.25,
+   "bob-nitrogen-dioxide": 1.4,
+   "bob-hydrogen-peroxide": 3.5,
+   "bob-silicon-nitride": 15.0481,
+   "bob-fibreglass-board": 25.6689,
+   "cp-advanced-processing-board": 16.3033,
+   "bob-nitric-acid": 1.4,
+   "void-steam": 38.7667,
+   "carbon": 91.1928,
+   "bob-silver-plate": 57.5,
+   "bob-gold-plate": 73.2976,
+   "void-bob-carbon-dioxide": 113.5667,
+   "void-bob-hydrogen": 93.5958,
+   "bob-gilded-copper-cable": 24.3933,
+   "bob-processing-electronics": 14.6388,
+   "bob-limestone": 124.9019,
+   "bob-salt": 128.0,
+   "bob-pure-water": 17.1016
+  },
+  "status": {
+   "copper-plate": {
+    "working": 3793,
+    "full_output": 348,
+    "item_ingredient_shortage": 5
+   },
+   "bob-brine": {
+    "working": 108,
+    "item_ingredient_shortage": 6
+   },
+   "advanced-oil-processing": {
+    "working": 190,
+    "full_output": 20
+   },
+   "bob-brine-electrolysis": {
+    "working": 329,
+    "fluid_ingredient_shortage": 1
+   },
+   "item-bob-sodium-hydroxide-incineration": {
+    "working": 73,
+    "no_ingredients": 53
+   },
+   "void-bob-chlorine": {
+    "no_ingredients": 13,
+    "working": 5
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "working": 48
+   },
+   "bob-hydrogen-chloride": {
+    "working": 252
+   },
+   "light-oil-cracking": {
+    "working": 146,
+    "fluid_ingredient_shortage": 10
+   },
+   "bob-silicon-wafer": {
+    "working": 638,
+    "full_output": 34,
+    "item_ingredient_shortage": 12
+   },
+   "copper-cable": {
+    "working": 476,
+    "full_output": 38,
+    "item_ingredient_shortage": 14
+   },
+   "bob-tinned-copper-cable": {
+    "working": 203,
+    "full_output": 9,
+    "item_ingredient_shortage": 4
+   },
+   "bob-basic-electronic-components": {
+    "working": 522,
+    "full_output": 50,
+    "item_ingredient_shortage": 4
+   },
+   "bob-basic-circuit-board": {
+    "working": 138,
+    "full_output": 27,
+    "item_ingredient_shortage": 3
+   },
+   "cp-electronic-circuit-board": {
+    "working": 147,
+    "full_output": 12,
+    "item_ingredient_shortage": 9
+   },
+   "electronic-circuit": {
+    "working": 78,
+    "full_output": 5,
+    "item_ingredient_shortage": 1
+   },
+   "bob-calcium-chloride": {
+    "working": 222
+   },
+   "bob-petroleum-gas-sweetening": {
+    "working": 119,
+    "full_output": 13
+   },
+   "void-bob-hydrogen-sulfide": {
+    "no_ingredients": 18
+   },
+   "advanced-circuit": {
+    "working": 289,
+    "full_output": 17
+   },
+   "bob-silicon-plate": {
+    "working": 256,
+    "item_ingredient_shortage": 8
+   },
+   "sulfur": {
+    "working": 6
+   },
+   "bob-sulfur-3": {
+    "working": 38,
+    "fluid_ingredient_shortage": 2,
+    "full_output": 2
+   },
+   "bob-circuit-board": {
+    "working": 473,
+    "item_ingredient_shortage": 16,
+    "full_output": 15
+   },
+   "processing-unit": {
+    "working": 122,
+    "item_ingredient_shortage": 4
+   },
+   "bob-tin-plate": {
+    "working": 2463,
+    "full_output": 260,
+    "item_ingredient_shortage": 1
+   },
+   "bob-titanium-plate": {
+    "working": 85,
+    "item_ingredient_shortage": 11
+   },
+   "bob-silicon-powder": {
+    "working": 132
+   },
+   "bob-resin-wood": {
+    "working": 169,
+    "item_ingredient_shortage": 5
+   },
+   "bob-solder-alloy": {
+    "working": 226,
+    "full_output": 22,
+    "item_ingredient_shortage": 4
+   },
+   "bob-solder": {
+    "working": 174,
+    "full_output": 26,
+    "item_ingredient_shortage": 4
+   },
+   "bob-electronic-components": {
+    "working": 649,
+    "full_output": 34,
+    "item_ingredient_shortage": 1
+   },
+   "bob-advanced-processing-unit": {
+    "working": 45,
+    "item_ingredient_shortage": 3
+   },
+   "bob-alumina": {
+    "working": 198,
+    "full_output": 6
+   },
+   "bob-aluminium-plate": {
+    "working": 183,
+    "full_output": 1,
+    "item_ingredient_shortage": 2
+   },
+   "sulfuric-acid": {
+    "working": 36,
+    "item_ingredient_shortage": 6
+   },
+   "bob-synthetic-wood": {
+    "working": 149,
+    "full_output": 13
+   },
+   "bob-superior-circuit-board": {
+    "working": 243,
+    "item_ingredient_shortage": 9
+   },
+   "bob-multi-layer-circuit-board": {
+    "working": 144
+   },
+   "cp-advanced-circuit-board": {
+    "working": 484,
+    "item_ingredient_shortage": 20
+   },
+   "bob-robot-brain-4": {
+    "working": 26,
+    "item_ingredient_shortage": 10
+   },
+   "bob-ferric-chloride-solution": {
+    "working": 78
+   },
+   "bob-sodium-hydroxide-sink": {
+    "fluid_ingredient_shortage": 10,
+    "working": 2
+   },
+   "plastic-bar": {
+    "working": 178,
+    "full_output": 26
+   },
+   "bob-wooden-board": {
+    "item_ingredient_shortage": 2,
+    "working": 37,
+    "full_output": 3
+   },
+   "bob-module-case": {
+    "working": 18
+   },
+   "cp-processing-board": {
+    "working": 245,
+    "item_ingredient_shortage": 7
+   },
+   "bob-water-electrolysis": {
+    "working": 156
+   },
+   "bob-liquid-air": {
+    "working": 2,
+    "full_output": 4
+   },
+   "void-bob-oxygen": {
+    "no_ingredients": 18
+   },
+   "ammonia": {
+    "full_output": 6
+   },
+   "bob-nitric-oxide": {
+    "full_output": 6
+   },
+   "bob-glass": {
+    "working": 121,
+    "full_output": 5
+   },
+   "bob-phenolic-board": {
+    "working": 26,
+    "full_output": 6,
+    "item_ingredient_shortage": 4
+   },
+   "bob-integrated-electronics": {
+    "working": 481,
+    "full_output": 23,
+    "item_ingredient_shortage": 30
+   },
+   "iron-plate": {
+    "working": 576,
+    "full_output": 72
+   },
+   "bob-nitrogen": {
+    "working": 18
+   },
+   "steel-plate": {
+    "working": 6
+   },
+   "bob-nitrogen-dioxide": {
+    "working": 6
+   },
+   "bob-hydrogen-peroxide": {
+    "working": 6
+   },
+   "bob-silicon-nitride": {
+    "working": 170,
+    "item_ingredient_shortage": 4
+   },
+   "bob-fibreglass-board": {
+    "working": 18,
+    "full_output": 3,
+    "item_ingredient_shortage": 3
+   },
+   "cp-advanced-processing-board": {
+    "working": 122,
+    "item_ingredient_shortage": 22
+   },
+   "bob-nitric-acid": {
+    "working": 6
+   },
+   "void-steam": {
+    "working": 40,
+    "no_ingredients": 110
+   },
+   "carbon": {
+    "working": 277,
+    "full_output": 15,
+    "item_ingredient_shortage": 2
+   },
+   "bob-silver-plate": {
+    "working": 276
+   },
+   "bob-gold-plate": {
+    "working": 353,
+    "full_output": 55
+   },
+   "void-bob-carbon-dioxide": {
+    "working": 130,
+    "no_ingredients": 14
+   },
+   "void-bob-hydrogen": {
+    "working": 102,
+    "no_ingredients": 18
+   },
+   "bob-gilded-copper-cable": {
+    "working": 20,
+    "full_output": 4
+   },
+   "bob-processing-electronics": {
+    "working": 158,
+    "item_ingredient_shortage": 4
+   },
+   "bob-limestone": {
+    "working": 432,
+    "full_output": 12
+   },
+   "bob-salt": {
+    "working": 96
+   },
+   "bob-pure-water": {
+    "working": 57,
+    "full_output": 3
+   }
+  },
+  "drill_status": {
+   "working": 275,
+   "waiting_for_space_in_destination": 325
+  },
+  "crude_low_before_topup": 293340,
+  "crude_spot_resets": 30,
+  "crude_reset_calls": 6,
+  "crude_s": 2774.9,
+  "ore_per_drill": {
+   "creative-mod_infinite-copper-ore": {
+    "n": 30,
+    "total": 788.97,
+    "mean": 26.3,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "n": 6,
+    "total": 118.42,
+    "mean": 19.74,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "n": 2,
+    "total": 31.38,
+    "mean": 15.69,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "n": 4,
+    "total": 65.85,
+    "mean": 16.46,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "n": 20,
+    "total": 514.08,
+    "mean": 25.7,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-iron-ore": {
+    "n": 6,
+    "total": 138.17,
+    "mean": 23.03,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "n": 2,
+    "total": 57.42,
+    "mean": 28.71,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "n": 4,
+    "total": 73.3,
+    "mean": 18.32,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-stone": {
+    "n": 6,
+    "total": 124.82,
+    "mean": 20.8,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-coal": {
+    "n": 20,
+    "total": 520.13,
+    "mean": 26.01,
+    "min": "-",
+    "max": "-"
+   }
+  },
+  "ore_status": {
+   "creative-mod_infinite-copper-ore": {
+    "working": 87,
+    "waiting_for_space_in_destination": 93
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "waiting_for_space_in_destination": 26,
+    "working": 10
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "working": 9,
+    "waiting_for_space_in_destination": 3
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "waiting_for_space_in_destination": 14,
+    "working": 10
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "waiting_for_space_in_destination": 73,
+    "working": 47
+   },
+   "creative-mod_infinite-iron-ore": {
+    "waiting_for_space_in_destination": 16,
+    "working": 20
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "waiting_for_space_in_destination": 8,
+    "working": 4
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "waiting_for_space_in_destination": 21,
+    "working": 3
+   },
+   "creative-mod_infinite-stone": {
+    "working": 15,
+    "waiting_for_space_in_destination": 21
+   },
+   "creative-mod_infinite-coal": {
+    "waiting_for_space_in_destination": 50,
+    "working": 70
+   }
+  },
+  "type_status": {
+   "bob-electric-chemical-mixing-furnace-2": {
+    "working": 8555,
+    "full_output": 783,
+    "item_ingredient_shortage": 16
+   },
+   "bob-chemical-plant-4": {
+    "working": 1802,
+    "item_ingredient_shortage": 12,
+    "fluid_ingredient_shortage": 22,
+    "full_output": 78
+   },
+   "bob-oil-refinery-4": {
+    "working": 238,
+    "full_output": 20
+   },
+   "bob-electrolyser-5": {
+    "working": 1009,
+    "item_ingredient_shortage": 21,
+    "full_output": 1,
+    "fluid_ingredient_shortage": 1
+   },
+   "electric-incinerator": {
+    "working": 73,
+    "no_ingredients": 53
+   },
+   "bob-void-pump": {
+    "no_ingredients": 191,
+    "working": 277
+   },
+   "bob-assembling-machine-6": {
+    "working": 939,
+    "full_output": 34,
+    "item_ingredient_shortage": 17
+   },
+   "bob-electronics-machine-3": {
+    "working": 5338,
+    "full_output": 272,
+    "item_ingredient_shortage": 174
+   },
+   "bob-air-pump-4": {
+    "working": 2,
+    "full_output": 4
+   },
+   "bob-distillery-5": {
+    "working": 57,
+    "full_output": 3
+   }
+  },
+  "coal_belts": {
+   "trunk": 82385,
+   "p1": 4600,
+   "p2": 2736,
+   "p3": 1378
+  },
+  "ore_belts": {
+   "creative-mod_infinite-bob-quartz": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-coal": {
+    "tiles": 50,
+    "lane1_per_tile": 2.74,
+    "lane2_per_tile": 2.88
+   },
+   "creative-mod_infinite-copper-ore": {
+    "tiles": 95,
+    "lane1_per_tile": 3.04,
+    "lane2_per_tile": 3.04
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "tiles": 54,
+    "lane1_per_tile": 2.96,
+    "lane2_per_tile": 3.04
+   },
+   "creative-mod_infinite-iron-ore": {
+    "tiles": 15,
+    "lane1_per_tile": 2.93,
+    "lane2_per_tile": 2.93
+   },
+   "creative-mod_infinite-stone": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 2.53
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 2.4,
+    "lane2_per_tile": 1.4
+   }
+  },
+  "unpowered": [],
+  "pumpjacks": {
+   "1": 2,
+   "38": 3
+  },
+  "extras": [
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   }
+  ],
+  "iron_furnaces": {
+   "343.5,45.5": {
+    "working": 6
+   },
+   "343.5,48.5": {
+    "working": 6
+   },
+   "343.5,51.5": {
+    "working": 6
+   },
+   "343.5,54.5": {
+    "working": 6
+   },
+   "343.5,57.5": {
+    "working": 6
+   },
+   "343.5,60.5": {
+    "working": 6
+   },
+   "343.5,63.5": {
+    "working": 6
+   },
+   "349.5,45.5": {
+    "working": 6
+   },
+   "349.5,48.5": {
+    "working": 6
+   },
+   "349.5,51.5": {
+    "working": 6
+   },
+   "349.5,54.5": {
+    "working": 6
+   },
+   "349.5,57.5": {
+    "working": 6
+   },
+   "349.5,60.5": {
+    "working": 6
+   },
+   "349.5,63.5": {
+    "working": 6
+   },
+   "343.5,66.5": {
+    "working": 6
+   },
+   "343.5,69.5": {
+    "working": 6
+   },
+   "343.5,72.5": {
+    "working": 6
+   },
+   "343.5,75.5": {
+    "working": 6
+   },
+   "343.5,78.5": {
+    "working": 6
+   },
+   "343.5,81.5": {
+    "working": 6
+   },
+   "343.5,84.5": {
+    "working": 6
+   },
+   "343.5,87.5": {
+    "working": 6
+   },
+   "343.5,90.5": {
+    "working": 6
+   },
+   "343.5,93.5": {
+    "working": 6
+   },
+   "343.5,96.5": {
+    "working": 6
+   },
+   "349.5,66.5": {
+    "working": 6
+   },
+   "349.5,69.5": {
+    "working": 6
+   },
+   "349.5,72.5": {
+    "working": 6
+   },
+   "349.5,75.5": {
+    "working": 6
+   },
+   "349.5,78.5": {
+    "working": 6
+   },
+   "349.5,81.5": {
+    "working": 6
+   },
+   "349.5,84.5": {
+    "working": 6
+   },
+   "349.5,87.5": {
+    "working": 6
+   },
+   "349.5,90.5": {
+    "working": 6
+   },
+   "349.5,93.5": {
+    "working": 6
+   },
+   "349.5,96.5": {
+    "working": 6
+   },
+   "356.5,45.5": {
+    "working": 6
+   },
+   "356.5,48.5": {
+    "working": 6
+   },
+   "356.5,51.5": {
+    "working": 6
+   },
+   "356.5,54.5": {
+    "working": 6
+   },
+   "356.5,57.5": {
+    "working": 6
+   },
+   "356.5,60.5": {
+    "working": 6
+   },
+   "356.5,63.5": {
+    "working": 6
+   },
+   "362.5,45.5": {
+    "working": 6
+   },
+   "362.5,48.5": {
+    "working": 6
+   },
+   "362.5,51.5": {
+    "working": 6
+   },
+   "362.5,54.5": {
+    "working": 6
+   },
+   "362.5,57.5": {
+    "working": 6
+   },
+   "362.5,60.5": {
+    "working": 6
+   },
+   "362.5,63.5": {
+    "working": 6
+   },
+   "369.5,45.5": {
+    "working": 6
+   },
+   "369.5,48.5": {
+    "working": 6
+   },
+   "369.5,51.5": {
+    "working": 6
+   },
+   "369.5,54.5": {
+    "working": 6
+   },
+   "369.5,57.5": {
+    "working": 6
+   },
+   "369.5,60.5": {
+    "working": 6
+   },
+   "369.5,63.5": {
+    "working": 6
+   },
+   "375.5,45.5": {
+    "working": 6
+   },
+   "375.5,48.5": {
+    "working": 6
+   },
+   "375.5,51.5": {
+    "working": 6
+   },
+   "375.5,54.5": {
+    "working": 6
+   },
+   "375.5,57.5": {
+    "working": 6
+   },
+   "375.5,60.5": {
+    "working": 6
+   },
+   "375.5,63.5": {
+    "working": 6
+   },
+   "356.5,66.5": {
+    "working": 6
+   },
+   "356.5,69.5": {
+    "working": 6
+   },
+   "356.5,72.5": {
+    "working": 6
+   },
+   "356.5,75.5": {
+    "working": 6
+   },
+   "356.5,78.5": {
+    "working": 6
+   },
+   "356.5,81.5": {
+    "working": 6
+   },
+   "356.5,84.5": {
+    "working": 6
+   },
+   "356.5,87.5": {
+    "working": 6
+   },
+   "356.5,90.5": {
+    "working": 6
+   },
+   "356.5,93.5": {
+    "working": 6
+   },
+   "356.5,96.5": {
+    "working": 6
+   },
+   "362.5,66.5": {
+    "working": 6
+   },
+   "362.5,69.5": {
+    "working": 6
+   },
+   "362.5,72.5": {
+    "working": 6
+   },
+   "362.5,75.5": {
+    "working": 6
+   },
+   "362.5,78.5": {
+    "working": 6
+   },
+   "362.5,81.5": {
+    "working": 6
+   },
+   "362.5,84.5": {
+    "working": 6
+   },
+   "362.5,87.5": {
+    "working": 6
+   },
+   "362.5,90.5": {
+    "working": 6
+   },
+   "362.5,93.5": {
+    "working": 6
+   },
+   "362.5,96.5": {
+    "working": 6
+   },
+   "369.5,66.5": {
+    "working": 6
+   },
+   "369.5,69.5": {
+    "working": 6
+   },
+   "369.5,72.5": {
+    "working": 6
+   },
+   "369.5,75.5": {
+    "working": 5,
+    "full_output": 1
+   },
+   "369.5,78.5": {
+    "full_output": 3,
+    "working": 3
+   },
+   "369.5,81.5": {
+    "full_output": 3,
+    "working": 3
+   },
+   "369.5,84.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "369.5,87.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "369.5,90.5": {
+    "full_output": 6
+   },
+   "369.5,93.5": {
+    "full_output": 6
+   },
+   "369.5,96.5": {
+    "full_output": 6
+   },
+   "375.5,66.5": {
+    "working": 6
+   },
+   "375.5,69.5": {
+    "working": 6
+   },
+   "375.5,72.5": {
+    "working": 6
+   },
+   "375.5,75.5": {
+    "full_output": 3,
+    "working": 3
+   },
+   "375.5,78.5": {
+    "full_output": 2,
+    "working": 4
+   },
+   "375.5,81.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "375.5,84.5": {
+    "full_output": 4,
+    "working": 2
+   },
+   "375.5,87.5": {
+    "full_output": 6
+   },
+   "375.5,90.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "375.5,93.5": {
+    "full_output": 6
+   },
+   "375.5,96.5": {
+    "full_output": 6
+   }
+  },
+  "plants": {
+   "1": {
+    "n": 168,
+    "coal": 1920,
+    "lo": 7,
+    "st": {
+     "1": 168
+    }
+   },
+   "2": {
+    "n": 90,
+    "coal": 1032,
+    "lo": 7,
+    "st": {
+     "1": 90
+    }
+   },
+   "3": {
+    "n": 12,
+    "coal": 144,
+    "lo": 10,
+    "st": {
+     "1": 12
+    }
+   }
+  }
+ },
+ {
+  "oxygen": {
+   "made_s": 619.2,
+   "used_s": 643.2,
+   "voided_s": 0.0,
+   "header_fill": 0.635
+  },
+  "chlorine": {
+   "made_s": 3175.4,
+   "used_s": 3176.1,
+   "voided_s": 73.2,
+   "header_fill": 0.8
+  },
+  "h2s": {
+   "made_s": 1023.8,
+   "used_s": 1023.3,
+   "voided_s": 0.0,
+   "header_fill": 0.054
+  },
+  "alumina_belts": {
+   "bob-sodium-hydroxide x=236.5 lane1": 3,
+   "bob-sodium-hydroxide x=236.5 lane2": 6,
+   "bob-sodium-hydroxide x=236.5 lane3": 92,
+   "bob-sodium-hydroxide x=236.5 lane4": 92,
+   "bob-sodium-hydroxide x=221.5 lane1": 4,
+   "bob-sodium-hydroxide x=221.5 lane2": 4,
+   "bob-sodium-hydroxide x=223.5 lane1": 4,
+   "bob-sodium-hydroxide x=223.5 lane2": 4,
+   "bob-sodium-hydroxide x=222.5 lane1": 4,
+   "bob-sodium-hydroxide x=222.5 lane2": 4,
+   "bob-sodium-hydroxide x=225.5 lane1": 4,
+   "bob-sodium-hydroxide x=225.5 lane2": 4,
+   "bob-sodium-hydroxide x=224.5 lane1": 4,
+   "bob-sodium-hydroxide x=224.5 lane2": 4,
+   "bob-sodium-hydroxide x=227.5 lane1": 4,
+   "bob-sodium-hydroxide x=227.5 lane2": 4,
+   "bob-sodium-hydroxide x=226.5 lane1": 4,
+   "bob-sodium-hydroxide x=226.5 lane2": 4,
+   "bob-sodium-hydroxide x=229.5 lane1": 4,
+   "bob-sodium-hydroxide x=229.5 lane2": 4,
+   "bob-sodium-hydroxide x=228.5 lane1": 4,
+   "bob-sodium-hydroxide x=228.5 lane2": 4,
+   "bob-sodium-hydroxide x=231.5 lane1": 4,
+   "bob-sodium-hydroxide x=231.5 lane2": 4,
+   "bob-sodium-hydroxide x=230.5 lane1": 4,
+   "bob-sodium-hydroxide x=230.5 lane2": 4,
+   "bob-sodium-hydroxide x=233.5 lane1": 4,
+   "bob-sodium-hydroxide x=233.5 lane2": 4,
+   "bob-sodium-hydroxide x=232.5 lane1": 4,
+   "bob-sodium-hydroxide x=232.5 lane2": 4,
+   "bob-sodium-hydroxide x=235.5 lane1": 4,
+   "bob-sodium-hydroxide x=235.5 lane2": 4,
+   "bob-sodium-hydroxide x=234.5 lane1": 4,
+   "bob-sodium-hydroxide x=234.5 lane2": 4
+  },
+  "fluid_levels": {
+   "water": {
+    "max": 0.995,
+    "min": 0.803,
+    "fill": 0.947,
+    "segments": 19
+   },
+   "crude-oil": {
+    "max": 0.999,
+    "min": 0.875,
+    "fill": 0.902,
+    "segments": 3
+   },
+   "steam": {
+    "max": 0.997,
+    "min": 0.003,
+    "fill": 0.942,
+    "segments": 82
+   },
+   "bob-brine": {
+    "max": 0.006,
+    "min": 0.006,
+    "fill": 0.006,
+    "segments": 1
+   },
+   "bob-pure-water": {
+    "max": 0.997,
+    "min": 0.934,
+    "fill": 0.963,
+    "segments": 4
+   },
+   "bob-hydrogen": {
+    "max": 0.999,
+    "min": 0.01,
+    "fill": 0.36,
+    "segments": 5
+   },
+   "bob-chlorine": {
+    "max": 0.989,
+    "min": 0.8,
+    "fill": 0.952,
+    "segments": 7
+   },
+   "heavy-oil": {
+    "max": 0.982,
+    "min": 0.03,
+    "fill": 0.313,
+    "segments": 3
+   },
+   "light-oil": {
+    "max": 0.068,
+    "min": 0.009,
+    "fill": 0.044,
+    "segments": 2
+   },
+   "bob-sour-gas": {
+    "max": 0.996,
+    "min": 0.929,
+    "fill": 0.976,
+    "segments": 2
+   },
+   "bob-carbon-dioxide": {
+    "max": 0.985,
+    "min": 0.013,
+    "fill": 0.489,
+    "segments": 4
+   },
+   "bob-hydrogen-chloride": {
+    "max": 0.972,
+    "min": 0.018,
+    "fill": 0.413,
+    "segments": 3
+   },
+   "bob-ferric-chloride-solution": {
+    "max": 0.996,
+    "min": 0.0,
+    "fill": 0.687,
+    "segments": 15
+   },
+   "petroleum-gas": {
+    "max": 0.999,
+    "min": 0.963,
+    "fill": 0.974,
+    "segments": 5
+   },
+   "bob-hydrogen-sulfide": {
+    "max": 0.054,
+    "min": 0.017,
+    "fill": 0.031,
+    "segments": 2
+   },
+   "bob-oxygen": {
+    "max": 1.0,
+    "min": 0.635,
+    "fill": 0.854,
+    "segments": 6
+   },
+   "sulfuric-acid": {
+    "max": 1.0,
+    "min": 0.005,
+    "fill": 0.851,
+    "segments": 18
+   },
+   "bob-nitric-acid": {
+    "max": 0.52,
+    "min": 0.0,
+    "fill": 0.297,
+    "segments": 6
+   },
+   "bob-liquid-air": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "ammonia": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen": {
+    "max": 1.0,
+    "min": 0.995,
+    "fill": 0.996,
+    "segments": 4
+   },
+   "bob-nitric-oxide": {
+    "max": 1.0,
+    "min": 1.0,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-nitrogen-dioxide": {
+    "max": 1,
+    "min": 1,
+    "fill": 1.0,
+    "segments": 1
+   },
+   "bob-hydrogen-peroxide": {
+    "max": 0.005,
+    "min": 0.005,
+    "fill": 0.005,
+    "segments": 1
+   }
+  },
+  "fluid_flows": {
+   "water": {
+    "made_s": 11252.9,
+    "used_s": 11261.9
+   },
+   "crude-oil": {
+    "made_s": 2781.0,
+    "used_s": 2793.3
+   },
+   "steam": {
+    "made_s": 11917.9,
+    "used_s": 11917.3
+   },
+   "bob-brine": {
+    "made_s": 1270.2,
+    "used_s": 1270.2
+   },
+   "bob-pure-water": {
+    "made_s": 1726.8,
+    "used_s": 1725.2
+   },
+   "bob-hydrogen": {
+    "made_s": 3431.7,
+    "used_s": 3430.9
+   },
+   "bob-chlorine": {
+    "made_s": 3175.4,
+    "used_s": 3176.1
+   },
+   "heavy-oil": {
+    "made_s": 894.3,
+    "used_s": 874.5
+   },
+   "light-oil": {
+    "made_s": 1229.0,
+    "used_s": 1224.0
+   },
+   "bob-sour-gas": {
+    "made_s": 1368.3,
+    "used_s": 1365.0
+   },
+   "bob-carbon-dioxide": {
+    "made_s": 3129.6,
+    "used_s": 3131.2
+   },
+   "bob-hydrogen-chloride": {
+    "made_s": 3675.0,
+    "used_s": 3674.3
+   },
+   "bob-ferric-chloride-solution": {
+    "made_s": 910.0,
+    "used_s": 641.7
+   },
+   "petroleum-gas": {
+    "made_s": 2180.7,
+    "used_s": 2194.3
+   },
+   "bob-hydrogen-sulfide": {
+    "made_s": 1023.8,
+    "used_s": 1023.3
+   },
+   "bob-oxygen": {
+    "made_s": 619.2,
+    "used_s": 643.2
+   },
+   "sulfuric-acid": {
+    "made_s": 1092.5,
+    "used_s": 723.5
+   },
+   "bob-nitric-acid": {
+    "made_s": 28.0,
+    "used_s": 10.2
+   },
+   "bob-liquid-air": {
+    "made_s": 253.3,
+    "used_s": 252.1
+   },
+   "ammonia": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen": {
+    "made_s": 201.7,
+    "used_s": 201.7
+   },
+   "bob-nitric-oxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-nitrogen-dioxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   },
+   "bob-hydrogen-peroxide": {
+    "made_s": 28.0,
+    "used_s": 28.0
+   }
+  },
+  "tick": 8817172,
+  "ups": 964,
+  "brains": 62,
+  "power": {
+   "demand": 1723.2701983999998,
+   "production": 1723.2701984844382
+  },
+  "networks": 1,
+  "crafts_s": {
+   "copper-plate": 794.8566,
+   "bob-brine": 127.0186,
+   "advanced-oil-processing": 22.2179,
+   "bob-brine-electrolysis": 126.9811,
+   "item-bob-sodium-hydroxide-incineration": 39.5386,
+   "void-bob-chlorine": 2.9278,
+   "bob-carbon-dioxide-oil-processing": 5.6,
+   "bob-hydrogen-chloride": 147.0,
+   "light-oil-cracking": 40.7939,
+   "bob-silicon-wafer": 73.7337,
+   "copper-cable": 646.8856,
+   "bob-tinned-copper-cable": 268.6622,
+   "bob-basic-electronic-components": 89.5881,
+   "bob-basic-circuit-board": 95.4355,
+   "cp-electronic-circuit-board": 101.7278,
+   "electronic-circuit": 104.3767,
+   "bob-calcium-chloride": 125.152,
+   "bob-petroleum-gas-sweetening": 68.2244,
+   "void-bob-hydrogen-sulfide": 0.0,
+   "advanced-circuit": 31.8683,
+   "bob-silicon-plate": 46.6048,
+   "sulfur": 3.5,
+   "bob-sulfur-3": 20.4374,
+   "bob-circuit-board": 57.3122,
+   "processing-unit": 8.0529,
+   "bob-tin-plate": 522.4799,
+   "bob-titanium-plate": 15.6553,
+   "bob-silicon-powder": 15.4,
+   "bob-resin-wood": 97.9628,
+   "bob-solder-alloy": 21.6693,
+   "bob-solder": 59.9406,
+   "bob-electronic-components": 122.6873,
+   "bob-advanced-processing-unit": 2.0348,
+   "bob-alumina": 66.0845,
+   "bob-aluminium-plate": 33.0283,
+   "sulfuric-acid": 21.8511,
+   "bob-synthetic-wood": 87.45,
+   "bob-superior-circuit-board": 32.6614,
+   "bob-multi-layer-circuit-board": 19.2,
+   "cp-advanced-circuit-board": 64.8362,
+   "bob-robot-brain-4": 1.0384,
+   "bob-ferric-chloride-solution": 18.2,
+   "bob-sodium-hydroxide-sink": 21.457,
+   "plastic-bar": 104.4712,
+   "bob-wooden-board": 47.6623,
+   "bob-module-case": 1.2,
+   "cp-processing-board": 32.1286,
+   "bob-water-electrolysis": 45.5,
+   "bob-liquid-air": 2.5306,
+   "void-bob-oxygen": 0.0,
+   "ammonia": 1.4,
+   "bob-nitric-oxide": 1.4,
+   "bob-glass": 25.1167,
+   "bob-phenolic-board": 32.2433,
+   "bob-integrated-electronics": 64.2558,
+   "iron-plate": 128.1809,
+   "bob-nitrogen": 10.0853,
+   "steel-plate": 1.25,
+   "bob-nitrogen-dioxide": 1.4,
+   "bob-hydrogen-peroxide": 3.5,
+   "bob-silicon-nitride": 15.0194,
+   "bob-fibreglass-board": 26.1122,
+   "cp-advanced-processing-board": 16.4118,
+   "bob-nitric-acid": 1.4,
+   "void-steam": 42.8889,
+   "carbon": 92.6622,
+   "bob-silver-plate": 57.5,
+   "bob-gold-plate": 73.6542,
+   "void-bob-carbon-dioxide": 114.1,
+   "void-bob-hydrogen": 93.6055,
+   "bob-gilded-copper-cable": 24.6711,
+   "bob-processing-electronics": 14.7343,
+   "bob-limestone": 125.1823,
+   "bob-salt": 128.0,
+   "bob-pure-water": 17.0994
+  },
+  "status": {
+   "copper-plate": {
+    "working": 3816,
+    "full_output": 328,
+    "item_ingredient_shortage": 2
+   },
+   "bob-brine": {
+    "working": 108,
+    "item_ingredient_shortage": 6
+   },
+   "advanced-oil-processing": {
+    "working": 197,
+    "full_output": 13
+   },
+   "bob-brine-electrolysis": {
+    "working": 329,
+    "fluid_ingredient_shortage": 1
+   },
+   "item-bob-sodium-hydroxide-incineration": {
+    "working": 70,
+    "no_ingredients": 56
+   },
+   "void-bob-chlorine": {
+    "no_ingredients": 13,
+    "working": 5
+   },
+   "bob-carbon-dioxide-oil-processing": {
+    "working": 48
+   },
+   "bob-hydrogen-chloride": {
+    "working": 252
+   },
+   "light-oil-cracking": {
+    "working": 147,
+    "fluid_ingredient_shortage": 9
+   },
+   "bob-silicon-wafer": {
+    "working": 633,
+    "full_output": 35,
+    "item_ingredient_shortage": 16
+   },
+   "copper-cable": {
+    "working": 482,
+    "item_ingredient_shortage": 12,
+    "full_output": 34
+   },
+   "bob-tinned-copper-cable": {
+    "working": 206,
+    "full_output": 9,
+    "item_ingredient_shortage": 1
+   },
+   "bob-basic-electronic-components": {
+    "working": 532,
+    "full_output": 43,
+    "item_ingredient_shortage": 1
+   },
+   "bob-basic-circuit-board": {
+    "working": 148,
+    "full_output": 20
+   },
+   "cp-electronic-circuit-board": {
+    "working": 163,
+    "item_ingredient_shortage": 4,
+    "full_output": 1
+   },
+   "electronic-circuit": {
+    "working": 82,
+    "full_output": 1,
+    "item_ingredient_shortage": 1
+   },
+   "bob-calcium-chloride": {
+    "working": 220,
+    "fluid_ingredient_shortage": 2
+   },
+   "bob-petroleum-gas-sweetening": {
+    "working": 121,
+    "full_output": 11
+   },
+   "void-bob-hydrogen-sulfide": {
+    "no_ingredients": 18
+   },
+   "advanced-circuit": {
+    "working": 287,
+    "full_output": 19
+   },
+   "bob-silicon-plate": {
+    "working": 259,
+    "item_ingredient_shortage": 5
+   },
+   "sulfur": {
+    "working": 6
+   },
+   "bob-sulfur-3": {
+    "working": 38,
+    "fluid_ingredient_shortage": 2,
+    "full_output": 2
+   },
+   "bob-circuit-board": {
+    "working": 423,
+    "fluid_ingredient_shortage": 64,
+    "full_output": 11,
+    "item_ingredient_shortage": 6
+   },
+   "processing-unit": {
+    "working": 118,
+    "item_ingredient_shortage": 8
+   },
+   "bob-tin-plate": {
+    "working": 2507,
+    "full_output": 213,
+    "item_ingredient_shortage": 4
+   },
+   "bob-titanium-plate": {
+    "working": 82,
+    "item_ingredient_shortage": 14
+   },
+   "bob-silicon-powder": {
+    "working": 132
+   },
+   "bob-resin-wood": {
+    "working": 168,
+    "item_ingredient_shortage": 6
+   },
+   "bob-solder-alloy": {
+    "working": 229,
+    "full_output": 20,
+    "item_ingredient_shortage": 3
+   },
+   "bob-solder": {
+    "working": 177,
+    "full_output": 22,
+    "item_ingredient_shortage": 5
+   },
+   "bob-electronic-components": {
+    "working": 640,
+    "full_output": 43,
+    "item_ingredient_shortage": 1
+   },
+   "bob-advanced-processing-unit": {
+    "working": 47,
+    "item_ingredient_shortage": 1
+   },
+   "bob-alumina": {
+    "working": 197,
+    "item_ingredient_shortage": 1,
+    "full_output": 6
+   },
+   "bob-aluminium-plate": {
+    "working": 182,
+    "item_ingredient_shortage": 3,
+    "full_output": 1
+   },
+   "sulfuric-acid": {
+    "working": 37,
+    "item_ingredient_shortage": 5
+   },
+   "bob-synthetic-wood": {
+    "working": 148,
+    "full_output": 14
+   },
+   "bob-superior-circuit-board": {
+    "working": 246,
+    "item_ingredient_shortage": 6
+   },
+   "bob-multi-layer-circuit-board": {
+    "working": 144
+   },
+   "cp-advanced-circuit-board": {
+    "working": 486,
+    "item_ingredient_shortage": 18
+   },
+   "bob-robot-brain-4": {
+    "working": 31,
+    "item_ingredient_shortage": 5
+   },
+   "bob-ferric-chloride-solution": {
+    "working": 78
+   },
+   "bob-sodium-hydroxide-sink": {
+    "working": 5,
+    "fluid_ingredient_shortage": 7
+   },
+   "plastic-bar": {
+    "working": 178,
+    "full_output": 26
+   },
+   "bob-wooden-board": {
+    "full_output": 3,
+    "working": 38,
+    "item_ingredient_shortage": 1
+   },
+   "bob-module-case": {
+    "working": 18
+   },
+   "cp-processing-board": {
+    "working": 243,
+    "item_ingredient_shortage": 9
+   },
+   "bob-water-electrolysis": {
+    "working": 156
+   },
+   "bob-liquid-air": {
+    "full_output": 3,
+    "working": 3
+   },
+   "void-bob-oxygen": {
+    "no_ingredients": 18
+   },
+   "ammonia": {
+    "full_output": 6
+   },
+   "bob-nitric-oxide": {
+    "full_output": 6
+   },
+   "bob-glass": {
+    "working": 121,
+    "full_output": 5
+   },
+   "bob-phenolic-board": {
+    "working": 22,
+    "item_ingredient_shortage": 7,
+    "full_output": 7
+   },
+   "bob-integrated-electronics": {
+    "working": 484,
+    "full_output": 24,
+    "item_ingredient_shortage": 26
+   },
+   "iron-plate": {
+    "working": 616,
+    "full_output": 31,
+    "item_ingredient_shortage": 1
+   },
+   "bob-nitrogen": {
+    "working": 18
+   },
+   "steel-plate": {
+    "working": 6
+   },
+   "bob-nitrogen-dioxide": {
+    "working": 6
+   },
+   "bob-hydrogen-peroxide": {
+    "working": 6
+   },
+   "bob-silicon-nitride": {
+    "working": 170,
+    "item_ingredient_shortage": 4
+   },
+   "bob-fibreglass-board": {
+    "working": 20,
+    "full_output": 3,
+    "item_ingredient_shortage": 1
+   },
+   "cp-advanced-processing-board": {
+    "working": 117,
+    "item_ingredient_shortage": 27
+   },
+   "bob-nitric-acid": {
+    "working": 6
+   },
+   "void-steam": {
+    "working": 52,
+    "no_ingredients": 98
+   },
+   "carbon": {
+    "working": 278,
+    "full_output": 14,
+    "item_ingredient_shortage": 2
+   },
+   "bob-silver-plate": {
+    "working": 276
+   },
+   "bob-gold-plate": {
+    "working": 354,
+    "full_output": 54
+   },
+   "void-bob-carbon-dioxide": {
+    "working": 130,
+    "no_ingredients": 14
+   },
+   "void-bob-hydrogen": {
+    "working": 99,
+    "no_ingredients": 21
+   },
+   "bob-gilded-copper-cable": {
+    "working": 16,
+    "full_output": 6,
+    "item_ingredient_shortage": 2
+   },
+   "bob-processing-electronics": {
+    "working": 154,
+    "item_ingredient_shortage": 8
+   },
+   "bob-limestone": {
+    "working": 425,
+    "item_ingredient_shortage": 1,
+    "full_output": 18
+   },
+   "bob-salt": {
+    "working": 96
+   },
+   "bob-pure-water": {
+    "working": 60
+   }
+  },
+  "drill_status": {
+   "working": 256,
+   "waiting_for_space_in_destination": 344
+  },
+  "crude_low_before_topup": 293290,
+  "crude_spot_resets": 30,
+  "crude_reset_calls": 6,
+  "crude_s": 2780.3,
+  "ore_per_drill": {
+   "creative-mod_infinite-copper-ore": {
+    "n": 30,
+    "total": 794.9,
+    "mean": 26.5,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "n": 6,
+    "total": 118.58,
+    "mean": 19.76,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "n": 2,
+    "total": 31.25,
+    "mean": 15.62,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "n": 4,
+    "total": 66.12,
+    "mean": 16.53,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "n": 20,
+    "total": 523.33,
+    "mean": 26.17,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-iron-ore": {
+    "n": 6,
+    "total": 143.72,
+    "mean": 23.95,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "n": 2,
+    "total": 57.22,
+    "mean": 28.61,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "n": 4,
+    "total": 73.25,
+    "mean": 18.31,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-stone": {
+    "n": 6,
+    "total": 125.0,
+    "mean": 20.83,
+    "min": "-",
+    "max": "-"
+   },
+   "creative-mod_infinite-coal": {
+    "n": 20,
+    "total": 525.23,
+    "mean": 26.26,
+    "min": "-",
+    "max": "-"
+   }
+  },
+  "ore_status": {
+   "creative-mod_infinite-copper-ore": {
+    "working": 88,
+    "waiting_for_space_in_destination": 92
+   },
+   "creative-mod_infinite-bob-quartz": {
+    "waiting_for_space_in_destination": 31,
+    "working": 5
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "working": 9,
+    "waiting_for_space_in_destination": 3
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "working": 14,
+    "waiting_for_space_in_destination": 10
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "working": 40,
+    "waiting_for_space_in_destination": 80
+   },
+   "creative-mod_infinite-iron-ore": {
+    "working": 16,
+    "waiting_for_space_in_destination": 20
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "working": 2,
+    "waiting_for_space_in_destination": 10
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "waiting_for_space_in_destination": 18,
+    "working": 6
+   },
+   "creative-mod_infinite-stone": {
+    "waiting_for_space_in_destination": 22,
+    "working": 14
+   },
+   "creative-mod_infinite-coal": {
+    "waiting_for_space_in_destination": 58,
+    "working": 62
+   }
+  },
+  "type_status": {
+   "bob-electric-chemical-mixing-furnace-2": {
+    "working": 8666,
+    "full_output": 671,
+    "item_ingredient_shortage": 17
+   },
+   "bob-chemical-plant-4": {
+    "working": 1799,
+    "item_ingredient_shortage": 12,
+    "fluid_ingredient_shortage": 20,
+    "full_output": 83
+   },
+   "bob-oil-refinery-4": {
+    "working": 245,
+    "full_output": 13
+   },
+   "bob-electrolyser-5": {
+    "working": 1008,
+    "fluid_ingredient_shortage": 1,
+    "item_ingredient_shortage": 22,
+    "full_output": 1
+   },
+   "electric-incinerator": {
+    "working": 70,
+    "no_ingredients": 56
+   },
+   "bob-void-pump": {
+    "no_ingredients": 182,
+    "working": 286
+   },
+   "bob-assembling-machine-6": {
+    "working": 933,
+    "full_output": 35,
+    "item_ingredient_shortage": 22
+   },
+   "bob-electronics-machine-3": {
+    "working": 5324,
+    "full_output": 246,
+    "item_ingredient_shortage": 150,
+    "fluid_ingredient_shortage": 64
+   },
+   "bob-air-pump-4": {
+    "full_output": 3,
+    "working": 3
+   },
+   "bob-distillery-5": {
+    "working": 60
+   }
+  },
+  "coal_belts": {
+   "trunk": 82399,
+   "p1": 4604,
+   "p2": 2740,
+   "p3": 1382
+  },
+  "ore_belts": {
+   "creative-mod_infinite-bob-quartz": {
+    "tiles": 15,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-coal": {
+    "tiles": 50,
+    "lane1_per_tile": 2.96,
+    "lane2_per_tile": 2.88
+   },
+   "creative-mod_infinite-copper-ore": {
+    "tiles": 95,
+    "lane1_per_tile": 2.98,
+    "lane2_per_tile": 2.88
+   },
+   "creative-mod_infinite-bob-tin-ore": {
+    "tiles": 54,
+    "lane1_per_tile": 3.04,
+    "lane2_per_tile": 2.98
+   },
+   "creative-mod_infinite-iron-ore": {
+    "tiles": 15,
+    "lane1_per_tile": 2.8,
+    "lane2_per_tile": 2.8
+   },
+   "creative-mod_infinite-stone": {
+    "tiles": 15,
+    "lane1_per_tile": 2.93,
+    "lane2_per_tile": 2.87
+   },
+   "creative-mod_infinite-bob-gold-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-silver-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-bauxite-ore": {
+    "tiles": 10,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 3.0
+   },
+   "creative-mod_infinite-bob-rutile-ore": {
+    "tiles": 5,
+    "lane1_per_tile": 3.0,
+    "lane2_per_tile": 0.8
+   }
+  },
+  "unpowered": [],
+  "pumpjacks": {
+   "1": 2,
+   "38": 3
+  },
+  "extras": [
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   },
+   {
+    "547": 0,
+    "549": 0,
+    "551": 0
+   }
+  ],
+  "iron_furnaces": {
+   "343.5,45.5": {
+    "working": 6
+   },
+   "343.5,48.5": {
+    "working": 6
+   },
+   "343.5,51.5": {
+    "working": 6
+   },
+   "343.5,54.5": {
+    "working": 6
+   },
+   "343.5,57.5": {
+    "working": 6
+   },
+   "343.5,60.5": {
+    "working": 6
+   },
+   "343.5,63.5": {
+    "working": 6
+   },
+   "349.5,45.5": {
+    "working": 6
+   },
+   "349.5,48.5": {
+    "working": 6
+   },
+   "349.5,51.5": {
+    "working": 6
+   },
+   "349.5,54.5": {
+    "working": 6
+   },
+   "349.5,57.5": {
+    "working": 6
+   },
+   "349.5,60.5": {
+    "working": 6
+   },
+   "349.5,63.5": {
+    "working": 6
+   },
+   "343.5,66.5": {
+    "working": 6
+   },
+   "343.5,69.5": {
+    "working": 6
+   },
+   "343.5,72.5": {
+    "working": 6
+   },
+   "343.5,75.5": {
+    "working": 6
+   },
+   "343.5,78.5": {
+    "working": 6
+   },
+   "343.5,81.5": {
+    "working": 6
+   },
+   "343.5,84.5": {
+    "working": 6
+   },
+   "343.5,87.5": {
+    "working": 6
+   },
+   "343.5,90.5": {
+    "working": 6
+   },
+   "343.5,93.5": {
+    "working": 6
+   },
+   "343.5,96.5": {
+    "working": 6
+   },
+   "349.5,66.5": {
+    "working": 6
+   },
+   "349.5,69.5": {
+    "working": 6
+   },
+   "349.5,72.5": {
+    "working": 6
+   },
+   "349.5,75.5": {
+    "working": 6
+   },
+   "349.5,78.5": {
+    "working": 6
+   },
+   "349.5,81.5": {
+    "working": 6
+   },
+   "349.5,84.5": {
+    "working": 6
+   },
+   "349.5,87.5": {
+    "working": 6
+   },
+   "349.5,90.5": {
+    "working": 6
+   },
+   "349.5,93.5": {
+    "working": 6
+   },
+   "349.5,96.5": {
+    "working": 6
+   },
+   "356.5,45.5": {
+    "working": 6
+   },
+   "356.5,48.5": {
+    "working": 6
+   },
+   "356.5,51.5": {
+    "working": 6
+   },
+   "356.5,54.5": {
+    "working": 6
+   },
+   "356.5,57.5": {
+    "working": 6
+   },
+   "356.5,60.5": {
+    "working": 6
+   },
+   "356.5,63.5": {
+    "working": 6
+   },
+   "362.5,45.5": {
+    "working": 6
+   },
+   "362.5,48.5": {
+    "working": 6
+   },
+   "362.5,51.5": {
+    "working": 6
+   },
+   "362.5,54.5": {
+    "working": 6
+   },
+   "362.5,57.5": {
+    "working": 6
+   },
+   "362.5,60.5": {
+    "working": 6
+   },
+   "362.5,63.5": {
+    "working": 6
+   },
+   "369.5,45.5": {
+    "working": 6
+   },
+   "369.5,48.5": {
+    "working": 6
+   },
+   "369.5,51.5": {
+    "working": 6
+   },
+   "369.5,54.5": {
+    "working": 6
+   },
+   "369.5,57.5": {
+    "working": 6
+   },
+   "369.5,60.5": {
+    "working": 6
+   },
+   "369.5,63.5": {
+    "working": 6
+   },
+   "375.5,45.5": {
+    "working": 6
+   },
+   "375.5,48.5": {
+    "working": 6
+   },
+   "375.5,51.5": {
+    "working": 6
+   },
+   "375.5,54.5": {
+    "working": 6
+   },
+   "375.5,57.5": {
+    "working": 6
+   },
+   "375.5,60.5": {
+    "working": 6
+   },
+   "375.5,63.5": {
+    "working": 6
+   },
+   "356.5,66.5": {
+    "working": 6
+   },
+   "356.5,69.5": {
+    "working": 6
+   },
+   "356.5,72.5": {
+    "working": 6
+   },
+   "356.5,75.5": {
+    "working": 6
+   },
+   "356.5,78.5": {
+    "working": 6
+   },
+   "356.5,81.5": {
+    "working": 6
+   },
+   "356.5,84.5": {
+    "working": 6
+   },
+   "356.5,87.5": {
+    "working": 6
+   },
+   "356.5,90.5": {
+    "working": 6
+   },
+   "356.5,93.5": {
+    "working": 6
+   },
+   "356.5,96.5": {
+    "working": 6
+   },
+   "362.5,66.5": {
+    "working": 6
+   },
+   "362.5,69.5": {
+    "working": 6
+   },
+   "362.5,72.5": {
+    "working": 6
+   },
+   "362.5,75.5": {
+    "working": 6
+   },
+   "362.5,78.5": {
+    "working": 6
+   },
+   "362.5,81.5": {
+    "working": 6
+   },
+   "362.5,84.5": {
+    "working": 6
+   },
+   "362.5,87.5": {
+    "working": 6
+   },
+   "362.5,90.5": {
+    "working": 6
+   },
+   "362.5,93.5": {
+    "working": 6
+   },
+   "362.5,96.5": {
+    "working": 6
+   },
+   "369.5,66.5": {
+    "working": 6
+   },
+   "369.5,69.5": {
+    "working": 6
+   },
+   "369.5,72.5": {
+    "working": 6
+   },
+   "369.5,75.5": {
+    "working": 6
+   },
+   "369.5,78.5": {
+    "working": 6
+   },
+   "369.5,81.5": {
+    "working": 6
+   },
+   "369.5,84.5": {
+    "working": 6
+   },
+   "369.5,87.5": {
+    "working": 6
+   },
+   "369.5,90.5": {
+    "full_output": 5,
+    "working": 1
+   },
+   "369.5,93.5": {
+    "full_output": 6
+   },
+   "369.5,96.5": {
+    "full_output": 6
+   },
+   "375.5,66.5": {
+    "working": 6
+   },
+   "375.5,69.5": {
+    "working": 6
+   },
+   "375.5,72.5": {
+    "working": 6
+   },
+   "375.5,75.5": {
+    "working": 6
+   },
+   "375.5,78.5": {
+    "working": 6
+   },
+   "375.5,81.5": {
+    "working": 6
+   },
+   "375.5,84.5": {
+    "working": 6
+   },
+   "375.5,87.5": {
+    "full_output": 3,
+    "working": 3
+   },
+   "375.5,90.5": {
+    "working": 6
+   },
+   "375.5,93.5": {
+    "full_output": 6
+   },
+   "375.5,96.5": {
+    "full_output": 5,
+    "item_ingredient_shortage": 1
+   }
+  },
+  "plants": {
+   "1": {
+    "n": 168,
+    "coal": 1800,
+    "lo": 7,
+    "st": {
+     "1": 168
+    }
+   },
+   "2": {
+    "n": 90,
+    "coal": 964,
+    "lo": 7,
+    "st": {
+     "1": 90
+    }
+   },
+   "3": {
+    "n": 12,
+    "coal": 128,
+    "lo": 7,
+    "st": {
+     "1": 12
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,33 @@
+entities in world 53652
+warm 1 61
+window 1
+window 2
+window 3
+window 4
+window 5
+window 6
+window 7
+window 8
+window 9
+window 10
+window 11
+window 12
+window 13
+window 14
+window 15
+window 16
+window 17
+window 18
+window 19
+window 20
+window 21
+window 22
+window 23
+window 24
+window 25
+window 26
+window 27
+window 28
+window 29
+window 30
+done

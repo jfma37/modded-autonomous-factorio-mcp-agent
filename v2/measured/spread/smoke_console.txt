@@ -1,0 +1,14 @@
+machines 1306 belt ends found 545 of 545
+plant start: {'boilers': 90, 'coal': 1800, 'tick': 8058568}
+min 1 MW demand 232.1 coal_min 7 brains 0 ups 1512.9 {'working': 3162, 'item_ingredient_shortage': 4475, 'full_output': 199}
+min 2 MW demand 359.1 coal_min 7 brains 0 ups 1489.4 {'working': 4921, 'full_output': 842, 'item_ingredient_shortage': 2073}
+min 3 MW demand 414.6 coal_min 7 brains 1 ups 1369.7 {'working': 5712, 'full_output': 928, 'item_ingredient_shortage': 1196}
+min 4 MW demand 415.4 coal_min 7 brains 14 ups 1372.9 {'working': 5796, 'full_output': 1076, 'item_ingredient_shortage': 964}
+min 5 MW demand 451.4 coal_min 7 brains 26 ups 1372.2 {'working': 6302, 'full_output': 750, 'item_ingredient_shortage': 784}
+minute 5: fluid inputs 443 dry 0 loaders 70 empty 0
+min 6 MW demand 464.1 coal_min 7 brains 34 ups 1262.8 {'working': 6482, 'full_output': 719, 'item_ingredient_shortage': 635}
+min 7 MW demand 467.8 coal_min 7 brains 31 ups 1257.3 {'working': 6547, 'full_output': 776, 'item_ingredient_shortage': 513}
+min 8 MW demand 463.8 coal_min 7 brains 37 ups 1300.3 {'working': 6514, 'full_output': 834, 'item_ingredient_shortage': 488}
+min 9 MW demand 466.3 coal_min 7 brains 43 ups 1231.8 {'working': 6559, 'full_output': 825, 'item_ingredient_shortage': 452}
+min 10 MW demand 472.9 coal_min 7 brains 43 ups 1200.1 {'working': 6627, 'full_output': 826, 'item_ingredient_shortage': 383}
+{'one electric network': True, 'no machine in no_power': True, 'power below 805 MW': True, 'every fluid network filled after 5 min': True, 'no machine in other status': True, 'first robot brains delivered': True} first brain {'window': 3, 'seconds_after_start_at_most': 180.0}

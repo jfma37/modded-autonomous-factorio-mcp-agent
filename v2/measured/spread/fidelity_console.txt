@@ -1,0 +1,3 @@
+{"entities_design": 52276, "entities_world": 52276, "count_differences": {}, "checked": {"position": 52276, "direction": 52276, "recipe": 1306, "inserter pickup_position": 598, "inserter drop_position": 598, "underground belt type": 2314, "infinity pipe fluid": 33, "loader type": 72, "loader filters": 70}, "electric": {"poles": 499, "networks": {"9763": 499}, "wires": 503}, "design_wires": 503}
+{'infinity pipe temperature (expected, see import_fix.json)': 2} extra 0
+infinity pipe temperature (expected, see import_fix.json) [{'name': 'infinity-pipe', 'x': -63.5, 'y': 171.5, 'want': None, 'got': 15}, {'name': 'infinity-pipe', 'x': -15.5, 'y': 171.5, 'want': None, 'got': 15}]

@@ -1,0 +1,18 @@
+warm 1 48 MW 492.9 ups 1336.0
+warm 2 54 MW 510.0 ups 1342.0
+warm 3 60 MW 519.8 ups 1333.1
+window 1 brains 60 MW 521.0 coal_min 7 ups 1352.2
+window 10 brains 59 MW 529.9 coal_min 7 ups 1341.1
+window 20 brains 61 MW 530.6 coal_min 7 ups 1349.4
+window 30 brains 60 MW 526.6 coal_min 7 ups 1337.6
+window 40 brains 59 MW 524.8 coal_min 7 ups 1312.9
+window 50 brains 60 MW 525.1 coal_min 7 ups 1345.3
+window 60 brains 58 MW 525.1 coal_min 7 ups 1337.7
+window 70 brains 58 MW 522.1 coal_min 7 ups 1345.4
+window 80 brains 58 MW 520.6 coal_min 7 ups 1337.9
+window 90 brains 57 MW 521.2 coal_min 7 ups 1351.1
+window 100 brains 58 MW 520.8 coal_min 7 ups 1329.4
+window 110 brains 57 MW 520.9 coal_min 7 ups 1359.1
+window 120 brains 58 MW 520.0 coal_min 7 ups 1346.3
+{"gates": {"robot brain mean >= 0.995 /s": false, "no block of 10 windows below 0.98 /s": false, "every recipe at or above need (0.5% tolerance)": false, "no machine in no_power": true, "power below 805 MW": true}, "robot_brain_per_s": {"mean": 0.9868, "min_window": 0.9333, "max_window": 1.05, "min_10_window_block": 0.965, "total": 7105}, "power_MW": {"mean": 523.9, "min": 514.0, "max": 532.0, "coal_min_in_boiler": 7}, "ups": {"mean": 1339, "min_window": 1306.5, "wall_seconds_total": 343}}
+short: [('bob-advanced-processing-unit', 0.9869), ('bob-basic-circuit-board', 0.9893), ('bob-basic-electronic-components', 0.994), ('bob-gilded-copper-cable', 0.9845), ('bob-integrated-electronics', 0.9933), ('bob-processing-electronics', 0.9845), ('bob-robot-brain-4', 0.9868), ('bob-silicon-wafer', 0.994), ('bob-solder', 0.9927), ('bob-solder-alloy', 0.9927), ('bob-wooden-board', 0.9901), ('copper-cable', 0.9943), ('cp-advanced-processing-board', 0.9847), ('cp-electronic-circuit-board', 0.9897)] idle {'samples': 940320, 'not_working': 0.0594, 'why': {'full_output': 0.0441, 'item_ingredient_shortage': 0.0153}} low machines 182 hungry dist outputs 22
