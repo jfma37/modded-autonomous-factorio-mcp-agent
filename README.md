@@ -18,6 +18,17 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 
 ---
 
+<!-- gallery:start -->
+## Project steps in pictures
+
+Swipe the strip sideways (the table scrolls on narrow screens) and click a picture to open it with a short explanation of the project step at that time. A real slider with a pop-up viewer is in [v2/gallery/index.html](v2/gallery/index.html) (open it locally or through GitHub Pages). All 32 original pictures are in [v2/gallery/originals](v2/gallery/originals).
+
+<table><tr><td align="center" valign="top"><a href="v2/gallery/steps/M01.md"><img src="v2/gallery/thumbs/M01.png" width="160" alt="M01"></a><br><sub><b>M01</b> 2026-12-09<br>Tidy lanes in the first test world</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M02.md"><img src="v2/gallery/thumbs/M02.png" width="160" alt="M02"></a><br><sub><b>M02</b> 2026-12-12<br>Floorplan v2</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M03.md"><img src="v2/gallery/thumbs/M03.png" width="160" alt="M03"></a><br><sub><b>M03</b> 2026-12-12<br>Floorplan v3</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M04.md"><img src="v2/gallery/thumbs/M04.png" width="160" alt="M04"></a><br><sub><b>M04</b> 2026-12-12<br>First full factory</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M05.md"><img src="v2/gallery/thumbs/M05.png" width="160" alt="M05"></a><br><sub><b>M05</b> 2026-12-13<br>Boundary-fed factory</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M06.md"><img src="v2/gallery/thumbs/M06.png" width="160" alt="M06"></a><br><sub><b>M06</b> 2026-12-13<br>Run 5: 1.000/s</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M07.md"><img src="v2/gallery/thumbs/M07.png" width="160" alt="M07"></a><br><sub><b>M07</b> 2026-12-13<br>Stage 2 on the run 5 factory</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M08.md"><img src="v2/gallery/thumbs/M08.png" width="160" alt="M08"></a><br><sub><b>M08</b> 2026-12-17<br>Factory with balancers</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M09.md"><img src="v2/gallery/thumbs/M09.png" width="160" alt="M09"></a><br><sub><b>M09</b> 2026-12-17<br>Stage 2 with balancers</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M10.md"><img src="v2/gallery/thumbs/M10.png" width="160" alt="M10"></a><br><sub><b>M10</b> 2026-12-17<br>Stage 2 after solder lane fix</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M11.md"><img src="v2/gallery/thumbs/M11.png" width="160" alt="M11"></a><br><sub><b>M11</b> 2026-12-18<br>Main factory picture</sub></td><td align="center" valign="top"><a href="v2/gallery/steps/M12.md"><img src="v2/gallery/thumbs/M12.png" width="160" alt="M12"></a><br><sub><b>M12</b> 2026-12-18<br>Main stage 2</sub></td></tr></table>
+
+<!-- gallery:end -->
+
+---
+
 ## 1. Project overview
 
 ### 1.1 Summary
