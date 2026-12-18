@@ -17,7 +17,7 @@ BELTS = ('bob-ultimate-transport-belt', 'bob-ultimate-underground-belt'); PIPES 
 # measured results, copied from the run files named in the last column (see README for what each run covers)
 MEASURED = {
     'factory': dict(run='balancers run 2 (current layout)', mean_per_s=0.9961, lowest_10_block=0.9867, power_mw_mean=523.1, idle='6.1%', source='v2/measured/balancers/run2/run.md'),
-    'whole_network': dict(run='stage 2 overflow run (current layout, cold start)', mean_per_s=0.9636, lowest_10_block=0.810, power_mw_mean=1693.0, idle='n/a', source='v2/measured/stage2/overflow/run.md'),
+    'whole_network': dict(run='stage 2 ferric run (current layout, cold start)', mean_per_s=0.9900, lowest_10_block=0.930, power_mw_mean=1736.0, idle='n/a', source='v2/measured/stage2/ferric/run.md'),
 }
 
 
@@ -67,7 +67,7 @@ def main():
             ('Inserters', f"{f['inserters']:,}", f"{g['inserters']:,}"), ('Poles and substations', f"{f['poles']:,}", f"{g['poles']:,}"), ('Mining drills / pumpjacks / offshore pumps', '-', f"{g['drills']} / {g['pumpjacks']} / {g['offshore_pumps']}")]
     L += [f'| {a_} | {b_} | {c_} |' for a_, b_, c_ in rows]
     L += ['', 'Notes:', '', '- Factory entities and counts include the boundary sources and the 810 MW steam plant that feed it in the factory-only test; the footprint is the factory box without that plant (339 x 398).',
-          '- Whole-network throughput is the 2 h run of the current build (sodium hydroxide overflow, cold start). The mean includes the climb to full rate: sustained 0.98 /s from minute 46, windows 31 to 120 about 0.99 to 1.007 /s, last 30 windows 0.994 /s. The best whole-run result is still run 7 on the first layout: 1.0047 /s (lowest 10-block 0.948, 1,736 MW).',
+          '- Whole-network throughput is the 2 h run of the current build (sodium hydroxide overflow, 13 ferric chloride machines, cold start). The mean includes the climb to full rate: 0.89 /s in minutes 11 to 20, 0.95 /s to minute 40, steady 0.998 to 1.010 /s from about minute 60 (overflow-only run: 0.9636 mean, lowest 10-block 0.810). The best whole-run result is still run 7 on the first layout: 1.0047 /s (lowest 10-block 0.948, 1,736 MW).',
           '- Crude oil was topped up by script in every stage 2 run (see the main README, section 4.7).', '', 'Machines by type:', '', '| Machine | Factory | Whole network |', '|---|---|---|']
     for m in sorted(set(f['machines']) | set(g['machines'])): L.append(f"| {m} | {f['machines'].get(m, 0):,} | {g['machines'].get(m, 0):,} |")
     open(os.path.join(HERE, 'KPI.md'), 'w').write('\n'.join(L) + '\n')

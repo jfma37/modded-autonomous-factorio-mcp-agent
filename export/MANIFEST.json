@@ -55,45 +55,45 @@
  "whole_network": {
   "files": {
    "v2/stage2/final_s2.json": {
-    "md5": "72b16509702bad137d3b261012782c07",
-    "bytes": 15169259
+    "md5": "34d4dad2db5ca98e54ed1c06f45f0d8f",
+    "bytes": 15161075
    },
    "v2/stage2/final_s2.txt": {
-    "md5": "b4524f1a645a734fb3d26e017cc96a42",
-    "bytes": 1096501
+    "md5": "f54d9cfaf1433dd8b671649079d92a56",
+    "bytes": 1096149
    },
    "v2/stage2/final_s2_kpi.md": {
-    "md5": "9b78c374e296f52a7f48cf8b0ebdb110",
+    "md5": "dc0e5bb40bf15d2625ae5ead2f0a7a29",
     "bytes": 3734
    },
    "v2/stage2/final_s2_kpi.json": {
-    "md5": "81d8165c0d5361c3cfcd15be6dbebae0",
-    "bytes": 2004
+    "md5": "b6df68847c9b04a7cdb56524d7b6e905",
+    "bytes": 1994
    },
    "v2/stage2/final_s2.png": {
-    "md5": "adb5e09e74cfa7282864cd5ddf8eda6e",
-    "bytes": 402568
+    "md5": "df9212651c3f866d0d1d667bbd425340",
+    "bytes": 402244
    }
   },
   "stats": {
-   "entities": 134672,
+   "entities": 134589,
    "machines": {
     "electronics machine 3": 964,
     "assembling machine 6": 165,
     "mixing furnace 2": 1559,
-    "chemical plant 4": 316,
+    "chemical plant 4": 319,
     "electrolyser 5": 172,
     "oil refinery 4": 43,
     "distillery 5": 10,
     "air pump 4": 1,
     "void pump": 78
    },
-   "machines_total": 3308,
-   "belt_tiles": 91160,
+   "machines_total": 3311,
+   "belt_tiles": 91114,
    "splitters": 587,
-   "pipe_pieces": 29155,
-   "inserters": 8197,
-   "poles": 1422,
+   "pipe_pieces": 29120,
+   "inserters": 8200,
+   "poles": 1416,
    "drills": 100,
    "pumpjacks": 5,
    "offshore_pumps": 21,
@@ -102,12 +102,12 @@
    "tiles": 452892
   },
   "measured": {
-   "run": "stage 2 overflow run (current layout, cold start)",
-   "mean_per_s": 0.9636,
-   "lowest_10_block": 0.81,
-   "power_mw_mean": 1693.0,
+   "run": "stage 2 ferric run (current layout, cold start)",
+   "mean_per_s": 0.99,
+   "lowest_10_block": 0.93,
+   "power_mw_mean": 1736.0,
    "idle": "n/a",
-   "source": "v2/measured/stage2/overflow/run.md"
+   "source": "v2/measured/stage2/ferric/run.md"
   }
  }
 }
