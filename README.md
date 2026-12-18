@@ -648,8 +648,6 @@ These are stated so the results are not read as more than they are:
    | 7 | Circuits and processing units |
    | 8 | Robot brain |
 
-![final1](final.png)
-
 7. **Game test of every slice.** Every slice ran inside test harnesses (infinite sources and sinks). All 33 recipes reached their need in ten 60 s windows, the robot brain ran at 1.00 /s, and 16,352 entities were imported with no difference. [Results](v2/measured/slices/results.md)
 8. **Hand-overs.**
    - 32 splitter distributors, checked by max-flow and then by simulation.
@@ -710,8 +708,6 @@ These are stated so the results are not read as more than they are:
     - One or two repeats of the final factory run to get a mean and a spread (optional).
     - Layout: bus-style channels or distributors in placed order to cut crossings; apply the trim pass to the final export.
     - Optional: a Power BI report on the exported data.
-
-![final2](final_s2.png)
 
 ---
 
