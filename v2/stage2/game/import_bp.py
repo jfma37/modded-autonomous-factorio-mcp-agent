@@ -51,12 +51,12 @@ rec["import"] = {"ghosts": b["ghosts"], "revived": revived, "failed": failed, "s
 
 # recipes that Bob's mods leave locked (sulfur, sulfuric-acid): enable every recipe the design uses
 rec["recipes_enabled"] = luaj(r, """local f=game.forces.player local o={} for _,n in pairs({%s}) do local rc=f.recipes[n] if rc and not rc.enabled then rc.enabled=true o[#o+1]=n end end
-rcon.print(helpers.table_to_json(o))""" % ",".join("'%s'" % n for n in sorted({e["recipe"] for e in E if "recipe" in e})))
+rcon.print(helpers.table_to_json(o))""" % ",".join("'%s'" % n for n in sorted({e["recipe"] for e in E if "recipe" in e} | ({"item-bob-sodium-hydroxide-incineration"} if any(e["name"] == "electric-incinerator" for e in E) else set()))))
 print("recipes enabled:", rec["recipes_enabled"])
 
-# modules: 8 in every drill, 5 in every pumpjack
+# modules: 8 in every drill, 5 in every pumpjack, 1 in every electric incinerator (sodium hydroxide overflow, 2026-12-18)
 rec["modules"] = luaj(r, """local s=game.surfaces.nauvis local o={}
-for name,k in pairs({['bob-mining-drill-4']=8,['bob-pumpjack-3']=5}) do local n,full=0,0
+for name,k in pairs({['bob-mining-drill-4']=8,['bob-pumpjack-3']=5,['electric-incinerator']=1}) do local n,full=0,0
  for _,e in pairs(s.find_entities_filtered{name=name}) do n=n+1 local inv=e.get_module_inventory() inv.clear() inv.insert{name='ee-super-speed-module',count=k}
   if inv.get_item_count('ee-super-speed-module')==k then full=full+1 end end o[name]={entities=n,full=full,per=k} end
 rcon.print(helpers.table_to_json(o))""")

@@ -14,6 +14,9 @@ class Meter:
         self.r = r
         self.setup = load("final_s2_setup.json")
         self.design = collections.Counter(e["recipe"] for e in blueprint()["entities"] if "recipe" in e)
+        INC = "item-bob-sodium-hydroxide-incineration"           # electric incinerators (sodium hydroxide overflow, 2026-12-18): crafts/s = NaOH burned /s
+        ninc = sum(1 for e in blueprint()["entities"] if e["name"] == "electric-incinerator")
+        if ninc: self.design[INC] = ninc
         n = int(lua(r, """local s=game.surfaces.nauvis storage.tm=s.find_entities_filtered{type={"assembling-machine","furnace"}}
 storage.td=s.find_entities_filtered{name='bob-mining-drill-4'} storage.tj=s.find_entities_filtered{name='bob-pumpjack-3'}
 storage.tb=s.find_entities_filtered{name='bob-boiler-5'} rcon.print(#storage.tm)"""))
@@ -26,7 +29,7 @@ o[#o+1]={n=e.name,rec=rc and rc.name,x=e.position.x,y=e.position.y} end rcon.pri
         unset = {}
         for i, m in enumerate(self.machines):
             if not m.get("rec"):
-                m["rec"] = unset[i + 1] = want.get((m["n"], m["x"], m["y"]))
+                m["rec"] = unset[i + 1] = INC if m["n"] == "electric-incinerator" else want.get((m["n"], m["x"], m["y"]))
         assert collections.Counter(m["rec"] for m in self.machines) == self.design, "recipes in the world differ from the design"
         lua(r, "storage.tr={}")
         items = list(unset.items())
