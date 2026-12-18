@@ -1,0 +1,114 @@
+diff --git a/v2/gen/gen_cable_slice.py b/v2/gen/gen_cable_slice.py
+index 72ef399..d52e7fa 100644
+--- a/v2/gen/gen_cable_slice.py
++++ b/v2/gen/gen_cable_slice.py
+@@ -8,8 +8,9 @@ Usage: gen_cable_slice.py --all-items ../../data/all-items.json --merged ../merg
+ """
+ import argparse, json, math, os, sys
+ ap = argparse.ArgumentParser(); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
+-ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='cable_slice'); ap.add_argument('--runs', type=int, default=9)
+-ap.add_argument('--run-cells', type=int, default=2); a = ap.parse_args()
++ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='cable_slice'); ap.add_argument('--runs', type=int, default=10)
++ap.add_argument('--run-cells', type=int, default=2)
++ap.add_argument('--last-cells', type=int, default=1, help='cells in the last run (gap test 2026-12-18: 19 cells = 57 copper cable + 38 tinned)'); a = ap.parse_args()
+ sys.path.insert(0, a.tesi_path)
+ from tesi.validate import load_sizes, validate, load_power, validate_power
+ from tesi.blueprint import encode
+@@ -20,7 +21,7 @@ MACH, BELT, POLE = 'bob-electronics-machine-3', 'bob-ultimate-transport-belt', '
+ FAST, EXP, LEXP = 'fast-inserter', 'bob-express-inserter', 'long-bob-express-inserter'
+ PITCH, CELL_H, RUN_W = 15, 14, 9
+ 
+-def build(runs, cells):
++def build(runs, cells, last=None):
+     ents = []
+     def add(name, x, y, **k): ents.append(dict(entity_number=len(ents) + 1, name=name, position=dict(x=x, y=y), **k))
+     H = PITCH * cells - 1
+@@ -28,7 +29,7 @@ def build(runs, cells):
+         ox = r * RUN_W
+         for bx in (-2.5, -1.5, 3.5, 4.5):  # OUT-b, OUT-a, copper, tin: flow south
+             for y in range(H + 1): add(BELT, ox + bx, y + .5, direction=8)
+-        for c in range(cells):
++        for c in range(cells if (last is None or r < runs - 1) else last):
+             oy = c * PITCH
+             for i, rec in enumerate(['copper-cable', 'bob-tinned-copper-cable', 'copper-cable', 'bob-tinned-copper-cable', 'copper-cable']):
+                 top = oy + 3 * i; tin = rec.startswith('bob-')
+@@ -54,7 +55,7 @@ for rec in ('copper-cable', 'bob-tinned-copper-cable'):
+     rates[rec] = protos[MACH]['crafting_speed'] / recipes[rec].get('energy_required', .5)  # crafts/s at 100% machine speed
+ report = {}
+ for tag, runs in (('run', 1), ('slice', a.runs)):
+-    bp = build(runs, a.run_cells)
++    bp = build(runs, a.run_cells, a.last_cells if tag == 'slice' else None)
+     e1 = validate(bp, sizes); bp['blueprint']['wires'] = bp['blueprint'].get('wires', []) + wire_poles(bp, reach); e2 = validate_power(bp, sizes, supply, consumers, substation=POLE) + validate_wires(bp, reach)
+     r = check(bp, protos, sizes, recipes, rates)
+     ents = bp['blueprint']['entities']; xs = [x for e in ents for x in (e['position']['x'] - sizes[e['name']][0] / 2, e['position']['x'] + sizes[e['name']][0] / 2)]
+diff --git a/v2/gen/gen_slice4.py b/v2/gen/gen_slice4.py
+index 5c7210f..be6191c 100644
+--- a/v2/gen/gen_slice4.py
++++ b/v2/gen/gen_slice4.py
+@@ -35,9 +35,9 @@ PLAN = {
+     'resin': dict(machine=AM6, recipe='bob-resin-wood', pairs=[(8, 7), (7, 7)]),
+     'synwood': dict(machine=PLANT, recipe='bob-synthetic-wood', pairs=[(7, 7), (7, 6)]),
+     'plastic': dict(machine=PLANT, recipe='plastic-bar', pairs=[(6, 6), (6, 6), (5, 5)]),
+-    'glass': dict(machine=FURN, recipe='bob-glass', pairs=[(11, 10)]),
++    'glass': dict(machine=FURN, recipe='bob-glass', pairs=[(11, 11)]),
+     'nitride': dict(machine=FURN, recipe='bob-silicon-nitride', pairs=[(8, 7), (7, 7)]),
+-    'carbon': dict(machine=FURN, recipe='carbon', pairs=[(6, 6), (6, 6)]),
++    'carbon': dict(machine=FURN, recipe='carbon', pairs=[(7, 6), (6, 6)]),
+ }
+ 
+ 
+diff --git a/v2/gen/gen_slices.py b/v2/gen/gen_slices.py
+index ce9389a..c3fa334 100644
+--- a/v2/gen/gen_slices.py
++++ b/v2/gen/gen_slices.py
+@@ -25,9 +25,9 @@ BEC, EC, IE, PE = 'bob-basic-electronic-components', 'bob-electronic-components'
+ SOL = 'bob-solder'
+ SLICES = {
+     'slice5': ('components', {
+-        'basic_components': dict(recipe=BEC, A=T, B='carbon', pairs=[(6, 6)] * 8),
+-        'electronic_components': dict(recipe=EC, A=T, B=WAF, C=PL, pairs=[(10, 10)] * 3 + [(9, 9)] * 3),
+-        'integrated_electronics': dict(recipe=IE, A=T, B=WAF, C=PL, fluid='sulfuric-acid', pairs=[(11, 11)] * 3 + [(12, 11)]),
++        'basic_components': dict(recipe=BEC, A=T, B='carbon', pairs=[(6, 6)] * 8 + [(2, 1)]),
++        'electronic_components': dict(recipe=EC, A=T, B=WAF, C=PL, pairs=[(10, 10)] * 5 + [(9, 9)]),
++        'integrated_electronics': dict(recipe=IE, A=T, B=WAF, C=PL, fluid='sulfuric-acid', pairs=[(12, 11)] * 3 + [(11, 11)]),
+         'processing_electronics': dict(recipe=PE, A=WAF, B='bob-gilded-copper-cable', C='bob-silicon-nitride', fluid='sulfuric-acid', pairs=[(7, 7), (7, 6)]),
+     }),
+     'slice6': ('boards', {
+@@ -35,18 +35,18 @@ SLICES = {
+         'phenolic_board': dict(recipe='bob-phenolic-board', A='wood', B='bob-resin', pairs=[(2, 2), (1, 1)]),
+         'fibreglass_board': dict(recipe='bob-fibreglass-board', A=PL, B='bob-glass', pairs=[(2, 2)]),
+         'basic_circuit_board': dict(recipe='bob-basic-circuit-board', A=CU, B='bob-wooden-board', pairs=[(3, 3)] * 4 + [(2, 2)]),
+-        'circuit_board': dict(recipe='bob-circuit-board', A='copper-plate', B='bob-tin-plate', C='bob-phenolic-board', fluid='bob-ferric-chloride-solution', pairs=[(21, 21)] * 2),
+-        'superior_board': dict(recipe='bob-superior-circuit-board', A='copper-plate', B='bob-silver-plate', C='bob-fibreglass-board', fluid='bob-ferric-chloride-solution', pairs=[(21, 21)]),
++        'circuit_board': dict(recipe='bob-circuit-board', A='copper-plate', B='bob-tin-plate', C='bob-phenolic-board', fluid='bob-ferric-chloride-solution', pairs=[(22, 22), (22, 21)]),
++        'superior_board': dict(recipe='bob-superior-circuit-board', A='copper-plate', B='bob-silver-plate', C='bob-fibreglass-board', fluid='bob-ferric-chloride-solution', pairs=[(22, 22)]),
+         'multi_layer_board': dict(recipe='bob-multi-layer-circuit-board', A='copper-plate', B='bob-gold-plate', C='bob-fibreglass-board', fluid='bob-ferric-chloride-solution', pairs=[(12, 12)]),
+         'cp_electronic_board': dict(recipe='cp-electronic-circuit-board', A=BEC, B=SOL, C='bob-basic-circuit-board', pairs=[(2, 2)] * 7),
+-        'cp_advanced_board': dict(recipe='cp-advanced-circuit-board', A=BEC, B=EC, C=('bob-circuit-board', SOL), pairs=[(11, 10)] * 4),
+-        'cp_processing_board': dict(recipe='cp-processing-board', A=EC, B=('bob-superior-circuit-board', SOL), C=(IE, BEC), pairs=[(6, 5)] * 2 + [(5, 5)] * 2),
++        'cp_advanced_board': dict(recipe='cp-advanced-circuit-board', A=BEC, B=EC, C=('bob-circuit-board', SOL), pairs=[(11, 11)] * 3 + [(11, 10)]),
++        'cp_processing_board': dict(recipe='cp-processing-board', A=EC, B=('bob-superior-circuit-board', SOL), C=(IE, BEC), pairs=[(6, 5)] * 4),
+         'cp_advanced_processing_board': dict(recipe='cp-advanced-processing-board', A=(BEC, EC), B=('bob-multi-layer-circuit-board', SOL), C=(IE, PE), pairs=[(3, 3)] * 4),
+     }),
+     'slice7': ('circuits and processing units', {
+         'electronic_circuit': dict(recipe='electronic-circuit', A='cp-electronic-circuit-board', B='iron-plate', pairs=[(4, 4), (3, 3)]),
+-        'advanced_circuit': dict(recipe='advanced-circuit', A=CU, B='electronic-circuit', C=('cp-advanced-circuit-board', 'bob-aluminium-plate'), pairs=[(13, 13), (13, 12)]),
+-        'processing_unit': dict(recipe='processing-unit', A='advanced-circuit', B='cp-processing-board', C='bob-titanium-plate', fluid='sulfuric-acid', pairs=[(11, 10)]),
++        'advanced_circuit': dict(recipe='advanced-circuit', A=CU, B='electronic-circuit', C=('cp-advanced-circuit-board', 'bob-aluminium-plate'), pairs=[(13, 13), (13, 13)]),
++        'processing_unit': dict(recipe='processing-unit', A='advanced-circuit', B='cp-processing-board', C='bob-titanium-plate', fluid='sulfuric-acid', pairs=[(11, 11)]),
+         'advanced_processing_unit': dict(recipe='bob-advanced-processing-unit', A='electronic-circuit', B=('cp-advanced-processing-board', 'bob-gold-plate'), C='processing-unit', fluid='bob-nitric-acid', pairs=[(4, 4)]),
+     }),
+     'slice8': ('robot brain 4 and module case', {
+diff --git a/v2/gen/gen_wafer_slice.py b/v2/gen/gen_wafer_slice.py
+index 008f3f9..d071de4 100644
+--- a/v2/gen/gen_wafer_slice.py
++++ b/v2/gen/gen_wafer_slice.py
+@@ -12,7 +12,7 @@ Usage: gen_wafer_slice.py --all-items ../../data/all-items.json --merged ../merg
+ import argparse, json, os, sys
+ ap = argparse.ArgumentParser(); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
+ ap.add_argument('--tesi-path', required=True); ap.add_argument('--out', default='wafer_slice')
+-ap.add_argument('--wafers', default='10,10;10,10;10,10;9,9;9,9;9,9', help='wafer pair blocks: west,east machines; ...')
++ap.add_argument('--wafers', default='10,10;10,10;10,10;10,10;10,9;9,9', help='wafer pair blocks: west,east machines; ...')
+ ap.add_argument('--powder', default='11,11', help='machines in the west,east column of the powder pair block'); a = ap.parse_args()
+ sys.path.insert(0, a.tesi_path)
+ from tesi.validate import load_sizes, validate, load_power, validate_power
