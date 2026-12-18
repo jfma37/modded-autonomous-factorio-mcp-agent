@@ -271,6 +271,10 @@ def main():
             if isinstance(rc.get(k), dict): rc[k] = list(rc[k].values())
     supply, consumers = load_power(a.all_items); reach = load_wire_reach(a.all_items)
     lp = json.load(open(a.lp))
+    for kv in filter(None, os.environ.get('EXTRA_MACHINES', '').split(',')):         # EXTRA_MACHINES=recipe:k,... adds k machines to a recipe (start-up experiment 2026-12-18: ferric chloride had 1% spare)
+        k_, v_ = kv.rsplit(':', 1)
+        for r in lp['recipes']:
+            if r['recipe'] == k_: r['n'] += int(v_)
     out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'blocks'); os.makedirs(out_dir, exist_ok=True)
     report = {}; total_m = 0
     for r in lp['recipes']:

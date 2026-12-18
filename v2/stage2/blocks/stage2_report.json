@@ -3547,25 +3547,25 @@
  "bob-ferric-chloride-solution": {
   "recipe": "bob-ferric-chloride-solution",
   "machine": "bob-chemical-plant-4",
-  "machines": 10,
+  "machines": 13,
   "cols": [
-   10
+   13
   ],
   "mode": "columns",
-  "crafts_per_s": 14.0,
+  "crafts_per_s": 18.2,
   "crafts_needed": 13.86,
   "bbox": [
    9,
-   30
+   39
   ],
-  "bbox_tiles": 270,
+  "bbox_tiles": 351,
   "counts": {
-   "bob-chemical-plant-4": 10,
-   "pipe": 60,
-   "pipe-to-ground": 20,
-   "bob-ultimate-transport-belt": 30,
-   "fast-inserter": 10,
-   "bob-medium-electric-pole-4": 3
+   "bob-chemical-plant-4": 13,
+   "pipe": 78,
+   "pipe-to-ground": 26,
+   "bob-ultimate-transport-belt": 39,
+   "fast-inserter": 13,
+   "bob-medium-electric-pole-4": 4
   },
   "ports": [
    {
@@ -3576,12 +3576,12 @@
     "items": [
      "bob-hydrogen-chloride"
     ],
-    "machines": 10,
+    "machines": 13,
     "rate": {
      "bob-hydrogen-chloride": 415.8
     },
     "cap": {
-     "bob-hydrogen-chloride": 420.0
+     "bob-hydrogen-chloride": 546.0
     }
    },
    {
@@ -3592,28 +3592,28 @@
     "items": [
      "iron-ore"
     ],
-    "machines": 10,
+    "machines": 13,
     "rate": {
      "iron-ore": 13.86
     },
     "cap": {
-     "iron-ore": 14.0
+     "iron-ore": 18.2
     }
    },
    {
     "dir": "out",
     "kind": "pipe",
     "x": 0,
-    "y": 29,
+    "y": 38,
     "items": [
      "bob-ferric-chloride-solution"
     ],
-    "machines": 10,
+    "machines": 13,
     "rate": {
      "bob-ferric-chloride-solution": 693.0
     },
     "cap": {
-     "bob-ferric-chloride-solution": 700.0
+     "bob-ferric-chloride-solution": 910.0
     }
    }
   ],
@@ -3622,7 +3622,7 @@
   "connect_errors": [],
   "connect_warnings": [],
   "fluid_errors": [],
-  "fluid_ports": 20,
+  "fluid_ports": 26,
   "slot_errors": []
  },
  "bob-pure-water": {
