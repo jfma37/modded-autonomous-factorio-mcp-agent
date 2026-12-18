@@ -539,18 +539,71 @@ Record a finished block with `python agent/tools/testworld.py complete-milestone
 | Milestone KPIs | `milestones/` | Throughput, power and entity counts per block |
 | Production runs | `v2/measured/final` to `final5` (runs 1 to 5) | 120 windows of 60 s per run: output per recipe, power, UPS, machine states |
 
-### 4.6 Custom tooling
+### 4.6 Tool catalogue
 
-| Tool | What it does | Efficiency gain |
-|---|---|---|
-| `agent/tesi/connect.py` | Connectivity validator, checking: belts, undergrounds, splitters and loaders; pipes and pipe-to-ground reach; inserter pickup and drop on the right lane; lane load and fluid segment span; power coverage and rates per port | Finds in seconds defects that took hours to find in the game (57 defects in the owner's component book) |
-| `v2/assembly/router.cpp` | A* belt router with negotiated congestion, compiled as a shared library | Routes hundreds of belt nets in about a minute |
-| `v2/handover/splitsim.c` | Belt and splitter simulator with back-pressure | Predicts distributor starvation before deployment (it reproduced the run 1 bottleneck) |
-| `v2/extraction/lp.py` | Linear program (scipy HiGHS) over 121 candidate recipes | Picks the stage 2 recipe mix with no unused by-product |
-| `v2/gen/*`, `v2/stage2/*` | Parametric blueprint generators | Blueprints rebuilt from data in seconds, identical on every run |
-| `v2/tools/calc_tables.py` | Writes the line-balancing tables in section 3 | One command keeps this page in step with the data |
-| `agent/tools/testworld.py` | Server control and milestone recording with gates | A block is recorded only when it is validated, powered and at target |
-| `v2/token-tools/tok.py` | Token-aware reading of large files | A new thread starts at about 5,000 tokens of context instead of 30,000 to 60,000 |
+Every tool in the pipeline, in the order a design passes through it. Paths are relative to the repository root. "Gate" marks a tool whose pass is required before the next step.
+
+**A. Master data and planning (offline, no game)**
+
+| Tool | Role | Input to output | Why it matters |
+|---|---|---|---|
+| Data export (`dump_bobs.py` and `extract_registry.py`, run on the PC, kept with the project files) | Reads the game's own prototype data | Running game to `data/all-items.json` (items, recipes, machine speeds, sizes, fluid boxes, inserter vectors) | Single source of truth. No prototype name or ratio is ever guessed. |
+| `v2/tools/build_merged.py` | Normalises the export | `all-items.json` to `v2/merged.json` (not committed) | Gives every tool the same data-raw shape. |
+| `v2/data/registry-v2.json` | Chain registry | Hand-verified list of the 34 recipes and 19 boundary items | The bill of materials the design is sized against. |
+| `v2/tools/linesheet.py` | Line balancer | Registry and merged data to `v2/data/linesheet-v2.json/.md`: machines per recipe, utilisation, flows, tiles, MW | Capacity planning. `--scale 1.05` adds the 5% buffer. |
+| `v2/tools/budget.py` | Port and belt budget | Line sheet to belts and inserters per machine port, ports above one fast inserter's capacity flagged | Finds material-handling limits before layout. |
+| `v2/extraction/size.py`, `v2/extraction/lp.py` | Stage 2 sizing and recipe plan | Raw resources to a linear program (scipy HiGHS) over 121 candidate recipes, 1,993 machines | Picks the make-or-buy mix with no unused by-product. |
+| `v2/tools/calc_tables.py` | Documentation generator | Line sheet and LP to the section 3 tables in this README (`--check` verifies they are current) | Keeps the report in step with the data. |
+| `v2/floorplan/` (`flows.py`, `strips.py`, `areas.py`, `floorplan.py`) | Floorplan model | Flows between blocks to block sizes and positions that minimise estimated belt length | Sets the layout before any entity is placed. |
+
+**B. Generators (blueprints as code, deterministic)**
+
+| Tool | Role |
+|---|---|
+| `v2/gen/gen_cable_slice*.py`, `gen_solder_slice.py`, `gen_wafer_slice.py`, `gen_slice4.py`, `gen_slices.py`, `celllib.py` | Slice generators. Each turns a line-sheet row into a blueprint block (machine columns, inserter vectors, belts, poles) and checks it before writing. `--selftest` on `gen_slices.py` seeds 9 defects to prove the validator catches them. |
+| `v2/gen/gen_wall.py`, `gen_plant.py` | Boundary wall (35 item belts, 12 fluid lines) and the 810 MW steam plant block. |
+| `v2/gen/harness.py`, `harnesslib.py`, `test_expect.py` | Test harness builder: wraps a finished slice in infinite sources and sinks and states the expected numbers for the game test. |
+| `v2/handover/gen_handover.py`, `distlib.py`, `flows.py` | Hand-over modules between blocks: 32 distributors and 46 lane packers (two items on one belt, one per lane). |
+| `v2/handover/balancers/` | Library of 112 tested belt balancer designs (Belt Balancer Compendium, converted to the ultimate tier) that `distlib.py` selects from. |
+| `v2/handover/splitsim.py`, `splitsim.c`, `balsim.py` | Belt and splitter simulators with back-pressure. A distributor is accepted only if the simulation delivers at least 99.5% of demand. A plain max-flow check was not enough (it passed a design that starved in the game). |
+| `v2/stage2/gen_stage2.py`, `cells.py`, `extract.py` | Stage 2 blocks: generic machine columns for each LP recipe, and the mining and pumping modules. |
+
+**C. Assembly and routing**
+
+| Tool | Role |
+|---|---|
+| `v2/assembly/model.py`, `place.py` | Model of the 26 blocks and 576 nets between their ports, and the band placement from raw material to product. |
+| `v2/assembly/assemble.py` with `router.cpp` | Router. An A* belt router with negotiated congestion (compiled to a shared library by g++) and a pipe router with pipe-to-ground. It prefers surface belts and uses undergrounds only to cross. Output is deterministic. `FLUID_CACHE` reuses the pipe routing. Also places the plant and the power poles. |
+| `v2/stage2/assemble2.py` | The same for the whole network: the unchanged factory plus ore, water, oil and processing. |
+| `v2/assembly/kpi.py`, `v2/stage2/kpi2.py`, `render.py` | KPI tables (tiles squared, entity, belt, pipe and inserter counts, MW) and the pictures, including the legend column. |
+| `export/build_export.py` | Export index: checksums, comparison KPI table, optional zip. |
+
+**D. Validation (gates)**
+
+| Tool | Role |
+|---|---|
+| `agent/tesi/validate.py` (gate) | Bounding-box collisions and inserter endpoints. Sizes come only from `all-items.json`. |
+| `agent/tesi/connect.py` (gate) | Connectivity validator. Checks belts, undergrounds, splitters and loaders; pipes and pipe-to-ground reach; inserter pickup and drop on the right lane (adjustable vectors included); lane load above 80%; fluid segment span (320 tiles per axis); power coverage; rates per port. It found 57 defects in the owner's first component book that took hours to find in the game. |
+| `agent/tools/run_check.py` | Command line for the validator on any blueprint string, book or file. Used before every export. |
+| `agent/tesi/wires.py`, `v2/tools/add_wires.py` | Pole wiring (a script import leaves poles unwired). |
+| `agent/tesi/blueprint.py` | Blueprint string `0eN...` to JSON and back. |
+| `agent/tests/` | 33 unit tests (`python -m pytest tests` from `agent/`; all pass). |
+
+**E. Game bridge and measurement (on the PC, over RCON)**
+
+| Tool | Role |
+|---|---|
+| `agent/mod/tesi-bridge`, `agent/mcp_server/` | Factorio mod and MCP server that let the agent import blueprints, place sources and read statistics without a player. |
+| `agent/tools/testworld.py`, `agent/tesi/milestone.py`, `saves.py` | Server control, named saves, and milestone recording (a block is recorded only when validated and at target). |
+| Game run scripts (`v2/measured/*/setup.py`, `fidelity.py`, `smoke.py`, `run.py`, `sampler.py`; stage 2: `v2/stage2/game/`) | Setup, fidelity check (every built entity against the blueprint), 10-minute smoke test, then the 2-hour run in 120 windows of 60 game seconds with gates (mean, 10-window block, per-recipe need, power). Stage 2 adds a cold-start bootstrap (coal into the boilers) and the crude top-up (section 4.7). |
+
+**F. First-world audit tools (`agent/tools/`)**
+
+`bp_audit` (static audit of a blueprint book: inserters on nothing, products on input belts, one-lane outputs, side-loads), `ratio_audit` (measures real rates in the running world and compares them with the planned ratios), `assessment` (completion figures at 0.2 and 1.0 /s) and `power` (fixed copy of the 810 MW plant blueprint). Their findings became the validator's rule set.
+
+**G. Process tooling**
+
+`v2/token-tools/tok.py` reads large files in sections so that a new working session starts with about 5,000 tokens of context instead of 30,000 to 60,000.
 
 ### 4.7 Assumptions and deliberate shortcuts
 
