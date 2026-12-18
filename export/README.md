@@ -48,6 +48,6 @@ python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-item
 
 ## Reproducing the files
 
-- Factory: `cd v2/assembly && FLUID_CACHE=/tmp/fcache python3 assemble.py --channel 10 --side-gap 3` (takes minutes with the balancer layout, mostly pipe routing), then `python3 kpi.py`.
+- Factory: `cd v2/assembly && FLUID_CACHE=/tmp/fcache python3 assemble.py --channel 10 --side-gap 3` (about 13 minutes; the output was checked byte-identical to the committed files on 2026-12-18), then `python3 kpi.py`.
 - Whole network: `cd v2/stage2`, then `gen_stage2.py`, `assemble2.py`, `kpi2.py` (about 45 minutes the first time).
 - Compare `md5sum` of the outputs with [MANIFEST.json](MANIFEST.json).

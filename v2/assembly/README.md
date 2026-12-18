@@ -26,7 +26,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 Needs Python 3 with numpy and Pillow, g++ (Linux or WSL), and `v2/merged.json` (built by `v2/tools/build_merged.py`). From `v2/assembly/`:
 
 ```
-python3 assemble.py --out final           # about 10 s; --channel 8 --side-gap 3 are the defaults
+python3 assemble.py --out final --channel 10 --side-gap 3   # about 13 min (balancer layout); FLUID_CACHE=<dir> reuses the pipe routing
 python3 kpi.py --out final
 python3 render.py final.json final_routes.json final.png 4
 ```
