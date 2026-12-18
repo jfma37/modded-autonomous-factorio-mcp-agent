@@ -92,3 +92,18 @@ Order: `world.py`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py`, th
 ## Rules
 
 Work only inside `C:\projects\modded-bobs-automation-test` and the v2 world, never touch the old world's save, `.git` or the unrelated local blueprint book change. Never write the RCON password into any file or message. Results go to `v2\measured\stage2\` and are not committed or pushed unless Joseph asks. Saves: `factorio-testworld-v2-before-stage2` and `factorio-testworld-v2-stage2-1` (then -2, ...).
+
+## Start-up fix run: sodium hydroxide overflow (2026-12-18, needs Joseph's typed go)
+
+The balancer stage 2 run reached 1.005 /s only from minute 91 (mean 0.936). Cause (`v2/measured/stage2/balancers/diag-startup/live.md`): while the factory is idle, alumina takes no sodium hydroxide and the chemical sink runs out of sulfuric acid, so 46 of 55 brine electrolysers block with NaOH, chlorine stops, and silicon and titanium plate starve. Fix (commit 22245b6, `assemble2.overflow_head`): a priority splitter on each of the 3 NaOH belts in front of the distributor; only when the distributor backs up do items go to 21 electric incinerators (1 `ee-super-speed-module` each, 7 /s, 147 /s in all). `final_s2.txt` md5 b4524f1a645a734fb3d26e017cc96a42, 134,672 entities, 0 errors.
+
+Procedure as for the balancer stage 2 run, starting **cold** (fresh import, nothing pre-filled except the coal bootstrap):
+1. Save as `factorio-testworld-v2-before-run-s2-overflow`.
+2. `world.py`, `import_bp.py` (now also puts 1 module into each electric incinerator and enables `item-bob-sodium-hydroxide-incineration`), `fidelity.py`, `bootstrap.py`, `smoke.py`, then `run.py` with the crude top-up. Results into `v2/measured/stage2/overflow/`.
+3. Extra checks:
+   - in the first 30 minutes, minute by minute: incineration crafts /s (NaOH burned), brine electrolysis working share, chlorine fill;
+   - in steady state, incineration should be close to 0 /s and alumina at its need;
+   - confirm in the game that each NaOH splitter sends items to the distributor side first: if the incinerators burn about 40 /s in steady state, `output_priority` points the wrong way. Swap 'right' for 'left' in `overflow_head` and rebuild.
+4. Save as `factorio-testworld-v2-stage2-overflow`.
+
+Known sampler leftovers: the alumina belt probe and the petroleum gas feed probe use coordinates of older layouts, so treat their numbers as noise.
