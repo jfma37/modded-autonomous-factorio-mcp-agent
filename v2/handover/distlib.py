@@ -93,7 +93,7 @@ def distributor_bricks(item, ins, outs, label):
     """The smallest number of brick rows (0, 1, 2, ...) for which both the max-flow check and the splitter simulation pass.
     The max-flow alone is not enough (whole-chain run 2026-12-13: the resin distributor passed it and fed the phenolic board at 70%):
     splitters split evenly and cannot steer items, which splitsim.py models."""
-    Wd = max(len(ins), len(outs)); cols = input_columns(ins, outs, Wd)
+    Wd = max(len(ins), len(outs)); cols = input_columns(ins, outs, Wd); tried = None
     for k in range(0, 4 * Wd + 1):
         bp, rep = distributor_k(item, ins, outs, label, k, cols)
         if not rep['feasible']: continue
@@ -102,7 +102,11 @@ def distributor_bricks(item, ins, outs, label):
         res = SIM.simulate(bp['blueprint']['entities'], {c: v for c, v in zip(cols, ins)}, {c: v for c, v in zip(rep['output_columns'], outs_t)}, T=T)
         ratio = min(res[c] / v for c, v in zip(rep['output_columns'], outs_t) if v > 0)
         rep['sim'] = dict(T=T, demand_scale=round(1 / C['scale'], 4), min_ratio=round(ratio, 4), delivered=[round(res[c], 2) for c in rep['output_columns']])
+        tried = (bp, rep, k)
         if ratio >= SIM_TOL: break
+    if tried: bp, rep, k = tried
+    else:            # no size passes the max-flow check (the supply is short): report it as failed, do not simulate
+        rep['sim'] = dict(T=0, demand_scale=round(1 / C['scale'], 4), min_ratio=0.0, delivered=[])
     rep['brick_rows'] = k; rep['sim_pass'] = rep['sim']['min_ratio'] >= SIM_TOL
     return bp, rep
 

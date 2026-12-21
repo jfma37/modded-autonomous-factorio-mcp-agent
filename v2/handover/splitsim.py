@@ -62,7 +62,9 @@ def waterfill(offers, rooms):
 
 
 def simulate_py(ents, ins, outs, T=240.0, measure=60.0, dt=1 / 60):
-    """ins: {column: items/s pushed into the top row}, outs: {column: demand items/s taken from the bottom row}. Returns {column: items/s delivered}."""
+    """ins: {column: items/s pushed into the top row}, outs: {column: demand items/s taken from the bottom row}. Returns {column: items/s delivered},
+    averaged over the last `measure` seconds (the whole run if it is shorter)."""
+    measure = min(measure, T)
     tiles, nxt = graph(ents)
     rows = sorted({r for _, r in tiles}); top, bot = rows[0], rows[-1]
     q = {t: 0.0 for t in tiles}; got = collections.Counter()
@@ -96,15 +98,6 @@ def check_module(mod_json, ins, outs, tol=0.005, **kw):
     return res, short
 
 
-if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('module'); ap.add_argument('--ins', nargs='+'); ap.add_argument('--outs', nargs='+'); ap.add_argument('--T', type=float, default=240)
-    a = ap.parse_args()
-    pr = lambda L: {int(s.split(':')[0]): float(s.split(':')[1]) for s in L}
-    res, short = check_module(a.module, pr(a.ins), pr(a.outs), T=a.T)
-    for c, v in sorted(res.items()): print(c, round(v, 2))
-    print('short:', short)
-
-
 _LIB = None
 def _lib():
     global _LIB
@@ -112,14 +105,19 @@ def _lib():
         import os, sys
         v2 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         if v2 not in sys.path: sys.path.insert(0, v2)
-        import native
-        _LIB = native.load('splitsim')
+        import ctypes, native
+        lib = native.load('splitsim')
+        ip, dp, i, d = ctypes.POINTER(ctypes.c_int), ctypes.POINTER(ctypes.c_double), ctypes.c_int, ctypes.c_double
+        lib.sim.argtypes = [i, ip, ip, ip, ip, i, i, i, ip, dp, i, ip, dp, d, d, d, d, d, dp, dp]
+        lib.sim.restype = i
+        _LIB = lib
     return _LIB
 
 
 def simulate(ents, ins, outs, T=240.0, measure=60.0, dt=1 / 60):
     """Same as simulate_py, in C (about 100 times faster)."""
     import ctypes
+    measure = min(measure, T)
     tiles, nxt = graph(ents)
     nodes = sorted(tiles, key=lambda t: (t[1], t[0])); idx = {t: i for i, t in enumerate(nodes)}; n = len(nodes)
     rows = sorted({r for _, r in tiles}); top, bot = rows[0], rows[-1]
@@ -131,6 +129,15 @@ def simulate(ents, ins, outs, T=240.0, measure=60.0, dt=1 / 60):
     q = (ctypes.c_double * n)(); got = (ctypes.c_double * len(oc))()
     rc = _lib().sim(n, I([t[1] for t in nodes]), I([len(nxt[t]) for t in nodes]), I(tg), I([1 if tiles[t][0] == 's' else 0 for t in nodes]), top, bot,
                     len(ins), I([idx[(c, top)] for c in ins]), Dd([float(v) for v in ins.values()]), len(oc), I([idx[(c, bot)] for c in oc]), Dd([float(outs[c]) for c in oc]),
-                    ctypes.c_double(T), ctypes.c_double(measure), ctypes.c_double(dt), ctypes.c_double(CAP_ITEMS), ctypes.c_double(RATE), q, got)
-    if rc: raise SystemExit('splitsim: too many nodes')
+                    T, measure, dt, CAP_ITEMS, RATE, q, got)
+    if rc: raise ValueError('splitsim: out of memory' if rc == -2 else 'splitsim: the module graph or the run settings are invalid')
     return {c: got[j] for j, c in enumerate(oc)}
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(); ap.add_argument('module'); ap.add_argument('--ins', nargs='+', required=True); ap.add_argument('--outs', nargs='+', required=True); ap.add_argument('--T', type=float, default=240)
+    a = ap.parse_args()
+    pr = lambda L: {int(s.split(':')[0]): float(s.split(':')[1]) for s in L}
+    res, short = check_module(a.module, pr(a.ins), pr(a.outs), T=a.T)
+    for c, v in sorted(res.items()): print(c, round(v, 2))
+    print('short:', short)

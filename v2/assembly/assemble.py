@@ -8,6 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 import native
 import model as Mo
+from tesi.underground import partner
 import place as Pl
 import routecache as RC
 UG_PEN, UG_GAP = float(os.environ.get('UG_PEN', 3.0)), float(os.environ.get('UG_GAP', 1.0))      # underground belt: fixed + per tile passed under; at gap >= 1 a surface belt is never dearer than going under
@@ -67,13 +68,11 @@ def static_grid(blocks, W, H, sizes, protos, recipes):
     for b, e in ents:
         pr = protos.get(e['name'], {}); ty = pr.get('_type'); d = e.get('direction', 0); x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
         if ty == 'underground-belt' and e.get('type', 'input') == 'input':
-            vx, vy = DIRV[d]; md = pr.get('max_distance', 5)
-            for k in range(1, md + 2):
-                o = tile_ent.get((x + vx * k, y + vy * k))
-                if o and o[1]['name'] == e['name'] and o[1].get('direction', 0) in (d, OPP[d]):
-                    bit = 2 if d in (4, 12) else 4
-                    for j in range(0, k + 1): G.blk[G.idx(x + vx * j, y + vy * j)] |= bit
-                    break
+            vx, vy = DIRV[d]
+            found = partner(x, y, d, e['name'], pr.get('max_distance', 5), lambda i, j: tile_ent[i, j][1] if (i, j) in tile_ent else None)
+            if found:
+                bit = 2 if d in (4, 12) else 4
+                for j in range(0, found[1] + 1): G.blk[G.idx(x + vx * j, y + vy * j)] |= bit
         if ty == 'pipe-to-ground':
             ud = (d + 8) % 16; ax = 'H' if ud in (4, 12) else 'V'; G.ptg_line[ax].add((x, y))
             vx, vy = DIRV[ud]; md = next((c.get('max_underground_distance', 11) for c in pr.get('fluid_box', {}).get('pipe_connections', []) if c.get('connection_type') == 'underground'), 11)
@@ -318,6 +317,7 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
             k = L.route(W, H, G.blk, G.owner, occS, occH, occV, hS, hH, hV, n['id'], pres, 0.15, UG_PEN, UG_GAP, 0.72, 1.0,
                         len(sc), starts, sc, gx, gy, gd, box[0], box[1], box[2], box[3], UG_REACH, out, out.size, 3000000)
             if k > 0: break
+            if k == -3: raise ValueError(f"router rejected the arguments for net {n['id']} (direction outside 0..3 or bad sizes)")
             box = (0, 0, W - 1, H - 1)
         if k <= 0: return None
         path = [tuple(int(v) for v in out[4 * i:4 * i + 4]) for i in range(k)]
@@ -326,6 +326,7 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
         return path
     order = sorted(bn, key=lambda n: (n['src'][0] != 'wall', -abs(spec[n['id']][1][1])))
     pres = 0.5; t0 = time.time(); failed = []
+    if iters < 1: raise ValueError(f'route_belts needs at least one iteration, got {iters}')
     for it in range(iters):
         if it == 0: todo = order
         else:
@@ -336,7 +337,10 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
         for n in todo:
             if n['id'] in usage: add_usage(n['id'], paths[n['id']], -1); del usage[n['id']]
             p = route_one(n, pres)
-            if p is None: failed.append(n['id']); continue
+            if p is None:
+                failed.append(n['id'])
+                if n['id'] in paths: paths[n['id']] = None                 # drop the stale path, keep the net's place in the output order
+                continue
             paths[n['id']] = p; usage[n['id']] = add_usage(n['id'], p, +1)
         for fid in failed: nn = next(x for x in bn if x['id'] == fid); log(f'  belt net {fid} {nn.get("items")} {nn["src"]} -> {nn["dst"]}: no route')
         nover = int((occS > 1).sum() + (occH > 1).sum() + (occV > 1).sum())
@@ -347,7 +351,7 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
     for arr, nm, k in ((occS, 'S', 0), (occH, 'H', 1), (occV, 'V', 2)):              # what is still overused, and by which nets
         for i in np.nonzero(arr > 1)[0].tolist():
             log(f'  overused {nm} tile {(i % W, i // W)}: nets {[nid for nid, u in usage.items() if i in u[k]]}, path count {[sum(1 for t in usage[nid][k] if t == i) for nid, u in usage.items() if i in u[k]]}')
-    return paths, failed, int((occS > 1).sum() + (occH > 1).sum() + (occV > 1).sum())
+    return {k: v for k, v in paths.items() if v is not None}, failed, int((occS > 1).sum() + (occH > 1).sum() + (occV > 1).sum())
 
 
 def belt_entities(path, wall_items=None):
@@ -422,6 +426,13 @@ def pairing_errors(ents, tags, sizes, protos):
         ty = protos.get(e['name'], {}).get('_type')
         if ty == 'underground-belt' and e.get('type', 'input') == 'input':
             d = e.get('direction', 0); reach = protos[e['name']].get('max_distance', 5)
+            x, y = math.floor(e['position']['x']), math.floor(e['position']['y'])
+            found = partner(x, y, d, e['name'], reach, lambda i_, j_: ents[tile[i_, j_]] if (i_, j_) in tile else None)
+            if found is None: errs.append(f"{e['name']}#{i + 1} ({tags[i]}) has no partner facing back within {reach}")
+            else:
+                hit = tile[x + DIRV[d][0] * found[1], y + DIRV[d][1] * found[1]]
+                if tags[hit] != tags[i]: errs.append(f"{e['name']}#{i + 1} ({tags[i]}) pairs with #{hit + 1} of {tags[hit]}")
+            continue
         elif ty == 'pipe-to-ground':
             d = (e.get('direction', 0) + 8) % 16                                       # underground side
             reach = next((c.get('max_underground_distance', 11) for c in protos[e['name']].get('fluid_box', {}).get('pipe_connections', []) if c.get('connection_type') == 'underground'), 11)
@@ -429,11 +440,8 @@ def pairing_errors(ents, tags, sizes, protos):
         vx, vy = DIRV[d]; x, y = math.floor(e['position']['x']), math.floor(e['position']['y']); hit = None
         for k in range(1, reach + 1):
             j = tile.get((x + vx * k, y + vy * k))
-            if j is not None and ents[j]['name'] == e['name'] and (ty == 'pipe-to-ground' or ents[j].get('direction', 0) in (d, OPP[d])): hit = j; break
-        if ty == 'underground-belt':
-            ok = hit is not None and ents[hit].get('type') == 'output' and ents[hit].get('direction', 0) == d
-        else:
-            ok = hit is not None and (ents[hit].get('direction', 0) + 8) % 16 == OPP[d]
+            if j is not None and ents[j]['name'] == e['name']: hit = j; break
+        ok = hit is not None and (ents[hit].get('direction', 0) + 8) % 16 == OPP[d]
         if not ok: errs.append(f"{e['name']}#{i + 1} ({tags[i]}) has no partner facing back within {reach}")
         elif tags[hit] != tags[i]: errs.append(f"{e['name']}#{i + 1} ({tags[i]}) pairs with #{hit + 1} of {tags[hit]}")
     return errs
@@ -523,9 +531,15 @@ def gate_outputs(out, checks, log):
     return os.path.join(d, os.path.basename(out)), n
 
 
+def positive_int(s):
+    n = int(s)
+    if n < 1: raise argparse.ArgumentTypeError(f'must be 1 or more, got {s}')
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=int, default=60)
+    ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=positive_int, default=60)
     ap.add_argument('--out', default='final')
     a = ap.parse_args()
     RC.cache_dir()                                                     # fail now, not after routing

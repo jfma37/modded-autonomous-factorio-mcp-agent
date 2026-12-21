@@ -142,3 +142,31 @@ def test_recipe_split_across_two_blocks_keeps_each_blocks_demand():
     assert len(short) == 2 and all(any(f"mach#{n} " in s for s in short) for n in (9, 12))
     # the recipe-wide average (1.6 crafts/s over 4 machines) passes every machine and hides the short block
     assert not has(check(blueprint, P, S, REC, rates={'r': 1.6 / 4})['errors'], 'input inserters')
+
+
+def test_underground_reaches_max_distance_and_no_further():
+    ug = lambda x, t: dict(name='ug', x=x, y=.5, direction=4, type=t)
+    assert not has(run(ug(.5, 'input'), ug(5.5, 'output'), far())['errors'], 'underground')      # 5 apart = max_distance
+    assert has(run(ug(.5, 'input'), ug(6.5, 'output'), far())['errors'], 'no exit')
+
+def test_fluid_port_needs_a_pipe_that_faces_it():
+    mach = dict(name='mach', x=1, y=1, recipe='wa')
+    def port(d):
+        ptg = dict(name='ptg', x=1.5, y=-.5, direction=d)
+        return check(bp(mach, ptg), dict(P, ptg=dict(_type='pipe-to-ground')), dict(S, ptg=(1, 1)), REC)
+    assert not has(port(8)['errors'], 'fluid port')                                              # open towards the machine
+    assert has(port(0)['errors'], 'does not face')
+
+def test_amount_range_counts_as_its_middle():
+    rec = {'r': dict(ingredients=[dict(type='item', name='a', amount_min=20, amount_max=40)], results=[])}
+    es = [belt(.5, .5), dict(name='ins', x=.5, y=1.5, direction=0), dict(name='mach', x=1, y=3, recipe='r')]
+    assert has(check(bp(*es), P, S, rec, rates={'r': 1.0})['errors'], '< need 30.0/s')
+
+def test_belt_direction_matters():
+    # items are put on at the right end of an eastbound belt and picked up upstream of that
+    es = [belt(.5, .5), belt(1.5, .5), belt(2.5, .5), dict(name='ins', x=.5, y=1.5, direction=0), dict(name='mach', x=1, y=3, recipe='r'),
+          dict(name='ins', x=2.5, y=1.5, direction=8), dict(name='mach', x=3, y=3, recipe='r'),
+          dict(name='mach', x=-10, y=10)]                                        # so the belt's start is not at the blueprint edge
+    w = run_strict(*es)['warnings']
+    assert has(w, 'nothing upstream feeds it') and has(w, 'nothing downstream takes it')
+    assert not has(run(*es)['warnings'], 'nothing upstream')                                     # a single block may be fed from outside

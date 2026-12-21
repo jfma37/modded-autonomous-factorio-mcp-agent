@@ -502,7 +502,7 @@ def _route_fluids(G, nets, blocks, log, max_exp, first=()):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='final_s2'); ap.add_argument('--side-gap', type=int, default=8)
-    ap.add_argument('--channel', type=int, default=14); ap.add_argument('--corr', type=int, default=24); ap.add_argument('--iters', type=int, default=80)
+    ap.add_argument('--channel', type=int, default=14); ap.add_argument('--corr', type=int, default=24); ap.add_argument('--iters', type=A1.positive_int, default=80)
     ap.add_argument('--netlist-only', action='store_true'); a = ap.parse_args()
     RC.cache_dir()                                                     # fail now, not after routing
     t0 = time.time(); logf = open(a.out + '.log', 'w')
