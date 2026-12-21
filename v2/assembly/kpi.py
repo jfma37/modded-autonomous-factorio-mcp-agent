@@ -9,6 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import model as Mo
 from tesi.connect import load_protos
 from tesi.provenance import blueprint_digest
+from tesi.blueprint import load as load_blueprint  # reads the committed .txt string
 
 MACHINES = ('bob-electronics-machine-3', 'bob-assembling-machine-6', 'bob-electric-chemical-mixing-furnace-2', 'bob-chemical-plant-4')
 INS_KW = {'fast-inserter': 24.3, 'long-fast-inserter': 24.3, 'bob-express-inserter': 90.7, 'long-bob-express-inserter': 90.7}   # measured full duty
@@ -26,7 +27,7 @@ def kw(s):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='final'); a = ap.parse_args()
     os.chdir(HERE)
-    bp = json.load(open(a.out + '.json'))['blueprint']; rep = json.load(open(a.out + '_report.json')); R = json.load(open(a.out + '_routes.json'))
+    bp = load_blueprint(a.out + '.json')['blueprint']; rep = json.load(open(a.out + '_report.json')); R = json.load(open(a.out + '_routes.json'))
     ents = bp['entities']
     A = os.path.join(Mo.REPO, 'data', 'all-items.json'); M = os.path.join(Mo.V2, 'merged.json'); LS = os.path.join(Mo.V2, 'data', 'linesheet-v2.json')
     sizes, protos, recipes, blocks, util = Mo.load_all(A, M, LS)

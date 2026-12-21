@@ -28,7 +28,7 @@ def thumb(src,dst,w=240,h=320):
 for i,(k,d,t,e,f) in enumerate(M):
     thumb(f'{G}/milestones/{f}',f'{G}/thumbs/{k}.png')
     prev=f'[Previous](./{M[i-1][0]}.md)' if i else ''; nxt=f'[Next](./{M[i+1][0]}.md)' if i<len(M)-1 else ''
-    open(f'{G}/steps/{k}.md','w',encoding='utf-8').write(f"# {k} ({d}): {t}\n\n{e}\n\n![{k}](../explained/{k}_explained.png)\n\n[Plain picture](../milestones/{f}) | {prev} {nxt} | [All steps](../README.md)\n")
+    open(f'{G}/steps/{k}.md','w',encoding='utf-8').write(f"# {k} ({d}): {t}\n\n{e}\n\n![{k}](../explained/{k}_explained.png)\n\n[Plain picture](../milestones/{f}) | {prev} {nxt} | [All steps](../../../README.md#project-steps-in-pictures)\n")
 # slider html
 cards=''.join(f'<figure data-i="{i}"><img loading="lazy" src="thumbs/{k}.png" alt="{k}"><figcaption><b>{k}</b> {d}<br>{t}</figcaption></figure>' for i,(k,d,t,e,f) in enumerate(M))
 import json

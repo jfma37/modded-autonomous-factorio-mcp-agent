@@ -1,6 +1,6 @@
 # Fixed copy of "810MW steam turbines" (2026-12-11)
 
-Joseph's original, `810MW steam turbines.txt`, is unchanged. The fixed copy is `810MW steam turbines (fixed).txt`. It is made by `agent/tools/power/fixpower.py`.
+Joseph's original, `810MW steam turbines.txt`, is unchanged. The fixed copy is `810MW steam turbines (fixed).txt`. It is made by `agent/phase1/power/fixpower.py`.
 
 ## The defect
 

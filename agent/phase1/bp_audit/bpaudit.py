@@ -4,13 +4,13 @@ output belts filled on one lane only, side-loads.
 usage: python bpaudit.py [book.txt]"""
 import sys,json,math,collections,pathlib
 ROOT=pathlib.Path(__file__).resolve().parents[3]
-sys.path.insert(0,str(ROOT/'agent')); sys.path.insert(0,str(ROOT/'agent'/'tools'/'ratio_audit'))
+sys.path.insert(0,str(ROOT/'agent')); sys.path.insert(0,str(ROOT/'agent'/'phase1'/'ratio_audit'))
 from tesi import blueprint as B
 D={0:(0,-1),4:(1,0),8:(0,1),12:(-1,0)}
 SIZE={'bob-electronics-machine-3':(2,2),'bob-assembling-machine-6':(3,3)}
-_P=json.load(open(ROOT/'agent'/'tools'/'bp_audit'/'protos.json'))
+_P=json.load(open(ROOT/'agent'/'phase1'/'bp_audit'/'protos.json'))
 SIZE.update({k:tuple(v) for k,v in _P['size'].items()}); MACH=set(_P['machine_types'])|{'bob-electronics-machine-3','bob-assembling-machine-6'}
-RECIPES=json.load(open(ROOT/'agent'/'tools'/'bp_audit'/'recipes.json')) if (ROOT/'agent'/'tools'/'bp_audit'/'recipes.json').exists() else {}
+RECIPES=json.load(open(ROOT/'agent'/'phase1'/'bp_audit'/'recipes.json')) if (ROOT/'agent'/'phase1'/'bp_audit'/'recipes.json').exists() else {}
 def ins_vectors(e):
     d=e.get('direction',0); reach=2 if e['name'].startswith('long') else 1
     x,y=e['position']['x'],e['position']['y']

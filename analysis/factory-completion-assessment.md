@@ -1,6 +1,6 @@
 # Could I build the whole factory by myself? Completion at 0.2/s and at 1.0/s robot brain 4
 
-Information only: nothing was built for this assessment. Figures come from a census of every entity in factorio-testworld on 2026-12-11, the status of every machine sampled 8 times, the measurement of the component area over 1327 game seconds, Joseph's three blueprint books and resource blueprints, the Factory Planner plan in `data/factory planner tesi 1persec.txt` and the copies table in `analysis/upstream-analysis.md`. The scripts are in `agent/tools/assessment/` (`census.lua`, `statall.lua`, `assess.py`, `report.py`).
+Information only: nothing was built for this assessment. Figures come from a census of every entity in factorio-testworld on 2026-12-11, the status of every machine sampled 8 times, the measurement of the component area over 1327 game seconds, Joseph's three blueprint books and resource blueprints, the Factory Planner plan in `data/factory planner tesi 1persec.txt` and the copies table in `analysis/upstream-analysis.md`. The scripts are in `agent/phase1/assessment/` (`census.lua`, `statall.lua`, `assess.py`, `report.py`).
 
 ## Summary
 

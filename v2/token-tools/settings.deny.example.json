@@ -5,7 +5,7 @@
       "Read(./data/all-items-index.json)",
       "Read(./milestones/**/routes.json)",
       "Read(./milestones/**/blueprint.json)",
-      "Read(./agent/tools/ratio_audit/facts*.json)",
+      "Read(./agent/phase1/ratio_audit/facts*.json)",
       "Read(./factorio-test/**)",
       "Read(./archive/**)"
     ]

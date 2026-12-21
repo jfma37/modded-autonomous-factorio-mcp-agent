@@ -1,10 +1,6 @@
 {
  "factory": {
   "files": {
-   "v2/assembly/final.json": {
-    "md5": "d626e47dede1332e0dc393e453209782",
-    "bytes": 6101956
-   },
    "v2/assembly/final.txt": {
     "md5": "bba604b39f80ea5a08c49de2aa529430",
     "bytes": 434045
@@ -57,10 +53,6 @@
  },
  "whole_network": {
   "files": {
-   "v2/stage2/final_s2.json": {
-    "md5": "34d4dad2db5ca98e54ed1c06f45f0d8f",
-    "bytes": 15161075
-   },
    "v2/stage2/final_s2.txt": {
     "md5": "f54d9cfaf1433dd8b671649079d92a56",
     "bytes": 1096149

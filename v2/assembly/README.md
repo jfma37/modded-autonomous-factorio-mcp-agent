@@ -16,7 +16,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 | `assemble.py` | The main script: place, static grid, robot brain sinks, fluid routing (pipe-to-ground pairs of up to 27 tiles plus pipe corners, no contact with other fluids), belt routing, entity output, plant, power poles (substation grid plus medium poles to join stray networks), all checks, export |
 | `kpi.py` | KPI table from the outputs: footprint, machines, routed and internal belts and pipes, inserters, power estimate, line balancing per recipe, check results |
 | `render.py` | Picture of the layout (PNG) |
-| `final.json`, `final.txt` | The blueprint as JSON and as importable 0eN string (same content, round trip checked) |
+| `final.txt` | The blueprint as an importable 0eN string. `final.json` is the same content, not in git: `python3 ../tools/blueprint_json.py` writes it |
 | `final_report.json` | Entity counts and every check result (validate, connect warnings, wires, power coverage, foreign feeds, pairing) |
 | `final_routes.json` | Block positions and every routed belt and pipe path (input to `render.py`) |
 | `final_kpi.md`, `final_kpi.json` | KPI table |

@@ -18,7 +18,7 @@ DELIVERABLES = {
     'factory': dict(base='v2/assembly/final', run='v2/measured/balancers/run2/run.json', label='balancers run 2 (current layout)', extra=[]),
     'whole_network': dict(base='v2/stage2/final_s2', run='v2/measured/stage2/ferric/run.json', label='stage 2 ferric run (current layout, cold start)', extra=['_setup.json']),
 }
-SUFFIXES = ['.json', '.txt', '_kpi.md', '_kpi.json', '.png']
+SUFFIXES = ['.txt', '_kpi.md', '_kpi.json', '.png']
 REFERENCE_RUNS = dict(overflow='v2/measured/stage2/overflow/run.json', first_layout='v2/measured/stage2/run7/run.json')  # older builds, for comparison only
 MACHINES = {'bob-electronics-machine-3': 'electronics machine 3', 'bob-assembling-machine-6': 'assembling machine 6', 'bob-electric-chemical-mixing-furnace-2': 'mixing furnace 2',
             'bob-chemical-plant-4': 'chemical plant 4', 'bob-electrolyser-5': 'electrolyser 5', 'bob-oil-refinery-4': 'oil refinery 4', 'bob-distillery-5': 'distillery 5',
@@ -79,9 +79,7 @@ def climb(run):
 
 
 def collect(name, d):
-    base = d['base']; digest = blueprint_digest(path(base + '.txt')); bp = load(base + '.json')
-    if decode(read(base + '.txt').strip()) != bp:
-        raise Stale(f'{base}.json and {base}.txt are different blueprints. Rebuild them together.')
+    base = d['base']; digest = blueprint_digest(path(base + '.txt')); bp = decode(read(base + '.txt'))
     kpi = load(base + '_kpi.json')
     require(digest, kpi.get('blueprint_sha256'), base + '_kpi.json', 'Rerun the KPI generator.')
     run = load(d['run']); prov = run.get('provenance') or {}

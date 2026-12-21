@@ -3,19 +3,22 @@
 Blocks grey (labelled), distributors orange, lane packers violet, routed belts coloured per net, underground belt spans thin, pipes blue,
 pipe-to-ground spans dashed blue, wall sources black dots, substations red squares."""
 import json, sys, math, colorsys
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import model as Mo
+from tesi.validate import load_sizes
+from tesi.blueprint import load as load_blueprint  # reads the committed .txt string
 
 bp_path, routes_path, png = sys.argv[1], sys.argv[2], sys.argv[3]
 S = int(sys.argv[4]) if len(sys.argv) > 4 else 3
-R = json.load(open(routes_path)); ents = json.load(open(bp_path))['blueprint']['entities']
-W, H = R['W'], R['H']
+R = json.load(open(routes_path)); W, H = R['W'], R['H']
+ents = load_blueprint(bp_path)['blueprint']['entities']
 xs = [e['position']['x'] for e in ents]; ys = [e['position']['y'] for e in ents]
 X0, Y0 = math.floor(min(xs)) - 2, math.floor(min(ys)) - 2; X1, Y1 = math.ceil(max(xs)) + 2, math.ceil(max(ys)) + 2
 img = Image.new('RGB', ((X1 - X0) * S, (Y1 - Y0) * S + 18), 'white'); d = ImageDraw.Draw(img)
 P = lambda x, y: ((x - X0) * S, (y - Y0) * S)
-sys.path.insert(0, __file__.rsplit('/', 1)[0])
-import model as Mo
-from tesi.validate import load_sizes
 sizes = load_sizes(Mo.os.path.join(Mo.REPO, 'data', 'all-items.json'))
 d.rectangle([P(0, 0), P(W, H)], outline=(150, 150, 150))
 place = R['place']

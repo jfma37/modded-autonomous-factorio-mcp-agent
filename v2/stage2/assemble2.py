@@ -20,6 +20,7 @@ import routecache as RC
 import distlib as DL
 import extract as X
 from model import Block, ent_tiles, BELT, PIPE, PTG, IPIPE, EELOADER
+from tesi.blueprint import load as load_blueprint  # reads the committed .txt string
 
 D4 = [0, 4, 8, 12]
 VEC4 = [(0, -1), (1, 0), (0, 1), (-1, 0)]
@@ -38,7 +39,7 @@ def load():
 
 def factory_block(sizes, fnets, lp):
     """The factory as one static block; ports at its former wall sources."""
-    bp = json.load(open(os.path.join(V2, 'assembly', 'final.json')))['blueprint']
+    bp = load_blueprint(os.path.join(V2, 'assembly', 'final.json'))['blueprint']
     R = json.load(open(os.path.join(V2, 'assembly', 'final_routes.json')))
     drop, ports = set(), []
     nfeeds = collections.Counter()

@@ -308,7 +308,7 @@ Notes:
 2. Tinned cable machines wait for copper cable 24% of the time, and electronic components wait for tinned cable 18%. Both still deliver above need (172 and 130/s). These are the first limits above 0.2/s.
 3. Copper cable row y -20: one machine waits for copper plate.
 
-Scripts are in `agent/tools/ratio_audit/` (see its README).
+Scripts are in `agent/phase1/ratio_audit/` (see its README).
 
 ## Belt balancing and green circuit chain (milestones 90 and 91, 2026-12-11)
 

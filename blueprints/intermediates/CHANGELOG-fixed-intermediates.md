@@ -5,11 +5,11 @@ The originals are unchanged:
 - `intermediate products smelting blueprint book.txt`
 - `intermediate products chemicals blueprint book.txt`
 
-The fixed copies are the same names with ` (fixed)`. They are made by `agent/tools/bp_audit/bookfix_ic.py` from the originals, so running the script again gives the same files.
+The fixed copies are the same names with ` (fixed)`. They are made by `agent/phase1/bp_audit/bookfix_ic.py` from the originals, so running the script again gives the same files.
 
 ## Defects
 
-`agent/tools/bp_audit/lanecheck.py` found three blueprints whose output belts were filled on one lane only. It follows each output belt from the output inserters up to the first splitter. A one-lane belt carries at most half a belt (37.5 items/s on `bob-ultimate-transport-belt`), and the other half stays empty.
+`agent/phase1/bp_audit/lanecheck.py` found three blueprints whose output belts were filled on one lane only. It follows each output belt from the output inserters up to the first splitter. A one-lane belt carries at most half a belt (37.5 items/s on `bob-ultimate-transport-belt`), and the other half stays empty.
 
 | Book | Blueprint | Output belts | Lanes used before |
 |---|---|---|---|

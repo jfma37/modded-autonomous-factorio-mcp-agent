@@ -1,4 +1,4 @@
-"""Read only analysis of the stage 2 balancers run 1 start-up from run.json and run_warmup_windows.json (and run 7 for comparison)."""
+"""Read only analysis of the stage 2 balancers run 1 start-up from run.json (and run 7 for comparison)."""
 import json, os, statistics, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HERE, "..")
@@ -9,7 +9,7 @@ NSUB = 6
 
 def series(d):
     a = json.load(open(os.path.join(d, "run.json")))
-    return json.load(open(os.path.join(d, "run_warmup_windows.json"))) + a["windows"], len(a["warmup_windows"])
+    return a["warmup_windows"] + a["windows"], len(a["warmup_windows"])
 
 
 W, nw = series(B)
@@ -33,7 +33,7 @@ def cell(w, r):
 
 
 L = ["# Start-up analysis, stage 2 balancers run 1 (read only, no game run)", "",
-     "Source: `run_warmup_windows.json` (windows 1-30, the warm-up) and `run.json` `windows` (windows 31-150, the 2 hour run), each window 60 game seconds, machine statuses sampled 6 times per window. Overall window k = minute k. Run 7 (`../run7`) for comparison: warm-up 11 windows then 120.", ""]
+     "Source: `run.json` `warmup_windows` (windows 1-30, the warm-up) and `windows` (windows 31-150, the 2 hour run), each window 60 game seconds, machine statuses sampled 6 times per window. Overall window k = minute k. Run 7 (`../run7`) for comparison: warm-up 11 windows then 120.", ""]
 L += ["## Summary of the data", ""]
 brains = [w["brains"] / 60 for w in W]
 mw = [w["power"]["demand"] for w in W]

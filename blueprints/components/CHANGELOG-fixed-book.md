@@ -2,7 +2,7 @@
 
 `components automation blueprint book (fixed).txt` is a corrected copy of `components automation blueprint book.txt`. The original file is not changed. Machine counts, recipes, positions and belt layouts are the same; only the defects below are fixed.
 
-The audit script is `agent/tools/bp_audit/bpaudit.py`; `bookfix.py` writes the fixed copy and checks it again.
+The audit script is `agent/phase1/bp_audit/bpaudit.py`; `bookfix.py` writes the fixed copy and checks it again.
 
 It checks each of the 26 blueprints for:
 
@@ -136,7 +136,7 @@ After the fixes the audit finds 0 defects in all 26 blueprints.
 | tesi bobs module case | a second output fast inserter at (253.5,85.5) and one belt tile at (253.5,84.5) |
 | robot brain 4 0-2s | a second output fast inserter at (344.5,235.5) and one belt tile at (345.5,235.5) |
 
-In factorio-testworld I made the same change for gilded wires, phenolic, fibreglass and module case (`agent/tools/ratio_audit/pL4.py`: 4 inserters and 4 belt tiles). In the world the wooden boards and robot brain 4 already have two machines dropping on both lanes.
+In factorio-testworld I made the same change for gilded wires, phenolic, fibreglass and module case (`agent/phase1/ratio_audit/pL4.py`: 4 inserters and 4 belt tiles). In the world the wooden boards and robot brain 4 already have two machines dropping on both lanes.
 
 ## How to use
 

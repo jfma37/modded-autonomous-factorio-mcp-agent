@@ -1,11 +1,11 @@
 # Export package
 
-What this folder is: the index, KPI table and checks for the two deliverable designs. The blueprint files stay where the generators write them, so nothing is stored twice in git.
+What this folder is: the index, KPI table and checks for the two deliverable designs. The blueprint files stay where the generators write them, so nothing is stored twice in git. The JSON form of a blueprint is not committed; `python3 v2/tools/blueprint_json.py` writes it from the string.
 
-| Deliverable | Validated JSON | Importable blueprint string (`0eN...`) | KPI table | Picture |
-|---|---|---|---|---|
-| Factory (boundary-fed, 1.0 robot brain 4 /s) | [v2/assembly/final.json](../v2/assembly/final.json) | [v2/assembly/final.txt](../v2/assembly/final.txt) | [final_kpi.md](../v2/assembly/final_kpi.md) | [final.png](../v2/assembly/final.png) |
-| Whole network (ore, water and crude oil in, robot brain out) | [v2/stage2/final_s2.json](../v2/stage2/final_s2.json) | [v2/stage2/final_s2.txt](../v2/stage2/final_s2.txt) | [final_s2_kpi.md](../v2/stage2/final_s2_kpi.md) | [final_s2.png](../v2/stage2/final_s2.png) (with legend) |
+| Deliverable | Importable blueprint string (`0eN...`) | KPI table | Picture |
+|---|---|---|---|
+| Factory (boundary-fed, 1.0 robot brain 4 /s) | [v2/assembly/final.txt](../v2/assembly/final.txt) | [final_kpi.md](../v2/assembly/final_kpi.md) | [final.png](../v2/assembly/final.png) |
+| Whole network (ore, water and crude oil in, robot brain out) | [v2/stage2/final_s2.txt](../v2/stage2/final_s2.txt) | [final_s2_kpi.md](../v2/stage2/final_s2_kpi.md) | [final_s2.png](../v2/stage2/final_s2.png) (with legend) |
 
 Also here:
 

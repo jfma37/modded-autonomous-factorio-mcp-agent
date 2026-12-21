@@ -104,7 +104,7 @@ Test inputs can also be unlimited. The results show the structure of a problem a
 | `v2/floorplan/` | Block layout search | `floorplan.py`, `strips.py`, `areas.py`, pictures |
 | `v2/gen/` | Blueprint generators (blueprints as code) | Build slices 1 to 8, test harnesses, boundary wall, power plant. Each output comes as a `.txt` importable string, `.json`, validation report and KPI file. |
 | `v2/handover/` | Material flow between slices | `flows.py`, `distlib.py` and `gen_handover.py` (splitter distributors, lane packers), `splitsim.py` + `splitsim.c` (belt and splitter simulator) |
-| `v2/assembly/` | Factory integration | `place.py`, `router.cpp` (A* belt router with negotiated congestion), `assemble.py`, `kpi.py`, `final.json`, `final.txt`, `final_kpi.md` |
+| `v2/assembly/` | Factory integration | `place.py`, `router.cpp` (A* belt router with negotiated congestion), `assemble.py`, `kpi.py`, `final.txt`, `final_kpi.md` |
 | `v2/extraction/` | Stage 2 sizing | `size.py`, `lp.py` (linear program for the recipe mix), `lp.md` |
 | `v2/stage2/` | Stage 2 integration: extraction and primary processing | `gen_stage2.py`, `extract.py`, `assemble2.py`, `kpi2.py`, `final_s2.*`, [README](v2/stage2/README.md) |
 | `v2/measured/` | Measured data from the game | `measurements-v2.json` (inserter, loader, power plant and pipe tests), slice and production run results, the scripts that took them |
@@ -617,7 +617,7 @@ Every tool in the pipeline, in the order a design passes through it. Paths are r
 | `agent/tools/testworld.py`, `agent/tesi/milestone.py`, `saves.py` | Server control, named saves, and milestone recording (a block is recorded only when validated and at target). |
 | Game run scripts (`v2/measured/*/setup.py`, `fidelity.py`, `smoke.py`, `run.py`, `sampler.py`; stage 2: `v2/stage2/game/`) | Setup, fidelity check (every built entity against the blueprint), 10-minute smoke test, then the 2-hour run in 120 windows of 60 game seconds with gates (mean, 10-window block, per-recipe need, power). Stage 2 adds a cold-start bootstrap (coal into the boilers) and the crude top-up (section 4.7). |
 
-**F. First-world audit tools (`agent/tools/`)**
+**F. First-world audit tools (archived in `agent/phase1/`, not maintained)**
 
 `bp_audit` (static audit of a blueprint book: inserters on nothing, products on input belts, one-lane outputs, side-loads), `ratio_audit` (measures real rates in the running world and compares them with the planned ratios), `assessment` (completion figures at 0.2 and 1.0 /s) and `power` (fixed copy of the 810 MW plant blueprint). Their findings became the validator's rule set.
 

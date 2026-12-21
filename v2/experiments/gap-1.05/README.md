@@ -35,7 +35,7 @@ Routing note: with `--side-gap 3` the belt router left 1 to 4 tiles over-used (a
 
 Same procedure as balancer factory run 2 (`v2/measured/balancers/run2/`, scripts there):
 1. Save as `factorio-testworld-v2-before-gap-105`.
-2. In a worktree of this branch, copy `final.json`, `final.txt` and `final_kpi.json` from this folder over `v2/assembly/`.
+2. In a worktree of this branch, copy `final.txt` and `final_kpi.json` from this folder over `v2/assembly/`, then run `python3 v2/tools/blueprint_json.py v2/assembly/final.txt` (the measurement scripts read `final.json`).
 3. Clear, import, fidelity, plant start, smoke test, warm-up, then 120 windows of 60 s, as in `final-assembly-setup.md`.
 4. Results go to `v2/measured/gap105/`. Save as `factorio-testworld-v2-gap-105`.
 

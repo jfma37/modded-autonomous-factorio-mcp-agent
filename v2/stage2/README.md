@@ -9,7 +9,7 @@ The tested factory (`v2/assembly/final.json`, built for 1.05 robot brains /s, th
 
 Real supply takes their place. Mining drills sit on infinite ore patches and pumpjacks on infinite crude oil. Offshore pumps provide all water. The processing machines are max tier, and three coal-fired steam plants make the power. Everything is in one blueprint.
 
-Picture: [final_s2.png](final_s2.png). KPI table: [final_s2_kpi.md](final_s2_kpi.md). Importable string: [final_s2.txt](final_s2.txt) (JSON in `final_s2.json`).
+Picture: [final_s2.png](final_s2.png). KPI table: [final_s2_kpi.md](final_s2_kpi.md). Importable string: [final_s2.txt](final_s2.txt) (`python3 ../tools/blueprint_json.py` writes `final_s2.json`).
 
 ## Rules it follows (set by the project owner)
 

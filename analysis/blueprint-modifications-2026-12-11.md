@@ -8,7 +8,7 @@ This is a new assessment of every blueprint (smelting, chemicals, components, re
 - **Production statistics.** The last game hour, per item.
 - **Machine states.** Every machine in the world, sampled 40 times. Each sample records working, output full, or waiting for a named ingredient.
 - **Lane census.** All 47,453 belts, grouped into 509 belt lines (a line runs from splitter to splitter). I sampled both lanes of every line 30 times.
-- **Static audit of the books.** `agent/tools/bp_audit/bpaudit.py` and `lanecheck.py`. Both now read every book: components, smelting, chemicals, power and resources.
+- **Static audit of the books.** `agent/phase1/bp_audit/bpaudit.py` and `lanecheck.py`. Both now read every book: components, smelting, chemicals, power and resources.
 
 ## 1. The 810 MW power blueprint
 
@@ -113,7 +113,7 @@ Status: **done in world**, **done in fixed book**, **not started**, **no change 
 
 | # | Blueprint | Problem | Fix (entities, vectors, counts) | Why (numbers) | Status |
 |---|---|---|---|---|---|
-| P1 | steam turbines power 810MW | 90 boilers, no fuel inserters, no fuel belt | Fixed copy: widen the gap between the two boiler columns of each pair to 3 tiles (inserter, belt, inserter). Add 90 fast inserters (one per boiler), 3 coal belts of 46 tiles (one per pair), and a coal input with a splitter for each pair. Extend the water pipes across the wider gaps and keep the 12 substations covering the inserters. | 30 boilers per belt x 2.25 coal/s = 67.5/s, 90% of a belt (37.5/s per lane, 15 boilers per lane) | done in fixed book: `blueprints/power/810MW steam turbines (fixed).txt`, script `agent/tools/power/fixpower.py`, audit 0 issues |
+| P1 | steam turbines power 810MW | 90 boilers, no fuel inserters, no fuel belt | Fixed copy: widen the gap between the two boiler columns of each pair to 3 tiles (inserter, belt, inserter). Add 90 fast inserters (one per boiler), 3 coal belts of 46 tiles (one per pair), and a coal input with a splitter for each pair. Extend the water pipes across the wider gaps and keep the 12 substations covering the inserters. | 30 boilers per belt x 2.25 coal/s = 67.5/s, 90% of a belt (37.5/s per lane, 15 boilers per lane) | done in fixed book: `blueprints/power/810MW steam turbines (fixed).txt`, script `agent/phase1/power/fixpower.py`, audit 0 issues |
 | P2 | power plant in the world | no plant | Place the fixed plant north of the resource arrays. Coal comes from the 3 unused coal collector belts (225/s). Water comes from one painted 10x10 block with 12 offshore pumps (Joseph's water pump block, 14,400/s). Wire it to the factory network and keep the infinity accumulator connected. | 492 MW today = 61% load, 123 coal/s, 3,280 water/s | done in world (milestone 92): 543 MW from the turbines, all 90 boilers and turbines working; the infinity accumulator was switched from primary to tertiary output (same settings) so it is only the backup |
 | C1 | component routing (basic circuit board cable) | one cable trunk feeds both board rows: 64.5/s for 62.4/s, the last machines wait 32% | A splitter on the advanced circuit cable trunk (y 11), which has spare cable, branches 1 belt down x 452. A merge splitter at (452..453, ~16) feeds it into the board trunk x 453, and the second output is left blocked. | The board trunk can then run full at 75/s = 120% of need. The advanced circuit trunk carries 25.6/s of need and stands full. | done in world; measured over 2 game hours (d10): basic circuit boards wait for cable 8% (before 23-60%), 108% of need |
 | C2 | component routing (tinned cable rows A, B) | cable feed belts about 66% full, tinned machines wait for cable 31% | More cable to the rows A and B feed columns (splitter priority in the cable balancer, or a second feed). | 5 tinned machines per row could use 120 cable/s on a belt that carries 75/s | no separate change: the tinned rows A/B are output-full 35-100% after the cable fixes, so their cable is no longer the limit; their output takeaway is (see C3) |
@@ -132,7 +132,7 @@ Status: **done in world**, **done in fixed book**, **not started**, **no change 
 
 ## Status after milestone 93 (2026-12-11, measured over 2 game hours)
 
-Window: 7,505 game seconds (2.08 game hours) at speed 8, from tick 8.60 M. The run is `livewin.py 950 8 d10`, the analysis is `anal.py d10`, and the output is `agent/tools/ratio_audit/meas_d10.txt`.
+Window: 7,505 game seconds (2.08 game hours) at speed 8, from tick 8.60 M. The run is `livewin.py 950 8 d10`, the analysis is `anal.py d10`, and the output is `agent/phase1/ratio_audit/meas_d10.txt`.
 
 An earlier window (d9) does not count. My silver/glass lane change (L3) deadlocked the silver line, which cut robot brain 4 to 0.18/s and let the whole chain back up. I reverted L3 and measured again.
 

@@ -74,12 +74,14 @@ def main():
         'Surplus 1.05 for `bob-robot-brain-4` is the finished output. Fluid by-products with no consumer end in `bob-void-pump`s (their recipes are in the table above).', '',
         *item_lines, '', '</details>'])
     calc = V2 / 'plan' / 'calculations.md'
-    calc.write_text('# Line-balancing tables (factory + stage 2)\n\n' + block.replace('<details><summary><b>', '## ').replace('</b></summary>', '').replace('</details>', '') + '\n', encoding='utf-8')
+    tables = '# Line-balancing tables (factory + stage 2)\n\n' + block.replace('<details><summary><b>', '## ').replace('</b></summary>', '').replace('</details>', '') + '\n'
     p = ROOT / 'README.md'; s = p.read_text(encoding='utf-8')
     a, b = s.index(START) + len(START), s.index(END)
     new = s[:a] + '\n' + block + '\n' + s[b:]
-    if '--check' in sys.argv:
-        print('up to date' if new == s else 'README.md is out of date'); sys.exit(0 if new == s else 1)
+    if '--check' in sys.argv:  # writes nothing
+        old = [name for name, path, text in (('README.md', p, new), ('v2/plan/calculations.md', calc, tables)) if not path.exists() or path.read_text(encoding='utf-8') != text]
+        print('out of date: ' + ', '.join(old) if old else 'up to date'); sys.exit(1 if old else 0)
+    calc.write_text(tables, encoding='utf-8')
     p.write_text(new, encoding='utf-8'); print(f'README.md calc tables: {len(rows)} recipes, {len(item_lines) - 2} items; {calc.relative_to(ROOT)} written')
 
 

@@ -11,6 +11,7 @@ os.makedirs(OUT, exist_ok=True)
 sys.path.insert(0, os.path.join(ROOT, "agent"))
 from mcp_server.rcon import Rcon  # noqa: E402
 from tesi.saves import check_identity, confirmed_save  # noqa: E402
+from tesi.blueprint import load as load_blueprint  # noqa: E402
 
 RCON_PORT = 27016  # v2 server; 27015 belongs to the old world, which stays stopped
 WORLD = "factorio-testworld-v2"
@@ -56,7 +57,7 @@ def load(name):
 
 
 def blueprint():
-    j = load("final_s2.json")
+    j = load_blueprint(os.path.join(S2, "final_s2.json"))  # decoded from the committed final_s2.txt
     return j.get("blueprint", j)
 
 

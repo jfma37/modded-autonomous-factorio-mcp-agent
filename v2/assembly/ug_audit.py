@@ -1,9 +1,10 @@
 """Audit of underground belt and pipe-to-ground pairs: what lies under each span (game pairing rule: first same-name entity on the line).
 Usage (from the repo root): python3 v2/assembly/ug_audit.py <blueprint.json> agent data/all-items.json"""
 import json, sys, math, collections
-bp = json.load(open(sys.argv[1]))['blueprint']; ents = bp['entities']
 sys.path.insert(0, sys.argv[2])
 from tesi.validate import load_sizes
+from tesi.blueprint import load as load_blueprint  # reads the committed .txt string
+bp = load_blueprint(sys.argv[1])['blueprint']; ents = bp['entities']
 sizes = load_sizes(sys.argv[3])
 occ = {}
 for e in ents:

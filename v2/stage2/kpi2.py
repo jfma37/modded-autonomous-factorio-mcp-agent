@@ -8,6 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); V2 = os.path.normpath(os.path
 sys.path.insert(0, os.path.join(REPO, 'agent'))
 from tesi.validate import load_sizes
 from tesi.provenance import blueprint_digest
+from tesi.blueprint import load as load_blueprint  # reads the committed .txt string
 
 INS_KW = {'fast-inserter': 24.3, 'long-fast-inserter': 24.3, 'bob-express-inserter': 90.7, 'long-bob-express-inserter': 90.7}
 FACTORY_MW = 525.0
@@ -36,7 +37,7 @@ def extent(ents, sizes, setup):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='final_s2'); a = ap.parse_args()
     os.chdir(HERE)
-    bp = json.load(open(a.out + '.json'))['blueprint']; rep = json.load(open(a.out + '_report.json')); R = json.load(open(a.out + '_routes.json'))
+    bp = load_blueprint(a.out + '.json')['blueprint']; rep = json.load(open(a.out + '_report.json')); R = json.load(open(a.out + '_routes.json'))
     setup = json.load(open(a.out + '_setup.json')); lp = json.load(open(os.path.join(V2, 'extraction', 'lp.json')))
     s2 = json.load(open(os.path.join(HERE, 'blocks', 'stage2_report.json')))
     allit = json.load(open(os.path.join(REPO, 'data', 'all-items.json'))); sizes = load_sizes(os.path.join(REPO, 'data', 'all-items.json'))
@@ -151,7 +152,7 @@ def render(out, ents, R, rep, setup, sizes, ext, S=2):
     import colorsys
     # the factory's own routed belts and pipes (v2/assembly/final_routes.json), shifted to where the factory sits here
     FR = json.load(open(os.path.join(V2, 'assembly', 'final_routes.json')))
-    fa = json.load(open(os.path.join(V2, 'assembly', 'final.json')))['blueprint']['entities']
+    fa = load_blueprint(os.path.join(V2, 'assembly', 'final.json'))['blueprint']['entities']
     key = lambda es: min((e['position']['x'], e['position']['y']) for e in es if e.get('recipe') == 'bob-robot-brain-4')
     (ax, ay), (bx, by) = key(fa), key(ents); dx, dy = bx - ax, by - ay
     fx, fy, fw, fh, _ = rep['place']['factory']

@@ -30,7 +30,7 @@ Step table and decisions: [plan/new-testworld-foundation.md](plan/new-testworld-
 | `plan/` | Step table, floorplan write-ups (v3 is current, `floorplan-blocks-v2.md` is the first estimate, `floorplan-and-wall-v2.md` is the strip floorplan from the measuring session), token plan |
 | `floorplan/` | Block floorplan search (`floorplan.py`), strip construction (`strips.py`), block areas (`areas.py`), pictures and tables |
 | `gen/` | Blueprint generators and their outputs: build slices (`gen_*_slice*.py` for 1 to 4, `gen_slices.py` + `celllib.py` for 5 to 8), test harnesses (`harness.py` + `harnesslib.py`, `*_harness.txt`), boundary wall (`gen_wall.py`), power plant feed (`gen_plant.py`), each with a `.txt` importable string, `.json`, validation report and KPI file; `test_expect.py` writes the expected game test numbers |
-| `assembly/` | Final assembly: placement, belt and pipe router, power, checks, KPI table and picture; the whole factory as `final.json` and `final.txt` |
+| `assembly/` | Final assembly: placement, belt and pipe router, power, checks, KPI table and picture; the whole factory as `final.txt` |
 | `extraction/` | Stage 2 sizing and the recipe plan by linear program (`lp.py` -> `lp.md`) |
 | `stage2/` | Stage 2 blocks, assembly with the factory, checks, KPI table and picture (`final_s2.*`) |
 | `handover/` | Item flows between slices (`flows.py`), splitter distributors checked by a splitter simulation (`splitsim.py`) and lane packers (`gen_handover.py`, modules in `modules/`), lane packer test harness (`pack_harness.py`) |

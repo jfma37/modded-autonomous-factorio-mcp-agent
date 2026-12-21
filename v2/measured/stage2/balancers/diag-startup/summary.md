@@ -1,6 +1,6 @@
 # Start-up analysis, stage 2 balancers run 1 (read only, no game run)
 
-Source: `run_warmup_windows.json` (windows 1-30, the warm-up) and `run.json` `windows` (windows 31-150, the 2 hour run), each window 60 game seconds, machine statuses sampled 6 times per window. Overall window k = minute k. Run 7 (`../run7`) for comparison: warm-up 11 windows then 120.
+Source: `run.json` `warmup_windows` (windows 1-30, the warm-up) and `windows` (windows 31-150, the 2 hour run), each window 60 game seconds, machine statuses sampled 6 times per window. Overall window k = minute k. Run 7 (`../run7`) for comparison: warm-up 11 windows then 120.
 
 ## Summary of the data
 

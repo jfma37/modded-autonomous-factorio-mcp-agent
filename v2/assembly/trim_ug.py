@@ -5,8 +5,9 @@ Usage (from the repo root): python3 v2/assembly/trim_ug.py v2/assembly/final.jso
 Result 2026-12-18: factory 824 of 1,188 pairs shortened, 4,339 tiles back on the surface; stage 2 1,398 pairs, 7,997 tiles; 0 new validate,
 connect or pairing errors. The number of underground ends does not change (every remaining jump still crosses something)."""
 import json, sys, math, collections
-bp = json.load(open(sys.argv[1])); ents = bp['blueprint']['entities']
 sys.path.insert(0, sys.argv[3]); from tesi.validate import load_sizes
+from tesi.blueprint import load as load_blueprint  # reads the committed .txt string
+bp = load_blueprint(sys.argv[1]); ents = bp['blueprint']['entities']
 sizes = load_sizes(sys.argv[4])
 V = {0: (0, -1), 4: (1, 0), 8: (0, 1), 12: (-1, 0)}; OPP = {0: 8, 8: 0, 4: 12, 12: 4}
 def tiles(e):
