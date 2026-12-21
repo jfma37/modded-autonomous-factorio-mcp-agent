@@ -24,7 +24,7 @@ Design offline, verify in a headless Factorio 2.1 test world. Full write-up with
 2. `tools\play.cmd` opens the test copy's client and joins `127.0.0.1:34197`. You arrive in the map editor.
 3. `tools\stop-server.cmd` saves and quits.
 
-Saving: while the server runs it does a plain Save of `factorio-testworld` every 10 minutes. "Save as" (`testworld.py save-as BLUEPRINT`, or the `save_as` tool; the file is `factorio-testworld-<blueprint name>.zip`) is used only when the owner asks or a blueprint is completed.
+A save counts only once the file is on disk and readable; otherwise the tool says NOT saved, and `stop` leaves the server running. Saving: while the server runs it does a plain Save of `factorio-testworld` every 10 minutes. "Save as" (`testworld.py save-as BLUEPRINT`, or the `save_as` tool; the file is `factorio-testworld-<blueprint name>.zip`) is used only when the owner asks or a blueprint is completed.
 
 Power: only Editor Extensions infinity substations, wired into one network with a single infinity accumulator. Build first, then `place_power` over the area, then `check_power`.
 

@@ -6,7 +6,7 @@ import collections, json, math, subprocess, time
 from pathlib import Path
 
 from .blueprint import decode
-from .saves import MARKER, MILESTONES, WORLD, log_snapshot, snapshot_name
+from .saves import MARKER, MILESTONES, WORLD, SaveError, save_snapshot
 from .validate import load_sizes, validate
 
 BRANCH = "main"
@@ -108,6 +108,14 @@ def push(repo: Path) -> str:
     return f"not pushed: {error.splitlines()[-1] if error else 'unknown error'}"
 
 
+def _save_as(rcon, name: str, saves: Path) -> str:
+    """Save as, confirmed on disk and logged; returns the snapshot name."""
+    try:
+        return save_snapshot(name, saves, lambda n: _call(rcon, "save_as", n).get("ok"))
+    except SaveError as why:
+        raise Refused(f"Save as failed: {why}")
+
+
 def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, items_json: Path,
              warmup_s: float = 120, window_s: float = 60, do_push: bool = False, test: bool = False) -> str:
     """targets = {item or fluid: required per second}; area = (x1, y1, x2, y2) of the layout."""
@@ -133,16 +141,7 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
     if short:
         raise Refused("below target: " + ", ".join(f"{k} {measured[k]:.2f}/s of {v}/s" for k, v in short.items()))
 
-    save = snapshot_name(name, saves)
-    if not _call(rcon, "save_as", save).get("ok"):
-        raise Refused("Save as failed")
-    for _ in range(120):
-        if (saves / f"{save}.zip").exists():
-            break
-        time.sleep(1)
-    else:
-        raise Refused(f"{save}.zip did not appear")
-    log_snapshot(saves, save)
+    save = _save_as(rcon, name, saves)
 
     root = repo / MILESTONES
     root.mkdir(exist_ok=True)
@@ -191,16 +190,7 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
     if serving(saves) != WORLD:
         raise Refused(f"the running server is not on {WORLD}")
     sizes = load_sizes(items_json)
-    save = snapshot_name(save_name or name, saves)
-    if not _call(rcon, "save_as", save).get("ok"):
-        raise Refused("Save as failed")
-    for _ in range(120):
-        if (saves / f"{save}.zip").exists():
-            break
-        time.sleep(1)
-    else:
-        raise Refused(f"{save}.zip did not appear")
-    log_snapshot(saves, save)
+    save = _save_as(rcon, save_name or name, saves)
     root = repo / MILESTONES
     timeline = root / "TIMELINE.md"
     lines = []
@@ -244,16 +234,7 @@ def record_routes(rcon, name: str, step: str, entities: list, facts: dict, *, re
     milestones/<step>-<name>/ (routes.json, kpi.json, kpi.md), TIMELINE line, commit of milestones/ only."""
     if serving(saves) != WORLD:
         raise Refused(f"the running server is not on {WORLD}")
-    save = snapshot_name(save_name or name, saves)
-    if not _call(rcon, "save_as", save).get("ok"):
-        raise Refused("Save as failed")
-    for _ in range(120):
-        if (saves / f"{save}.zip").exists():
-            break
-        time.sleep(1)
-    else:
-        raise Refused(f"{save}.zip did not appear")
-    log_snapshot(saves, save)
+    save = _save_as(rcon, save_name or name, saves)
     count = collections.Counter(e["name"] for e in entities)
     folder = repo / MILESTONES / f"{step}-{name.replace(' ', '-')}"
     folder.mkdir()

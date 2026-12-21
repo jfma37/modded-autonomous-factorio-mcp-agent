@@ -9,7 +9,7 @@ from mcp.server.fastmcp import FastMCP
 
 from tesi import milestone
 from tesi.blueprint import decode
-from tesi.saves import log_snapshot, snapshot_name
+from tesi.saves import SaveError, save_snapshot
 from tesi.validate import load_power, load_sizes, validate, validate_power
 from .rcon import Rcon
 
@@ -105,11 +105,11 @@ def save_as(blueprint_name: str) -> str:
     """Snapshot named factorio-testworld-<blueprint_name>. ONLY when the owner asks or that
     blueprint is completed. Never overwrites."""
     saves = Path(__file__).resolve().parents[2] / "factorio-test" / "saves"
-    name = snapshot_name(blueprint_name, saves)
-    reply = rcon().call("save_as", name)
-    if '"ok":true' in reply:
-        log_snapshot(saves, name)
-    return reply
+    try:
+        name = save_snapshot(blueprint_name, saves, lambda n: '"ok":true' in rcon().call("save_as", n))
+    except (OSError, SaveError, ValueError) as why:
+        return json.dumps({"ok": False, "err": str(why)})
+    return json.dumps({"ok": True, "name": name})
 
 
 @mcp.tool()

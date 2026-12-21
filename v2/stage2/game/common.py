@@ -10,7 +10,7 @@ OUT = os.environ.get("S2_OUT", os.path.join(V2, "measured", "stage2"))  # result
 os.makedirs(OUT, exist_ok=True)
 sys.path.insert(0, os.path.join(ROOT, "agent"))
 from mcp_server.rcon import Rcon  # noqa: E402
-from tesi.saves import check_identity, verify_save  # noqa: E402
+from tesi.saves import check_identity, confirmed_save  # noqa: E402
 
 RCON_PORT = 27016  # v2 server; 27015 belongs to the old world, which stays stopped
 WORLD = "factorio-testworld-v2"
@@ -43,15 +43,7 @@ def backup_world(r, timeout=300):
     path = SAVES / f"{name}.zip"
     if path.exists():
         raise RuntimeError(f"backup {path} already exists")
-    lua(r, 'game.server_save("%s")' % name)
-    last, end = -1, time.time() + timeout
-    while time.time() < end:  # server_save is asynchronous: wait until the file exists and stops growing
-        time.sleep(1)
-        size = path.stat().st_size if path.exists() else -1
-        if size > 0 and size == last:
-            break
-        last = size
-    verify_save(path)
+    confirmed_save(lambda: lua(r, 'game.server_save("%s")' % name), path, timeout)
     return path
 
 

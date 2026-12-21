@@ -23,8 +23,8 @@ sys.path.insert(0, str(REPO))
 from mcp_server.rcon import Rcon          # noqa: E402
 from tesi.blueprint import decode, encode  # noqa: E402
 from tesi import milestone  # noqa: E402
-from tesi.saves import (GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, identity_file, log_snapshot,  # noqa: E402
-                        new_identity, snapshot_name)
+from tesi.saves import (GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, SaveError, confirmed_save,  # noqa: E402
+                        identity_file, new_identity, save_snapshot, verify_save)
 
 ROOT = REPO.parent
 GAME = ROOT / "factorio-test"
@@ -106,13 +106,17 @@ def server(*start: str, isolated: bool = False):
             raise RuntimeError("RCON did not come up")
         r.run("/sc local x=1")  # first Lua command only warns about achievements
         r.run("/sc local x=1")
+        r.proc = p
         yield r
         if p.poll() is None:
             try:
                 r.run("/quit")
             except OSError:
                 pass  # already quitting (stop command or Ctrl+C)
-            p.wait(timeout=120)
+            try:
+                p.wait(timeout=120)
+            except subprocess.TimeoutExpired:
+                print("the server did not quit in 120 s and is being killed", flush=True)
     finally:
         if p.poll() is None:
             p.kill()
@@ -125,17 +129,13 @@ def lua(r: Rcon, code: str) -> str:
 
 
 def save_game(r: Rcon, path: Path):
-    """server_save is asynchronous: wait until the file is written and stops growing."""
-    started, last = time.time(), -1
-    r.run(f'/sc game.server_save("{path.stem}")')
-    for _ in range(180):
-        time.sleep(1)
-        done = path.exists() and path.stat().st_mtime >= started - 2
-        size = path.stat().st_size if done else -1
-        if size > 0 and size == last:
-            return
-        last = size
-    raise RuntimeError(f"{path} was not saved")
+    confirmed_save(lambda: r.run(f'/sc game.server_save("{path.stem}")'), path)
+
+
+def save_world(r: Rcon, world: Path = WORLD_SAVE):
+    """Plain Save (overwrites the loaded world), confirmed by the file on disk."""
+    proc = getattr(r, "proc", None)
+    confirmed_save(lambda: r.run("/server-save"), world, alive=proc and (lambda: proc.poll() is None))
 
 
 def backup():
@@ -255,24 +255,50 @@ def serve():
             print("warning: save", name, "has no entry in milestones/TIMELINE.md", flush=True)
         done = set()
         saved = time.monotonic()
+        confirmed, alive_at = False, time.time()
         try:
             while True:
                 if time.monotonic() - saved >= SAVE_EVERY:
-                    r.run("/server-save")  # plain Save: overwrites the world, no new file
                     saved = time.monotonic()
-                    print(time.strftime("%H:%M:%S"), "saved", WORLD_SAVE.name, flush=True)
+                    try:
+                        save_world(r)  # plain Save: overwrites the world, no new file
+                        print(time.strftime("%H:%M:%S"), "saved", WORLD_SAVE.name, flush=True)
+                    except SaveError as why:
+                        print(time.strftime("%H:%M:%S"), "NOT saved:", why, flush=True)
                 names = lua(r, "for _, p in pairs(game.connected_players) do rcon.print(p.name) end").split()
+                alive_at = time.time()
                 for name in set(names) - done:
                     lua(r, SETUP_PLAYER.replace("NAME", name))
                     print("set up", name, flush=True)
                 done = set(names)
                 time.sleep(2)
-        except (KeyboardInterrupt, OSError):
-            pass
+        except KeyboardInterrupt:
+            try:
+                save_world(r)
+                confirmed = True
+            except (OSError, SaveError) as why:
+                print("could not save through the server:", why, flush=True)
+        except OSError as why:
+            print("lost the connection to the server:", why, flush=True)
         finally:
             (SAVES / MARKER).unlink(missing_ok=True)
             identity_file(SAVES).unlink(missing_ok=True)
-    print("server stopped, work saved in", WORLD_SAVE)
+    report_stop(r.proc.returncode, confirmed, alive_at)
+
+
+def report_stop(returncode, confirmed: bool, alive_at: float):
+    """Say "saved" only with evidence: our own confirmed save, or a clean exit that left a freshly written, readable world."""
+    try:
+        verify_save(WORLD_SAVE)
+        written = WORLD_SAVE.stat().st_mtime
+    except (OSError, RuntimeError):
+        raise SystemExit(f"FAILED: {WORLD_SAVE} is missing or unreadable; restore a snapshot before serving again")
+    when = time.strftime("%H:%M:%S", time.localtime(written))
+    if confirmed or (returncode == 0 and written >= alive_at - 60):
+        print(f"server stopped, work saved in {WORLD_SAVE} (written {when})")
+    else:
+        raise SystemExit(f"NOT CONFIRMED: the server ended (exit code {returncode}) without a confirmed save. "
+                         f"{WORLD_SAVE.name} was last written at {when}; later changes may be lost")
 
 
 def player_name() -> str:
@@ -307,11 +333,12 @@ def play():
 
 def save_as():
     """Save as: only when the owner asks or a blueprint is completed."""
-    name = snapshot_name(" ".join(sys.argv[2:]), SAVES)
-    reply = Rcon("127.0.0.1", PORT, password()).call("save_as", name).strip()
-    if '"ok":true' in reply:
-        log_snapshot(SAVES, name)
-    print(reply)
+    r = Rcon("127.0.0.1", PORT, password())
+    try:
+        name = save_snapshot(" ".join(sys.argv[2:]), SAVES, lambda n: '"ok":true' in r.call("save_as", n))
+    except (OSError, SaveError, ValueError) as why:
+        raise SystemExit(f"NOT saved: {why}")
+    print("saved", f"{name}.zip")
 
 
 def complete_milestone():
@@ -339,17 +366,11 @@ def save_now(r: Rcon = None, world: Path = WORLD_SAVE):
         r = r or Rcon("127.0.0.1", PORT, password())
     except OSError:
         raise SystemExit("NOT saved: the server is not running")
-    before = world.stat().st_mtime
-    r.run("/server-save")
-    last = -1
-    for _ in range(180):
-        time.sleep(1)
-        size = world.stat().st_size if world.exists() and world.stat().st_mtime > before else -1
-        if size > 0 and size == last:
-            print(time.strftime("%H:%M:%S"), "saved", world.name)
-            return
-        last = size
-    raise SystemExit(f"NOT confirmed: {world.name} did not change")
+    try:
+        save_world(r, world)
+    except (OSError, SaveError) as why:
+        raise SystemExit(f"NOT saved: {why}")
+    print(time.strftime("%H:%M:%S"), "saved", world.name)
 
 
 def give_books(r: Rcon = None, player: str = ""):
@@ -391,8 +412,14 @@ def give_books(r: Rcon = None, player: str = ""):
 
 
 def stop():
-    Rcon("127.0.0.1", PORT, password()).run("/quit")
-    print("stop requested")
+    """Save, confirm the file, then quit. If the save cannot be confirmed the server keeps running."""
+    try:
+        r = Rcon("127.0.0.1", PORT, password())
+    except OSError:
+        raise SystemExit("nothing to stop: the server is not running")
+    save_now(r)
+    r.run("/quit")
+    print("stop requested; the server window reports when it has stopped")
 
 
 if __name__ == "__main__":
