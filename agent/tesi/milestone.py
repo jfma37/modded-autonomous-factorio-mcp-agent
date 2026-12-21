@@ -2,7 +2,7 @@
 
 Never runs by itself. It is called only after a blueprint has been built in factorio-testworld.
 """
-import collections, json, math, subprocess, time
+import collections, json, math, re, subprocess, time
 from pathlib import Path
 
 from .blueprint import decode
@@ -80,10 +80,37 @@ def layout_kpis(bp: dict, sizes: dict) -> dict:
             "pipes": group("pipe", "pump"), "inserters": group("inserter")}
 
 
+def next_number(root: Path) -> int:
+    """1 + the highest major number among the milestone folders (12-x, 43.01-x); other folders are ignored."""
+    found = [re.match(r"(\d+)(?:\.\d+)?-", p.name) for p in root.iterdir() if p.is_dir()] if root.is_dir() else []
+    return 1 + max((int(m[1]) for m in found if m), default=0)
+
+
+def _slug(text: str) -> str:
+    """A name as one safe folder name part: no path separators, no "..", nothing Windows rejects."""
+    clean = re.sub(r'(?:[\\/:*?"<>|\x00-\x1f]|\.{2,})+', "-", text).strip(" .-").replace(" ", "-")
+    if not re.search(r"[A-Za-z0-9]", clean):
+        raise Refused(f"give a name with letters or digits, not {text!r}")
+    return clean
+
+
+def _step(step: str, pattern: str) -> str:
+    if not re.fullmatch(pattern, step):
+        raise Refused(f"step must be a milestone number, not {step!r}")
+    return step
+
+
+def _commit(repo: Path, files: list, message: str) -> None:
+    """Stage and commit exactly these files; anything else changed or staged in the repo is left alone."""
+    paths = [Path(f).relative_to(repo).as_posix() for f in files]
+    _git(repo, "--literal-pathspecs", "add", "--", *paths)
+    _git(repo, "--literal-pathspecs", "commit", "-m", message, "--", *paths)
+
+
 def _git(repo: Path, *args, check=True):
     p = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
     if check and p.returncode:
-        raise RuntimeError(f"git {args[0]} failed: {p.stderr.strip()}")
+        raise RuntimeError(f"git {next(a for a in args if not a.startswith('-'))} failed: {p.stderr.strip()}")
     return p
 
 
@@ -121,6 +148,10 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
     """targets = {item or fluid: required per second}; area = (x1, y1, x2, y2) of the layout."""
     if not targets:
         raise Refused("give at least one item=rate target")
+    bad = {k: v for k, v in targets.items() if not (math.isfinite(v) and v > 0)}
+    if bad:
+        raise Refused(f"target rates must be finite and above 0: {bad}")
+    _slug(name)  # refuse an unusable name before touching the game
     if not test and serving(saves) != WORLD:
         raise Refused(f"the running server is not on {WORLD}")
 
@@ -141,13 +172,12 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
     if short:
         raise Refused("below target: " + ", ".join(f"{k} {measured[k]:.2f}/s of {v}/s" for k, v in short.items()))
 
+    root = repo / MILESTONES
+    number = next_number(root)  # read the folders before asking for a save
     save = _save_as(rcon, name, saves)
 
-    root = repo / MILESTONES
     root.mkdir(exist_ok=True)
-    number = 1 + max([int(p.name.split("-")[0]) for p in root.iterdir() if p.is_dir()], default=0)
-    slug = save[len(WORLD) + 1:].replace(" ", "-")
-    folder = root / f"{number:02d}-{slug}"
+    folder = root / f"{number:02d}-{_slug(save[len(WORLD) + 1:])}"
     folder.mkdir()
     game = _call(rcon, "area_info", *area)
     stamp = time.strftime("%Y-%m-%d %H:%M:%S")
@@ -175,9 +205,9 @@ def complete(rcon, name: str, targets: dict, area, *, repo: Path, saves: Path, i
         print(f"- {number:02d} | {stamp} | {name} | {rates} | `{save}`", file=f)
 
     first = next(iter(targets))
-    _git(repo, "add", "--", MILESTONES)
-    _git(repo, "commit", "-m", f"Milestone {number:02d}: {name}: {measured[first]:.2f}/s {first}\n\n"
-                               "Co-Authored-By: Claude <noreply@anthropic.com>", "--", MILESTONES)
+    _commit(repo, [folder / n for n in ("blueprint.txt", "blueprint.json", "kpi.json", "kpi.md")] + [timeline],
+            f"Milestone {number:02d}: {name}: {measured[first]:.2f}/s {first}\n\n"
+            "Co-Authored-By: Claude <noreply@anthropic.com>")
     result = push(repo) if do_push else "committed locally, not pushed"
     return f"Milestone {number:02d} {name}: {rates}; save {save}; {result}"
 
@@ -186,15 +216,23 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
                      step: str = "", save_name: str = "", do_push: bool = False) -> str:
     """A component blueprint was PLACED (not routed, so nothing to measure): Save as, then one milestone
     entry per blueprint. blueprints = [(label, (x1, y1, x2, y2), expected_entities)]. Several blueprints
-    can share one Save as when they were placed together; commits only milestones/."""
+    can share one Save as when they were placed together; commits only the files it wrote. step = the major
+    milestone number; left empty, the next free one."""
     if serving(saves) != WORLD:
         raise Refused(f"the running server is not on {WORLD}")
     sizes = load_sizes(items_json)
-    save = _save_as(rcon, save_name or name, saves)
     root = repo / MILESTONES
     timeline = root / "TIMELINE.md"
-    lines = []
-    for i, (label, area, expected) in enumerate(blueprints, 1):
+    step = _step(step, r"\d+") if step else f"{next_number(root):02d}"
+    folders = [root / f"{step}.{i:02d}-{_slug(label)}" for i, (label, _, _) in enumerate(blueprints, 1)]
+    taken = [f.name for f in folders if f.exists()]
+    if taken:
+        raise Refused(f"milestone folder already exists: {taken}")
+    _slug(save_name or name)
+    save = _save_as(rcon, save_name or name, saves)
+    root.mkdir(exist_ok=True)
+    lines, written = [], []
+    for i, ((label, area, expected), folder) in enumerate(zip(blueprints, folders), 1):
         exported = _call(rcon, "read_area", *area)["bp"]
         bp = decode(exported)
         ents = [e for e in bp["blueprint"]["entities"] if e["name"] != "assembler-lamp"]
@@ -204,8 +242,8 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
                "placed_entities": len(ents), "expected_entities": expected,
                "machines": game["machines"], "rated_max_power_kw": round(game["max_power_w"] / 1000, 1),
                **layout_kpis(bp, sizes)}
-        folder = root / f"{step}.{i:02d}-{label.replace(' ', '-')}"
         folder.mkdir()
+        written += [folder / n for n in ("blueprint.txt", "blueprint.json", "kpi.json", "kpi.md")]
         (folder / "blueprint.txt").write_text(exported, encoding="utf-8")
         (folder / "blueprint.json").write_text(json.dumps(bp, indent=1), encoding="utf-8")
         (folder / "kpi.json").write_text(json.dumps(kpi, indent=2), encoding="utf-8")
@@ -222,22 +260,24 @@ def record_placement(rcon, name: str, blueprints: list, *, repo: Path, saves: Pa
         lines.append(f"- {step}.{i:02d} | {stamp} | {label} placed, {len(ents)}/{expected} entities, not routed | `{save}`")
     with timeline.open("a", encoding="utf-8") as f:
         print("\n".join(lines), file=f)
-    _git(repo, "add", "--", MILESTONES)
-    _git(repo, "commit", "-m", f"Milestone {step}: placed {', '.join(b[0] for b in blueprints)}\n\n"
-                               "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>", "--", MILESTONES)
+    _commit(repo, written + [timeline], f"Milestone {step}: placed {', '.join(b[0] for b in blueprints)}\n\n"
+                                        "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>")
     return f"{', '.join(b[0] for b in blueprints)}; save {save}; " + (push(repo) if do_push else "committed locally, not pushed")
 
 
 def record_routes(rcon, name: str, step: str, entities: list, facts: dict, *, repo: Path, saves: Path,
                   save_name: str = "") -> str:
     """Routing step (belts, undergrounds, splitters, substations) placed and checked in game: Save as,
-    milestones/<step>-<name>/ (routes.json, kpi.json, kpi.md), TIMELINE line, commit of milestones/ only."""
+    milestones/<step>-<name>/ (routes.json, kpi.json, kpi.md), TIMELINE line, commit of those files only."""
     if serving(saves) != WORLD:
         raise Refused(f"the running server is not on {WORLD}")
+    folder = repo / MILESTONES / f"{_step(step, r'\d+(\.\d+)?')}-{_slug(name)}"
+    if folder.exists():
+        raise Refused(f"milestone folder already exists: {folder.name}")
+    _slug(save_name or name)
     save = _save_as(rcon, save_name or name, saves)
     count = collections.Counter(e["name"] for e in entities)
-    folder = repo / MILESTONES / f"{step}-{name.replace(' ', '-')}"
-    folder.mkdir()
+    folder.mkdir(parents=True)
     (folder / "routes.json").write_text(json.dumps(entities), encoding="utf-8")
     kpi = {"milestone": step, "name": name, "kind": "routing (checked in game)", "save": f"{save}.zip",
            "entities": dict(count), "facts": facts}
@@ -249,7 +289,6 @@ def record_routes(rcon, name: str, step: str, entities: list, facts: dict, *, re
     stamp = time.strftime("%Y-%m-%d %H:%M")
     with (repo / MILESTONES / "TIMELINE.md").open("a", encoding="utf-8") as f:
         print(f"- {step} | {stamp} | {name} | {sum(count.values())} entities | `{save}`", file=f)
-    _git(repo, "add", "--", MILESTONES)
-    _git(repo, "commit", "-m", f"Milestone {step}: {name}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-         "--", MILESTONES)
+    _commit(repo, [folder / n for n in ("routes.json", "kpi.json", "kpi.md")] + [repo / MILESTONES / "TIMELINE.md"],
+            f"Milestone {step}: {name}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>")
     return f"{name}; save {save}; committed locally"
