@@ -12,7 +12,7 @@ PLANT_Y = (533, 614)  # plants start at y 456, 537, 618; a boiler belongs to the
 class Meter:
     def __init__(self, r):
         self.r = r
-        self.setup = load("final_s2_setup.json")
+        self.setup = load(DESIGN + "_setup.json")
         self.design = collections.Counter(e["recipe"] for e in blueprint()["entities"] if "recipe" in e)
         INC = "item-bob-sodium-hydroxide-incineration"           # electric incinerators (sodium hydroxide overflow, 2026-12-18): crafts/s = NaOH burned /s
         ninc = sum(1 for e in blueprint()["entities"] if e["name"] == "electric-incinerator")

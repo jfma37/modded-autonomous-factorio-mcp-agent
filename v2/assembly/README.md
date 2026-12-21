@@ -17,6 +17,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 | `kpi.py` | KPI table from the outputs: footprint, machines, routed and internal belts and pipes, inserters, power estimate, line balancing per recipe, check results |
 | `render.py` | Picture of the layout (PNG) |
 | `final.txt` | The blueprint as an importable 0eN string. `final.json` is the same content, not in git: `python3 ../tools/blueprint_json.py` writes it |
+| `game/` | Scripts that run the factory in the v2 test world ([README](game/README.md)) |
 | `final_report.json` | Entity counts and every check result (validate, connect warnings, wires, power coverage, foreign feeds, pairing) |
 | `final_routes.json` | Block positions and every routed belt and pipe path (input to `render.py`) |
 | `final_kpi.md`, `final_kpi.json` | KPI table |

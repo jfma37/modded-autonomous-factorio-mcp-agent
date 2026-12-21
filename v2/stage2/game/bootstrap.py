@@ -6,7 +6,7 @@ from common import *
 
 r = connect()
 n = int(sys.argv[1]) if len(sys.argv) > 1 else 200
-setup = load("final_s2_setup.json")
+setup = load(DESIGN + "_setup.json")
 tiles = setup.get("coal_belts", [])
 rec = {"coal_belt_tiles": len(tiles)}
 if tiles:

@@ -103,7 +103,7 @@ def test_step_ticks_waits_for_a_slow_server(monkeypatch, tmp_path):
 def run_import(monkeypatch, tmp_path, revived, failed):
     """import_bp.py on a two-entity blueprint. Returns (exit, import.json, lua code sent after the revival)."""
     entities = [{"name": "a", "position": {"x": 0.5, "y": 0.5}}, {"name": "b", "position": {"x": 1.5, "y": 0.5}}]
-    (tmp_path / "final_s2.txt").write_text("0abc")
+    (tmp_path / "v2" / "stage2").mkdir(parents=True); (tmp_path / "v2" / "stage2" / "final_s2.txt").write_text("0abc")
     after, done = [], []
 
     def lua(r, code):
@@ -121,10 +121,11 @@ def run_import(monkeypatch, tmp_path, revived, failed):
         return {"drills": 0, "bad": [], "nauvis": {}}
 
     fake = types.ModuleType("common")
-    fake.__dict__.update(json=json, os=os, sys=sys, time=__import__("time"), S2=str(tmp_path), ROOT=str(tmp_path), OUT=str(tmp_path), COUNT="count",
+    fake.__dict__.update(json=json, os=os, sys=sys, time=__import__("time"), S2=str(tmp_path), V2=str(tmp_path / "v2"), DESIGN="final_s2", ROOT=str(tmp_path), OUT=str(tmp_path), COUNT="count",
                          connect=lambda: None, lua=lua, luaj=luaj, blueprint=lambda: {"entities": entities},
                          dump=lambda name, obj: (tmp_path / name).write_text(json.dumps(obj)))
     monkeypatch.setitem(sys.modules, "common", fake)
+    monkeypatch.syspath_prepend(str(GAME))
     code = None
     try:
         runpy.run_path(str(GAME / "import_bp.py"))

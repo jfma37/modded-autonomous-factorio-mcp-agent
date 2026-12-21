@@ -1,4 +1,4 @@
-"""Shared helpers for the stage 2 game test (v2 server only). Run from the PC checkout; the RCON password file is read, never copied."""
+"""Shared helpers for the stage 2 game test (v2 server only); the factory scripts in v2/assembly/game build on them. Run from the PC checkout; the RCON password file is read, never copied."""
 import json, os, sys, time
 from pathlib import Path
 
@@ -13,6 +13,7 @@ from mcp_server.rcon import Rcon  # noqa: E402
 from tesi.saves import check_identity, confirmed_save  # noqa: E402
 from tesi.blueprint import load as load_blueprint  # noqa: E402
 
+DESIGN = os.environ.get("S2_DESIGN", "final_s2")  # files to import, below v2/stage2; e.g. candidate/final_s2 measures a rebuild before it is published
 RCON_PORT = 27016  # v2 server; 27015 belongs to the old world, which stays stopped
 WORLD = "factorio-testworld-v2"
 SAVES = Path(os.environ.get("TESI_SAVES", os.path.join(ROOT, "factorio-test", "saves")))
@@ -42,9 +43,9 @@ def luaj(r, code):
     return json.loads(lua(r, code))
 
 
-def backup_world(r, timeout=300):
+def backup_world(r, timeout=300, tag="before-stage2"):
     """Save the running world under a new name and wait until the file is complete and readable. Returns its path."""
-    name = f"{WORLD}-before-stage2-{time.strftime('%Y%m%d-%H%M%S')}"
+    name = f"{WORLD}-{tag}-{time.strftime('%Y%m%d-%H%M%S')}"
     path = SAVES / f"{name}.zip"
     if path.exists():
         raise RuntimeError(f"backup {path} already exists")
@@ -57,7 +58,7 @@ def load(name):
 
 
 def blueprint():
-    j = load_blueprint(os.path.join(S2, "final_s2.json"))  # decoded from the committed final_s2.txt
+    j = load_blueprint(os.path.join(S2, DESIGN + ".json"))  # decoded from the committed .txt
     return j.get("blueprint", j)
 
 

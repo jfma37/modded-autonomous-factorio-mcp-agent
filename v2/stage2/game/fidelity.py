@@ -1,4 +1,4 @@
-"""Compare every entity on the v2 surface with final_s2.json (all inserters, not only a sample).
+"""Compare every entity on the v2 surface with the committed blueprint (all inserters, not only a sample); the factory runs it too.
 Exit code 1 on any difference without a known harmless cause (fidelity_rules.py)."""
 import collections
 from common import *
@@ -6,11 +6,11 @@ from fidelity_rules import unexpected
 from tesi.suite import load_context
 
 r = connect()
-HELPERS = ("assembler-lamp",)  # hidden entities that mods add themselves
+HELPERS = ("assembler-lamp", "ee-infinity-loader-chest")  # hidden entities that mods add themselves
 
-n = int(lua(r, """local s=game.surfaces.nauvis storage.tmp_f={}
-for _,e in pairs(s.find_entities()) do if e.type~="character" and e.type~="resource" and e.name~="assembler-lamp" then storage.tmp_f[#storage.tmp_f+1]=e end end
-rcon.print(#storage.tmp_f)"""))
+n = int(lua(r, """local s=game.surfaces.nauvis storage.tmp_f={} local hidden={%s}
+for _,e in pairs(s.find_entities()) do if e.type~="character" and e.type~="resource" and not hidden[e.name] then storage.tmp_f[#storage.tmp_f+1]=e end end
+rcon.print(#storage.tmp_f)""" % ",".join('["%s"]=true' % h for h in HELPERS)))
 world = []
 for i in range(1, n + 1, 1500):
     world += luaj(r, """local o={} for i=%d,math.min(%d,#storage.tmp_f) do local e=storage.tmp_f[i]

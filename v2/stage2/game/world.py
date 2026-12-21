@@ -3,13 +3,14 @@ Nothing is cleared unless the server is identified as the v2 test world (common.
 area has no water, cliffs or trees. Only entities inside common.AREA are cleared; --wipe-surface clears all of Nauvis."""
 import argparse
 from common import *
+from placing import CLEAR
 
 ap = argparse.ArgumentParser(description="Prepare the v2 world for stage 2")
 ap.add_argument("--wipe-surface", action="store_true", help="clear every entity on Nauvis, not only those inside the stage 2 area")
 args = ap.parse_args()
 
 r = connect()
-setup = load("final_s2_setup.json")
+setup = load(DESIGN + "_setup.json")
 rec = {"started": time.strftime("%Y-%m-%d %H:%M:%S"), "wipe_surface": args.wipe_surface}
 (x0, y0), (x1, y1) = AREA
 rec["backup"] = str(backup_world(r))  # before anything changes (and before pausing, so the save is written)
@@ -33,12 +34,6 @@ if e.type~="character" and e.type~="resource" and not (%s) then n=n+1 end end rc
     if rec["left_outside_area"]:
         print("WARNING:", rec["left_outside_area"], "entities outside the stage 2 area are left alone (--wipe-surface removes them)")
 
-CLEAR = """local s=game.surfaces.nauvis local failed={}
-local function inside(p) return %s end
-for pass=1,3 do for _,e in pairs(s.find_entities()) do if e.valid and e.type~="character" and e.type~="resource" and inside(e.position) then
- local n,p=e.name,e.position local ok=e.destroy{raise_destroy=true} if pass==3 and not ok then failed[#failed+1]={name=n,x=p.x,y=p.y} end end end end
-local c={} for _,e in pairs(s.find_entities()) do if e.type~="character" and inside(e.position) then c[e.name]=(c[e.name] or 0)+1 end end
-rcon.print(helpers.table_to_json({left=c,failed=failed}))"""
 rec["clear"] = luaj(r, CLEAR % ("true" if args.wipe_surface else inside))
 # leftovers of an earlier stage 2 paint: remove infinite ore and crude oil in the area (water tiles must come from a clean save)
 lua(r, """local s=game.surfaces.nauvis for _,e in pairs(s.find_entities_filtered{area={{%d,%d},{%d,%d}},type='resource'}) do e.destroy() end""" % (x0, y0, x1, y1))

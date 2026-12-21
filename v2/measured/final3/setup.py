@@ -1,4 +1,5 @@
 """Steps 2-4: clear the v2 surface, generate chunks, import final.txt at blueprint = world coordinates."""
+raise SystemExit("record of a past run: this script clears all of Nauvis without checking the world. Use v2/assembly/game/ (factory) or v2/stage2/game/ (stage 2).")
 from common import *
 
 r = connect()
