@@ -13,22 +13,26 @@ Also here:
 - [MANIFEST.json](MANIFEST.json): md5 and size of every deliverable, plus the counts.
 - [build_export.py](build_export.py): regenerates the three files above from the blueprints; `python3 export/build_export.py --zip tesi-export.zip` also writes one zip with everything.
 
-## Validation result (run 2026-12-18)
+## Validation result (run 2026-12-21)
 
-The connectivity validator (`agent/tools/run_check.py`, rules in [agent/docs/connect-validator.md](../agent/docs/connect-validator.md)) checks bounding-box collisions, belt, pipe and inserter connections, underground pairing, fluid mixing, lane loads and power:
+`agent/tools/run_check.py` runs the complete offline suite (`agent/tesi/suite.py`): layout (unknown prototypes, duplicate numbers, collisions, inserter ends, loaders), connectivity (belts, pipes, inserters, underground pairing, fluid mixing; rules in [agent/docs/connect-validator.md](../agent/docs/connect-validator.md)), pole wires and power coverage. It exits 1 if any check finds an error. The MCP tool `validate_blueprint` calls the same suite.
 
 | Blueprint | Entities | Errors | Warnings |
 |---|---|---|---|
-| Factory `final.txt` | 52,319 | **0** | 401 |
-| Whole network `final_s2.txt` | 134,019 | **0** | 517 |
+| Factory `final.txt` | 52,319 | **0** | 443 |
+| Whole network `final_s2.txt` | 134,589 | **0** | 559 |
 
-The warnings are of three kinds, all known and by design: packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, and splitter-meets-splitter notes in the balancer distributors. The generators write the same errors-and-checks list into `final_report.json` and `final_s2_report.json` (collisions, connections, underground pairing, pole wires, unpowered consumers, belts fed only by their own net, drill and pump outputs).
+The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 42 lane load notes per blueprint. The lane load notes overstate the load: the check adds up all belts joined through splitters and compares the sum with one lane.
+
+The generators also write their own errors-and-checks list into `final_report.json` and `final_s2_report.json`, which adds checks that need the design data (belts fed only by their own net, drill and pump outputs).
 
 Command, from `agent/tools/`:
 
 ```
-python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-items.json --merged ../../v2/merged.json --tesi-path ../
+python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-items.json --merged ../../v2/merged.json --sheet ../../v2/data/linesheet-v2.json --strict
 ```
+
+`--all-items` is required. `--merged` can be left out (the same data is then merged in memory). Without `--sheet` the inserter rate and lane load checks are skipped, and the output says so. `--strict` is for a whole factory: a blueprint with no poles then fails the power check.
 
 `v2/merged.json` is not committed; build it first with `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json`.
 

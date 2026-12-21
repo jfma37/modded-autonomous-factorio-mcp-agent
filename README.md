@@ -595,7 +595,7 @@ Every tool in the pipeline, in the order a design passes through it. Paths are r
 |---|---|
 | `agent/tesi/validate.py` (gate) | Bounding-box collisions and inserter endpoints. Sizes come only from `all-items.json`. |
 | `agent/tesi/connect.py` (gate) | Connectivity validator. Checks belts, undergrounds, splitters and loaders; pipes and pipe-to-ground reach; inserter pickup and drop on the right lane (adjustable vectors included); lane load above 80%; fluid segment span (320 tiles per axis); power coverage; rates per port. It found 57 defects in the owner's first component book that took hours to find in the game. |
-| `agent/tools/run_check.py` | Command line for the validator on any blueprint string, book or file. Used before every export. |
+| `agent/tools/run_check.py` | Command line for the complete offline validation (layout, connectivity, pole wires, power) on any blueprint string, book or file; exit code 1 on errors. Used before every export. |
 | `agent/tesi/wires.py`, `v2/tools/add_wires.py` | Pole wiring (a script import leaves poles unwired). |
 | `agent/tesi/blueprint.py` | Blueprint string `0eN...` to JSON and back. |
 | `agent/tests/` | 33 unit tests (`python -m pytest tests` from `agent/`; all pass). |

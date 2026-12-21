@@ -157,6 +157,29 @@ def load_power(path) -> tuple[dict, set]:
     return supply, consumers
 
 
+def unpowered(ents: list, sizes: dict, supply: dict, consumers: set) -> list[str]:
+    """Consumers whose box does not overlap the supply square of any pole in the blueprint (every pole type counts)."""
+    cell, grid = 20, {}
+    for e in ents:
+        r = supply.get(e["name"])
+        if r is None:
+            continue
+        x, y = e["position"]["x"], e["position"]["y"]
+        for cx in range(math.floor((x - r) / cell), math.floor((x + r) / cell) + 1):
+            for cy in range(math.floor((y - r) / cell), math.floor((y + r) / cell) + 1):
+                grid.setdefault((cx, cy), []).append(Box(e["name"], x - r, y - r, x + r, y + r))
+    bad = []
+    for e in ents:
+        if e["name"] not in consumers or e["name"] not in sizes:
+            continue
+        b = _box(e, sizes)
+        cells = ((cx, cy) for cx in range(math.floor(b.x0 / cell), math.floor(b.x1 / cell) + 1)
+                 for cy in range(math.floor(b.y0 / cell), math.floor(b.y1 / cell) + 1))
+        if not any(b.overlaps(a) for c in cells for a in grid.get(c, [])):
+            bad.append(f"unpowered {e['name']}#{e.get('entity_number')} at {math.floor(b.x0 + EPS)},{math.floor(b.y0 + EPS)}")
+    return bad
+
+
 def validate_power(bp: dict, sizes: dict, supply: dict, consumers: set,
                    substations=(), substation="ee-super-substation") -> list[str]:
     """Each consumer must overlap a substation's supply square. `substations` adds (x, y)

@@ -2,6 +2,8 @@
 
 Offline check of a blueprint (0e string, book or JSON) before it goes into a world. It extends the old validator (`tesi/validate.py`: unknown entities, overlaps, inserter endpoints, power) with belt, pipe and inserter-capacity checks.
 
+The command line and the MCP tool `validate_blueprint` run this check together with the layout, pole wire and power checks (`agent/tesi/suite.py`); the exit code is 1 if any of them finds an error.
+
 Files: `agent/tesi/connect.py` (checks), `agent/tests/test_connect.py` (11 tests), `agent/tools/run_check.py` (command line).
 
 ```

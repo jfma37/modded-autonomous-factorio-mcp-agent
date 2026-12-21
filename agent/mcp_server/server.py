@@ -10,7 +10,7 @@ from mcp.server.fastmcp import FastMCP
 from tesi import milestone
 from tesi.blueprint import decode
 from tesi.saves import SaveError, save_snapshot
-from tesi.validate import load_power, load_sizes, validate, validate_power
+from tesi.suite import CHECKS, blueprints, load_context, run_suite
 from .rcon import Rcon
 
 mcp = FastMCP("tesi-factorio")
@@ -28,15 +28,26 @@ def rcon() -> Rcon:
 
 @mcp.tool()
 def validate_blueprint(blueprint_string: str, relative_inserter_vectors: bool = True,
-                       check_power: bool = False) -> str:
-    """Offline check (no game): unknown prototypes, collisions, inserter endpoints.
-    check_power: every electric entity must lie in the supply area of a substation in the blueprint."""
+                       whole_factory: bool = False) -> str:
+    """Offline check (no game) of a blueprint or book: layout (prototypes, collisions, inserter ends), connectivity
+    (belts, pipes, ports), pole wires and power coverage. ok is true only with zero errors; `skipped` lists what was
+    not checked. whole_factory=True: nothing is powered or fed from outside the blueprint."""
     default = Path(__file__).resolve().parents[2] / "data" / "all-items.json"
-    sizes = load_sizes(os.environ.get("TESI_REGISTRY", default))
-    errs = validate(decode(blueprint_string), sizes, relative_inserter_vectors)
-    if check_power:
-        errs += validate_power(decode(blueprint_string), sizes, *load_power(os.environ.get("TESI_REGISTRY", default)))
-    return json.dumps({"ok": not errs, "errors": errs[:50], "error_count": len(errs)})
+    ctx = load_context(os.environ.get("TESI_REGISTRY", default))
+    bps = blueprints(decode(blueprint_string))
+    errors, warnings, skipped, counts = [], [], [], dict.fromkeys(CHECKS, 0)
+    for i, body in enumerate(bps):
+        r = run_suite({"blueprint": body}, ctx, strict=whole_factory, relative=relative_inserter_vectors)
+        tag = f"{body.get('label', i)}: " if len(bps) > 1 else ""
+        for k in CHECKS:
+            counts[k] += len(r["errors"][k])
+            errors += [f"{tag}{k}: {m}" for m in r["errors"][k]]
+        warnings += [tag + m for m in r["warnings"]]
+        skipped += [m for m in r["skipped"] if m not in skipped]
+    if not bps:
+        errors.append("no blueprint found in the string")
+    return json.dumps({"ok": not errors, "error_count": len(errors), "errors": errors[:50], "checks": counts,
+                       "warning_count": len(warnings), "warnings": warnings[:20], "skipped": skipped})
 
 
 @mcp.tool()

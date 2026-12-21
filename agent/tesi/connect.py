@@ -42,7 +42,11 @@ def inserter_rate(name, src_kind, dst_kind, rotation_speed, hand=8, derate=0.8):
     return v, True
 
 def load_protos(merged_path):
-    m = json.load(open(merged_path)); out = {}
+    with open(merged_path, encoding='utf-8') as f: return protos_from(json.load(f))
+
+def protos_from(m):
+    """(entity prototypes by name with their type, recipes) from data in data-raw-dump shape {type: {name: proto}}."""
+    out = {}
     for t, d in m.items():
         if not isinstance(d, dict): continue
         if t in BELTS + PIPES + ('inserter', 'assembling-machine', 'furnace', 'container', 'infinity-container', 'logistic-container', 'loader', 'loader-1x1', 'boiler', 'generator'):

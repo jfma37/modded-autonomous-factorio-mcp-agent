@@ -1,7 +1,9 @@
-"""Compare every entity on the v2 surface with final_s2.json (all inserters, not only a sample)."""
-import collections
+"""Compare every entity on the v2 surface with final_s2.json (all inserters, not only a sample).
+Exit code 1 on any difference without a known harmless cause (fidelity_rules.py)."""
 import collections
 from common import *
+from fidelity_rules import unexpected
+from tesi.suite import load_context
 
 r = connect()
 HELPERS = ("assembler-lamp",)  # hidden entities that mods add themselves
@@ -92,8 +94,13 @@ rec = {
     "differences": {k: {"n": len(v), "items": v} for k, v in diff.items()}, "extra_in_world": extra,
     "electric": nets, "design_wires": len(blueprint().get("wires", [])),
 }
+ctx = load_context(os.path.join(ROOT, "data", "all-items.json"))
+rec["unexpected"] = unexpected(design, rec, ctx["protos"], ctx["recipes"])
 dump("fidelity.json", rec)
 print(json.dumps({k: rec[k] for k in ("entities_design", "entities_world", "count_differences", "checked", "electric", "design_wires")}))
 print({k: v["n"] for k, v in rec["differences"].items()}, "extra", len(extra))
 for k, v in rec["differences"].items():
     print(k, v["items"][:3])
+if rec["unexpected"]:
+    print("FAILED: unexpected differences", rec["unexpected"]); sys.exit(1)
+print("fidelity passed: no unexpected differences")

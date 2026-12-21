@@ -496,23 +496,9 @@ def add_power(ents, wires, tags, sizes, reach, W, H, log, step=30, G=None, cover
 
 
 def powered(ents, sizes, supply, consumers):
-    """Consumers whose box does not overlap any pole's supply square."""
-    poles = [(e['position']['x'], e['position']['y'], supply[e['name']]) for e in ents if e['name'] in supply]
-    cell = 20; grid = collections.defaultdict(list)
-    for p in poles: grid[(int(p[0] // cell), int(p[1] // cell))].append(p)
-    bad = []
-    for e in ents:
-        if e['name'] not in consumers: continue
-        ts = ent_tiles(e, sizes); x0 = min(t[0] for t in ts); y0 = min(t[1] for t in ts); x1 = max(t[0] for t in ts) + 1; y1 = max(t[1] for t in ts) + 1
-        cx, cy = int(((x0 + x1) / 2) // cell), int(((y0 + y1) / 2) // cell); ok = False
-        for dx in (-1, 0, 1, -2, 2):
-            for dy in (-1, 0, 1, -2, 2):
-                for px, py, r in grid.get((cx + dx, cy + dy), []):
-                    if px - r < x1 and x0 < px + r and py - r < y1 and y0 < py + r: ok = True; break
-                if ok: break
-            if ok: break
-        if not ok: bad.append(f"unpowered {e['name']}#{e['entity_number']} at {x0},{y0}")
-    return bad
+    """Consumers whose box does not overlap any pole's supply square (same code as the offline validation suite)."""
+    from tesi.validate import unpowered
+    return unpowered(ents, sizes, supply, consumers)
 
 
 def recipe_rates(ents, protos, recipes, linesheet):

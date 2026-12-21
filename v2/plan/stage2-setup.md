@@ -85,7 +85,7 @@ Order: `world.py`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py`, th
 | `common.py` | RCON helpers (copy of final5, port 27016, password file never copied) |
 | `world.py` | Writes and verifies a backup save, chunks, terrain preflight, clears the stage 2 area only (`--wipe-surface` for all of Nauvis), paint ore, oil and water, count |
 | `import_bp.py` | Import in pieces, shift check, modules, wire check |
-| `fidelity.py` | Checks against `final_s2.json` |
+| `fidelity.py` | Checks against `final_s2.json`; exit code 1 on a difference that has no known harmless cause (`fidelity_rules.py`) |
 | `bootstrap.py` | Coal into the 270 boilers, report |
 | `sampler.py`, `smoke.py`, `run.py` | Samplers (ore lane rates, coal, long pipes, power per plant, recipes) |
 

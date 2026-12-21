@@ -228,11 +228,24 @@ def selftest():
     lane = dict(SLICES['slice5'][1]['basic_components'], pairs=[(8, 8)])
     need, oi, orate = L.per_machine(lane, recipes, cps_of(lane['recipe'])); fe = L.flows(dict(lane, out_item=oi), need, orate, [])[1]
     ok += bool(fe); print(f"  {'caught' if fe else 'MISSED'}: 8 basic component machines on one output belt: {fe[0] if fe else '-'}")
-    print('selftest', 'passed' if ok == len(cases) + 1 else f'FAILED ({ok} of {len(cases) + 1})')
+    passed = ok == len(cases) + 1
+    print('selftest', 'passed' if passed else f'FAILED ({ok} of {len(cases) + 1})')
+    return passed
+
+
+def error_count(rep):
+    """Every check error in one slice report: the blocks, the combined blueprint and the test harness."""
+    blocks = sum(len(v[k]) for n, v in rep.items() if not n.startswith('_') for k in ('validate_errors', 'power_errors', 'connect_errors', 'fluid_feed_errors', 'flow_errors'))
+    whole = sum(len(v) for v in rep['_total']['whole_errors'].values())
+    harn = sum(len(rep['_harness'][k]) for k in ('validate_errors', 'power_errors', 'connect_errors', 'port_mismatch'))
+    return blocks + whole + harn
 
 
 if a.selftest:
-    selftest(); sys.exit()
+    sys.exit(0 if selftest() else 1)
+failed = {}
 for s in SLICES:
     if a.only and s not in a.only.split(','): continue
-    run_slice(s)
+    n = error_count(run_slice(s))
+    if n: failed[s] = n
+if failed: print('FAILED: check errors', failed); sys.exit(1)

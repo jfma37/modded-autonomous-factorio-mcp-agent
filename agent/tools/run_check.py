@@ -1,27 +1,47 @@
 #!/usr/bin/env python3
-"""Run connect.check on a blueprint string/book/file.
-Usage: run_check.py BOOK_OR_BP --all-items ../../all-items.json --merged merged.json [--sheet ../linesheet-v2.json] [-v]
-Needs tesi/ (repo agent/ folder) on PYTHONPATH for sizes."""
-import argparse, base64, collections, json, os, re, sys, zlib
+"""Run the complete offline validation (tesi/suite.py: layout, connectivity, pole wires, power) on a blueprint string, book or file.
+Usage: run_check.py BOOK_OR_BP --all-items ../../data/all-items.json [--merged merged.json] [--sheet linesheet-v2.json] [--strict] [-v]
+--sheet enables the inserter rate and lane load checks. --strict is for a whole factory (nothing powered or fed from outside).
+Exit code: 0 = no errors, 1 = errors (or no blueprint found)."""
+import argparse, collections, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from tesi.connect import check, load_protos
-ap = argparse.ArgumentParser(); ap.add_argument('src'); ap.add_argument('--all-items', required=True); ap.add_argument('--merged', required=True)
-ap.add_argument('--sheet'); ap.add_argument('--tesi-path'); ap.add_argument('-v', action='store_true'); a = ap.parse_args()
-if a.tesi_path: sys.path.insert(0, a.tesi_path)
-from tesi.validate import load_sizes
-sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged)
-rates = None
-if a.sheet:
-    sh = json.load(open(a.sheet)); rates = {r['recipe']: r['crafts_per_s'] / r['n'] for r in sh['recipes']}
-s = open(a.src).read() if os.path.exists(a.src) else a.src
-j = json.loads(zlib.decompress(base64.b64decode(re.sub(r'\s', '', s)[1:])))
-bps = [b['blueprint'] for b in j['blueprint_book']['blueprints'] if 'blueprint' in b] if 'blueprint_book' in j else [j['blueprint']]
-kinds = collections.Counter(); tot_e = tot_w = 0
-for b in bps:
-    r = check({'blueprint': b}, protos, sizes, recipes, rates)
-    tot_e += len(r['errors']); tot_w += len(r['warnings'])
-    for m in r['errors'] + r['warnings']: kinds[re.sub(r'[#\d(),.]+', '', m).split(' at ')[0][:60]] += 1
-    print(f"{b.get('label','?')[:55]:55s} entities {len(b.get('entities',[])):5d}  errors {len(r['errors']):3d}  warnings {len(r['warnings']):3d}  one-lane {r['info'].get('one_lane_fills',0)}")
-    if a.v:
-        for m in (r['errors'] + r['warnings'])[:6]: print('    ', m)
-print('TOTAL errors', tot_e, 'warnings', tot_w); print(kinds.most_common(12))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('src'); ap.add_argument('--all-items', required=True); ap.add_argument('--merged'); ap.add_argument('--sheet')
+    ap.add_argument('--strict', action='store_true'); ap.add_argument('--tesi-path'); ap.add_argument('-v', action='store_true'); a = ap.parse_args(argv)
+    if a.tesi_path: sys.path.insert(0, a.tesi_path)
+    from tesi.blueprint import decode
+    from tesi.suite import CHECKS, blueprints, load_context, run_suite
+    ctx = load_context(a.all_items, a.merged)
+    rates = None
+    if a.sheet:
+        with open(a.sheet, encoding='utf-8') as f: sh = json.load(f)
+        rates = {r['recipe']: r['crafts_per_s'] / r['n'] for r in sh['recipes']}
+    s = a.src
+    if os.path.exists(s):
+        with open(s, encoding='utf-8') as f: s = f.read()
+    bps = blueprints(decode(re.sub(r'\s', '', s)))
+    kinds = collections.Counter(); totals = collections.Counter(); warns = 0; skipped = []
+    for b in bps:
+        r = run_suite({'blueprint': b}, ctx, rates, strict=a.strict)
+        flat = [(k, m) for k in CHECKS for m in r['errors'][k]]
+        totals.update({k: len(r['errors'][k]) for k in CHECKS}); warns += len(r['warnings'])
+        skipped += [x for x in r['skipped'] if x not in skipped]
+        for m in [m for _, m in flat] + r['warnings']: kinds[re.sub(r'[#\d(),.]+', '', m).split(' at ')[0][:60]] += 1
+        per = ' '.join(f"{k} {len(r['errors'][k])}" for k in CHECKS)
+        print(f"{b.get('label','?')[:55]:55s} entities {len(b.get('entities',[])):6d}  errors {r['error_count']:3d} ({per})  warnings {len(r['warnings']):3d}  one-lane {r['info'].get('one_lane_fills',0)}")
+        if a.v:
+            for k, m in flat[:6]: print(f'     {k}: {m}')
+            for m in r['warnings'][:6]: print('     warning:', m)
+    total = sum(totals.values())
+    print('TOTAL errors', total, '(' + ' '.join(f'{k} {totals[k]}' for k in CHECKS) + ')', 'warnings', warns)
+    if kinds: print(kinds.most_common(12))
+    for x in skipped: print('NOT CHECKED:', x)
+    if not bps: print('FAILED: no blueprint found in the input')
+    return 1 if total or not bps else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
