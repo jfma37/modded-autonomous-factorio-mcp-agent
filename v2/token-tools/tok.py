@@ -37,8 +37,11 @@ def sec(p, h=None):
         if h.lower() in l.lower():
             j=idx[n+1][0] if n+1<len(idx) else len(L); print('\n'.join(L[i:j])); return
     print('heading not found')
+MAX_BYTES=128*1024*1024   # decompressed size limit for a blueprint string
 def dec(s):
-    s=re.sub(r'\s','',s); return json.loads(zlib.decompress(base64.b64decode(s[1:])))
+    s=re.sub(r'\s','',s); d=zlib.decompressobj(); out=d.decompress(base64.b64decode(s[1:]),MAX_BYTES+1)
+    if len(out)>MAX_BYTES or not d.eof: raise ValueError(f'blueprint is cut off or larger than {MAX_BYTES} bytes decompressed')
+    return json.loads(out)
 def bp_sum(x, name='?'):
     es=x.get('entities',[]); c=collections.Counter(e['name'] for e in es)
     xs=[e['position']['x'] for e in es]; ys=[e['position']['y'] for e in es]

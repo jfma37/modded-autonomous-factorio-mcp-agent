@@ -41,26 +41,40 @@ function M.place_source(kind, name, x, y, count)
   end
 end
 
--- Import a blueprint string and build it directly (no ghosts, no player).
-function M.import_blueprint(bp_string, x, y)
-  local inv = game.create_inventory(1)
-  local stack = inv[1]
+-- Import a blueprint string and build it directly (no ghosts, no player). ok is false unless every entity was built.
+local function build_from(stack, bp_string, x, y)
   stack.set_stack{name = "blueprint"}
   local rc = stack.import_stack(bp_string)
-  if rc ~= 0 then inv.destroy(); return json{ok = false, err = "import_stack code " .. rc} end
+  if rc ~= 0 then return {ok = false, err = "import_stack code " .. rc} end
+  local expected = stack.get_blueprint_entity_count()
   local ghosts = stack.build_blueprint{
     surface = surf(), force = force(), position = {x, y},
     build_mode = defines.build_mode.forced,
   }
-  local built, revived = #ghosts, 0
+  local placed, revived, not_revived = 0, 0, {}
   for _, g in pairs(ghosts) do
     if g.valid and g.type == "entity-ghost" then
+      placed = placed + 1
+      local name, p = g.ghost_name, g.position
       local _, ent = g.revive{raise_revive = true}
-      if ent then revived = revived + 1 end
+      if ent then revived = revived + 1
+      elseif #not_revived < 10 then not_revived[#not_revived + 1] = {name = name, x = p.x, y = p.y} end
     end
   end
+  local out = {ok = revived == expected, entities = placed, revived_from_ghost = revived, expected = expected}
+  if not out.ok then
+    out.err = "partial placement: " .. revived .. " of " .. expected .. " entities built"
+    out.not_revived = not_revived
+  end
+  return out
+end
+
+function M.import_blueprint(bp_string, x, y)
+  local inv = game.create_inventory(1)
+  local ok, out = pcall(build_from, inv[1], bp_string, x, y)
   inv.destroy()
-  return json{ok = true, entities = built, revived_from_ghost = revived}
+  if not ok then return json{ok = false, err = tostring(out)} end
+  return json(out)
 end
 
 -- Export what is actually standing in a rectangle as a blueprint string.
@@ -93,10 +107,15 @@ function M.result()
   local m = t.m
   if not m then return json{ok = false, err = "no measurement started"} end
   local e = surf().find_entities_filtered{position = m.pos, limit = 1}[1]
+  if not e or not e.get_inventory(defines.inventory.chest) then
+    return json{ok = false, err = "the output container is gone"}
+  end
   local elapsed = game.tick - m.start_tick
   local gained = e.get_item_count(m.item) - m.start_count
-  return json{ok = true, done = elapsed >= m.window, elapsed_ticks = elapsed,
-              items = gained, items_per_s = gained / (elapsed / 60)}
+  local rate = 0
+  if elapsed > 0 then rate = gained / (elapsed / 60) end
+  return json{ok = true, done = elapsed > 0 and elapsed >= m.window, elapsed_ticks = elapsed,
+              items = gained, items_per_s = rate}
 end
 
 -- Machine status histogram in an area: working / no_ingredients / full_output / ...
@@ -134,8 +153,14 @@ local function place_near(name, p, radius)
   return surf().create_entity{name = name, position = pos, force = force(), raise_built = true}
 end
 
+local MAX_SIDE, MAX_COORD = 2048, 16384  -- largest rectangle place_power covers, and how far from the origin
+
 -- Cover the rectangle with substations. Call it AFTER building the layout, so they go into free spots.
 function M.place_power(x1, y1, x2, y2)
+  if not (x2 >= x1 and y2 >= y1 and x2 - x1 <= MAX_SIDE and y2 - y1 <= MAX_SIDE
+      and math.max(math.abs(x1), math.abs(y1), math.abs(x2), math.abs(y2)) <= MAX_COORD) then
+    return json{ok = false, err = "area must be x1<=x2, y1<=y2, at most " .. MAX_SIDE .. " per side and within " .. MAX_COORD .. " of the origin"}
+  end
   local s = surf()
   s.request_to_generate_chunks({(x1 + x2) / 2, (y1 + y2) / 2}, math.ceil(math.max(x2 - x1, y2 - y1) / 64) + 2)
   s.force_generate_chunk_requests()
@@ -174,7 +199,8 @@ function M.place_power(x1, y1, x2, y2)
   return json{ok = #failed == 0, placed = placed, no_room_at = failed, accumulators = acc}
 end
 
--- Every electric consumer in the area, and whether all substations share one network.
+-- Every electric consumer in the area, and whether the poles that supply the area share one network.
+local REACH = 64  -- the largest supply half-width (ee-super-substation)
 function M.check_power(x1, y1, x2, y2)
   local s = surf()
   local total, unpowered, networks, count = 0, {}, {}, 0
@@ -186,9 +212,11 @@ function M.check_power(x1, y1, x2, y2)
       end
     end
   end
-  for _, p in pairs(s.find_entities_filtered{name = SUB}) do
-    local id = p.electric_network_id
-    if id and not networks[id] then networks[id] = true; count = count + 1 end
+  for _, p in pairs(s.find_entities_filtered{area = {{x1 - REACH, y1 - REACH}, {x2 + REACH, y2 + REACH}}, type = "electric-pole"}) do
+    local r, pos, id = p.prototype.get_supply_area_distance(p.quality), p.position, p.electric_network_id
+    if id and not networks[id] and pos.x + r > x1 and pos.x - r < x2 and pos.y + r > y1 and pos.y - r < y2 then
+      networks[id] = true; count = count + 1
+    end
   end
   local n = #unpowered
   while #unpowered > 20 do table.remove(unpowered) end

@@ -1,28 +1,30 @@
 """MCP server: a handful of build/measure tools, no movement, mining or crafting.
 
-Env: FACTORIO_RCON_HOST, FACTORIO_RCON_PORT, FACTORIO_RCON_PASSWORD, TESI_REGISTRY (default: ../data/all-items.json).
+Env: FACTORIO_RCON_HOST, FACTORIO_RCON_PORT (default: tesi.saves.RCON_PORT, 27015 or 27016 for v2), FACTORIO_RCON_PASSWORD, TESI_REGISTRY (default: ../data/all-items.json).
 Run: python -m mcp_server.server
 """
-import json, os
+import json, os, threading
 from pathlib import Path
 from mcp.server.fastmcp import FastMCP
 
 from tesi import milestone
 from tesi.blueprint import decode
-from tesi.saves import SaveError, save_snapshot
+from tesi.saves import RCON_PORT, SaveError, save_snapshot
 from tesi.suite import CHECKS, blueprints, load_context, run_suite
 from .rcon import Rcon
 
 mcp = FastMCP("tesi-factorio")
 _rcon = None
+_rcon_lock = threading.Lock()
 
 
 def rcon() -> Rcon:
     global _rcon
-    if _rcon is None:
-        _rcon = Rcon(os.environ.get("FACTORIO_RCON_HOST", "127.0.0.1"),
-                     int(os.environ.get("FACTORIO_RCON_PORT", "27015")),
-                     os.environ.get("FACTORIO_RCON_PASSWORD", ""))
+    with _rcon_lock:
+        if _rcon is None:
+            _rcon = Rcon(os.environ.get("FACTORIO_RCON_HOST", "127.0.0.1"),
+                         int(os.environ.get("FACTORIO_RCON_PORT", RCON_PORT)),
+                         os.environ.get("FACTORIO_RCON_PASSWORD", ""))
     return _rcon
 
 
@@ -65,8 +67,8 @@ def place_source(kind: str, name: str, x: float, y: float, count: int = 100) -> 
 
 @mcp.tool()
 def import_blueprint(blueprint_string: str, x: float, y: float) -> str:
-    """Build a whole blueprint at x,y in one call (no reach limit)."""
-    return rcon().call("import_blueprint", blueprint_string, x, y)
+    """Build a whole blueprint at x,y in one call (no reach limit). ok is false if not every entity was built."""
+    return rcon().call("import_blueprint", blueprint_string, x, y, timeout=600)
 
 
 @mcp.tool()

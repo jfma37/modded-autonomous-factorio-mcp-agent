@@ -20,7 +20,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
-from mcp_server.rcon import Rcon          # noqa: E402
+from mcp_server.rcon import Rcon, lua_str          # noqa: E402
 from tesi.blueprint import decode, encode  # noqa: E402
 from tesi import milestone  # noqa: E402
 from tesi.saves import (GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, SaveError, confirmed_save,  # noqa: E402
@@ -37,9 +37,13 @@ PORT = RCON_PORT    # RCON (TCP): 27015, v2 27016 (tesi.saves)
 
 
 def password() -> str:
+    """Generated once, readable by the owner only (on Windows the file keeps the folder's permissions)."""
     f = ROOT / ".rcon-password"
-    if not f.exists():
-        f.write_text(secrets.token_urlsafe(24))
+    try:
+        with os.fdopen(os.open(f, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w") as new:
+            new.write(secrets.token_urlsafe(24))
+    except FileExistsError:
+        f.chmod(0o600)  # a file made by an earlier version
     return f.read_text().strip()
 
 
@@ -129,7 +133,7 @@ def lua(r: Rcon, code: str) -> str:
 
 
 def save_game(r: Rcon, path: Path):
-    confirmed_save(lambda: r.run(f'/sc game.server_save("{path.stem}")'), path)
+    confirmed_save(lambda: r.run(f"/sc game.server_save({lua_str(path.stem)})"), path)
 
 
 def save_world(r: Rcon, world: Path = WORLD_SAVE):
@@ -231,7 +235,7 @@ def run_smoke(r: Rcon):
 
 # a player who joins becomes admin, with cheat mode, in the map editor (flying, instant building)
 SETUP_PLAYER = """
-    local p = game.get_player("NAME")
+    local p = game.get_player(NAME)
     p.admin = true
     p.cheat_mode = true
     if p.controller_type ~= defines.controllers.editor then p.toggle_map_editor() end
@@ -265,10 +269,10 @@ def serve():
                         print(time.strftime("%H:%M:%S"), "saved", WORLD_SAVE.name, flush=True)
                     except SaveError as why:
                         print(time.strftime("%H:%M:%S"), "NOT saved:", why, flush=True)
-                names = lua(r, "for _, p in pairs(game.connected_players) do rcon.print(p.name) end").split()
+                names = lua(r, "for _, p in pairs(game.connected_players) do rcon.print(p.name) end").splitlines()
                 alive_at = time.time()
-                for name in set(names) - done:
-                    lua(r, SETUP_PLAYER.replace("NAME", name))
+                for name in players_to_set_up(names, done):
+                    lua(r, SETUP_PLAYER.replace("NAME", lua_str(name)))
                     print("set up", name, flush=True)
                 done = set(names)
                 time.sleep(2)
@@ -284,6 +288,13 @@ def serve():
             (SAVES / MARKER).unlink(missing_ok=True)
             identity_file(SAVES).unlink(missing_ok=True)
     report_stop(r.proc.returncode, confirmed, alive_at)
+
+
+def players_to_set_up(names: list, done: set) -> list:
+    """Who gets admin, cheat mode and the editor: the name in config/player-name.txt only; without that file, whoever joins
+    (the server listens on 127.0.0.1 only)."""
+    owner = player_name()
+    return [n for n in dict.fromkeys(names) if n and n not in done and (not owner or n == owner)]
 
 
 def report_stop(returncode, confirmed: bool, alive_at: float):
@@ -382,7 +393,7 @@ def give_books(r: Rcon = None, player: str = ""):
     player = player or player_name()
     if not player:
         raise SystemExit("give-books: no player name (config/player-name.txt)")
-    if lua(r, f'rcon.print(game.get_player("{player}") ~= nil)') != "true":
+    if lua(r, f"rcon.print(game.get_player({lua_str(player)}) ~= nil)") != "true":
         raise SystemExit(f"give-books: the world has no player {player!r}")
     for book in sorted((ROOT / "blueprints").rglob("*.txt")):
         text = book.read_text(encoding="utf-8").strip()
@@ -390,9 +401,9 @@ def give_books(r: Rcon = None, player: str = ""):
             continue
         lua(r, "storage.tmp_book = ''")
         for i in range(0, len(text), 2500):  # RCON packets are small
-            lua(r, f"storage.tmp_book = storage.tmp_book .. '{text[i:i + 2500]}'")
+            lua(r, f"storage.tmp_book = storage.tmp_book .. {lua_str(text[i:i + 2500])}")
         print(book.name, "->", lua(r, f"""
-            local inv = game.get_player("{player}").get_main_inventory()
+            local inv = game.get_player({lua_str(player)}).get_main_inventory()
             local s = inv.find_empty_stack()
             if not s then rcon.print("no free slot") return end
             s.set_stack{{name = "blueprint-book"}}

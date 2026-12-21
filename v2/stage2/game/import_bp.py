@@ -1,5 +1,6 @@
 """Import final_s2.txt at blueprint = world coordinates, revive ghosts, fill modules, check wires and drill coverage."""
 from common import *
+from mcp_server.rcon import lua_str
 from tesi.provenance import blueprint_digest, git_commit
 
 r = connect()
@@ -9,7 +10,7 @@ rec["tick_start"] = int(lua(r, "rcon.print(game.tick)"))
 bp = open(os.path.join(S2, "final_s2.txt")).read().strip()
 lua(r, "storage.tmp_bp={}")
 for i in range(0, len(bp), 3500):
-    lua(r, "storage.tmp_bp[#storage.tmp_bp+1]='%s'" % bp[i:i + 3500])
+    lua(r, "storage.tmp_bp[#storage.tmp_bp+1]=%s" % lua_str(bp[i:i + 3500]))
 assert int(lua(r, "rcon.print(#table.concat(storage.tmp_bp))")) == len(bp)
 
 E = blueprint()["entities"]
@@ -53,11 +54,11 @@ rec["import"] = {"ghosts": b["ghosts"], "revived": revived, "failed": failed, "s
 if not failed and revived == len(E):
     rec["provenance"] = {"blueprint": rec["blueprint"], "blueprint_sha256": blueprint_digest(os.path.join(S2, "final_s2.txt")), "git_commit": git_commit(ROOT),
                          "mod_manifest": luaj(r, "rcon.print(helpers.table_to_json(script.active_mods))"), "recorded": "at import, " + rec["started"]}
-    lua(r, "storage.tesi_provenance=helpers.json_to_table([==[%s]==])" % json.dumps(rec["provenance"]))
+    lua(r, "storage.tesi_provenance=helpers.json_to_table(%s)" % lua_str(json.dumps(rec["provenance"])))
 
 # recipes that Bob's mods leave locked (sulfur, sulfuric-acid): enable every recipe the design uses
 rec["recipes_enabled"] = luaj(r, """local f=game.forces.player local o={} for _,n in pairs({%s}) do local rc=f.recipes[n] if rc and not rc.enabled then rc.enabled=true o[#o+1]=n end end
-rcon.print(helpers.table_to_json(o))""" % ",".join("'%s'" % n for n in sorted({e["recipe"] for e in E if "recipe" in e} | ({"item-bob-sodium-hydroxide-incineration"} if any(e["name"] == "electric-incinerator" for e in E) else set()))))
+rcon.print(helpers.table_to_json(o))""" % ",".join(lua_str(n) for n in sorted({e["recipe"] for e in E if "recipe" in e} | ({"item-bob-sodium-hydroxide-incineration"} if any(e["name"] == "electric-incinerator" for e in E) else set()))))
 print("recipes enabled:", rec["recipes_enabled"])
 
 # modules: 8 in every drill, 5 in every pumpjack, 1 in every electric incinerator (sodium hydroxide overflow, 2026-12-18)

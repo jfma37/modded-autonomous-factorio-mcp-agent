@@ -1,6 +1,6 @@
-import sys,json,collections; sys.path.insert(0,'.')
+import ast,sys,json,collections; sys.path.insert(0,'.')
 import model,simflow,flow
-ITEMS=eval([l.split("=",1)[1] for l in open("flowall.py").read().split("\n") if l.startswith("ITEMS=")][0])
+ITEMS=ast.literal_eval([l.split("=",1)[1] for l in open("flowall.py").read().split("\n") if l.startswith("ITEMS=")][0])
 res={}
 for tag,path in (('before','comp_pre_BC.txt'),('after','comp.txt')):
     E=model.load(path); simflow.setup(E,{})

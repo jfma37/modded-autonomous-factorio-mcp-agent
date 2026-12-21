@@ -19,10 +19,14 @@ AREA = ((-20, -20), (580, 930))  # generated and checked area
 
 
 def connect():
-    r = Rcon("127.0.0.1", RCON_PORT, open(os.path.join(ROOT, ".rcon-password")).read().strip())
-    r.sock.settimeout(900)
+    r = Rcon("127.0.0.1", RCON_PORT, open(os.path.join(ROOT, ".rcon-password")).read().strip(), timeout=900)
     r.run("/sc local x=1")
-    check_identity(lua(r, 'rcon.print(storage.tesi_identity or "")'), SAVES, WORLD)  # no script touches any other world
+
+    def same_world(client):  # no script touches any other world, also after a reconnect
+        check_identity(lua(client, 'rcon.print(storage.tesi_identity or "")'), SAVES, WORLD)
+
+    same_world(r)
+    r.on_reconnect = same_world
     return r
 
 
