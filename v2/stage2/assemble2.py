@@ -24,7 +24,8 @@ from tesi.blueprint import load as load_blueprint  # reads the committed .txt st
 
 D4 = [0, 4, 8, 12]
 VEC4 = [(0, -1), (1, 0), (0, 1), (-1, 0)]
-SCALE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'design.json')))['scale']
+DESIGN = json.load(open(os.path.join(V2, 'data', 'design.json')))
+SCALE = DESIGN['scale']
 
 
 def load():
@@ -129,24 +130,29 @@ def lane_sim(ents, rep, P, Cn):
     return dict(min_ratio=round(min(got[c] / v for c, v in need.items() if v > 0), 4), delivered=[round(got[c], 2) for c in rep['output_columns']], packer_lanes=pl)
 
 
-ITEM_OVERFLOW = tuple(x for x in os.environ.get('ITEM_OVERFLOW', 'bob-sodium-hydroxide').split(',') if x)
-INCIN, INC_RATE, INC_INS = 'electric-incinerator', 2 * (1 + 2.5), 'bob-express-inserter'   # crafting speed 2, 1 s per item, one ee-super-speed-module (+250%) = 7 items/s
+INCIN, INC_INS = 'electric-incinerator', 'bob-express-inserter'
 
 
-def overflow_head(ents, ports, rep, P):
+def burn_rate(item, protos, recipes):
+    """Items/s of one incinerator with one super speed module (+250%). Its crafting speed is a startup setting of the Flare Stack mod, so it is read from the export."""
+    return protos[INCIN]['crafting_speed'] * (1 + 2.5) / recipes[f'item-{item}-incineration']['energy_required']
+
+
+def overflow_head(ents, ports, rep, burn, rate):
     """Item overflow in front of a distributor (stage 2 run on balancers, 2026-12-18: with alumina idle at the start, sodium hydroxide had no
     taker, the brine electrolysers blocked and chlorine stopped). Each input belt meets a splitter whose output_priority sends everything on
     to the distributor; only when the distributor's input backs up do items go to the other side, a dead-end stub with electric incinerators
     (one bob-express-inserter each). Head per input k, columns a..a+4 (a = 5k + first input column): belt, stub, inserters, incinerators, pole.
-    The priority belts then turn (curves only, lanes kept) to the distributor's input columns. Returns (entities, ports, summary)."""
+    The priority belts then turn (curves only, lanes kept) to the distributor's input columns. burn = items/s all incinerators together must take,
+    rate = items/s of one. Returns (entities, ports, summary)."""
     ic = rep['input_columns']; n = len(ic)
     if ic != list(range(ic[0], ic[0] + n)): raise SystemExit(f'overflow head: input columns {ic} not adjacent')
-    L = max(math.ceil(p[2] * SCALE / INC_RATE) for p in P)                # incinerators per input (the producers' full capacity)
+    L = math.ceil(burn / n / rate)                                        # incinerators per input
     a = [ic[0] + 5 * k for k in range(n)]; T = list(ic)
     Y0 = 2 + L + n                                                        # distributor top row
     out = []
     def add(nm, x, y, **kw): out.append(dict(name=nm, position=dict(x=x, y=y), **kw))
-    mod = [dict(id=dict(name='ee-super-speed-module'), items=dict(in_inventory=[dict(inventory=4, stack=0)]))]
+    mod = [dict(id=dict(name=X.MODULE), items=dict(in_inventory=[dict(inventory=4, stack=0)]))]
     for k in range(n):
         c = a[k]
         add(BELT, c + .5, .5, direction=8)
@@ -173,7 +179,7 @@ def overflow_head(ents, ports, rep, P):
         else: q['y'] += Y0
         ports2.append(q)
     rep['input_columns'] = a; rep['height'] += Y0
-    return out, ports2, dict(incinerators=n * L, per_input=L, capacity=round(n * L * INC_RATE, 1), rows=Y0)
+    return out, ports2, dict(incinerators=n * L, per_input=L, capacity=round(n * L * rate, 1), rows=Y0)
 
 
 def build(sizes, protos, recipes, fnets, lp, log):
@@ -270,7 +276,7 @@ def build(sizes, protos, recipes, fnets, lp, log):
             ports = [dict(dir='in', kind='belt', x=c, y=0, items=[it], rate={it: p[2]}, key=f'i{i}') for i, (c, p) in enumerate(zip(rep['input_columns'], P))]
             ports += [dict(dir='out', kind='belt', x=c, y=rep['height'] - 1, items=[it], rate={it: cn[2]}, key=f'o{i}') for i, (c, cn) in enumerate(zip(rep['output_columns'], Cn))]
             dents = bp['blueprint']['entities']
-            if it in ITEM_OVERFLOW: dents, ports, rep['overflow'] = overflow_head(dents, ports, rep, P); log(f"  {it}: overflow head {rep['overflow']}")
+            if it in DESIGN['item_overflow']: dents, ports, rep['overflow'] = overflow_head(dents, ports, rep, DESIGN['item_overflow'][it], burn_rate(it, protos, recipes)); log(f"  {it}: overflow head {rep['overflow']}")
             b = Block(did, 'dist', dents, ports, sizes, label=f'distributor {it}', wires=bp['blueprint'].get('wires')); b.rep = rep
         else:
             e, ports, meta = X.manifold(it, [p[2] for p in P], [c[2] for c in Cn])

@@ -12,7 +12,7 @@ _spec.loader.exec_module(stage2)
 from tesi.provenance import blueprint_digest  # noqa: E402
 
 json, time = stage2.json, stage2.time
-V2, ROOT, COUNT = stage2.V2, stage2.ROOT, stage2.COUNT
+V2, REPO, ROOT, COUNT = stage2.V2, stage2.REPO, stage2.ROOT, stage2.COUNT
 connect, lua, luaj, step_ticks = stage2.connect, stage2.lua, stage2.luaj, stage2.step_ticks
 
 BLUEPRINT = "v2/assembly/final.txt"

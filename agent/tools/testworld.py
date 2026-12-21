@@ -13,6 +13,7 @@
 The game copy is factorio-test/ inside the repo root (gitignored): the scenario is read from
 factorio-test/client-data/scenarios and the served save is factorio-test/saves/factorio-testworld.zip.
 The RCON password is generated into .rcon-password in the repo root (gitignored).
+TESI_ROOT names another checkout that holds both; code, item data and milestones still come from this one.
 """
 import argparse, json, os, secrets, shutil, socket, subprocess, sys, time
 from contextlib import contextmanager
@@ -26,7 +27,8 @@ from tesi import milestone  # noqa: E402
 from tesi.saves import (GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, SaveError, confirmed_save,  # noqa: E402
                         identity_file, new_identity, save_snapshot, verify_save)
 
-ROOT = REPO.parent
+# TESI_ROOT: the checkout that holds factorio-test/ and .rcon-password, when this one is a git worktree without them
+ROOT = Path(os.environ.get("TESI_ROOT") or REPO.parent).resolve()
 GAME = ROOT / "factorio-test"
 EXE = GAME / "bin" / "x64" / ("factorio.exe" if os.name == "nt" else "factorio")
 SAVES = GAME / "saves"
@@ -255,7 +257,7 @@ def serve():
         lua(r, f'storage.tesi_identity = "{token}"')
         identity_file(SAVES).write_text(token, encoding="utf-8")
         print("entities in the world:", lua(r, "local n = 0 for _, s in pairs(game.surfaces) do n = n + #s.find_entities() end rcon.print(n)"), flush=True)
-        for name in milestone.missing_entries(SAVES, ROOT):
+        for name in milestone.missing_entries(SAVES, REPO.parent):
             print("warning: save", name, "has no entry in milestones/TIMELINE.md", flush=True)
         done = set()
         saved = time.monotonic()
@@ -364,8 +366,8 @@ def complete_milestone():
     a = ap.parse_args(sys.argv[2:])
     targets = {k: float(v) for k, v in (t.split("=", 1) for t in a.target)}
     try:
-        print(milestone.complete(Rcon("127.0.0.1", PORT, password()), a.name, targets, a.area, repo=ROOT,
-                                 saves=SAVES, items_json=ROOT / "data" / "all-items.json",
+        print(milestone.complete(Rcon("127.0.0.1", PORT, password()), a.name, targets, a.area, repo=REPO.parent,
+                                 saves=SAVES, items_json=REPO.parent / "data" / "all-items.json",
                                  warmup_s=a.warmup, window_s=a.window, do_push=a.push))
     except milestone.Refused as why:
         raise SystemExit(f"milestone refused, nothing saved or committed: {why}")
@@ -395,7 +397,7 @@ def give_books(r: Rcon = None, player: str = ""):
         raise SystemExit("give-books: no player name (config/player-name.txt)")
     if lua(r, f"rcon.print(game.get_player({lua_str(player)}) ~= nil)") != "true":
         raise SystemExit(f"give-books: the world has no player {player!r}")
-    for book in sorted((ROOT / "blueprints").rglob("*.txt")):
+    for book in sorted((REPO.parent / "blueprints").rglob("*.txt")):
         text = book.read_text(encoding="utf-8").strip()
         if not text.startswith("0"):
             continue

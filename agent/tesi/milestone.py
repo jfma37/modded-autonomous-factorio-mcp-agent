@@ -11,6 +11,7 @@ from .validate import load_sizes, validate
 
 BRANCH = "main"
 SCAFFOLD = ("ee-", "infinity-")  # power and test sources: not part of the layout's footprint
+STALL_S = 30  # seconds without one game tick before the game counts as paused
 
 
 class Refused(Exception):
@@ -44,10 +45,13 @@ def measure(rcon, area, targets: dict, warmup_s: float, window_s: float, speed: 
         return _call(rcon, "output_count", *area, item)
 
     def wait_until(tick, item):
-        deadline = time.time() + 900
-        while snap(item)["tick"] < tick:
-            if time.time() > deadline:
-                raise Refused("the game is not advancing (paused?)")
+        last, since = None, time.monotonic()
+        while (now := snap(item)["tick"]) < tick:
+            if now != last:
+                last, since = now, time.monotonic()
+            elif time.monotonic() - since > STALL_S:
+                raise Refused(f"the game is paused: no tick for {STALL_S} s. Resume it with "
+                              "/c game.tick_paused=false in the game's console, then try again")
             time.sleep(0.5)
 
     _call(rcon, "set_speed", speed)

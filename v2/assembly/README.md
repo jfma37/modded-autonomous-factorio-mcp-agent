@@ -24,7 +24,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 
 ## Rebuilding
 
-Needs `pip install -e ".[v2,render]"` from the repo root, GCC or Clang (Windows: MinGW-w64; see `v2/native.py`), and `v2/merged.json` (built by `v2/tools/build_merged.py`). From `v2/assembly/`:
+Needs `pip install -e ".[v2,render]"` from the repo root, GCC or Clang (Windows: `pip install ziglang` or MinGW-w64; see `v2/native.py`), and `v2/merged.json` (built by `v2/tools/build_merged.py`). From `v2/assembly/`:
 
 ```
 python3 assemble.py --out final --channel 10 --side-gap 3   # about 13 min (balancer layout); FLUID_CACHE=<dir> reuses the pipe routing

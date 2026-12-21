@@ -19,7 +19,7 @@ for i in range(1, 11):
     print("      Cl2", w["chlorine"], "alumina", w["status"].get("bob-alumina"), "brine-el", w["status"].get("bob-brine-electrolysis"), "NaOH sink/s", w["crafts_s"].get("bob-sodium-hydroxide-sink"), "belts", w["alumina_belts"], flush=True)
     if i == 5:
         fl = meter.fluids()
-        print("minute 5: fluid inputs", fl["fluid_inputs"], "dry", len(fl["dry"]), "offshore", fl["offshore"], "pump4", fl["pump4"], "pumpjack", fl["pumpjack"], flush=True)
+        print("minute 5: fluid inputs", fl["fluid_inputs"], "dry", len(fl["dry"]), "idle overflow pumps", len(fl["overflow_idle"]), "offshore", fl["offshore"], "pump4", fl["pump4"], "pumpjack", fl["pumpjack"], flush=True)
 lua(r, "game.speed=1")
 tot = collections.Counter()
 for w in windows:
@@ -42,7 +42,8 @@ for k, v in sorted(last["ore_per_drill"].items()):
 L += ["", "## Power and coal", "", "| minute | demand MW | production MW | coal sum / lowest per plant | brains |", "|---|---|---|---|---|"]
 for i, w in enumerate(windows, 1):
     L.append("| %d | %.0f | %.0f | %s | %d |" % (i, w["power"]["demand"], w["power"]["production"], "; ".join("%d / %d" % (v["coal"], v["lo"]) for k, v in sorted(w["plants"].items())), w["brains"]))
-L += ["", "## Dry fluid inputs at minute 5: %d of %d" % (len(fl["dry"]), fl["fluid_inputs"]), ""]
+L += ["", "## Dry fluid inputs at minute 5: %d of %d" % (len(fl["dry"]), fl["fluid_inputs"]), "",
+      "Not counted: %d idle void pumps behind an overflow valve." % len(fl["overflow_idle"]), ""]
 for d in fl["dry"][:40]:
     L.append(f"- {d['recipe']} needs {d['fluid']} at ({d['x']:.0f}, {d['y']:.0f})")
 open(os.path.join(OUT, "smoke.md"), "w").write("\n".join(L) + "\n")

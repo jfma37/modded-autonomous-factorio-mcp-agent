@@ -51,13 +51,17 @@ def run_benchmark(monkeypatch, tmp_path, argv=(), fail_at=None):
     return code, json.loads((tmp_path / "run.json").read_text()), calls
 
 
+def resumed(code):
+    return all(w in code for w in ("remove_unfiltered_items=true", "game.speed=1", "game.tick_paused=false"))
+
+
 COMPLETE = "all 120 measurement windows completed"
 
 
 def test_a_full_run_is_complete(monkeypatch, tmp_path):
     code, run, calls = run_benchmark(monkeypatch, tmp_path)
     assert code is None and run["gate"][COMPLETE] and run["stopped_early"] is None and len(run["windows"]) == 120
-    assert calls == ["game.speed=1000", "game.speed=1"]
+    assert calls[0] == "game.speed=1000" and len(calls) == 2 and resumed(calls[1])
 
 
 def test_a_short_trial_is_not_accepted(monkeypatch, tmp_path):
@@ -70,7 +74,7 @@ def test_an_interrupted_run_is_written_as_failed_and_speed_is_restored(monkeypat
     code, run, calls = run_benchmark(monkeypatch, tmp_path, fail_at=fail_at)
     assert "not accepted" in code and not run["passed"] and not run["gate"][COMPLETE]
     assert len(run["windows"]) == measured and "the server stalled" in run["stopped_early"]
-    assert calls[-1] == "game.speed=1"
+    assert resumed(calls[-1])
 
 
 def load_common(monkeypatch, tmp_path):

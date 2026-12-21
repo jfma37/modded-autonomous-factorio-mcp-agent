@@ -2,16 +2,17 @@
 
     python v2/native.py        # build both now (otherwise each is built on first use)
 
-Needs GCC or Clang; CC and CXX choose the compiler. On Windows use MinGW-w64 (MSVC is not supported).
+Needs GCC or Clang; CC and CXX choose the compiler. Without one, `pip install ziglang` gives Python a compiler that works on every system
+and is found by itself. On Windows use that or MinGW-w64 (MSVC is not supported).
 A library's file name carries the platform and a hash of its source and flags, so a file left by another system
 (for example a Windows folder opened from WSL) or built from an older source is never loaded."""
-import ctypes, hashlib, os, platform, shlex, shutil, subprocess, sys, tempfile
+import ctypes, hashlib, importlib.util, os, platform, shlex, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIBS = {'router': (os.path.join('assembly', 'router.cpp'), 'CXX', ('g++', 'clang++')),
         'splitsim': (os.path.join('handover', 'splitsim.c'), 'CC', ('gcc', 'clang'))}
-# -static on Windows: ctypes does not search PATH for the compiler's runtime DLLs
-FLAGS = ['-O2', '-shared'] + (['-static'] if sys.platform == 'win32' else ['-fPIC'])
+# -static on Windows: ctypes does not search PATH for the compiler's runtime DLLs; before -shared, or zig builds an archive instead of a DLL
+FLAGS = ['-O2', '-static', '-shared'] if sys.platform == 'win32' else ['-O2', '-shared', '-fPIC']
 
 
 def path(name):
@@ -28,7 +29,9 @@ def compiler(env, names):
     for n in names:
         if shutil.which(n):
             return [n]
-    raise SystemExit(f'no compiler found: install {" or ".join(names)}, or set {env} (Windows: MinGW-w64)')
+    if importlib.util.find_spec('ziglang'):
+        return [sys.executable, '-m', 'ziglang', 'c++' if env == 'CXX' else 'cc']
+    raise SystemExit(f'no compiler found: install {" or ".join(names)} (Windows: MinGW-w64), run `pip install ziglang`, or set {env}')
 
 
 def build(name):

@@ -68,6 +68,17 @@ def test_bad_targets_are_refused_before_the_game_is_touched(world, rate):
     assert not game.calls
 
 
+def test_a_paused_game_is_refused_after_the_stall_limit(world, monkeypatch):
+    kw, game = world
+    call = game.call
+    game.call = lambda fn, *a: json.dumps({"tick": 7, "count": 0}) if fn == "output_count" else call(fn, *a)
+    now = iter(range(0, 10 ** 6, 10))  # 10 s per look
+    monkeypatch.setattr(milestone.time, "monotonic", lambda: next(now))
+    with pytest.raises(milestone.Refused, match="paused: no tick for 30 s"):
+        milestone.complete(game, "x", {"iron-plate": 1.0}, AREA, warmup_s=1, window_s=1, **kw)
+    assert game.calls.count("set_speed") == 2 and "save_as" not in game.calls  # speed put back, nothing saved
+
+
 def test_names_cannot_leave_the_milestone_folder(world):
     kw, game = world
     milestone.record_placement(game, "wires", [("../../etc/a:b [x]", AREA, 1)], step="", **kw)

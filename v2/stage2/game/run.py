@@ -39,6 +39,9 @@ def collapse(ws, warmed):
     return None
 
 
+# the sampler counts the robot brains in the void chests and pauses the game between steps: undo both, so that the world runs on by itself
+RESUME = ("for _,c in pairs(game.surfaces.nauvis.find_entities_filtered{name='void-chest'}) do c.remove_unfiltered_items=true end "
+          "game.speed=1 game.tick_paused=false")
 stop, allw, windows, error = None, [], [], None
 try:
     lua(r, "game.speed=1000")
@@ -70,9 +73,9 @@ except (Exception, KeyboardInterrupt) as e:  # stalled server, lost connection, 
     error, stop = e, "interrupted: %r" % e
 finally:
     try:
-        lua(r, "game.speed=1")
+        lua(r, RESUME)
     except Exception as e:
-        print("WARNING: could not set game.speed back to 1, do it by hand:", e, flush=True)
+        print("WARNING: the game may still be paused, run by hand: /c", RESUME, "|", e, flush=True)
 if stop:
     print("STOPPED EARLY:", stop, "unpowered", allw[-1]["unpowered"][:10] if allw else None, "plants", allw[-1]["plants"] if allw else None, flush=True)
 complete = len(windows) >= REQUIRED_WINDOWS and not stop

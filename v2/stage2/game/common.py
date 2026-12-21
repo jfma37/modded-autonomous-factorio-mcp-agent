@@ -1,14 +1,17 @@
-"""Shared helpers for the stage 2 game test (v2 server only); the factory scripts in v2/assembly/game build on them. Run from the PC checkout; the RCON password file is read, never copied."""
+"""Shared helpers for the stage 2 game test (v2 server only); the factory scripts in v2/assembly/game build on them.
+Code, blueprint and item data always come from the checkout these scripts lie in. TESI_ROOT names the checkout that holds the game folder
+factorio-test/ and .rcon-password, needed when the scripts run from a git worktree. The password file is read, never copied."""
 import json, os, sys, time
 from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 S2 = os.path.abspath(os.path.join(HERE, ".."))
 V2 = os.path.abspath(os.path.join(S2, ".."))
-ROOT = os.environ.get("TESI_ROOT", os.path.abspath(os.path.join(V2, "..")))
+REPO = os.path.abspath(os.path.join(V2, ".."))
+ROOT = os.environ.get("TESI_ROOT") or REPO
 OUT = os.environ.get("S2_OUT", os.path.join(V2, "measured", "stage2"))  # results; not committed
 os.makedirs(OUT, exist_ok=True)
-sys.path.insert(0, os.path.join(ROOT, "agent"))
+sys.path.insert(0, os.path.join(REPO, "agent"))
 from mcp_server.rcon import Rcon  # noqa: E402
 from tesi.saves import check_identity, confirmed_save  # noqa: E402
 from tesi.blueprint import load as load_blueprint  # noqa: E402

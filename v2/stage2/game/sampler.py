@@ -93,13 +93,16 @@ for n,_ in pairs(counts) do t=t+st.get_flow_count{name=n,category=cat,precision_
 rcon.print(helpers.table_to_json({demand=f(st.output_counts,'output'),production=f(st.input_counts,'input')}))""")
 
     def fluids(self):
-        """Machines whose fluid ingredient is absent (far ends of long pipes show up here), pumpjack and offshore pump statuses, pump-4 statuses."""
+        """dry: machines whose fluid ingredient is absent (far ends of long pipes show up here); overflow_idle: void pumps without fluid, which is
+        normal, their valve opens only when the header is full; statuses of pumpjacks, offshore pumps and pump-4."""
         o = luaj(self.r, """local s=game.surfaces.nauvis local dry={} local nf=0
 for k,e in ipairs(storage.tm) do local rc=e.get_recipe() or (storage.tr[k] and prototypes.recipe[storage.tr[k]]) if rc then for _,i in pairs(rc.ingredients) do if i.type=='fluid' then nf=nf+1
  if e.get_fluid_count(i.name)<=0 then dry[#dry+1]={fluid=i.name,recipe=rc.name,x=e.position.x,y=e.position.y} end end end end end
 local function hist(name) local o={} for _,e in pairs(s.find_entities_filtered{name=name}) do local k=tostring(e.status) o[k]=(o[k] or 0)+1 end return o end
 rcon.print(helpers.table_to_json({fluid_inputs=nf,dry=dry,offshore=hist('offshore-pump'),pump4=hist('bob-pump-4'),pumpjack=hist('bob-pumpjack-3')}))""")
-        o["dry"] = list(o["dry"] or [])  # an empty Lua table arrives as {}
+        dry = list(o["dry"] or [])  # an empty Lua table arrives as {}
+        o["dry"] = [d for d in dry if not d["recipe"].startswith("void-")]
+        o["overflow_idle"] = [d for d in dry if d["recipe"].startswith("void-")]
         return o
 
     def fluid_state(self):

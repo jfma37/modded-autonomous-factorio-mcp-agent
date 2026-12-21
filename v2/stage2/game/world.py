@@ -1,6 +1,7 @@
 """Steps 1-5 of stage2-setup.md: verified backup, chunks, terrain preflight, clear the stage 2 area, paint ore, crude oil and water.
 Nothing is cleared unless the server is identified as the v2 test world (common.connect), a new backup save was written and read back, and the
-area has no water, cliffs or trees. Only entities inside common.AREA are cleared; --wipe-surface clears all of Nauvis."""
+area has no water, cliffs or trees. Entities outside common.AREA would fail fidelity.py, which counts the whole surface, so they stop the script
+as well: --wipe-surface clears all of Nauvis."""
 import argparse
 from common import *
 from placing import CLEAR
@@ -29,10 +30,10 @@ if any(rec["preflight"].values()):
 
 inside = "p.x>=%d and p.x<%d and p.y>=%d and p.y<%d" % (x0, x1, y0, y1)
 if not args.wipe_surface:
-    rec["left_outside_area"] = int(lua(r, """local n=0 for _,e in pairs(game.surfaces.nauvis.find_entities()) do local p=e.position
+    left = int(lua(r, """local n=0 for _,e in pairs(game.surfaces.nauvis.find_entities()) do local p=e.position
 if e.type~="character" and e.type~="resource" and not (%s) then n=n+1 end end rcon.print(n)""" % inside))
-    if rec["left_outside_area"]:
-        print("WARNING:", rec["left_outside_area"], "entities outside the stage 2 area are left alone (--wipe-surface removes them)")
+    if left:
+        sys.exit("%d entities outside the stage 2 area would fail the fidelity check, nothing was cleared: load a clean save or use --wipe-surface" % left)
 
 rec["clear"] = luaj(r, CLEAR % ("true" if args.wipe_surface else inside))
 # leftovers of an earlier stage 2 paint: remove infinite ore and crude oil in the area (water tiles must come from a clean save)

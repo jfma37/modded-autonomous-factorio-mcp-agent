@@ -99,6 +99,42 @@ def test_import_records_the_origin(common, monkeypatch, tmp_path):
     assert any("storage.tesi_provenance=helpers" in c for c in sent)
 
 
+def fidelity(common, monkeypatch, tmp_path, edit=lambda world: None):
+    """fidelity.py against a world that holds exactly the blueprint, changed by edit(world). Returns (exit reason, record)."""
+    vec = lambda v: [v["x"], v["y"]] if isinstance(v, dict) else list(v)
+    world = []
+    for e in common.blueprint()["entities"]:
+        t = dict(n=e["name"], x=e["position"]["x"], y=e["position"]["y"], d=e.get("direction", 0), recipe=e.get("recipe"), type=e.get("type"), filters=e.get("filters"))
+        if "infinity_settings" in e:
+            i = e["infinity_settings"]; t.update(fluid=i["name"], mode=i["mode"], pct=i["percentage"], temp=i.get("temperature"))
+        for k, short in (("pickup_position", "pick"), ("drop_position", "drop")):
+            if k in e: t[short] = vec(e[k])
+        world.append(t)
+    edit(world)
+
+    def luaj(r, code):
+        if "electric_network_id" in code: return dict(poles=1, networks={"1": 1}, wires=1)
+        first, last = map(int, re.search(r"for i=(\d+),math.min\((\d+)", code).groups())
+        return world[first - 1:last]
+
+    monkeypatch.setattr(common, "lua", lambda r, code: str(len(world)))
+    monkeypatch.setattr(common, "luaj", luaj)
+    return script("fidelity.py", monkeypatch), json.loads((tmp_path / "fidelity.json").read_text())
+
+
+def test_fidelity_compares_the_factory_blueprint(common, monkeypatch, tmp_path):
+    why, rec = fidelity(common, monkeypatch, tmp_path)
+    assert why is None and rec["unexpected"] == {} and rec["entities_design"] == rec["checked"]["position"] == len(common.blueprint()["entities"])
+
+
+def test_fidelity_fails_on_a_missing_and_a_turned_entity(common, monkeypatch, tmp_path):
+    def edit(world):
+        world.pop(next(i for i, t in enumerate(world) if "inserter" in t["n"]))
+        belt = next(t for t in world if t["n"] == "bob-ultimate-transport-belt"); belt["d"] = (belt["d"] + 4) % 16
+    why, rec = fidelity(common, monkeypatch, tmp_path, edit)
+    assert why == "1" and rec["unexpected"]["missing"] == 1 and rec["unexpected"]["direction"] == 1
+
+
 def run(common, monkeypatch, tmp_path, *argv, fail_at=None):
     """run.py with the committed factory's recipes and a meter of perfect windows; raises instead of window number fail_at."""
     need = {x["recipe"]: x["crafts_need"] for x in json.loads((ROOT / "v2" / "assembly" / "final_kpi.json").read_text())["recipes"]}

@@ -51,6 +51,24 @@ def test_server_refuses_a_busy_port(monkeypatch):
                 pass
 
 
+def test_tesi_root_moves_only_the_game_folder(monkeypatch, tmp_path):
+    """From a git worktree the game and the password come from the main checkout, code and records from the worktree."""
+    import importlib.util
+    monkeypatch.setenv("TESI_ROOT", str(tmp_path)); monkeypatch.setenv("S2_OUT", str(tmp_path)); monkeypatch.delenv("TESI_SAVES", raising=False)
+    monkeypatch.setattr(sys, "path", list(sys.path))
+
+    def fresh(path):
+        spec = importlib.util.spec_from_file_location("fresh", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module
+
+    serve = fresh(REPO / "agent" / "tools" / "testworld.py")
+    assert serve.SAVES == tmp_path.resolve() / "factorio-test" / "saves" and serve.REPO == REPO / "agent"
+    common = fresh(REPO / "v2" / "stage2" / "game" / "common.py")
+    assert common.SAVES == tmp_path / "factorio-test" / "saves" and Path(common.REPO) == REPO and sys.path[0] == str(REPO / "agent")
+
+
 def test_isolated_server_has_its_own_ports_and_password(monkeypatch, tmp_path):
     seen = {}
 
@@ -79,7 +97,7 @@ def test_isolated_server_has_its_own_ports_and_password(monkeypatch, tmp_path):
     assert arg("--bind") != f"127.0.0.1:{testworld.GAME_PORT}"
 
 
-def run_world(monkeypatch, tmp_path, *argv, water=0, backup_ok=True):
+def run_world(monkeypatch, tmp_path, *argv, water=0, outside=0, backup_ok=True):
     """Run stage 2's world.py against a fake server; returns the Lua commands it sent and the exit reason."""
     monkeypatch.setenv("S2_OUT", str(tmp_path))
     import common
@@ -98,7 +116,7 @@ def run_world(monkeypatch, tmp_path, *argv, water=0, backup_ok=True):
             return json.dumps(dict(n=(int(a[2]) - int(a[1]) + 1) * (int(a[4]) - int(a[3]) + 1)) if a else dict(ok=True))
         if "count_tiles_filtered" in code:
             return json.dumps(dict(n=sum(area(w["area"]) for w in setup["water"])))
-        return "0" if "rcon.print(n)" in code else "{}"
+        return str(outside) if "rcon.print(n)" in code else "{}"
 
     monkeypatch.setattr(common, "SAVES", tmp_path)
     monkeypatch.setattr(common, "OUT", str(tmp_path))
@@ -128,11 +146,11 @@ def test_world_clears_only_the_area_and_after_the_backup(monkeypatch, tmp_path):
 
 
 def test_world_full_wipe_needs_the_flag(monkeypatch, tmp_path):
-    sent, why = run_world(monkeypatch, tmp_path, "--wipe-surface")
+    sent, why = run_world(monkeypatch, tmp_path, "--wipe-surface", outside=5)
     assert why is None and any("local function inside(p) return true end" in c for c in sent)
 
 
-@pytest.mark.parametrize("kw", [dict(water=40), dict(backup_ok=False)])
+@pytest.mark.parametrize("kw", [dict(water=40), dict(outside=5), dict(backup_ok=False)])
 def test_world_destroys_nothing_when_a_check_fails(monkeypatch, tmp_path, kw):
     sent, why = run_world(monkeypatch, tmp_path, **kw)
     assert why and not any(destructive(c) for c in sent)

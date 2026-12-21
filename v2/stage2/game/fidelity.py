@@ -94,7 +94,7 @@ rec = {
     "differences": {k: {"n": len(v), "items": v} for k, v in diff.items()}, "extra_in_world": extra,
     "electric": nets, "design_wires": len(blueprint().get("wires", [])),
 }
-ctx = load_context(os.path.join(ROOT, "data", "all-items.json"))
+ctx = load_context(os.path.join(REPO, "data", "all-items.json"))
 rec["unexpected"] = unexpected(design, rec, ctx["protos"], ctx["recipes"])
 dump("fidelity.json", rec)
 print(json.dumps({k: rec[k] for k in ("entities_design", "entities_world", "count_differences", "checked", "electric", "design_wires")}))

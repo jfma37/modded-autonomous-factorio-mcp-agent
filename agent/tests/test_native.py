@@ -1,5 +1,5 @@
 """The compiled helpers: the splitter simulation against its Python twin, bad input to both libraries, and the router's paths."""
-import ctypes, random, shutil, sys
+import ctypes, random, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -10,9 +10,13 @@ sys.path[:0] = [str(ROOT / "v2"), str(ROOT / "v2" / "handover"), str(ROOT / "v2"
 np = pytest.importorskip("numpy")
 import splitsim  # noqa: E402
 import assemble  # noqa: E402
+import native  # noqa: E402
 
-if not (shutil.which("g++") or shutil.which("clang++")):
-    pytest.skip("no C++ compiler", allow_module_level=True)
+try:
+    for name in native.LIBS:
+        native.compiler(*native.LIBS[name][1:])
+except SystemExit as why:
+    pytest.skip(str(why), allow_module_level=True)
 
 
 def random_module(rng, width, rows):
