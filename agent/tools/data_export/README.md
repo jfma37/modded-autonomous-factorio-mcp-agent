@@ -3,6 +3,7 @@
 | Script | Makes |
 |---|---|
 | `dump_bobs.py` | `data/all-items.json` and `data/all-items-index.json`: every prototype the pinned mods add or change, plus unchanged vanilla ones |
+| `diff_data.py` | a comparison of two exports: what changed among the entities, recipes and items the two blueprints use |
 | `extract_registry.py` | a small registry for one target item (recipes, machines, boundary flows) |
 
 Both use only the Python standard library. Versions they are used with: Factorio 2.1.25 and the mods in [`data/modpack/`](../../../data/modpack/README.md).
