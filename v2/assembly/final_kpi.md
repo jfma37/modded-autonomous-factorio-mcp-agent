@@ -104,10 +104,10 @@ Capacity = machines x crafting speed / recipe time; need at 1.0 robot brain /s f
 | check | result |
 |---|---|
 | Collisions and connection errors (`tesi.validate`) | 0 |
-| Belt, pipe, inserter connections (`tesi.connect`, strict) | 0 errors, 443 warnings (all inside tested blocks and packers, see below) |
+| Belt, pipe, inserter connections (`tesi.connect`, strict) | 0 errors, 405 warnings (all inside tested blocks and packers, see below) |
 | Routed belts feeding a foreign belt or block | 0 |
 | Underground belt / pipe-to-ground pairing | 0 |
 | Copper wires (reach) | 0 errors |
 | Consumers outside every pole supply area | 0 |
 
-The warnings are: packer inserters moving belt to belt (by design), belt tails after the last pickup inside packers, and lane >80% notes for belt groups that run through a distributor (the whole-chain check sums lanes of several belts; every slice passed its lane check in the game).
+The warnings are: packer inserters moving belt to belt (by design), belt tails after the last pickup inside packers, and lane load notes (each lane on its own, splitters divide the flow, `tesi/laneflow.py`): "over 80%" means the last inserters wait for gaps, "overloaded" that the belts ahead cannot take what the machines make at the design rate.

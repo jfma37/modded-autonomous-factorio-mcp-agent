@@ -19,8 +19,8 @@ Also here:
 
 | Blueprint | Entities | Errors | Warnings |
 |---|---|---|---|
-| Factory `final.txt` | 52,319 | **0** | 443 |
-| Whole network `final_s2.txt` | 134,589 | **0** | 559 |
+| Factory `final.txt` | 52,319 | **0** | 405 |
+| Whole network `final_s2.txt` | 134,589 | **0** | 521 |
 
 The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 4 lane load notes per blueprint (each lane on its own, splitters divide the flow). Two of them are belts at 85% of a lane; the other two are a real limit, basic electronic component columns that make more than their part of the distributor passes on (see [v2/assembly/README.md](../v2/assembly/README.md)).
 

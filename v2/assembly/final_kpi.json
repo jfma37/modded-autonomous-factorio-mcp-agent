@@ -405,7 +405,7 @@
  "checks": {
   "validate": 0,
   "connect_errors": 0,
-  "connect_warnings": 443,
+  "connect_warnings": 405,
   "wires": 0,
   "unpowered": 0,
   "foreign_feeds": 0,
