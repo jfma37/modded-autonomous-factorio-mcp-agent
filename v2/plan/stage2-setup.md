@@ -78,12 +78,12 @@ Expect several rounds: the factory needed five runs.
 
 ## Scripts (written, in `v2/stage2/game/`, adapted from `v2/measured/final5/`; not yet run in the game)
 
-Order: `world.py`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py`, then `run.py`. Results go to `v2/measured/stage2/`. Ore areas are half-open `[x0,y0,x1,y1)`; `world.py` stops if the terrain is not clean.
+Order: `world.py`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py`, then `run.py`. Results go to `v2/measured/stage2/`. Ore areas are half-open `[x0,y0,x1,y1)`; `world.py` stops, before clearing anything, if the terrain is not clean. All scripts refuse a server that was not started by `testworld.py serve` from this checkout (restart an older server once).
 
 | Script | Does |
 |---|---|
 | `common.py` | RCON helpers (copy of final5, port 27016, password file never copied) |
-| `world.py` | Backup check, chunks, terrain check, clear, paint ore, oil and water, count |
+| `world.py` | Writes and verifies a backup save, chunks, terrain preflight, clears the stage 2 area only (`--wipe-surface` for all of Nauvis), paint ore, oil and water, count |
 | `import_bp.py` | Import in pieces, shift check, modules, wire check |
 | `fidelity.py` | Checks against `final_s2.json` |
 | `bootstrap.py` | Coal into the 270 boilers, report |

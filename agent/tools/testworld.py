@@ -14,7 +14,7 @@ The scenario is read from ../factorio-test/client-data/scenarios, the served sav
 ../factorio-test/saves/factorio-testworld.zip. The RCON password is generated into
 ../.rcon-password, outside the repo.
 """
-import argparse, json, os, secrets, shutil, subprocess, sys, time
+import argparse, json, os, secrets, shutil, socket, subprocess, sys, time
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -23,7 +23,8 @@ sys.path.insert(0, str(REPO))
 from mcp_server.rcon import Rcon          # noqa: E402
 from tesi.blueprint import decode, encode  # noqa: E402
 from tesi import milestone  # noqa: E402
-from tesi.saves import GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, log_snapshot, snapshot_name  # noqa: E402
+from tesi.saves import (GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, identity_file, log_snapshot,  # noqa: E402
+                        new_identity, snapshot_name)
 
 ROOT = REPO.parent
 GAME = ROOT / "factorio-test"
@@ -55,13 +56,41 @@ def server_settings() -> Path:
     return f
 
 
+def bind_port(kind: int, port: int = 0) -> int:
+    """Bind 127.0.0.1:port and release it; returns the port (port 0: any free one). OSError if something holds it."""
+    with socket.socket(socket.AF_INET, kind) as s:
+        if hasattr(socket, "SO_EXCLUSIVEADDRUSE"):  # Windows
+            s.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        elif kind == socket.SOCK_STREAM:  # elsewhere: ignore TIME_WAIT leftovers, a listener still blocks
+            s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        s.bind(("127.0.0.1", port))
+        return s.getsockname()[1]
+
+
+def require_free_ports():
+    for kind, port in ((socket.SOCK_DGRAM, GAME_PORT), (socket.SOCK_STREAM, PORT)):
+        try:
+            bind_port(kind, port)
+        except OSError:
+            raise SystemExit(f"port {port} is already in use (is a server running?): nothing was started or changed")
+
+
 @contextmanager
-def server(*start: str):
-    """Start a headless server (localhost only), yield an Rcon, quit it on exit."""
-    log = (GAME / (f"server-console-{SUFFIX}.log" if SUFFIX else "server-console.log")).open("w", encoding="utf-8")
+def server(*start: str, isolated: bool = False):
+    """Start a headless server (localhost only), yield an Rcon, quit it on exit.
+
+    The configured ports must be free, or RCON could reach another world's server. isolated=True (throwaway work) uses free
+    ports and a one-off password that no other server knows, so a successful login identifies the server just started."""
+    if isolated:
+        game_port, rcon_port = bind_port(socket.SOCK_DGRAM), bind_port(socket.SOCK_STREAM)
+        secret, tag = secrets.token_urlsafe(24), "-tmp"
+    else:
+        require_free_ports()
+        game_port, rcon_port, secret, tag = GAME_PORT, PORT, password(), ""
+    log = (GAME / f"server-console{'-' + SUFFIX if SUFFIX else ''}{tag}.log").open("w", encoding="utf-8")
     p = subprocess.Popen(common() + [
         *start, "--server-settings", str(server_settings()),
-        "--bind", f"127.0.0.1:{GAME_PORT}", "--rcon-bind", f"127.0.0.1:{PORT}", "--rcon-password", password()],
+        "--bind", f"127.0.0.1:{game_port}", "--rcon-bind", f"127.0.0.1:{rcon_port}", "--rcon-password", secret],
         stdout=log, stderr=subprocess.STDOUT)
     try:
         r = None
@@ -69,7 +98,7 @@ def server(*start: str):
             if p.poll() is not None:
                 raise RuntimeError(f"server exited with {p.returncode}, see {log.name}")
             try:
-                r = Rcon("127.0.0.1", PORT, password())
+                r = Rcon("127.0.0.1", rcon_port, secret)
                 break
             except OSError:
                 time.sleep(1)
@@ -119,10 +148,11 @@ def backup():
 
 def create_world():
     """Turn the scenario into the save that is served."""
+    require_free_ports()  # before the old save is removed
     source = GAME / "client-data" / "scenarios" / WORLD
     shutil.copytree(source, GAME / "scenarios" / WORLD, dirs_exist_ok=True)
     WORLD_SAVE.unlink(missing_ok=True)  # backup() has already copied it
-    with server("--start-server-load-scenario", WORLD) as r:
+    with server("--start-server-load-scenario", WORLD, isolated=True) as r:
         save_game(r, WORLD_SAVE)
 
 
@@ -133,7 +163,7 @@ def smoke():
     copy = SAVES / "smoke-tmp.zip"
     shutil.copyfile(WORLD_SAVE, copy)
     try:
-        with server("--start-server", str(copy)) as r:
+        with server("--start-server", str(copy), isolated=True) as r:
             run_smoke(r)
     finally:
         copy.unlink(missing_ok=True)
@@ -217,6 +247,9 @@ def serve():
         print(f"serving {WORLD}: game 127.0.0.1:{GAME_PORT}, RCON 127.0.0.1:{PORT}. "
               "Stop with stop-server or Ctrl+C", flush=True)
         (SAVES / MARKER).write_text(WORLD_SAVE.stem, encoding="utf-8")
+        token = new_identity()  # scripts that change the world check that they talk to this server
+        lua(r, f'storage.tesi_identity = "{token}"')
+        identity_file(SAVES).write_text(token, encoding="utf-8")
         print("entities in the world:", lua(r, "local n = 0 for _, s in pairs(game.surfaces) do n = n + #s.find_entities() end rcon.print(n)"), flush=True)
         for name in milestone.missing_entries(SAVES, ROOT):
             print("warning: save", name, "has no entry in milestones/TIMELINE.md", flush=True)
@@ -238,6 +271,7 @@ def serve():
             pass
         finally:
             (SAVES / MARKER).unlink(missing_ok=True)
+            identity_file(SAVES).unlink(missing_ok=True)
     print("server stopped, work saved in", WORLD_SAVE)
 
 

@@ -1,5 +1,5 @@
 """Names for "Save as" snapshots: factorio-testworld-<completed blueprint name>."""
-import os, re, time
+import os, re, secrets, time, zipfile
 from pathlib import Path
 
 DEFAULT_WORLD = "factorio-testworld"
@@ -31,3 +31,32 @@ def snapshot_name(blueprint: str, saves: Path) -> str:
 def log_snapshot(saves: Path, name: str) -> None:
     with (saves / "timeline.log").open("a", encoding="utf-8") as f:
         print(time.strftime("%Y-%m-%d %H:%M:%S"), name, sep="  ", file=f)
+
+
+def identity_file(saves: Path, world: str = WORLD) -> Path:
+    return saves / f".identity-{world}"
+
+
+def new_identity(world: str = WORLD) -> str:
+    """Token a serving session writes both into the game (storage.tesi_identity) and into identity_file()."""
+    return f"{world}:{secrets.token_hex(8)}"
+
+
+def check_identity(reply: str, saves: Path, world: str = WORLD) -> None:
+    """reply is what the server printed for storage.tesi_identity. Refuses unless it is the server that serves `world` from this checkout."""
+    f = identity_file(saves, world)
+    expected = f.read_text(encoding="utf-8").strip() if f.exists() else ""
+    if not expected.startswith(world + ":") or reply.strip() != expected:
+        raise SystemExit(f"refused: the server on this port is not the {world} server started from this checkout "
+                         f"(start it with testworld.py serve; identity file {f})")
+
+
+def verify_save(path: Path) -> None:
+    """A save counts as a backup only if it is a readable zip that holds level data."""
+    try:
+        with zipfile.ZipFile(path) as z:
+            ok = z.testzip() is None and any(n.rsplit("/", 1)[-1].startswith("level") for n in z.namelist())
+    except (OSError, zipfile.BadZipFile):
+        ok = False
+    if not ok:
+        raise RuntimeError(f"backup {path} is missing or not a readable Factorio save")
