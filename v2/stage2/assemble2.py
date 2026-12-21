@@ -717,7 +717,7 @@ def prune_substations(ents, wires, tags, sizes, supply, consumers, reach):
 def finish(a, blocks, nets, fl, paths, G, W, H, rows, sizes, protos, recipes, lp, A, LS, supply, consumers, reach, log, t0):
     from tesi.validate import validate
     from tesi.wires import validate_wires
-    from tesi.connect import check, rot, DIRV
+    from tesi.connect import check, group_rates, rot, DIRV
     from tesi.blueprint import encode
     ents, wires, tags, npump, perr = add_pumps(blocks, nets, fl, paths, G, sizes, protos, log)
     log(f'pumps added in routed pipes: {npump}; {perr}')
@@ -733,12 +733,12 @@ def finish(a, blocks, nets, fl, paths, G, W, H, rows, sizes, protos, recipes, lp
                              entities=ents, wires=wires, version=562949954076673))
     log(f'entities {len(ents)}, wires {len(wires)} ({time.time() - t0:.0f} s)')
     e1 = validate(bp, sizes); log(f'validate: {len(e1)} errors {e1[:5]}')
-    rates = A1.recipe_rates(ents, protos, recipes, LS)
-    cnt = collections.Counter(e['recipe'] for e in ents if e.get('recipe'))
-    for r in lp['recipes']:
-        rc = recipes[r['recipe']]; cps = protos[r['machine']]['crafting_speed'] / rc.get('energy_required', .5)
-        rates[r['recipe']] = min(cps, r['crafts_s'] / cnt[r['recipe']])
-    r = check(bp, protos, sizes, recipes, rates, strict=True); log(f"connect: {len(r['errors'])} errors {r['errors'][:5]}; {len(r['warnings'])} warnings")
+    # carbon is made both in the factory and in stage 2: each side's machines carry that side's demand, not the recipe-wide average
+    demand = dict(factory={x['recipe']: x['crafts_per_s'] for x in json.load(open(LS))['recipes']}, stage2={})
+    for x in lp['recipes']: demand['stage2'][x['recipe']] = demand['stage2'].get(x['recipe'], 0) + x['crafts_s']
+    group = {e['entity_number']: 'factory' if tags[i] == ('block', 'factory') else 'stage2' for i, e in enumerate(ents)}
+    mrates = group_rates(ents, protos, recipes, demand, lambda e: group[e['entity_number']])
+    r = check(bp, protos, sizes, recipes, strict=True, machine_rates=mrates); log(f"connect: {len(r['errors'])} errors {r['errors'][:5]}; {len(r['warnings'])} warnings")
     wk = collections.Counter()
     import re
     for w in r['warnings']:

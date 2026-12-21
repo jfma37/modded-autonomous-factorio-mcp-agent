@@ -19,6 +19,7 @@ python tools/run_check.py "../blueprints/components/components automation bluepr
 - One-lane fills (all inserter drops of a belt group on one lane) are reported as info only.
 - Machine fluid ports without a pipe; one pipe network carrying two fluids. Pipe-to-ground pairs join up to the prototype's `max_underground_distance` (11 plain, 27 copper-tungsten).
 - With `--sheet` (or rates passed by a generator): per-machine input and output inserter capacity against the recipe need, and **lane overload**: the items/s that output inserters drop on each lane of a belt, warned above 80% of the lane (37.5 /s on the ultimate belt). Source of the 80%: the slice 3 game test, where a lane at 89.6% left its last machine at 87.5%.
+- When one recipe is made in two blocks with different demand (carbon: factory and stage 2), pass `machine_rates` from `group_rates()` so each block's machines carry their own load, not the recipe-wide average.
 - Entity types `boiler` and `generator` are known (power plant).
 
 ## Not checked

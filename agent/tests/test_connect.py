@@ -1,6 +1,6 @@
 import sys, os
 
-from tesi.connect import check
+from tesi.connect import check, group_rates
 
 P = {
     'belt': dict(_type='transport-belt'),
@@ -128,3 +128,17 @@ def test_pump_side_does_not_join():
               dict(name='pipe', x=1.5, y=-4.5), dict(name='pipe', x=2.5, y=-4.5), dict(name='pipe', x=3.5, y=-4.5), dict(name='pipe', x=4.5, y=-4.5),
               dict(name='pipe', x=4.5, y=-3.5), dict(name='pipe', x=4.5, y=-2.5), dict(name='pipe', x=4.5, y=-1.5))
     assert has(end['errors'], 'mixes fluids')
+
+def test_recipe_split_across_two_blocks_keeps_each_blocks_demand():
+    # one recipe, two blocks of two machines each: block 'a' needs 0.2 crafts/s, block 'b' needs 1.4 (0.1 and 0.7 per machine)
+    es = []
+    for k, x in enumerate((0, 10, 20, 30)):
+        es += [belt(x + .5, .5), dict(name='ins', x=x + .5, y=1.5, direction=0), dict(name='mach', x=x + 1, y=3, recipe='r')]
+    blueprint = bp(*es); ents = blueprint['blueprint']['entities']
+    group = lambda e: 'a' if e['position']['x'] < 20 else 'b'
+    rates = group_rates(ents, P, REC, dict(a={'r': 0.2}, b={'r': 1.4}), group)
+    assert sorted(rates.values()) == [0.1, 0.1, 0.7, 0.7]
+    short = [s for s in check(blueprint, P, S, REC, machine_rates=rates)['errors'] if 'input inserters' in s]
+    assert len(short) == 2 and all(any(f"mach#{n} " in s for s in short) for n in (9, 12))
+    # the recipe-wide average (1.6 crafts/s over 4 machines) passes every machine and hides the short block
+    assert not has(check(blueprint, P, S, REC, rates={'r': 1.6 / 4})['errors'], 'input inserters')

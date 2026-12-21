@@ -60,12 +60,26 @@ def _tiles(b):
 
 def _amt(x): return x['name'], x.get('amount', 1) * x.get('probability', 1)
 
-def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, strict=False):
+def group_rates(ents, protos, recipes, demand, group_of):
+    """Design load per machine when one recipe is made in more than one block: demand {group: {recipe: crafts/s}}, group_of(entity) -> group.
+    Each machine gets its own group's demand divided by that group's machines of the recipe, capped at full speed (0 where the group has no
+    demand for it). Returns {entity_number: crafts/s}, to pass to check() as machine_rates."""
+    ms = [(e, group_of(e)) for e in ents if e.get('recipe') in recipes and 'crafting_speed' in protos.get(e['name'], {})]
+    cnt = {}
+    for e, g in ms: cnt[g, e['recipe']] = cnt.get((g, e['recipe']), 0) + 1
+    return {e['entity_number']: min(protos[e['name']]['crafting_speed'] / recipes[e['recipe']].get('energy_required', .5),
+                                    demand.get(g, {}).get(e['recipe'], 0) / cnt[g, e['recipe']]) for e, g in ms}
+
+def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, strict=False, machine_rates=None):
     """strict=True also warns about belt groups that are picked from but have no feeder (a whole-factory blueprint
-    must have none; a single block expects its inputs from outside, so they are only counted in info)."""
+    must have none; a single block expects its inputs from outside, so they are only counted in info).
+    rates = {recipe: crafts/s per machine}; machine_rates = {entity_number: crafts/s} takes precedence (see group_rates)."""
     ents = [e for e in bp['blueprint']['entities'] if e['name'] in sizes and e['name'] in protos]
     errs, warns, info = [], [], {}
     nid = lambda e: f"{e['name']}#{e.get('entity_number')}"
+    def load(m):                                                              # design crafts/s of one machine, None if not given
+        v = (machine_rates or {}).get(m.get('entity_number'))
+        return v if v is not None else (rates or {}).get(m.get('recipe'))
     ty = lambda e: protos[e['name']]['_type']
     boxes = {id(e): _box(e, sizes) for e in ents}
     bb = (min(b[0] for b in boxes.values()), min(b[1] for b in boxes.values()), max(b[2] for b in boxes.values()), max(b[3] for b in boxes.values())) if ents else (0, 0, 0, 0)
@@ -196,14 +210,14 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
             if strict: warns.append(f"belt group of {nid(es[0])} ({len(es)} pieces) is picked from but never fed")
             else: info['input_groups_from_outside'] = info.get('input_groups_from_outside', 0) + 1
         if drop.get(g) and not snk: warns.append(f"belt group of {nid(es[0])} ({len(es)} pieces) is filled but never emptied")
-        if rates and recipes and drop.get(g):
+        if (rates or machine_rates) and recipes and drop.get(g):
             lane_load = {}
             for r in drop[g]:
                 m = r['src']
-                if m is None or 'crafting_speed' not in protos.get(m['name'], {}) or m.get('recipe') not in rates or r['lane'] not in ('L', 'R'): continue
+                if m is None or 'crafting_speed' not in protos.get(m['name'], {}) or load(m) is None or r['lane'] not in ('L', 'R'): continue
                 rc = recipes.get(m['recipe']) or {}; res = [x for x in rc.get('results', []) if x.get('type', 'item') == 'item']
                 n_out = n_out_of.get(id(m), 1)
-                if res: lane_load[r['lane']] = lane_load.get(r['lane'], 0) + _amt(res[0])[1] * rates[m['recipe']] / n_out
+                if res: lane_load[r['lane']] = lane_load.get(r['lane'], 0) + _amt(res[0])[1] * load(m) / n_out
             cap = protos[es[0]['name']].get('speed', 0.15625) * 240                  # items/s per lane (ultimate belt 37.5)
             for ln, v in lane_load.items():
                 if v > 0.8 * cap + 1e-6: warns.append(f"belt group of {nid(es[0])}: lane {ln} gets {v:.1f}/s from inserters = {v / cap:.0%} of {cap:g} (over 80%: the last inserters wait for gaps, slice 3 test)")
@@ -295,11 +309,11 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
         if span > lim: warns.append(f"fluid segment spans {span} tiles > {lim} (game: overextended): put a bob-pump-4 (4,800 /s) in the line")
     if seg: info['longest_fluid_segment_tiles'] = longest
     # ---- aggregate inserter throughput
-    if rates and recipes:
+    if (rates or machine_rates) and recipes:
         for e in ents:
             r = e.get('recipe')
-            if 'crafting_speed' not in protos.get(e['name'], {}) or r not in rates or r not in recipes: continue
-            rc = recipes[r]; cps = rates[r]  # crafts/s per machine at design load
+            if 'crafting_speed' not in protos.get(e['name'], {}) or load(e) is None or r not in recipes: continue
+            rc = recipes[r]; cps = load(e)  # crafts/s per machine at design load
             need_in = sum(_amt(x)[1] for x in rc['ingredients'] if x.get('type', 'item') == 'item') * cps
             need_out = sum(_amt(x)[1] for x in (rc.get('results') or []) if x.get('type', 'item') == 'item') * cps
             cap_in = sum(q['tp'] for q in ins if q['dst'] is e); cap_out = sum(q['tp'] for q in ins if q['src'] is e)
