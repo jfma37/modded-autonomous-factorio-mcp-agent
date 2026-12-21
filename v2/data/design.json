@@ -1,6 +1,7 @@
 {
-  "_about": "Design assumptions shared by linesheet.py, flows.py, lp.py, extract.py, kpi2.py and assemble2.py. scale: design rate / 1.0 robot brain per second. ore_belt_rate: items/s an ore belt gets from its drills_per_ore_belt drills (measured in game, not the 75 /s belt limit).",
+  "_about": "Design assumptions shared by linesheet.py, flows.py, lp.py, extract.py, kpi2.py and assemble2.py. scale: design rate / 1.0 robot brain per second. ore_belt_rate: items/s an ore belt gets from its drills_per_ore_belt drills (measured in game, not the 75 /s belt limit). extra_machines: stage 2 machines added to the linear program's count (gen_stage2.py); ferric chloride had 1% spare and held back the start.",
   "scale": 1.05,
   "ore_belt_rate": 58.0,
-  "drills_per_ore_belt": 2
+  "drills_per_ore_belt": 2,
+  "extra_machines": {"bob-ferric-chloride-solution": 3}
 }
