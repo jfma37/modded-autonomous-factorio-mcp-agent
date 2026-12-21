@@ -12,7 +12,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 |---|---|
 | `model.py` | Blocks with their ports (inputs enter at the top from the tile above, outputs leave at the bottom, fluid feeds at the topmost pipe) and the netlist: producer to distributor, distributor to consumer or lane packer, packer to consumer, boundary to consumer, fluid feeds (adjacent pipe tops of one fluid joined into one feed) |
 | `place.py` | Places the blocks in 6 bands in dependency order (wafers, resin and cables first; robot brain last); each lane packer above the port it feeds, each distributor under its producer |
-| `router.cpp` | A* belt router in C++ (built to `librouter.so` by `assemble.py` with g++): states are tile and facing, moves are belt straight, turn, or an underground pair of 2 to 23 tiles; negotiated congestion (PathFinder) over surface tiles and the two underground axes |
+| `router.cpp` | A* belt router in C++ (compiled on first use by `v2/native.py`): states are tile and facing, moves are belt straight, turn, or an underground pair of 2 to 23 tiles; negotiated congestion (PathFinder) over surface tiles and the two underground axes |
 | `assemble.py` | The main script: place, static grid, robot brain sinks, fluid routing (pipe-to-ground pairs of up to 27 tiles plus pipe corners, no contact with other fluids), belt routing, entity output, plant, power poles (substation grid plus medium poles to join stray networks), all checks, export |
 | `kpi.py` | KPI table from the outputs: footprint, machines, routed and internal belts and pipes, inserters, power estimate, line balancing per recipe, check results |
 | `render.py` | Picture of the layout (PNG) |
@@ -23,7 +23,7 @@ Puts every tested piece together into one blueprint: the 26 blocks of slices 1a 
 
 ## Rebuilding
 
-Needs Python 3 with numpy and Pillow, g++ (Linux or WSL), and `v2/merged.json` (built by `v2/tools/build_merged.py`). From `v2/assembly/`:
+Needs `pip install -e ".[v2,render]"` from the repo root, GCC or Clang (Windows: MinGW-w64; see `v2/native.py`), and `v2/merged.json` (built by `v2/tools/build_merged.py`). From `v2/assembly/`:
 
 ```
 python3 assemble.py --out final --channel 10 --side-gap 3   # about 13 min (balancer layout); FLUID_CACHE=<dir> reuses the pipe routing

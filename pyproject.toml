@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tesi-factorio"
+version = "0.1.0"
+description = "Design, validate and measure Factorio + Bob's Mods factories for an engineering thesis"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2"]  # the MCP server; agent/tesi itself needs only the standard library
+
+[project.optional-dependencies]
+v2 = ["numpy", "scipy"]      # factory and stage 2 generators, LP plan
+render = ["Pillow"]          # PNG output (render.py, kpi2.py, build_gallery.py)
+dev = ["pytest>=7", "tesi-factorio[v2,render]"]
+
+# The code reads data files by their place in the checkout, so install it editable: pip install -e ".[dev]"
+[tool.setuptools.packages.find]
+where = ["agent"]
+include = ["tesi*", "mcp_server*"]
+
+[tool.pytest.ini_options]
+testpaths = ["agent/tests"]
+pythonpath = ["agent"]

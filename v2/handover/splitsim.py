@@ -109,11 +109,11 @@ _LIB = None
 def _lib():
     global _LIB
     if _LIB is None:
-        import ctypes, os, subprocess
-        here = os.path.dirname(os.path.abspath(__file__)); src = os.path.join(here, 'splitsim.c'); so = os.path.join(here, 'libsplitsim.so')
-        if not os.path.exists(so) or os.path.getmtime(so) < os.path.getmtime(src):
-            subprocess.check_call(['gcc', '-O2', '-shared', '-fPIC', '-o', so, src])
-        _LIB = ctypes.CDLL(so)
+        import os, sys
+        v2 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        if v2 not in sys.path: sys.path.insert(0, v2)
+        import native
+        _LIB = native.load('splitsim')
     return _LIB
 
 

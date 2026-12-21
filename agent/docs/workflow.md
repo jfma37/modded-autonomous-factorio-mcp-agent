@@ -12,10 +12,10 @@ Design offline, verify in a headless Factorio 2.1 test world. Full write-up with
 | `tests/` | `python -m pytest tests` |
 
 ## One-time setup (on your PC)
-0. Isolated game copy: copy the Steam `Factorio` folder to `../factorio-test/` (outside this repo). In the copy only, set `config-path.cfg` to `config-path=__PATH__executable__/../../config` and `use-system-read-write-data-directories=false`, so `%APPDATA%\Factorio` is not used.
-1. Mods: your enabled mods and `mod-settings.dat` copied into `../factorio-test/mods/`, plus `tesi-bridge`. Editor Extensions 2.7.1 loads on 2.1.25.
+0. Isolated game copy: copy the Steam `Factorio` folder to `factorio-test/` in the repo root (gitignored; `../factorio-test/` from `agent/`). In the copy only, set `config-path.cfg` to `config-path=__PATH__executable__/../../config` and `use-system-read-write-data-directories=false`, so `%APPDATA%\Factorio` is not used.
+1. Mods: the pinned set in `data/modpack/` (see its README) copied into `factorio-test/mods/`, plus `tesi-bridge`; `python agent/tools/modpack.py check` compares them. Editor Extensions 2.7.1 loads on 2.1.25.
 2. The only world is `factorio-testworld` (an Editor Extensions Test World scenario saved from the test copy's client). Nothing is built or measured anywhere else.
-3. `python tools/testworld.py smoke` tries every bridge action on a throwaway copy of it. The server listens on 127.0.0.1 only and uses the password in `../.rcon-password`.
+3. `python tools/testworld.py smoke` tries every bridge action on a throwaway copy of it. The server listens on 127.0.0.1 only and uses the password in `.rcon-password` in the repo root.
 4. Env for the MCP server: `FACTORIO_RCON_PASSWORD`, optionally `TESI_REGISTRY` (default `../data/all-items.json`); run `python -m mcp_server.server`.
 5. Register it in Claude Code (`claude mcp add tesi -- python -m mcp_server.server`) or let a Remote Control session do it.
 

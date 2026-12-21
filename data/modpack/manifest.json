@@ -1,0 +1,386 @@
+{
+ "factorio": "2.1.25",
+ "official_mods": [
+  "base"
+ ],
+ "local_mods": {
+  "tesi-bridge": "agent/mod/tesi-bridge"
+ },
+ "mods": [
+  {
+   "name": "belt-balancer-3",
+   "version": "1.0.3",
+   "sha1": "d0b6f253435e80653471b58d3f0c198d41ccf3ca"
+  },
+  {
+   "name": "belt-visualizer",
+   "version": "2.1.4",
+   "sha1": "89e6de73ff14faf8f6e7350e3cd2fc417198ab71"
+  },
+  {
+   "name": "Belt_Glow",
+   "version": "2.3.0",
+   "sha1": "aec0542ef081010a4087a5def33dfa3405500db9"
+  },
+  {
+   "name": "blueprint-sandboxes",
+   "version": "3.3.0",
+   "sha1": "aebd15b1f62725defb16eb14c4062af63a3be1dc"
+  },
+  {
+   "name": "bobassembly",
+   "version": "3.0.3",
+   "sha1": "9bf847bdac7617198aae5a769c66cf213e1a4fd0"
+  },
+  {
+   "name": "bobelectronics",
+   "version": "3.0.1",
+   "sha1": "36d9465ca429d430805f7f67ab98853e7524b45b"
+  },
+  {
+   "name": "bobgreenhouse",
+   "version": "3.0.2",
+   "sha1": "ddc6e2983435d7f1797827a5b8232f10f6f9b8d4"
+  },
+  {
+   "name": "bobinserters",
+   "version": "3.0.0",
+   "sha1": "27e5597af23c51a2008f698dd40f431524379b39"
+  },
+  {
+   "name": "boblibrary",
+   "version": "3.0.2",
+   "sha1": "e353a15639b27f24b6599bb223208e66cb63ebe3"
+  },
+  {
+   "name": "boblogistics",
+   "version": "3.0.3",
+   "sha1": "1e7217cd1edbdd7ae8ad21e217c084d605f4ad37"
+  },
+  {
+   "name": "bobmining",
+   "version": "3.0.2",
+   "sha1": "c80afe0c370b6bce4eef65f69f1c713a38544657"
+  },
+  {
+   "name": "bobmodules",
+   "version": "3.0.1",
+   "sha1": "62108a1d6f48603c86c6b62c7cbee428a928b18a"
+  },
+  {
+   "name": "bobores",
+   "version": "3.0.1",
+   "sha1": "4c604db7e790857248f9fd02156ce123c0e50915"
+  },
+  {
+   "name": "bobplates",
+   "version": "3.0.3",
+   "sha1": "79f213a5c1f799b9aa549861defa21210b22ee56"
+  },
+  {
+   "name": "bobpower",
+   "version": "3.0.2",
+   "sha1": "543262bc76b1477500cfe673f150983fbfb52355"
+  },
+  {
+   "name": "bobrevamp",
+   "version": "3.0.1",
+   "sha1": "368cf3ae9ee84bac1c28ac15cc0e875b3c2303f4"
+  },
+  {
+   "name": "bobtech",
+   "version": "3.0.1",
+   "sha1": "6f20b2a20c12879a321df3c4b43537bbdea6337d"
+  },
+  {
+   "name": "BottleneckLite",
+   "version": "1.4.1",
+   "sha1": "135a245aeb60e23f7fed939818830fb59a1e8f6d"
+  },
+  {
+   "name": "bplib",
+   "version": "2.1.4",
+   "sha1": "8300b4e17d13d4f4c28e3ac45efc00b1dd824bdf"
+  },
+  {
+   "name": "ChangeInserterDropLane",
+   "version": "1.3.0",
+   "sha1": "d1e0f6728f93564bbb623e5ea15b19ea55117a15"
+  },
+  {
+   "name": "CircuitProcessing",
+   "version": "2.1.0",
+   "sha1": "c9fb2fc871bd3d23599c41637012aea0c3323983"
+  },
+  {
+   "name": "clock",
+   "version": "3.0.0",
+   "sha1": "b54067825599e4427ae7567f1913e474461c837b"
+  },
+  {
+   "name": "creative-mod",
+   "version": "2.2.1",
+   "sha1": "175dd72a60ef24ad9ca66446007336627be6fa77"
+  },
+  {
+   "name": "DiscoScience",
+   "version": "2.1.0",
+   "sha1": "29b6cac39070e5e59c82e16b09c8b48ae23a30b6"
+  },
+  {
+   "name": "EditorExtensions",
+   "version": "2.7.1",
+   "sha1": "1e98f16e92d27bfcc689e5896c1e094663062848"
+  },
+  {
+   "name": "elevated-pipes",
+   "version": "1.5.0",
+   "sha1": "7eafce9318498b98b16c7cc56ed54aa56dc39000"
+  },
+  {
+   "name": "enable-all-feature-flags",
+   "version": "1.1.0",
+   "sha1": "b9a151d1aba5aadfc4f90c99df45ba79b7abd6a1"
+  },
+  {
+   "name": "EvenMoreLight",
+   "version": "0.2.1",
+   "sha1": "167abcd7336288ae44eff8397ebc994ad62aad3e"
+  },
+  {
+   "name": "ExtraZoom",
+   "version": "3.1.0",
+   "sha1": "30040042038b242b19a382fafd6b41db4a0d4464"
+  },
+  {
+   "name": "factoryplanner",
+   "version": "2.1.22",
+   "sha1": "2b4e23b537e5f65cf995bdd098699f0583c2100a"
+  },
+  {
+   "name": "FactorySearch",
+   "version": "1.15.0",
+   "sha1": "12ad02affb2feb64fb0f39f9e09774fb21f4cb53"
+  },
+  {
+   "name": "far-reach",
+   "version": "2.1.0",
+   "sha1": "cb7bf1bc47aa4626e47bb4654f2960d76defc951"
+  },
+  {
+   "name": "fdsl",
+   "version": "0.5.5",
+   "sha1": "194780c8ea0a08f02b8d948d79a5b3ed9ba59f36"
+  },
+  {
+   "name": "ferl",
+   "version": "0.1.0",
+   "sha1": "852bf31bf1637ca4a43c569f4818fbed9d476f33"
+  },
+  {
+   "name": "Fill4Me",
+   "version": "1.0.2",
+   "sha1": "d250a9113055b82489868b8e687d383ddfa083d1"
+  },
+  {
+   "name": "FilterHelper",
+   "version": "0.2.30",
+   "sha1": "4aea4fa124a84f1e89c17258e5adc56fc0777413"
+  },
+  {
+   "name": "Flare Stack",
+   "version": "4.3.1",
+   "sha1": "86aa22cc64e3a1a9568b9d83ba46692b93f20579"
+  },
+  {
+   "name": "flib",
+   "version": "0.17.2",
+   "sha1": "6c7cedeefbdce89348d1e979a24e5706fd5a4311"
+  },
+  {
+   "name": "fluid-void-extra",
+   "version": "1.7.0",
+   "sha1": "30375805c6c68c00fdbfd94e41031aaa617548d3"
+  },
+  {
+   "name": "FluidMustFlow",
+   "version": "1.5.1",
+   "sha1": "c8820efe820b4f30358b491c8e9d96a7207bbef4"
+  },
+  {
+   "name": "FNEI",
+   "version": "0.4.7",
+   "sha1": "b2e32237dbfa96f582074082ebe16dfe81bc782b"
+  },
+  {
+   "name": "ghost-counter",
+   "version": "2.1.1",
+   "sha1": "fd107638cf34cac3b52d2a651513cab253beca11"
+  },
+  {
+   "name": "GUI_Unifyer",
+   "version": "2.0.2",
+   "sha1": "633f2e735a54933c39f9386b652afba86eceec55"
+  },
+  {
+   "name": "helmod",
+   "version": "2.4.3",
+   "sha1": "e813c9b2e1486d59f93c25d94f21719490d165aa"
+  },
+  {
+   "name": "informatron",
+   "version": "0.5.0",
+   "sha1": "70f8f81ae83f2360626d94e03db4b13db6d93b23"
+  },
+  {
+   "name": "InserterFuelLeech",
+   "version": "1.0.6",
+   "sha1": "b66b7641df920c99ab077a3270b997a24ac94644"
+  },
+  {
+   "name": "kry-inserters",
+   "version": "5.2.7",
+   "sha1": "2827473b5ddcb493c00ab476f1b9bf525a7c2e26"
+  },
+  {
+   "name": "kry_stdlib",
+   "version": "2.2.28",
+   "sha1": "4231fb0625b9c9ba91d148bede62c78bd90d03b6"
+  },
+  {
+   "name": "light-overhaul",
+   "version": "0.3.0",
+   "sha1": "c62e0ee3335fbc75010848c53cbb0d77dcbeea93"
+  },
+  {
+   "name": "lightorio",
+   "version": "2.1.0",
+   "sha1": "eae3b165e9a739eda3905345042b043f7a484c8c"
+  },
+  {
+   "name": "LinkedBelts",
+   "version": "2.1.1",
+   "sha1": "01911e8d3974fe38159d45da9afa96772344c472"
+  },
+  {
+   "name": "load-spreader",
+   "version": "2.0.0",
+   "sha1": "447d03c43c344f084c8c7b3f5a975e98a5322a32"
+  },
+  {
+   "name": "loaders-modernized",
+   "version": "2.1.4",
+   "sha1": "f446a59e80204f1d4da2a8b05ffa49470ec26d85"
+  },
+  {
+   "name": "loaders-modernized-integrations",
+   "version": "2.1.4",
+   "sha1": "112401cfbbaecd83a8db617ab063654a9b976697"
+  },
+  {
+   "name": "Pro-Flashlight",
+   "version": "1.5.9",
+   "sha1": "28badc66134aec1f93b89d06abdff57927838fa9"
+  },
+  {
+   "name": "qol_research",
+   "version": "3.4.4",
+   "sha1": "1adcd2bc26b4283115d75b647a38c72391b15531"
+  },
+  {
+   "name": "quality_glassware",
+   "version": "0.1.1",
+   "sha1": "4f7f0b987eb442639f72d9841135db9b2acf92a9"
+  },
+  {
+   "name": "QueueToFrontLimited",
+   "version": "2.1.0",
+   "sha1": "a1b929be36f96d094422e2a85fb0b9cbf48386ec"
+  },
+  {
+   "name": "RateCalculator",
+   "version": "3.4.2",
+   "sha1": "44210ae99b97ce12b15bd49c2c9966ff22a72a5d"
+  },
+  {
+   "name": "Shortcuts-ick",
+   "version": "2.1.0",
+   "sha1": "2cc4f2db6a200ae1617f3e1e66691b725350fbb2"
+  },
+  {
+   "name": "show-max-underground-distance",
+   "version": "0.1.1",
+   "sha1": "f87a6a509b7430f88f7e1fa7ddf6a2500e9bd43a"
+  },
+  {
+   "name": "simple-area-screenshots",
+   "version": "1.1.0",
+   "sha1": "9c5d7450714c785e6a8da404f5c9a45ffc921b3c"
+  },
+  {
+   "name": "squeak-through-2",
+   "version": "0.2.1",
+   "sha1": "dfe5b808c864643a3e256f1fa5a957a6e47f801b"
+  },
+  {
+   "name": "StatsGui",
+   "version": "1.7.0",
+   "sha1": "f607ad679c306e0e4576a7f169c208cbb250875e"
+  },
+  {
+   "name": "TaskList",
+   "version": "0.6.0",
+   "sha1": "3fbb29f68b8ec8a93fb24951506871e11388f6e3"
+  },
+  {
+   "name": "Teleporters",
+   "version": "2.1.0",
+   "sha1": "8f22079986a66e45ad9d522fd969e75b9907e2c5"
+  },
+  {
+   "name": "underground-pipe-pack",
+   "version": "2.0.7",
+   "sha1": "bcb0a643d0149594a4810f17065dcc76024c7638"
+  },
+  {
+   "name": "Unichest",
+   "version": "1.0.10",
+   "sha1": "f1db2b528aa8d3d0711f3423efefcd7edbe619b3"
+  },
+  {
+   "name": "valves",
+   "version": "3.0.0",
+   "sha1": "ad4b589ff2bf62b8bd083a8b82fc9d7d653e24be"
+  },
+  {
+   "name": "valves-lib",
+   "version": "2.0.0",
+   "sha1": "532a80b0e5ec2fabf2d5c21f7e1525b02a1f982c"
+  },
+  {
+   "name": "VoidChestInstant",
+   "version": "2.8.0",
+   "sha1": "d96481e2f37108a9a5b39072d489272227079c2c"
+  },
+  {
+   "name": "what-is-it-really-used-for",
+   "version": "1.9.0",
+   "sha1": "9eb730c3866602a3f648d9aa20969fd52bcc83a6"
+  },
+  {
+   "name": "WideChests",
+   "version": "6.4.1",
+   "sha1": "f02d4e8670b0b95c3ab80fd901f7e774589a4dff"
+  },
+  {
+   "name": "WideChestsAllTypes",
+   "version": "2.1.0",
+   "sha1": "217d2dd2c3cb0f0a0db22a4a918eaf6142819d33"
+  },
+  {
+   "name": "WideChestsUnlimited",
+   "version": "2.1.0",
+   "sha1": "b1b0cba454e990b6dc06739c25c1ee86ebaf1dc0"
+  }
+ ]
+}

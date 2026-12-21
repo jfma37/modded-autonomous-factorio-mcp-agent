@@ -498,22 +498,22 @@ Only two things cross between the halves: blueprint data going to the game, and 
 
 ### 4.2 Environment setup
 
-1. **Isolated game copy.** Copy the Steam `Factorio` folder (2.1.25) to `factorio-test/` next to the repo. In the copy only, `config-path.cfg` points to its own `config/` and sets `use-system-read-write-data-directories=false`, so the player's own game and saves are never touched.
+1. **Isolated game copy.** Copy the Steam `Factorio` folder (2.1.25) to `factorio-test/` inside the repo root (it is gitignored). In the copy only, `config-path.cfg` points to its own `config/` and sets `use-system-read-write-data-directories=false`, so the player's own game and saves are never touched.
 2. **Mods.** Copy into `factorio-test/mods/`:
-   - the owner's 75-mod list (Bob's mods, Editor Extensions 2.7.1, Creative Mod items);
+   - the 75 mods pinned in [data/modpack/](data/modpack/README.md) (Bob's mods, Editor Extensions 2.7.1, Creative Mod items), with its `mod-list.json` and `mod-settings.dat`;
    - `agent/mod/tesi-bridge`.
 3. **Worlds.** `factorio-testworld` (first world) and `factorio-testworld-v2` (second world) are Editor Extensions test-world scenarios: infinite reach, no walking, mining or crafting. Both share one game folder, so only one server runs at a time.
 4. **RCON.** The server listens on 127.XXX only.
 5. **Python.**
-   - `pip install -r agent/requirements.txt`, then `python -m pytest agent/tests`.
+   - From the repo root: `python -m venv .venv`, activate it (`.venv\Scripts\activate` on Windows, `. .venv/bin/activate` on Linux and WSL), then `pip install -e ".[dev]"` and `pytest`. Extras: `v2` (numpy, scipy), `render` (Pillow), `dev` (both plus pytest). The install must be editable, because the code reads `data/` from the checkout.
    - For the v2 generators: `python v2/tools/build_merged.py data/all-items.json v2/merged.json`.
-   - Stage 2 also needs `scipy`.
-   - The router and the splitter simulator compile themselves with `g++` and `gcc` on first use.
+   - The router and the splitter simulator are compiled on first use; `python v2/native.py` builds them now. It needs GCC or Clang: `apt install build-essential` on Linux and WSL, MinGW-w64 on Windows (for example `pacman -S mingw-w64-ucrt-x86_64-gcc` in MSYS2, with `C:\msys64\ucrt64\bin` on `PATH`). `CC` and `CXX` choose another compiler.
+   - `v2/floorplan/render_explained.py` also needs Node.js with the Playwright package (`npm install -g playwright`, then `npx playwright install chromium`).
 6. **MCP server (optional).** From `agent/`, with `FACTORIO_RCON_PASSWORD` set, run `python -m mcp_server.server`. Register it in Claude Code with `claude mcp add tesi -- python -m mcp_server.server`.
 
 ### 4.3 Reproducing the results
 
-0. **Prerequisites.** Python 3 with `numpy`, and `g++` (the router and splitter simulation are compiled on first use). From the repo root, build the merged recipe file, which is not committed: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json`.
+0. **Prerequisites.** The install and compiler from 4.2, step 5. From the repo root, build the merged recipe file, which is not committed: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json`.
 1. **Planning data and slices.** Rebuild them with the commands in [v2/README.md](v2/README.md#rebuilding). The generators are deterministic, so the files come out identical.
 2. **Factory.** `cd v2/assembly && FLUID_CACHE=/tmp/fcache python3 assemble.py --channel 10 --side-gap 3` writes `final.json` and `final.txt` with 0 errors (about 13 minutes on 4 cores, mostly pipe and belt routing; a second run with the same `FLUID_CACHE` skips the pipe stage), then `python3 kpi.py`. Checked on 2026-12-18: the rebuilt `final.json` and `final.txt` are byte-identical to the committed files (md5 of `final.txt` bba604b3...).
 3. **Stage 2.** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` and `kpi2.py`. With the balancer layout the router takes about 45 minutes the first time (pipes about 25 minutes, belts about 18); set `FLUID_CACHE` to a directory to reuse the pipe routing on later runs. The full commands are in [v2/stage2/README.md](v2/stage2/README.md). The factory and stage 2 outputs must be byte-identical between runs; see [export/README.md](export/README.md) for the checks.
@@ -528,7 +528,7 @@ Only two things cross between the halves: blueprint data going to the game, and 
 
 ### 4.4 Running it
 
-On a machine that has the local `factorio-test/` game copy, from `agent/tools/`:
+On a machine that has the local `factorio-test/` game copy, from `agent/tools/`. The `.cmd` files are Windows shortcuts that use `.venv`; on Linux run the same actions with `python agent/tools/testworld.py serve|play|save|stop`, and set `TESI_WORLD=factorio-testworld-v2` for the second world. From WSL with a Windows game, run these with Windows Python.
 
 - `start-server.cmd`, then `play.cmd`
 - `save-now.cmd` saves without stopping
@@ -558,7 +558,7 @@ Every tool in the pipeline, in the order a design passes through it. Paths are r
 
 | Tool | Role | Input to output | Why it matters |
 |---|---|---|---|
-| Data export (`dump_bobs.py` and `extract_registry.py`, run on the PC, kept with the project files) | Reads the game's own prototype data | Running game to `data/all-items.json` (items, recipes, machine speeds, sizes, fluid boxes, inserter vectors) | Single source of truth. No prototype name or ratio is ever guessed. |
+| Data export ([agent/tools/data_export/](agent/tools/data_export/README.md), run on the PC) | Reads the game's own prototype data | Running game to `data/all-items.json` (items, recipes, machine speeds, sizes, fluid boxes, inserter vectors) | Single source of truth. No prototype name or ratio is ever guessed. |
 | `v2/tools/build_merged.py` | Normalises the export | `all-items.json` to `v2/merged.json` (not committed) | Gives every tool the same data-raw shape. |
 | `v2/data/registry-v2.json` | Chain registry | Hand-verified list of the 34 recipes and 19 boundary items | The bill of materials the design is sized against. |
 | `v2/tools/linesheet.py` | Line balancer | Registry and merged data to `v2/data/linesheet-v2.json/.md`: machines per recipe, utilisation, flows, tiles, MW | Capacity planning. The 5% buffer (scale 1.05) and the measured ore-belt rate come from `v2/data/design.json`. |

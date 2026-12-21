@@ -1,0 +1,411 @@
+
+{
+  "mods": 
+  [
+    
+    {
+      "name": "base",
+      "enabled": true
+    },
+    
+    {
+      "name": "elevated-rails",
+      "enabled": false
+    },
+    
+    {
+      "name": "quality",
+      "enabled": false
+    },
+    
+    {
+      "name": "recycler",
+      "enabled": false
+    },
+    
+    {
+      "name": "space-age",
+      "enabled": false
+    },
+    
+    {
+      "name": "belt-balancer-3",
+      "enabled": true
+    },
+    
+    {
+      "name": "belt-visualizer",
+      "enabled": true
+    },
+    
+    {
+      "name": "Belt_Glow",
+      "enabled": true
+    },
+    
+    {
+      "name": "blueprint-sandboxes",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobassembly",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobelectronics",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobgreenhouse",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobinserters",
+      "enabled": true
+    },
+    
+    {
+      "name": "boblibrary",
+      "enabled": true
+    },
+    
+    {
+      "name": "boblogistics",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobmining",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobmodules",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobores",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobplates",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobpower",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobrevamp",
+      "enabled": true
+    },
+    
+    {
+      "name": "bobtech",
+      "enabled": true
+    },
+    
+    {
+      "name": "BottleneckLite",
+      "enabled": true
+    },
+    
+    {
+      "name": "bplib",
+      "enabled": true
+    },
+    
+    {
+      "name": "ChangeInserterDropLane",
+      "enabled": true
+    },
+    
+    {
+      "name": "CircuitProcessing",
+      "enabled": true
+    },
+    
+    {
+      "name": "clock",
+      "enabled": true
+    },
+    
+    {
+      "name": "creative-mod",
+      "enabled": true
+    },
+    
+    {
+      "name": "DiscoScience",
+      "enabled": true
+    },
+    
+    {
+      "name": "EditorExtensions",
+      "enabled": true
+    },
+    
+    {
+      "name": "elevated-pipes",
+      "enabled": true
+    },
+    
+    {
+      "name": "enable-all-feature-flags",
+      "enabled": true
+    },
+    
+    {
+      "name": "EvenMoreLight",
+      "enabled": true
+    },
+    
+    {
+      "name": "ExtraZoom",
+      "enabled": true
+    },
+    
+    {
+      "name": "factoryplanner",
+      "enabled": true
+    },
+    
+    {
+      "name": "FactorySearch",
+      "enabled": true
+    },
+    
+    {
+      "name": "far-reach",
+      "enabled": true
+    },
+    
+    {
+      "name": "fdsl",
+      "enabled": true
+    },
+    
+    {
+      "name": "ferl",
+      "enabled": true
+    },
+    
+    {
+      "name": "Fill4Me",
+      "enabled": true
+    },
+    
+    {
+      "name": "FilterHelper",
+      "enabled": true
+    },
+    
+    {
+      "name": "Flare Stack",
+      "enabled": true
+    },
+    
+    {
+      "name": "flib",
+      "enabled": true
+    },
+    
+    {
+      "name": "fluid-void-extra",
+      "enabled": true
+    },
+    
+    {
+      "name": "FluidMustFlow",
+      "enabled": true
+    },
+    
+    {
+      "name": "FNEI",
+      "enabled": true
+    },
+    
+    {
+      "name": "ghost-counter",
+      "enabled": true
+    },
+    
+    {
+      "name": "GUI_Unifyer",
+      "enabled": true
+    },
+    
+    {
+      "name": "helmod",
+      "enabled": true
+    },
+    
+    {
+      "name": "informatron",
+      "enabled": true
+    },
+    
+    {
+      "name": "InserterFuelLeech",
+      "enabled": true
+    },
+    
+    {
+      "name": "kry-inserters",
+      "enabled": true
+    },
+    
+    {
+      "name": "kry_stdlib",
+      "enabled": true
+    },
+    
+    {
+      "name": "light-overhaul",
+      "enabled": true
+    },
+    
+    {
+      "name": "lightorio",
+      "enabled": true
+    },
+    
+    {
+      "name": "LinkedBelts",
+      "enabled": true
+    },
+    
+    {
+      "name": "load-spreader",
+      "enabled": true
+    },
+    
+    {
+      "name": "loaders-modernized",
+      "enabled": true
+    },
+    
+    {
+      "name": "loaders-modernized-integrations",
+      "enabled": true
+    },
+    
+    {
+      "name": "Pro-Flashlight",
+      "enabled": true
+    },
+    
+    {
+      "name": "qol_research",
+      "enabled": true
+    },
+    
+    {
+      "name": "quality_glassware",
+      "enabled": true
+    },
+    
+    {
+      "name": "QueueToFrontLimited",
+      "enabled": true
+    },
+    
+    {
+      "name": "RateCalculator",
+      "enabled": true
+    },
+    
+    {
+      "name": "Shortcuts-ick",
+      "enabled": true
+    },
+    
+    {
+      "name": "show-max-underground-distance",
+      "enabled": true
+    },
+    
+    {
+      "name": "simple-area-screenshots",
+      "enabled": true
+    },
+    
+    {
+      "name": "squeak-through-2",
+      "enabled": true
+    },
+    
+    {
+      "name": "StatsGui",
+      "enabled": true
+    },
+    
+    {
+      "name": "TaskList",
+      "enabled": true
+    },
+    
+    {
+      "name": "Teleporters",
+      "enabled": true
+    },
+    
+    {
+      "name": "tesi-bridge",
+      "enabled": true
+    },
+    
+    {
+      "name": "underground-pipe-pack",
+      "enabled": true
+    },
+    
+    {
+      "name": "Unichest",
+      "enabled": true
+    },
+    
+    {
+      "name": "valves",
+      "enabled": true
+    },
+    
+    {
+      "name": "valves-lib",
+      "enabled": true
+    },
+    
+    {
+      "name": "VoidChestInstant",
+      "enabled": true
+    },
+    
+    {
+      "name": "what-is-it-really-used-for",
+      "enabled": true
+    },
+    
+    {
+      "name": "WideChests",
+      "enabled": true
+    },
+    
+    {
+      "name": "WideChestsAllTypes",
+      "enabled": true
+    },
+    
+    {
+      "name": "WideChestsUnlimited",
+      "enabled": true
+    }
+  ]
+}

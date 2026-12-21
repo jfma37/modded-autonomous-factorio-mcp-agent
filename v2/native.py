@@ -1,0 +1,53 @@
+"""Build the two native helpers, the A* belt router and the splitter simulator, on Windows, Linux, WSL or macOS.
+
+    python v2/native.py        # build both now (otherwise each is built on first use)
+
+Needs GCC or Clang; CC and CXX choose the compiler. On Windows use MinGW-w64 (MSVC is not supported).
+A library's file name carries the platform and a hash of its source and flags, so a file left by another system
+(for example a Windows folder opened from WSL) or built from an older source is never loaded."""
+import ctypes, hashlib, os, platform, shlex, shutil, subprocess, sys, tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LIBS = {'router': (os.path.join('assembly', 'router.cpp'), 'CXX', ('g++', 'clang++')),
+        'splitsim': (os.path.join('handover', 'splitsim.c'), 'CC', ('gcc', 'clang'))}
+# -static on Windows: ctypes does not search PATH for the compiler's runtime DLLs
+FLAGS = ['-O2', '-shared'] + (['-static'] if sys.platform == 'win32' else ['-fPIC'])
+
+
+def path(name):
+    src = os.path.join(HERE, LIBS[name][0])
+    with open(src, 'rb') as f:
+        tag = hashlib.sha256(f.read() + ' '.join(FLAGS).encode()).hexdigest()[:10]
+    ext = '.dll' if sys.platform == 'win32' else '.so'
+    return os.path.join(os.path.dirname(src), f'lib{name}-{sys.platform}-{platform.machine().lower()}-{tag}{ext}')
+
+
+def compiler(env, names):
+    if os.environ.get(env):
+        return shlex.split(os.environ[env], posix=os.name != 'nt')
+    for n in names:
+        if shutil.which(n):
+            return [n]
+    raise SystemExit(f'no compiler found: install {" or ".join(names)}, or set {env} (Windows: MinGW-w64)')
+
+
+def build(name):
+    """Path of the built library, compiling it first if it is not there."""
+    out = path(name)
+    if not os.path.exists(out):
+        src, env, names = LIBS[name]
+        with tempfile.TemporaryDirectory(dir=os.path.dirname(out)) as tmp:  # never leave a half-written library
+            part = os.path.join(tmp, os.path.basename(out))
+            subprocess.check_call([*compiler(env, names), *FLAGS, '-o', part, os.path.join(HERE, src)])
+            os.replace(part, out)
+    return out
+
+
+def load(name):
+    return ctypes.CDLL(build(name))
+
+
+if __name__ == '__main__':
+    for n in LIBS:
+        load(n)
+        print(path(n))

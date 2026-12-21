@@ -2,10 +2,11 @@
 """v2 final assembly: places the 26 tested blocks, 32 distributors and 46 lane packers (place.py), routes every belt and fluid net between their
 ports (fluids: pipe-to-ground chains, Python A*; belts: router.cpp, negotiated congestion), and writes the whole factory as one blueprint.
 Usage (from v2/assembly): assemble.py [--channel 20] [--side-gap 8] [--out final]"""
-import argparse, ctypes, collections, heapq, json, math, os, subprocess, sys, time
+import argparse, ctypes, collections, heapq, json, math, os, sys, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
+sys.path[:0] = [HERE, os.path.dirname(HERE)]
+import native
 import model as Mo
 import place as Pl
 import routecache as RC
@@ -15,14 +16,10 @@ from model import DIRV, OPP, BELT, UG, PTG, PIPE, IPIPE, EELOADER, LOADER, VOID,
 
 D4 = [0, 4, 8, 12]                                   # 16-way directions of the router's 0..3
 VEC4 = [(0, -1), (1, 0), (0, 1), (-1, 0)]
-LIB = os.path.join(HERE, 'librouter.so')
 
 
 def lib():
-    src = os.path.join(HERE, 'router.cpp')
-    if not os.path.exists(LIB) or os.path.getmtime(LIB) < os.path.getmtime(src):
-        subprocess.check_call(['g++', '-O2', '-shared', '-fPIC', '-o', LIB, src])
-    L = ctypes.CDLL(LIB)
+    L = native.load('router')
     P = np.ctypeslib.ndpointer
     L.route.restype = ctypes.c_int
     L.route.argtypes = [ctypes.c_int, ctypes.c_int, P(np.uint8), P(np.int32), P(np.int32), P(np.int32), P(np.int32), P(np.float32), P(np.float32), P(np.float32),

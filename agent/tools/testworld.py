@@ -10,9 +10,9 @@
     python tools/testworld.py save             plain Save of the running world, without stopping it
     python tools/testworld.py smoke          # try every bridge action on a throwaway copy of the world
 
-The scenario is read from ../factorio-test/client-data/scenarios, the served save is
-../factorio-test/saves/factorio-testworld.zip. The RCON password is generated into
-../.rcon-password, outside the repo.
+The game copy is factorio-test/ inside the repo root (gitignored): the scenario is read from
+factorio-test/client-data/scenarios and the served save is factorio-test/saves/factorio-testworld.zip.
+The RCON password is generated into .rcon-password in the repo root (gitignored).
 """
 import argparse, json, os, secrets, shutil, socket, subprocess, sys, time
 from contextlib import contextmanager
@@ -28,7 +28,7 @@ from tesi.saves import (GAME_PORT, MARKER, RCON_PORT, SUFFIX, WORLD, SaveError, 
 
 ROOT = REPO.parent
 GAME = ROOT / "factorio-test"
-EXE = GAME / "bin" / "x64" / "factorio.exe"
+EXE = GAME / "bin" / "x64" / ("factorio.exe" if os.name == "nt" else "factorio")
 SAVES = GAME / "saves"
 WORLD_SAVE = SAVES / f"{WORLD}.zip"
 SAVE_EVERY = 600    # wall-clock seconds between plain saves while serving
