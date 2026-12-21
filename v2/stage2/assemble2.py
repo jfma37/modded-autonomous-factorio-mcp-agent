@@ -16,6 +16,7 @@ for p in (os.path.join(V2, 'assembly'), os.path.join(V2, 'handover'), os.path.jo
 import numpy as np
 import model as Mo
 import assemble as A1
+import routecache as RC
 import distlib as DL
 import extract as X
 from model import Block, ent_tiles, BELT, PIPE, PTG, IPIPE, EELOADER
@@ -391,17 +392,18 @@ HW = 0.7                                                                  # weig
 
 def route_fluids(G, nets, blocks, log, max_exp=int(os.environ.get('S2_MAXEXP', 6000000))):
     """Surface pipes first; a net that gets walled in moves to the front and everything is routed again. FLUID_CACHE (a directory) keeps the result."""
-    import hashlib, pickle
-    key = hashlib.md5(G.blk.tobytes() + G.owner.tobytes() + repr([(n['id'], n['kind'], n['src'], n['dst']) for n in nets]).encode() + repr((A1.PTG_PEN, A1.PTG_GAP, max_exp)).encode()).hexdigest()[:16]
-    cache = os.environ.get('FLUID_CACHE'); cf = os.path.join(cache, f's2_fluids_{key}.pkl') if cache else None
-    if cf and os.path.exists(cf):
-        out, failed, own, blk, pax, ptg = pickle.load(open(cf, 'rb')); G.owner[:], G.blk[:] = own, blk; G.pax.update(pax); G.ptg_line.update(ptg); log(f'fluids: reused {cf}'); return out, failed
+    cache, cf = RC.cache_dir(), None
+    if cache:
+        cf = os.path.join(cache, 's2_fluids_%s.npz' % RC.key(G, nets, blocks, (A1.PTG_PEN, A1.PTG_GAP, Mo.PTG_REACH, HW, VEC4, max_exp),
+                                                             (route_fluids, _route_fluids, A1.ptg_inside_own_span)))
+        hit = RC.load(cf, G, log)
+        if hit: log(f'fluids: reused {cf}'); return hit
     snap = (G.owner.copy(), G.blk.copy(), {k: set(v) for k, v in G.pax.items()}, {k: set(v) for k, v in G.ptg_line.items()}); first = []
     while True:
         out, failed = _route_fluids(G, nets, blocks, log, max_exp, first)
         miss = [i for i in failed if i not in first]
         if not miss or len(first) > 10:
-            if cf: pickle.dump((out, failed, G.owner, G.blk, G.pax, G.ptg_line), open(cf, 'wb'))
+            if cf: RC.save(cf, G, out, failed)
             return out, failed
         first += miss; log(f'fluid nets {miss} could not get through: routing them first and starting again')
         G.owner[:], G.blk[:] = snap[0], snap[1]; G.pax.update({k: set(v) for k, v in snap[2].items()}); G.ptg_line.update({k: set(v) for k, v in snap[3].items()})
@@ -502,6 +504,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='final_s2'); ap.add_argument('--side-gap', type=int, default=8)
     ap.add_argument('--channel', type=int, default=14); ap.add_argument('--corr', type=int, default=24); ap.add_argument('--iters', type=int, default=80)
     ap.add_argument('--netlist-only', action='store_true'); a = ap.parse_args()
+    RC.cache_dir()                                                     # fail now, not after routing
     t0 = time.time(); logf = open(a.out + '.log', 'w')
     def log(m):
         print(m, flush=True); logf.write(m + '\n'); logf.flush()

@@ -8,6 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import model as Mo
 import place as Pl
+import routecache as RC
 UG_PEN, UG_GAP = float(os.environ.get('UG_PEN', 3.0)), float(os.environ.get('UG_GAP', 1.0))      # underground belt: fixed + per tile passed under; at gap >= 1 a surface belt is never dearer than going under
 PTG_PEN, PTG_GAP = float(os.environ.get('PTG_PEN', 4.0)), float(os.environ.get('PTG_GAP', 1.0))   # same for pipe-to-ground
 from model import DIRV, OPP, BELT, UG, PTG, PIPE, IPIPE, EELOADER, LOADER, VOID, UG_REACH, PTG_REACH, ent_tiles
@@ -142,19 +143,20 @@ def ptg_inside_own_span(pieces):
 # ---------------------------------------------------------------- fluids
 def route_fluids(G, nets, blocks, log):
     """Surface pipes first. A net that cannot get through (earlier nets walled it in) moves to the front and everything is routed again."""
-    import hashlib, pickle
-    key = hashlib.md5(G.blk.tobytes() + G.owner.tobytes() + repr([(n['id'], n['kind'], n['src'], n['dst']) for n in nets]).encode() + repr((PTG_PEN, PTG_GAP)).encode()).hexdigest()[:16]
-    cache = os.environ.get('FLUID_CACHE')                              # directory: a fluid routing that took minutes is reused when nothing before it changed
-    cf = os.path.join(cache, f'fluids_{key}.pkl') if cache else None
-    if cf and os.path.exists(cf):
-        out, own, blk, pax, ptg = pickle.load(open(cf, 'rb')); G.owner[:], G.blk[:] = own, blk; G.pax.update(pax); G.ptg_line.update(ptg); log(f'fluids: reused {cf}'); return out
+    cache = RC.cache_dir()                                             # a fluid routing that took minutes is reused when nothing it depends on changed
+    cf = None
+    if cache:
+        cf = os.path.join(cache, 'fluids_%s.npz' % RC.key(G, nets, blocks, (PTG_PEN, PTG_GAP, PTG_REACH, VEC4),
+                                                          (route_fluids, _route_fluids, perimeter, ptg_inside_own_span)))
+        hit = RC.load(cf, G, log)
+        if hit: log(f'fluids: reused {cf}'); return hit[0]
     snap = (G.owner.copy(), G.blk.copy(), {k: set(v) for k, v in G.pax.items()}, {k: set(v) for k, v in G.ptg_line.items()})
     first = []
     while True:
         out = _route_fluids(G, nets, blocks, log, first)
         miss = [n['id'] for n in nets if n['kind'] == 'fluid' and n['id'] not in out and n['id'] not in first]
         if not miss or len(first) > 12:
-            if cf: pickle.dump((out, G.owner, G.blk, G.pax, G.ptg_line), open(cf, 'wb'))
+            if cf: RC.save(cf, G, out)
             return out
         first += miss; log(f'fluid nets {miss} could not get through: routing them first and starting again')
         G.owner[:], G.blk[:] = snap[0], snap[1]; G.pax.update({k: set(v) for k, v in snap[2].items()}); G.ptg_line.update({k: set(v) for k, v in snap[3].items()})
@@ -543,6 +545,7 @@ def main():
     ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=int, default=60)
     ap.add_argument('--out', default='final')
     a = ap.parse_args()
+    RC.cache_dir()                                                     # fail now, not after routing
     t0 = time.time(); logf = open(a.out + '.log', 'w')
     def log(m):
         print(m, flush=True); logf.write(m + '\n'); logf.flush()
