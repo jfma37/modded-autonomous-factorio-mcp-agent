@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Slice-to-slice flow matrix for the v2 chain (offline). Reads ../data/registry-v2.json + ../data/linesheet-v2.json.
-Output: flows-v2.json and flows-v2.md. Each item flow: producer slice -> consumer slices with items/s, belts (75/s)."""
+Output: flows-v2.json and flows-v2.md. Each item flow: producer slice -> consumer slices with items/s at the design rate (../data/design.json), belts (75/s)."""
 import json, math, sys
 R = json.load(open('../data/registry-v2.json')); L = json.load(open('../data/linesheet-v2.json'))
+SCALE = json.load(open('../data/design.json'))['scale']          # registry rates are at 1.0 /s: the flows are at the design rate
+if L['params'].get('scale') != SCALE: sys.exit('the line sheet is not sized for scale %s: rerun tools/linesheet.py' % SCALE)
 SLICE = {}
 def put(s, names):
     for n in names: SLICE[n] = s
@@ -20,7 +22,7 @@ if miss: sys.exit('unmapped recipes: %s' % miss)
 rows = {r['recipe']: r for r in L['recipes']}
 made = {}; used = {}   # item -> slice -> rate
 for name, r in R['recipes'].items():
-    s = SLICE[name]; cps = r['crafts_per_s']
+    s = SLICE[name]; cps = r['crafts_per_s'] * SCALE
     for side, lst in (('out', r['out']), ('in', r['in'])):
         for x in lst:
             rate = x['amount'] * x.get('probability', 1) * cps

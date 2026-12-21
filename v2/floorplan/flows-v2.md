@@ -4,58 +4,58 @@
 
 | From | To | Belts | Items |
 |---|---|---|---|
-| S1 | S5 | 12 | bob-gilded-copper-cable 72.0; bob-tinned-copper-cable 822.4 |
-| S1 | S6 | 5 | copper-cable 312.0 |
-| S1 | S7 | 2 | copper-cable 128.0 |
-| S2 | S6 | 5 | bob-solder 304.0 |
-| S2 | S8 | 1 | bob-solder 5.0 |
-| S3 | S4 | 1 | bob-silicon-powder 14.4 |
-| S3 | S5 | 9 | bob-silicon-wafer 603.2 |
-| S4 | S2 | 1 | bob-resin 61.8 |
-| S4 | S5 | 6 | bob-silicon-nitride 14.4; carbon 90.8; plastic-bar 191.2 |
-| S4 | S6 | 5 | bob-glass 25.0; bob-resin 32.0; plastic-bar 25.0; wood 84.0 |
-| S4 | S8 | 1 | plastic-bar 1.0 |
-| S5 | S6 | 28 | bob-basic-electronic-components 908.0; bob-electronic-components 620.0; bob-integrated-electronics 336.0; bob-processing-electronics 72.0 |
-| S6 | S7 | 5 | cp-advanced-circuit-board 64.0; cp-advanced-processing-board 18.0; cp-electronic-circuit-board 104.0; cp-processing-board 32.0 |
-| S7 | S8 | 2 | bob-advanced-processing-unit 2.0; processing-unit 2.0 |
+| S1 | S5 | 14 | bob-gilded-copper-cable 75.6; bob-tinned-copper-cable 863.5 |
+| S1 | S6 | 5 | copper-cable 327.6 |
+| S1 | S7 | 2 | copper-cable 134.4 |
+| S2 | S6 | 5 | bob-solder 319.2 |
+| S2 | S8 | 1 | bob-solder 5.2 |
+| S3 | S4 | 1 | bob-silicon-powder 15.1 |
+| S3 | S5 | 9 | bob-silicon-wafer 633.4 |
+| S4 | S2 | 1 | bob-resin 64.9 |
+| S4 | S5 | 6 | bob-silicon-nitride 15.1; carbon 95.3; plastic-bar 200.8 |
+| S4 | S6 | 5 | bob-glass 26.2; bob-resin 33.6; plastic-bar 26.2; wood 88.2 |
+| S4 | S8 | 1 | plastic-bar 1.1 |
+| S5 | S6 | 29 | bob-basic-electronic-components 953.4; bob-electronic-components 651.0; bob-integrated-electronics 352.8; bob-processing-electronics 75.6 |
+| S6 | S7 | 5 | cp-advanced-circuit-board 67.2; cp-advanced-processing-board 18.9; cp-electronic-circuit-board 109.2; cp-processing-board 33.6 |
+| S7 | S8 | 2 | bob-advanced-processing-unit 2.1; processing-unit 2.1 |
 
 ## Boundary to slice
 
 | Item | Type | To | Rate /s | Belts |
 |---|---|---|---|---|
-| bob-aluminium-plate | item | S7 | 64.0 | 1 |
-| bob-chlorine | fluid | S4 | 1086.0 | pipe |
-| bob-ferric-chloride-solution | fluid | S6 | 660.0 | pipe |
-| bob-gold-plate | item | S1 | 24.0 | 1 |
-| bob-gold-plate | item | S6 | 36.0 | 1 |
-| bob-gold-plate | item | S7 | 20.0 | 1 |
-| bob-nitric-acid | fluid | S7 | 10.0 | pipe |
-| bob-nitrogen | fluid | S4 | 180.0 | pipe |
-| bob-quartz | item | S4 | 25.0 | 1 |
-| bob-silicon-plate | item | S3 | 89.8 | 2 |
-| bob-silver-plate | item | S2 | 22.5 | 1 |
-| bob-silver-plate | item | S6 | 32.0 | 1 |
-| bob-tin-plate | item | S1 | 274.1 | 4 |
-| bob-tin-plate | item | S2 | 202.2 | 3 |
-| bob-tin-plate | item | S6 | 64.0 | 1 |
-| bob-titanium-plate | item | S7 | 32.0 | 1 |
-| coal | item | S4 | 45.4 | 1 |
-| copper-plate | item | S1 | 667.2 | 9 |
-| copper-plate | item | S2 | 22.5 | 1 |
-| copper-plate | item | S6 | 132.0 | 2 |
-| heavy-oil | fluid | S4 | 889.0 | pipe |
-| iron-plate | item | S7 | 104.0 | 2 |
-| petroleum-gas | fluid | S4 | 2172.0 | pipe |
-| steel-plate | item | S8 | 1.0 | 1 |
-| sulfuric-acid | fluid | S5 | 480.0 | pipe |
-| sulfuric-acid | fluid | S7 | 40.0 | pipe |
-| water | fluid | S4 | 227.0 | pipe |
+| bob-aluminium-plate | item | S7 | 67.2 | 1 |
+| bob-chlorine | fluid | S4 | 1140.3 | pipe |
+| bob-ferric-chloride-solution | fluid | S6 | 693.0 | pipe |
+| bob-gold-plate | item | S1 | 25.2 | 1 |
+| bob-gold-plate | item | S6 | 37.8 | 1 |
+| bob-gold-plate | item | S7 | 21.0 | 1 |
+| bob-nitric-acid | fluid | S7 | 10.5 | pipe |
+| bob-nitrogen | fluid | S4 | 189.0 | pipe |
+| bob-quartz | item | S4 | 26.2 | 1 |
+| bob-silicon-plate | item | S3 | 94.3 | 2 |
+| bob-silver-plate | item | S2 | 23.6 | 1 |
+| bob-silver-plate | item | S6 | 33.6 | 1 |
+| bob-tin-plate | item | S1 | 287.8 | 4 |
+| bob-tin-plate | item | S2 | 212.4 | 3 |
+| bob-tin-plate | item | S6 | 67.2 | 1 |
+| bob-titanium-plate | item | S7 | 33.6 | 1 |
+| coal | item | S4 | 47.7 | 1 |
+| copper-plate | item | S1 | 700.6 | 10 |
+| copper-plate | item | S2 | 23.6 | 1 |
+| copper-plate | item | S6 | 138.6 | 2 |
+| heavy-oil | fluid | S4 | 933.5 | pipe |
+| iron-plate | item | S7 | 109.2 | 2 |
+| petroleum-gas | fluid | S4 | 2280.6 | pipe |
+| steel-plate | item | S8 | 1.1 | 1 |
+| sulfuric-acid | fluid | S5 | 504.0 | pipe |
+| sulfuric-acid | fluid | S7 | 42.0 | pipe |
+| water | fluid | S4 | 238.3 | pipe |
 
 ## Inside a slice (direct handoff, no inter-slice belt)
 
-- S1: copper-cable 894.4
-- S2: bob-solder-alloy 247.2
-- S4: wood 93.8
-- S6: bob-basic-circuit-board 104.0, bob-wooden-board 104.0, bob-circuit-board 64.0, bob-phenolic-board 64.0, bob-fibreglass-board 50.0, bob-superior-circuit-board 32.0, bob-multi-layer-circuit-board 18.0
-- S7: electronic-circuit 104.0, advanced-circuit 32.0, processing-unit 6.0
-- S8: bob-module-case 1.0
+- S1: copper-cable 939.1
+- S2: bob-solder-alloy 259.6
+- S4: wood 98.5
+- S6: bob-basic-circuit-board 109.2, bob-wooden-board 109.2, bob-circuit-board 67.2, bob-phenolic-board 67.2, bob-fibreglass-board 52.5, bob-superior-circuit-board 33.6, bob-multi-layer-circuit-board 18.9
+- S7: electronic-circuit 109.2, advanced-circuit 33.6, processing-unit 6.3
+- S8: bob-module-case 1.1

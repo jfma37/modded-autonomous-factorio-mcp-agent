@@ -69,12 +69,12 @@
  },
  "power": {
   "factory": 525.0,
-  "machines": 1172.2296705822155,
+  "machines": 1171.9896705822148,
   "drills": 110.0,
   "pumpjacks": 1.8,
   "pumps": 11.025,
   "inserters": 49.0204,
-  "total": 1869.0750705822156
+  "total": 1868.835070582215
  },
  "plants": 3
 }

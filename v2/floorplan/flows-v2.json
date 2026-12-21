@@ -41,7 +41,7 @@
    "type": "item",
    "src": "S7",
    "dst": "S8",
-   "rate": 2.0,
+   "rate": 2.1,
    "belts": 1
   },
   {
@@ -49,7 +49,7 @@
    "type": "item",
    "src": "S5",
    "dst": "S6",
-   "rate": 908.0,
+   "rate": 953.4,
    "belts": 13
   },
   {
@@ -57,7 +57,7 @@
    "type": "item",
    "src": "S5",
    "dst": "S6",
-   "rate": 620.0,
+   "rate": 651.0,
    "belts": 9
   },
   {
@@ -65,15 +65,15 @@
    "type": "item",
    "src": "S1",
    "dst": "S5",
-   "rate": 72.0,
-   "belts": 1
+   "rate": 75.6,
+   "belts": 2
   },
   {
    "item": "bob-glass",
    "type": "item",
    "src": "S4",
    "dst": "S6",
-   "rate": 25.0,
+   "rate": 26.25,
    "belts": 1
   },
   {
@@ -81,7 +81,7 @@
    "type": "item",
    "src": "S5",
    "dst": "S6",
-   "rate": 336.0,
+   "rate": 352.8,
    "belts": 5
   },
   {
@@ -89,15 +89,15 @@
    "type": "item",
    "src": "S5",
    "dst": "S6",
-   "rate": 72.0,
-   "belts": 1
+   "rate": 75.6,
+   "belts": 2
   },
   {
    "item": "bob-resin",
    "type": "item",
    "src": "S4",
    "dst": "S2",
-   "rate": 61.8,
+   "rate": 64.89,
    "belts": 1
   },
   {
@@ -105,7 +105,7 @@
    "type": "item",
    "src": "S4",
    "dst": "S6",
-   "rate": 32.0,
+   "rate": 33.6,
    "belts": 1
   },
   {
@@ -113,7 +113,7 @@
    "type": "item",
    "src": "S4",
    "dst": "S5",
-   "rate": 14.4,
+   "rate": 15.12,
    "belts": 1
   },
   {
@@ -121,7 +121,7 @@
    "type": "item",
    "src": "S3",
    "dst": "S4",
-   "rate": 14.4,
+   "rate": 15.12,
    "belts": 1
   },
   {
@@ -129,7 +129,7 @@
    "type": "item",
    "src": "S3",
    "dst": "S5",
-   "rate": 603.2,
+   "rate": 633.36,
    "belts": 9
   },
   {
@@ -137,7 +137,7 @@
    "type": "item",
    "src": "S2",
    "dst": "S8",
-   "rate": 5.0,
+   "rate": 5.25,
    "belts": 1
   },
   {
@@ -145,7 +145,7 @@
    "type": "item",
    "src": "S2",
    "dst": "S6",
-   "rate": 304.0,
+   "rate": 319.2,
    "belts": 5
   },
   {
@@ -153,15 +153,15 @@
    "type": "item",
    "src": "S1",
    "dst": "S5",
-   "rate": 822.4,
-   "belts": 11
+   "rate": 863.52,
+   "belts": 12
   },
   {
    "item": "carbon",
    "type": "item",
    "src": "S4",
    "dst": "S5",
-   "rate": 90.8,
+   "rate": 95.34,
    "belts": 2
   },
   {
@@ -169,7 +169,7 @@
    "type": "item",
    "src": "S1",
    "dst": "S7",
-   "rate": 128.0,
+   "rate": 134.4,
    "belts": 2
   },
   {
@@ -177,7 +177,7 @@
    "type": "item",
    "src": "S1",
    "dst": "S6",
-   "rate": 312.0,
+   "rate": 327.6,
    "belts": 5
   },
   {
@@ -185,7 +185,7 @@
    "type": "item",
    "src": "S6",
    "dst": "S7",
-   "rate": 64.0,
+   "rate": 67.2,
    "belts": 1
   },
   {
@@ -193,7 +193,7 @@
    "type": "item",
    "src": "S6",
    "dst": "S7",
-   "rate": 18.0,
+   "rate": 18.9,
    "belts": 1
   },
   {
@@ -201,7 +201,7 @@
    "type": "item",
    "src": "S6",
    "dst": "S7",
-   "rate": 104.0,
+   "rate": 109.2,
    "belts": 2
   },
   {
@@ -209,7 +209,7 @@
    "type": "item",
    "src": "S6",
    "dst": "S7",
-   "rate": 32.0,
+   "rate": 33.6,
    "belts": 1
   },
   {
@@ -217,7 +217,7 @@
    "type": "item",
    "src": "S4",
    "dst": "S5",
-   "rate": 191.2,
+   "rate": 200.76,
    "belts": 3
   },
   {
@@ -225,7 +225,7 @@
    "type": "item",
    "src": "S4",
    "dst": "S6",
-   "rate": 25.0,
+   "rate": 26.25,
    "belts": 1
   },
   {
@@ -233,7 +233,7 @@
    "type": "item",
    "src": "S4",
    "dst": "S8",
-   "rate": 1.0,
+   "rate": 1.05,
    "belts": 1
   },
   {
@@ -241,7 +241,7 @@
    "type": "item",
    "src": "S7",
    "dst": "S8",
-   "rate": 2.0,
+   "rate": 2.1,
    "belts": 1
   },
   {
@@ -249,7 +249,7 @@
    "type": "item",
    "src": "S4",
    "dst": "S6",
-   "rate": 84.0,
+   "rate": 88.2,
    "belts": 2
   }
  ],
@@ -258,189 +258,189 @@
    "item": "bob-aluminium-plate",
    "type": "item",
    "dst": "S7",
-   "rate": 64.0,
+   "rate": 67.2,
    "belts": 1
   },
   {
    "item": "bob-chlorine",
    "type": "fluid",
    "dst": "S4",
-   "rate": 1086.0,
+   "rate": 1140.3,
    "belts": 0
   },
   {
    "item": "bob-ferric-chloride-solution",
    "type": "fluid",
    "dst": "S6",
-   "rate": 660.0,
+   "rate": 693.0,
    "belts": 0
   },
   {
    "item": "bob-gold-plate",
    "type": "item",
    "dst": "S7",
-   "rate": 20.0,
+   "rate": 21.0,
    "belts": 1
   },
   {
    "item": "bob-gold-plate",
    "type": "item",
    "dst": "S6",
-   "rate": 36.0,
+   "rate": 37.8,
    "belts": 1
   },
   {
    "item": "bob-gold-plate",
    "type": "item",
    "dst": "S1",
-   "rate": 24.0,
+   "rate": 25.2,
    "belts": 1
   },
   {
    "item": "bob-nitric-acid",
    "type": "fluid",
    "dst": "S7",
-   "rate": 10.0,
+   "rate": 10.5,
    "belts": 0
   },
   {
    "item": "bob-nitrogen",
    "type": "fluid",
    "dst": "S4",
-   "rate": 180.0,
+   "rate": 189.0,
    "belts": 0
   },
   {
    "item": "bob-quartz",
    "type": "item",
    "dst": "S4",
-   "rate": 25.0,
+   "rate": 26.25,
    "belts": 1
   },
   {
    "item": "bob-silicon-plate",
    "type": "item",
    "dst": "S3",
-   "rate": 89.8,
+   "rate": 94.29,
    "belts": 2
   },
   {
    "item": "bob-silver-plate",
    "type": "item",
    "dst": "S2",
-   "rate": 22.47,
+   "rate": 23.6,
    "belts": 1
   },
   {
    "item": "bob-silver-plate",
    "type": "item",
    "dst": "S6",
-   "rate": 32.0,
+   "rate": 33.6,
    "belts": 1
   },
   {
    "item": "bob-tin-plate",
    "type": "item",
    "dst": "S1",
-   "rate": 274.13,
+   "rate": 287.84,
    "belts": 4
   },
   {
    "item": "bob-tin-plate",
    "type": "item",
    "dst": "S2",
-   "rate": 202.25,
+   "rate": 212.37,
    "belts": 3
   },
   {
    "item": "bob-tin-plate",
    "type": "item",
    "dst": "S6",
-   "rate": 64.0,
+   "rate": 67.2,
    "belts": 1
   },
   {
    "item": "bob-titanium-plate",
    "type": "item",
    "dst": "S7",
-   "rate": 32.0,
+   "rate": 33.6,
    "belts": 1
   },
   {
    "item": "coal",
    "type": "item",
    "dst": "S4",
-   "rate": 45.4,
+   "rate": 47.67,
    "belts": 1
   },
   {
    "item": "copper-plate",
    "type": "item",
    "dst": "S1",
-   "rate": 667.2,
-   "belts": 9
+   "rate": 700.56,
+   "belts": 10
   },
   {
    "item": "copper-plate",
    "type": "item",
    "dst": "S2",
-   "rate": 22.47,
+   "rate": 23.6,
    "belts": 1
   },
   {
    "item": "copper-plate",
    "type": "item",
    "dst": "S6",
-   "rate": 132.0,
+   "rate": 138.6,
    "belts": 2
   },
   {
    "item": "heavy-oil",
    "type": "fluid",
    "dst": "S4",
-   "rate": 889.0,
+   "rate": 933.45,
    "belts": 0
   },
   {
    "item": "iron-plate",
    "type": "item",
    "dst": "S7",
-   "rate": 104.0,
+   "rate": 109.2,
    "belts": 2
   },
   {
    "item": "petroleum-gas",
    "type": "fluid",
    "dst": "S4",
-   "rate": 2172.0,
+   "rate": 2280.6,
    "belts": 0
   },
   {
    "item": "steel-plate",
    "type": "item",
    "dst": "S8",
-   "rate": 1.0,
+   "rate": 1.05,
    "belts": 1
   },
   {
    "item": "sulfuric-acid",
    "type": "fluid",
    "dst": "S7",
-   "rate": 40.0,
+   "rate": 42.0,
    "belts": 0
   },
   {
    "item": "sulfuric-acid",
    "type": "fluid",
    "dst": "S5",
-   "rate": 480.0,
+   "rate": 504.0,
    "belts": 0
   },
   {
    "item": "water",
    "type": "fluid",
    "dst": "S4",
-   "rate": 227.0,
+   "rate": 238.35,
    "belts": 0
   }
  ],
@@ -448,69 +448,69 @@
   "S7": [
    [
     "advanced-circuit",
-    32.0
+    33.6
    ],
    [
     "electronic-circuit",
-    104.0
+    109.2
    ],
    [
     "processing-unit",
-    6.0
+    6.3
    ]
   ],
   "S6": [
    [
     "bob-basic-circuit-board",
-    104.0
+    109.2
    ],
    [
     "bob-circuit-board",
-    64.0
+    67.2
    ],
    [
     "bob-fibreglass-board",
-    50.0
+    52.5
    ],
    [
     "bob-multi-layer-circuit-board",
-    18.0
+    18.9
    ],
    [
     "bob-phenolic-board",
-    64.0
+    67.2
    ],
    [
     "bob-superior-circuit-board",
-    32.0
+    33.6
    ],
    [
     "bob-wooden-board",
-    104.0
+    109.2
    ]
   ],
   "S8": [
    [
     "bob-module-case",
-    1.0
+    1.05
    ]
   ],
   "S2": [
    [
     "bob-solder-alloy",
-    247.2
+    259.56
    ]
   ],
   "S1": [
    [
     "copper-cable",
-    894.4
+    939.12
    ]
   ],
   "S4": [
    [
     "wood",
-    93.8
+    98.49
    ]
   ]
  }

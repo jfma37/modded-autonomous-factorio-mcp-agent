@@ -22,7 +22,7 @@ from model import Block, ent_tiles, BELT, PIPE, PTG, IPIPE, EELOADER
 
 D4 = [0, 4, 8, 12]
 VEC4 = [(0, -1), (1, 0), (0, 1), (-1, 0)]
-SCALE = 1.05
+SCALE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'design.json')))['scale']
 
 
 def load():

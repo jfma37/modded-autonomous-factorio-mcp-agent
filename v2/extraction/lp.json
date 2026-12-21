@@ -1,5 +1,5 @@
 {
- "plants": 2.1964697953563412,
+ "plants": 2.230420412640292,
  "demand": {
   "bob-aluminium-plate": 67.2,
   "bob-gold-plate": 84.0,
@@ -8,12 +8,12 @@
   "bob-silver-plate": 57.2,
   "bob-tin-plate": 567.37,
   "bob-titanium-plate": 33.6,
-  "coal": 492.4651335596591,
+  "coal": 499.3401335596591,
   "copper-plate": 862.8,
   "iron-plate": 109.2,
   "steel-plate": 1.05,
   "sulfuric-acid": 546.0,
-  "water": 12099.286894924244,
+  "water": 12282.620228257576,
   "heavy-oil": 933.45,
   "bob-ferric-chloride-solution": 693.0,
   "petroleum-gas": 2280.6,
@@ -964,18 +964,18 @@
   "bob-rutile-ore": 33.6,
   "bob-silver-ore": 57.2,
   "bob-tin-ore": 567.37,
-  "coal": 541.2376335596591,
+  "coal": 548.1126335596591,
   "copper-ore": 862.8,
   "crude-oil": 2977.5439572192527,
   "iron-ore": 148.23059999999998,
   "stone": 127.89000000000001,
-  "water": 22475.775260164886
+  "water": 22659.10859349822
  },
  "mw": 1171.9405342386365,
- "objective": 19688.919697143672,
+ "objective": 19874.963673266884,
  "duals": null,
- "extraction_mw": 84.30000000000001,
- "stage2_mw": 1256.2405342386364,
+ "extraction_mw": 111.79999999999998,
+ "stage2_mw": 1283.7405342386364,
  "scale": 1.05,
  "wall": {
   "bob-aluminium-plate": 67.2,
@@ -997,5 +997,8 @@
   "bob-chlorine": 1140.3,
   "bob-nitric-acid": 10.5,
   "bob-nitrogen": 189.0
- }
+ },
+ "converged": true,
+ "iterations": 3,
+ "power_residual_mw": 0.0
 }

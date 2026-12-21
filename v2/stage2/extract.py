@@ -3,7 +3,7 @@ outputs leave at the bottom; fluid input ports are the top pipe of a stub (fed f
 (giving to the tile below). Every function returns (entities, ports, meta) in block coordinates; meta lists what the setup script must
 create in the world before the import (resources cannot be in a blueprint, water tiles cannot be placed by one) and what the block makes.
 
-  mine(ore, k)            k ore belts of 75 /s: per belt one bob-mining-drill-4 on each side facing it (each drill fills its lane, 37.5 /s), every
+  mine(ore, k)            k ore belts: per belt one bob-mining-drill-4 on each side facing it (the two deliver 58 /s measured, ../data/design.json), every
                           slot an ee-super-speed-module (+250%); Joseph's array (blueprints/resource-gathering/ore drilling.txt) puts drills on both
                           sides of a belt the same way. Patch: the ore's infinite variant under every drill's 5 x 5 mining area.
   source_manifold(...)    a header pipe fed by offshore pumps on a painted water strip (water) or by bob-pumpjack-3 on crude-oil (oil),
@@ -23,7 +23,8 @@ OVERFLOW = ('bob-oxygen', 'bob-chlorine', 'bob-hydrogen-sulfide')      # fluids 
                                                 # from the sulfur block, blocked petroleum gas sweetening 8% and left factory feed 547 short of petroleum gas)
 VOID = 'bob-void-pump'
 LANE, OFFSHORE_RATE, PUMP_RATE = 37.5, 1200.0, 4800.0
-BELT_RATE = 58.0   # an ore belt with 2 drills (one per lane): measured in the game, a drill drops at most about 29.5 /s onto a free lane (blocked 12% of the time even there), not 37.5; run 4: 2 bauxite drills gave 59-60 /s
+DESIGN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'design.json')))
+BELT_RATE = DESIGN['ore_belt_rate']   # an ore belt with 2 drills (one per lane): measured in the game, a drill drops at most about 29.5 /s onto a free lane (blocked 12% of the time even there), not 37.5; run 4: 2 bauxite drills gave 59-60 /s
 HERE = os.path.dirname(os.path.abspath(__file__)); V2 = os.path.normpath(os.path.join(HERE, '..'))
 
 

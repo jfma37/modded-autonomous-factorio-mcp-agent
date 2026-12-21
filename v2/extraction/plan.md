@@ -2,6 +2,8 @@
 
 Joseph, 2026-12-13: "add the necessary resource extraction with the proper max tiers of drills and pumpjacks. Of course the ore patches MUST not be in the middle of the final assembly, but near so that everything looks good and tidy." Earlier rules (2026-12-13): infinite resource variants from the Editor Extensions menu, max tier electric drills (not area drills) and pumpjacks with every slot an `ee-super-speed-module`, max tier furnaces, electrolysers, refineries and chemical plants, water from offshore pumps.
 
+Note (2026-12-21): the power, coal, water and drill-rate figures below are the first plan, which assumed 37.5 /s per drill. Current figures, at the measured 58 /s per two-drill belt, are in [lp.md](lp.md).
+
 ## 1. What has to be made (linear program, `lp.py` -> `lp.md`)
 
 Every input the factory now takes from its wall (19 items and fluids, sized for 1.05 robot brains /s), plus the coal and water of the steam plants that power the factory and stage 2. The program chooses among 121 candidate recipes (allowed machines, ingredients reachable from raw) and minimises machine tiles plus power, with no byproduct left over: every byproduct is used, or voided by `bob-void-pump` if it is a fluid (solids cannot be voided, so their balance is exact).

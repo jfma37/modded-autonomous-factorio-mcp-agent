@@ -55,7 +55,7 @@ These come from `final_s2_kpi.md`.
 | Entities | 64,961 (34,776 outside the factory) |
 | Stage 2 machines | 1,993 processing machines, 78 drills, 5 pumpjacks, 21 offshore pumps |
 | Routed between blocks | 283 belts (6,879 tiles) and 93 pipes (2,824 pieces) |
-| Power, estimate | 1,840 MW at 1.0 /s. The factory takes 525 MW (measured in the fifth run) and stage 2 about 1,315 MW. Capacity is 3 x 810 MW, so each plant runs at about 613 MW. |
+| Power, estimate | About 1,870 MW. The factory takes 525 MW (measured in the fifth run) and stage 2 about 1,345 MW. Capacity is 3 x 810 MW, so each plant runs at about 623 MW. |
 | Recipe plan | Linear program: [../extraction/lp.md](../extraction/lp.md) (38 recipes, no leftover byproduct) |
 
 ## Checks (all pass)
@@ -85,7 +85,7 @@ After the import:
 
 ## Open points for the game test
 
-1. **Drill output.** Each drill should fill one lane of its belt (37.5 /s). With 8 modules it mines 168 /s or more, so the drop onto the belt is the limit. Check this first.
+1. **Drill output.** Measured since: the two drills of a belt deliver 58 /s together (`v2/data/design.json`), not the 75 /s belt limit, because the drop onto the belt is the limit.
 2. **Coal to the plants.** About 202 coal /s per plant at full load. They need about 613 MW each, so less in practice.
 3. **Long pipe runs.** Flow at the far end of each fluid branch, compared with the need.
 

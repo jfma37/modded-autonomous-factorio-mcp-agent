@@ -1,0 +1,6 @@
+{
+  "_about": "Design assumptions shared by linesheet.py, flows.py, lp.py, extract.py, kpi2.py and assemble2.py. scale: design rate / 1.0 robot brain per second. ore_belt_rate: items/s an ore belt gets from its drills_per_ore_belt drills (measured in game, not the 75 /s belt limit).",
+  "scale": 1.05,
+  "ore_belt_rate": 58.0,
+  "drills_per_ore_belt": 2
+}

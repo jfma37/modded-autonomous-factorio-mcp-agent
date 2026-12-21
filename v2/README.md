@@ -52,7 +52,13 @@ python gen_wafer_slice.py --all-items ../../data/all-items.json --merged ../merg
 python gen_slices.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent             # slices 5 to 8 + harnesses (--selftest: 9 seeded defects)
 cd ../handover
 python gen_handover.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent
+cd ../floorplan
+python flows.py
+cd ../extraction
+python lp.py                                                          # needs scipy
 ```
+
+The design scale (1.05 robot brains/s) and the measured ore-belt rate (58 /s from 2 drills) are set once, in [data/design.json](data/design.json). `linesheet.py` uses that scale by default (`--scale` overrides it), and `flows.py` and `lp.py` stop if the line sheet was built for another one.
 
 The other generators take the same arguments (their usage line is at the top of each file). The floorplan rebuild commands are in [plan/floorplan-reconciled-v3.md](plan/floorplan-reconciled-v3.md). All generated files in `data/`, `floorplan/` and `gen/` were rebuilt from this layout and came out identical (the `params` field of the data files records the command line; `flows.py` now sorts its items so repeated runs agree).
 

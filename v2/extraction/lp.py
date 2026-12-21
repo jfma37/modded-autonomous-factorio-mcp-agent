@@ -14,7 +14,9 @@ water of the steam plants (810 MW block: 202.5 coal/s and 5,400 water/s at full 
 Allowed machines (Joseph 2026-12-11/13: max tier of each family): bob-electric-chemical-mixing-furnace-2, bob-chemical-plant-4,
 bob-electrolyser-5, bob-oil-refinery-4, bob-distillery-5, bob-air-pump-4, bob-void-pump. Raw: the infinite ore variants in the
 Editor Extensions menu (creative-mod_infinite-*), crude oil, water (offshore pumps).
-Usage (from v2/extraction): lp.py [--power-iter 4]  ->  lp.json, lp.md"""
+Scale and measured drill rates come from v2/data/design.json. The plant size depends on the power, which depends on the solution: the loop must
+settle within --power-iter rounds (lp.json records converged, iterations, power_residual_mw), otherwise nothing is written.
+Usage (from v2/extraction): lp.py [--power-iter 6]  ->  lp.json, lp.md"""
 import argparse, collections, json, math, os, sys
 import numpy as np
 from scipy.optimize import linprog
@@ -25,6 +27,8 @@ ap = argparse.ArgumentParser(); ap.add_argument('--power-iter', type=int, defaul
                                                                                                           help='tiles per MW in the objective')
 a = ap.parse_args()
 protos, recipes = load_protos(os.path.join(V2, 'merged.json'))
+DESIGN = json.load(open(os.path.join(V2, 'data', 'design.json')))
+DRILLS, ORE_BELT = DESIGN['drills_per_ore_belt'], DESIGN['ore_belt_rate']
 ITEMS = json.load(open(os.path.join(REPO, 'data', 'all-items.json')))
 
 FAMILIES = ['bob-electric-chemical-mixing-furnace-2', 'bob-chemical-plant-4', 'bob-electrolyser-5', 'bob-oil-refinery-4', 'bob-distillery-5',
@@ -34,7 +38,7 @@ ORES = sorted(n[len('creative-mod_infinite-'):] for n in INF if n.startswith('cr
 RAW = set(ORES) | {'crude-oil', 'water'}
 PLANT_MW, PLANT_COAL, PLANT_WATER = 810.0, 202.5, 5400.0          # measured 2026-12-12 (v2 world): 90 boilers + 90 turbines
 FACTORY_MW = 498.0                                                # third whole-chain run, measured on the plant
-# raw cost in tiles per unit/s: a drill (9 tiles) delivers one belt lane 37.5 /s; an offshore pump (2 tiles) 1,200 /s; a pumpjack 675 /s
+# raw cost in tiles per unit/s: an ore belt takes DRILLS drills (9 tiles each) for ORE_BELT /s; an offshore pump (2 tiles) 1,200 /s; a pumpjack 675 /s
 RAW_COST = {'water': 2 / 1200, 'crude-oil': 9 / 675}
 
 
@@ -95,7 +99,8 @@ cand = {n: c for n, c in cand.items() if all(i in reach for i, _ in c['ins'])}
 
 # ---- demand at the factory wall (design rate)
 hand = json.load(open(os.path.join(V2, 'handover', 'handover.json'))); ls = json.load(open(os.path.join(V2, 'data', 'linesheet-v2.json')))
-scale = ls['params'].get('scale', 1.0)
+scale = DESIGN['scale']
+if ls['params'].get('scale') != scale: raise SystemExit(f'the line sheet is not sized for scale {scale}: rerun tools/linesheet.py')
 wall = {it: b['used'] for it, b in hand['boundary'].items()}
 for it, row in ls['items'].items():
     if row.get('type') == 'fluid' and row.get('boundary_in'): wall[it] = row['boundary_in']
@@ -116,7 +121,7 @@ def solve(extra_mw):
         for o, v in c['outs']: A[ix[o], j] += v
         cost[j] = per * (m['tiles'] + a.lam * m['kw'] / 1000)
     for k, i in enumerate(raws):
-        A[ix[i], nr + k] = 1; cost[nr + k] = RAW_COST.get(i, 9 / 37.5)
+        A[ix[i], nr + k] = 1; cost[nr + k] = RAW_COST.get(i, 9 * DRILLS / ORE_BELT)
     for i, v in demand.items(): b[ix[i]] = v
     res = linprog(cost, A_eq=A, b_eq=b, bounds=[(0, None)] * (nr + nraw), method='highs')
     if res.status != 0: raise SystemExit(f'LP: {res.message}')
@@ -131,18 +136,23 @@ def solve(extra_mw):
     return dict(plants=plants, demand=dict(demand), recipes=rows, raw=s, mw=mw, objective=res.fun, duals=None)
 
 
-extra = 0.0
+extra, converged = 0.0, False
 for it in range(a.power_iter):
     sol = solve(extra)
     ext_mw = 0.0
-    for i, v in sol['raw'].items():                                     # extraction power: drills 1.1 MW per lane, pumpjacks 0.36 MW, offshore 0
-        if i in ORES: ext_mw += math.ceil(v / 37.5) * 1.1
+    for i, v in sol['raw'].items():                                     # extraction power: drills 1.1 MW each, pumpjacks 0.36 MW, offshore 0
+        if i in ORES: ext_mw += math.ceil(v / ORE_BELT) * DRILLS * 1.1
         elif i == 'crude-oil': ext_mw += math.ceil(v / 675) * 0.36
     new = sol['mw'] + ext_mw
     print(f'iteration {it}: stage 2 machines {sum(r["n"] for r in sol["recipes"])}, {sol["mw"]:.1f} MW + extraction {ext_mw:.1f} MW, plants {sol["plants"]:.2f}')
-    if abs(new - extra) < 0.5: extra = new; break
-    extra = new
+    residual, extra = abs(new - extra), new
+    if residual < 0.5:
+        converged = True
+        break
+if not converged:
+    raise SystemExit(f'power loop did not converge in {a.power_iter} iterations (still moving {residual:.1f} MW): lp.json not written')
 sol['extraction_mw'] = ext_mw; sol['stage2_mw'] = extra; sol['scale'] = scale; sol['wall'] = wall
+sol['converged'] = converged; sol['iterations'] = it + 1; sol['power_residual_mw'] = round(residual, 3)
 json.dump(sol, open(os.path.join(HERE, 'lp.json'), 'w'), indent=1)
 
 # ---- report
@@ -157,7 +167,7 @@ for r in sol['recipes']:
 L.append(f"| **total** | | | | **{sum(r['n'] for r in sol['recipes']):,}** | **{sum(r['tiles'] for r in sol['recipes']):,}** | **{sol['mw']:.1f}** |")
 L += ['', '## Raw resources', '', '| raw | /s |', '|---|---|']
 for i, v in sorted(sol['raw'].items(), key=lambda t: -t[1]): L.append(f'| {i} | {v:,.1f} |')
-L += ['', f"Extraction power about {ext_mw:.0f} MW. Stage 2 total about {extra:.0f} MW.", '', '## Demand', '', '| item | /s |', '|---|---|']
+L += ['', f"Extraction power about {ext_mw:.0f} MW. Stage 2 total about {extra:.0f} MW (power loop converged in {sol['iterations']} iterations).", '', '## Demand', '', '| item | /s |', '|---|---|']
 for i, v in sorted(sol['demand'].items(), key=lambda t: -t[1]): L.append(f'| {i} | {v:,.1f} |')
 open(os.path.join(HERE, 'lp.md'), 'w').write('\n'.join(L) + '\n')
 print('\n'.join(L[:12 + len(sol['recipes'])]))

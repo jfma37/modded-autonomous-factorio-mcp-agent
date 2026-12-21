@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Line-balancing sheet from registry-v2.json (offline, no game).
-Usage: linesheet.py ../data/registry-v2.json ../merged.json --out ../data/linesheet-v2 [--hand 8] [--derate 0.8] [--belt 75] [--scale 1.05]
---scale: design rate / target rate. 1.05 = every recipe is sized for 1.05 robot brains/s (5% spare capacity, Joseph's choice 2026-12-13 after the third run
+Usage: linesheet.py ../data/registry-v2.json ../merged.json --out ../data/linesheet-v2 [--hand 8] [--derate 0.8] [--belt 75] [--scale X]
+--scale: design rate / target rate, default from ../data/design.json. 1.05 = every recipe is sized for 1.05 robot brains/s (5% spare capacity, Joseph's choice 2026-12-13 after the third run
 gave 0.947/s with 15 recipes at exactly full load). crafts_per_s, machines and item flows are at the design rate; target_crafts_per_s is at 1.0/s.
 Per recipe: fastest allowed machine, exact/rounded count, tiles, MW, utilisation, inserters per port.
 Per item: produced, consumed, boundary need, Ultimate belts. Inserter limit = 60*rotation_speed*hand*derate (chest to chest upper bound)."""
-import argparse, json, math
+import argparse, json, math, os
+DESIGN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'design.json')))
 ap = argparse.ArgumentParser(); ap.add_argument('registry'); ap.add_argument('merged')
 ap.add_argument('--out', default='linesheet'); ap.add_argument('--hand', type=float, default=8)
 ap.add_argument('--derate', type=float, default=0.8); ap.add_argument('--belt', type=float, default=75.0)
-ap.add_argument('--scale', type=float, default=1.0)
+ap.add_argument('--scale', type=float, default=DESIGN['scale'])
 a = ap.parse_args()
 R = json.load(open(a.registry)); M = json.load(open(a.merged))
 INS = {n: M['inserter'][n]['rotation_speed'] for n in ('fast-inserter', 'bob-express-inserter')}
