@@ -1,12 +1,13 @@
 """Connectivity validator (offline). Complements tesi/validate.py (sizes, collisions, inserter endpoints).
 Checks: inserter endpoints (default + custom vectors) and what they connect, belts (head-on, sideloads,
-underground pairing, dead ends, unfed or never-emptied belt groups, one-lane fills, lanes filled over 80% by inserters when machine
-rates are given; loaders count as sources and sinks at belt ends; a splitter with one open output side is a merge), pipes (machine fluid
+underground pairing, dead ends, unfed or never-emptied belt groups, one-lane fills, lanes filled over 80% by inserters or overloaded when machine
+rates are given (laneflow.py: each lane on its own, splitters divide the flow); loaders count as sources and sinks at belt ends; a splitter with one open output side is a merge), pipes (machine fluid
 ports connected, mixed fluids in one network), aggregate inserter throughput per machine vs recipe need.
 Directions use the 16-way scale: 0 N, 4 E, 8 S, 12 W. Sizes: tesi.validate.load_sizes(all-items.json).
 Inserter pickup/drop vectors are relative to the inserter centre (project convention).
 Result: dict(errors=[...], warnings=[...], info={...}); errors fail validation, warnings are lane or flow notes."""
 import json, math
+from .laneflow import LaneFlow
 from .underground import partner
 DIRV = {0: (0, -1), 4: (1, 0), 8: (0, 1), 12: (-1, 0)}
 OPP = {0: 8, 4: 12, 8: 0, 12: 4}
@@ -135,7 +136,7 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
         tp, known = inserter_rate(e['name'], ka, kb, p['rotation_speed'], hand, derate)
         if e['name'] in NOT_RUNNABLE: errs.append(f"inserter {nid(e)} cannot be used: {NOT_RUNNABLE[e['name']]}")
         elif not known: warns.append(f"inserter {nid(e)} rate is not measured, estimate {tp:.1f}/s")
-        ins.append(dict(e=e, src=a, dst=b, lane=lane, tp=tp))
+        ins.append(dict(e=e, src=a, dst=b, lane=lane, tp=tp, at=(x + dv[0], y + dv[1])))
     # ---- belts: edges
     def feeds(a):  # (target belt entity, how) for belt-like entity a, or ('end', tile) / boundary
         t = ty(a); d = a.get('direction', 0); out = []
@@ -233,20 +234,37 @@ def check(bp, protos, sizes, recipes=None, rates=None, hand=8, derate=0.8, stric
         if snk and lost: warns.append(f"belt {nid(lost[0])} is filled but nothing downstream takes it ({len(lost)} inserters)")
         dry = [r['src'] for r in pick.get(g, []) if id(r['src']) not in fed]
         if strict and src and dry: warns.append(f"belt {nid(dry[0])} is picked from but nothing upstream feeds it ({len(dry)} inserters)")
-        if (rates or machine_rates) and recipes and drop.get(g):
-            lane_load = {}
-            for r in drop[g]:
-                m = r['src']
-                if m is None or 'crafting_speed' not in protos.get(m['name'], {}) or load(m) is None or r['lane'] not in ('L', 'R'): continue
-                rc = recipes.get(m['recipe']) or {}; res = [x for x in rc.get('results', []) if x.get('type', 'item') == 'item']
-                n_out = n_out_of.get(id(m), 1)
-                if res: lane_load[r['lane']] = lane_load.get(r['lane'], 0) + _amt(res[0])[1] * load(m) / n_out
-            cap = protos[es[0]['name']].get('speed', 0.15625) * 240                  # items/s per lane (ultimate belt 37.5)
-            for ln, v in lane_load.items():
-                if v > 0.8 * cap + 1e-6: warns.append(f"belt group of {nid(es[0])}: lane {ln} gets {v:.1f}/s from inserters = {v / cap:.0%} of {cap:g} (over 80%: the last inserters wait for gaps, slice 3 test)")
         lanes = {r['lane'] for r in drop.get(g, []) if r['lane'] in ('L', 'R')}
         if drop.get(g) and len(lanes) == 1:
             onelane += 1; info.setdefault('one_lane_groups', []).append(nid(es[0]))
+    if (rates or machine_rates) and recipes:                                      # flow of each belt lane, splitters dividing it
+        put, putters = {}, {}
+        for r in ins:
+            m, b = r['src'], r['dst']
+            if m is None or b is None or ty(b) not in BELTS or r['lane'] not in ('L', 'R'): continue
+            if 'crafting_speed' not in protos.get(m['name'], {}) or load(m) is None: continue
+            res = [x for x in (recipes.get(m.get('recipe')) or {}).get('results', []) if x.get('type', 'item') == 'item']
+            if not res: continue
+            t = (math.floor(r['at'][0]), math.floor(r['at'][1]))
+            put.setdefault(t, [0.0, 0.0])['LR'.index(r['lane'])] += _amt(res[0])[1] * load(m) / n_out_of.get(id(m), 1)
+            putters.setdefault(t, set()).add(r['lane'])
+        lf = LaneFlow([e for e in ents if ty(e) in BELTS], ty, lambda e: _tiles(boxes[id(e)]),
+                      [(a, b) for a, b in edges if ty(a) == 'underground-belt' and a.get('type', 'input') == 'input'],
+                      lambda e: protos[e['name']].get('speed', 0.15625) * 240,        # items/s per lane (ultimate belt 37.5)
+                      [tl for _, tl in bnd_out] + [tl for a, tl in ends if into_loader(a, tl)])
+        if not lf.solve(put): warns.append("lane flow did not settle: the lane loads are not reliable")
+        worst = {}                                                                  # (group, lane) -> [share, tile, tiles over the limit]
+        for t, lanes in putters.items():
+            for ln in lanes:
+                i = 'LR'.index(ln); share = lf.load[t][i] / max(lf.room[t][i], 1e-9)
+                if lf.load[t][i] <= 0.8 * lf.cap[t] + 1e-3 and share <= 1 + 1e-3: continue
+                w = worst.setdefault((find(id(lf.at[t])), ln), [0, t, 0]); w[2] += 1
+                if share > w[0]: w[:2] = [share, t]
+        info['lanes_over_80'] = len(worst); info['lanes_overloaded'] = sum(w[0] > 1 + 1e-3 for w in worst.values())
+        for (g, ln), (share, t, n) in worst.items():
+            i = 'LR'.index(ln); v, room = lf.load[t][i], lf.room[t][i]
+            why = f"overloaded: the belts from here can take {room:.1f}/s" if share > 1 + 1e-3 else "over 80%: the last inserters wait for gaps, slice 3 test"
+            warns.append(f"belt {nid(lf.at[t])} at {t}: lane {ln} gets {v:.1f}/s from inserters = {v / lf.cap[t]:.0%} of {lf.cap[t]:g} ({why}; {n} such tiles)")
     out_of = {}
     for a, b in edges: out_of.setdefault(id(a), []).append(b)
     for a, tl in ends:

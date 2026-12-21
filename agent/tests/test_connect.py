@@ -105,7 +105,7 @@ def test_pipe_to_ground_reach_from_prototype():
 
 def test_lane_overload_warning():
     es = [dict(name='mach', x=1, y=3, recipe='r'), dict(name='ins', x=.5, y=4.5, direction=0), belt(.5, 5.5), belt(1.5, 5.5), belt(2.5, 5.5), far()]
-    assert has(run(*es, rates={'r': 40.0})['warnings'], 'over 80%')
+    assert has(run(*es, rates={'r': 32.0})['warnings'], 'over 80%') and has(run(*es, rates={'r': 40.0})['warnings'], 'overloaded')
     assert not has(run(*es, rates={'r': 20.0})['warnings'], 'over 80%')
 
 P['pump'] = dict(_type='pump'); S['pump'] = (1, 2)

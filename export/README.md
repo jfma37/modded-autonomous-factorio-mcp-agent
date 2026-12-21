@@ -22,7 +22,7 @@ Also here:
 | Factory `final.txt` | 52,319 | **0** | 443 |
 | Whole network `final_s2.txt` | 134,589 | **0** | 559 |
 
-The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 42 lane load notes per blueprint. The lane load notes overstate the load: the check adds up all belts joined through splitters and compares the sum with one lane.
+The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 4 lane load notes per blueprint (each lane on its own, splitters divide the flow). Two of them are belts at 85% of a lane; the other two are a real limit, basic electronic component columns that make more than their part of the distributor passes on (see [v2/assembly/README.md](../v2/assembly/README.md)).
 
 The generators also write their own errors-and-checks list into `final_report.json` and `final_s2_report.json`, which adds checks that need the design data (belts fed only by their own net, drill and pump outputs).
 

@@ -183,9 +183,9 @@ def main():
     L.append(f"| Underground belt / pipe-to-ground pairing | {c['pairing']} |")
     L.append(f"| Copper wires (reach) | {c['wires']} errors |")
     L.append(f"| Consumers outside every pole supply area | {c['unpowered']} |")
-    L.append('\nThe warnings are: packer inserters moving belt to belt (by design), belt tails after the last pickup inside packers, and lane >80% '
-             'notes for belt groups that run through a distributor (the whole-chain check sums lanes of several belts; every slice passed its lane '
-             'check in the game).\n')
+    L.append('\nThe warnings are: packer inserters moving belt to belt (by design), belt tails after the last pickup inside packers, and lane load '
+             'notes (each lane on its own, splitters divide the flow, `tesi/laneflow.py`): "over 80%" means the last inserters wait for gaps, "overloaded" that '
+             'the belts ahead cannot take what the machines make at the design rate.\n')
     open(a.out + '_kpi.md', 'w').write('\n'.join(L))
     print('\n'.join(L))
 
