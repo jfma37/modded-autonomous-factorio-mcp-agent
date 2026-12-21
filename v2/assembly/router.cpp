@@ -30,17 +30,18 @@ struct Work {
     uint32_t GEN = 0;
 };
 // The tile of the underground entrance that leads to the exit state s (kind 1): one step from the parent, facing as the parent does.
-static int entrance(const Work& w, int s, int W) {
-    int p = w.PAR[s], pt = p / 4, pf = p % 4;
+static int entrance(const int32_t* PAR, int s, int W) {
+    int p = PAR[s], pt = p / 4, pf = p % 4;
     return (pt / W + DY[pf]) * W + pt % W + DX[pf];
 }
 // Would an underground span from (ax, ay) to (bx, by) overlap one of this path's own spans on the same line (same axis, same row or column)?
 // The fast search looks back 160 states and counts a span from the tile before its entrance; the exact one looks at the whole path.
-static bool spanclash(const Work& w, int s, int W, int ax, int ay, int bx, int by, bool exact) {
+template <bool exact>
+static bool spanclash(const int32_t* PAR, const uint8_t* KIND, int s, int W, int ax, int ay, int bx, int by) {
     for (int i = 0; (exact || i < 160) && s >= 0; i++) {
-        int p = w.PAR[s];
-        if (p >= 0 && w.KIND[s] == 1) {
-            int from = exact ? entrance(w, s, W) : p / 4;
+        int p = PAR[s];
+        if (p >= 0 && KIND[s] == 1) {
+            int from = exact ? entrance(PAR, s, W) : p / 4;
             int px = from % W, py = from / W, sx = (s / 4) % W, sy = (s / 4) / W;
             if (py == sy && ay == by && ay == py && std::max(std::min(px, sx), std::min(ax, bx)) <= std::min(std::max(px, sx), std::max(ax, bx))) return true;
             if (px == sx && ax == bx && ax == px && std::max(std::min(py, sy), std::min(ay, by)) <= std::min(std::max(py, sy), std::max(ay, by))) return true;
@@ -51,10 +52,11 @@ static bool spanclash(const Work& w, int s, int W, int ax, int ay, int bx, int b
 }
 // Does the best path found so far to state s already stand on tile q? The fast search looks at the last 96 states (stops small spirals);
 // the exact one looks at the whole path, underground entrances included.
-static bool onpath(const Work& w, int s, int q, int W, bool exact) {
+template <bool exact>
+static bool onpath(const int32_t* PAR, const uint8_t* KIND, int s, int q, int W) {
     for (int i = 0; (exact || i < 96) && s >= 0; i++) {
-        if (s / 4 == q || (exact && w.KIND[s] == 1 && entrance(w, s, W) == q)) return true;
-        s = w.PAR[s];
+        if (s / 4 == q || (exact && KIND[s] == 1 && entrance(PAR, s, W) == q)) return true;
+        s = PAR[s];
     }
     return false;
 }
@@ -80,7 +82,8 @@ static bool clean(const std::vector<int32_t>& path, int W) {
     return true;
 }
 
-static int search(Work& w, bool exact, int W, int H, const uint8_t* blk, const int32_t* owner,
+template <bool exact>
+static int search(Work& w, int W, int H, const uint8_t* blk, const int32_t* owner,
                      const int32_t* occS, const int32_t* occH, const int32_t* occV,
                      const float* hS, const float* hH, const float* hV,
                      int net, float pres, float turn_pen, float ug_pen, float ug_gap, float hw, float ucf,
@@ -88,10 +91,10 @@ static int search(Work& w, bool exact, int W, int H, const uint8_t* blk, const i
                      int gx, int gy, int gdir, int bx0, int by0, int bx1, int by1, int reach,
                      std::vector<int32_t>& path, int max_exp) {
     size_t NS = (size_t)W * H * 4;
-    auto &G = w.G; auto &PAR = w.PAR; auto &KIND = w.KIND; auto &CLOSED = w.CLOSED; auto &STAMP = w.STAMP; auto &GEN = w.GEN;
-    if (G.size() != NS) { G.assign(NS, 0); PAR.assign(NS, -1); KIND.assign(NS, 0); CLOSED.assign(NS, 0); STAMP.assign(NS, 0); GEN = 0; }
-    GEN++;
-    if (GEN == 0) { std::fill(STAMP.begin(), STAMP.end(), 0); GEN = 1; }
+    if (w.G.size() != NS) { w.G.assign(NS, 0); w.PAR.assign(NS, -1); w.KIND.assign(NS, 0); w.CLOSED.assign(NS, 0); w.STAMP.assign(NS, 0); w.GEN = 0; }
+    if (++w.GEN == 0) { std::fill(w.STAMP.begin(), w.STAMP.end(), 0); w.GEN = 1; }
+    float* const G = w.G.data(); int32_t* const PAR = w.PAR.data(); uint32_t* const STAMP = w.STAMP.data();
+    uint8_t* const KIND = w.KIND.data(); uint8_t* const CLOSED = w.CLOSED.data(); const uint32_t GEN = w.GEN;
     auto inb = [&](int x, int y) { return x >= bx0 && y >= by0 && x <= bx1 && y <= by1 && x >= 0 && y >= 0 && x < W && y < H; };
     auto sok = [&](int t) { return !(blk[t] & 1) && (owner[t] < 0 || owner[t] == net); };
     auto cS = [&](int t) { return (1.0f + hS[t]) * (1.0f + pres * (float)occS[t]); };
@@ -119,7 +122,7 @@ static int search(Work& w, bool exact, int W, int H, const uint8_t* blk, const i
         int q = qy * W + qx;
         if (!sok(q)) continue;
         float cq = cS(q);
-        bool qOn = onpath(w, s, q, W, exact);
+        bool qOn = onpath<exact>(PAR, KIND, s, q, W);
         // surface belt at q
         for (int k = -1; k <= 1 && !qOn; k++) {
             int g2 = (f + k + 4) % 4; int s2 = q * 4 + g2;
@@ -139,7 +142,7 @@ static int search(Work& w, bool exact, int W, int H, const uint8_t* blk, const i
             int r = ry * W + rx;
             if (blk[r] & axbit) break;
             ucost += hU[r] + pres * ucf * (float)occU[r];
-            if (k < 2 || !sok(r) || onpath(w, s, r, W, exact) || spanclash(w, s, W, qx, qy, rx, ry, exact)) continue;
+            if (k < 2 || !sok(r) || onpath<exact>(PAR, KIND, s, r, W) || spanclash<exact>(PAR, KIND, s, W, qx, qy, rx, ry)) continue;
             int s2 = r * 4 + f;
             float ng = g0 + cq + cS(r) + ug_pen + ug_gap * (float)(k - 1) + ucost;
             if (STAMP[s2] != GEN) { STAMP[s2] = GEN; CLOSED[s2] = 0; G[s2] = INFINITY; }
@@ -177,8 +180,9 @@ extern "C" int route(int W, int H, const uint8_t* blk, const int32_t* owner,
     std::vector<int32_t> path;
     // the fast search first; only a path that crosses itself is searched again with the exact (slower) checks
     for (int exact = 0; exact < 2; exact++) {
-        int n = search(w, exact, W, H, blk, owner, occS, occH, occV, hS, hH, hV, net, pres, turn_pen, ug_pen, ug_gap, hw, ucf,
-                       nstarts, starts, start_cost, gx, gy, gdir, bx0, by0, bx1, by1, reach, path, max_exp);
+        auto run = exact ? search<true> : search<false>;
+        int n = run(w, W, H, blk, owner, occS, occH, occV, hS, hH, hV, net, pres, turn_pen, ug_pen, ug_gap, hw, ucf,
+                    nstarts, starts, start_cost, gx, gy, gdir, bx0, by0, bx1, by1, reach, path, max_exp);
         if (n < 0) return n;
         if (!clean(path, W)) continue;
         if (n * 4 > out_cap) return -2;
