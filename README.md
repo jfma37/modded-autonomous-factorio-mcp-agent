@@ -7,7 +7,7 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | Whole network from ore, water and crude oil, measured (stage 2, run 7) | **1.0047 /s** mean over 2 game hours (steady about 1.008 /s; lowest 10-window block 0.948 during the start-buffer drain) | [v2/measured/stage2/run7/run.md](v2/measured/stage2/run7/run.md) |
 | Whole network, power measured | 1,736 MW mean, 1,751 MW peak (about 1,730 MW per robot brain /s) | [v2/measured/stage2/run7/run.md](v2/measured/stage2/run7/run.md) |
 | Boundary-fed factory, measured | **1.000 /s** with the first layout (run 5, 525 MW, idle 5.8%); **0.9961 /s** with the balancer layout (run 2, mean, 10-block and power gates passed; the every-recipe-at-need check missed by up to 1.1% on 12 recipes; 523 MW, idle 6.1%) | [final5](v2/measured/final5/run.md), [balancers/run2](v2/measured/balancers/run2/run.md) |
-| Current build size (balancer layout, offline KPI) | Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 564 x 797 = 449,508 tiles, 134,019 entities, 3,308 production machines | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
+| Current build size (balancer layout, offline KPI) | <!-- size:build -->Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 564 x 803 = 452,892 tiles, 134,589 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
 **Status and limits.**
@@ -675,7 +675,7 @@ These are stated so the results are not read as more than they are:
       - 1,993 max-tier processing machines chosen by linear program.
     - **Power:** 3 coal-fired steam plants.
     - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
-    - **Result:** 564 x 797 tiles, 134,019 entities, 0 errors in every check. Game results: steps 13 and 14.
+    - **Result:** <!-- size:network -->564 x 803 tiles, 134,589 entities<!-- /size -->, 0 errors in every check. Game results: steps 13 and 14.
 13. **Stage 2 in the game (2026-12-14 to 2026-12-17).** Seven whole-chain runs of 2 game hours each. [Run 7 results](v2/measured/stage2/run7/run.md)
 
     | Run | Output | Limited by | Fix that followed |

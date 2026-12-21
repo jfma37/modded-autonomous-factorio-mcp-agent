@@ -111,3 +111,7 @@ Known sampler leftovers: the alumina belt probe and the petroleum gas feed probe
 ## Ferric chloride +3 machines (ramp fix, not yet game-tested)
 
 Stage 2 start-up climb (0.8 /s in minutes 11-40) coincides with ferric chloride pipe fill 0.40 -> 0.93 and circuit-board fluid shortage (22%) while the block had only 1% spare (10 machines built, 9.9 needed). `gen_stage2.py` now accepts `EXTRA_MACHINES=recipe:n,...`; the committed blocks were generated with `EXTRA_MACHINES=bob-ferric-chloride-solution:3` (13 machines, 9 x 39). Rebuild: `final_s2.txt` md5 `f54d9cfaf1433dd8b671649079d92a56`, 134,589 entities, 0 validate/connect/pairing/power/extraction errors (one sour-gas pipe failed on the first pass, fixed by the restart-first router; build 54 min). Run it like the overflow run (cold start, same setup) and compare the climb in minutes 11-40 with `v2/measured/stage2/overflow`.
+
+## Which blueprint a run measured
+
+`import_bp.py` stores the blueprint's SHA-256, the git commit and the game's active mods inside the world, and `run.py` copies them into `run.json`. `export/build_export.py` only accepts a run whose digest matches the committed blueprint, so after a rebuild: import again, run, then point `DELIVERABLES` in `build_export.py` at the new `run.json`. A factory-only run script has to write the same `provenance` block (`tesi/provenance.py`).

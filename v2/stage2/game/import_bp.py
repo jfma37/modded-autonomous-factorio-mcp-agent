@@ -1,9 +1,10 @@
 """Import final_s2.txt at blueprint = world coordinates, revive ghosts, fill modules, check wires and drill coverage."""
 from common import *
+from tesi.provenance import blueprint_digest, git_commit
 
 r = connect()
 rec = {"started": time.strftime("%Y-%m-%d %H:%M:%S"), "blueprint": "v2/stage2/final_s2.txt"}
-lua(r, "game.tick_paused=true game.speed=1")
+lua(r, "game.tick_paused=true game.speed=1 storage.tesi_provenance=nil")
 rec["tick_start"] = int(lua(r, "rcon.print(game.tick)"))
 bp = open(os.path.join(S2, "final_s2.txt")).read().strip()
 lua(r, "storage.tmp_bp={}")
@@ -48,6 +49,11 @@ while i <= b["ghosts"]:
     print("revived", revived, "failed", len(failed), "%.0f s" % (time.time() - t0), flush=True)
 lua(r, "storage.tmp_gh=nil storage.tmp_bp=nil")
 rec["import"] = {"ghosts": b["ghosts"], "revived": revived, "failed": failed, "seconds": round(time.time() - t0)}
+# what was built, kept inside the world so that it travels with the save; run.py copies it into run.json and the export checks it
+if not failed and revived == len(E):
+    rec["provenance"] = {"blueprint": rec["blueprint"], "blueprint_sha256": blueprint_digest(os.path.join(S2, "final_s2.txt")), "git_commit": git_commit(ROOT),
+                         "mod_manifest": luaj(r, "rcon.print(helpers.table_to_json(script.active_mods))"), "recorded": "at import, " + rec["started"]}
+    lua(r, "storage.tesi_provenance=helpers.json_to_table([==[%s]==])" % json.dumps(rec["provenance"]))
 
 # recipes that Bob's mods leave locked (sulfur, sulfuric-acid): enable every recipe the design uses
 rec["recipes_enabled"] = luaj(r, """local f=game.forces.player local o={} for _,n in pairs({%s}) do local rc=f.recipes[n] if rc and not rc.enabled then rc.enabled=true o[#o+1]=n end end

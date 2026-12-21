@@ -7,6 +7,7 @@ import argparse, collections, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); V2 = os.path.normpath(os.path.join(HERE, '..')); REPO = os.path.normpath(os.path.join(V2, '..'))
 sys.path.insert(0, os.path.join(REPO, 'agent'))
 from tesi.validate import load_sizes
+from tesi.provenance import blueprint_digest
 
 INS_KW = {'fast-inserter': 24.3, 'long-fast-inserter': 24.3, 'bob-express-inserter': 90.7, 'long-bob-express-inserter': 90.7}
 FACTORY_MW = 525.0
@@ -118,7 +119,7 @@ def main():
           f"5 x 5 area), {len(setup['crude_oil'])} crude-oil spots (amount 300,000 = 100% yield), {len(setup['water'])} water strips for the offshore pumps. "
           'After the import, put 8 ee-super-speed-module into every drill and 5 into every pumpjack (a script import does not fill module requests).', '']
     open(a.out + '_kpi.md', 'w').write('\n'.join(L) + '\n')
-    json.dump(dict(W=W, H=H, grid=[GW, GH], entities=len(ents), counts=cnt, stage2_counts=s2c, power=dict(factory=FACTORY_MW, machines=mw_mach, **ext, inserters=mw_ins, total=total),
+    json.dump(dict(blueprint_sha256=blueprint_digest(a.out + '.txt'), W=W, H=H, grid=[GW, GH], entities=len(ents), counts=cnt, stage2_counts=s2c, power=dict(factory=FACTORY_MW, machines=mw_mach, **ext, inserters=mw_ins, total=total),
                    plants=nplants), open(a.out + '_kpi.json', 'w'), indent=1)
     render(a.out, ents, R, rep, setup, sizes, (X0, Y0, X1, Y1))
     print('\n'.join(L))

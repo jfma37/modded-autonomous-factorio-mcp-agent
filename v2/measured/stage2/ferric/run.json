@@ -1,4 +1,11 @@
 {
+ "provenance": {
+  "blueprint": "v2/stage2/final_s2.txt",
+  "blueprint_sha256": "a7908f0deb86c00a117aae056aea548e6fe19363dcc7bda2e643b5625908a7c1",
+  "git_commit": "dbb133b",
+  "mod_manifest": "not recorded for this run (mod list: README.md section 4.2)",
+  "recorded": "backfilled 2026-12-21: import.json in this folder shows 134589 ghosts from v2/stage2/final_s2.txt, built in commit dbb133b; no digest was written at run time"
+ },
  "stopped_early": null,
  "types": {
   "bob-electric-chemical-mixing-furnace-2": {

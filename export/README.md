@@ -11,7 +11,7 @@ Also here:
 
 - [KPI.md](KPI.md) and [kpi.csv](kpi.csv): one comparison table (throughput, machine counts, tiles squared, belt, pipe and inserter counts).
 - [MANIFEST.json](MANIFEST.json): md5 and size of every deliverable, plus the counts.
-- [build_export.py](build_export.py): regenerates the three files above from the blueprints; `python3 export/build_export.py --zip tesi-export.zip` also writes one zip with everything.
+- [build_export.py](build_export.py): regenerates the three files above and the build size figures in the main README from the blueprints and measurement files. It stops if a KPI file or a measured run belongs to another blueprint (SHA-256 of the string). `--check` only reports stale files; `--zip tesi-export.zip` also writes one archive that works on its own: this folder, the deliverables, the measured runs and the files linked from here, at their repository paths. Run it from a repository checkout.
 
 ## Validation result (run 2026-12-21)
 
@@ -40,7 +40,7 @@ python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-item
 
 1. Copy the whole `0eN...` string from the `.txt` file (434 KB for the factory, 1.1 MB for the whole network).
 2. In Factorio: Import string, paste, place. Strings this size are heavy for the game's text box, so the project imported them with a script (`raise_built`, then a fidelity check that compares every built entity with the blueprint: 0 differences in the game runs). The setup steps are in [v2/plan/final-assembly-setup.md](../v2/plan/final-assembly-setup.md) and [v2/plan/stage2-setup.md](../v2/plan/stage2-setup.md).
-3. The whole network needs its world prepared first: ore patches, crude-oil spots and water strips from `final_s2_setup.json`, and after the import the speed modules (8 in every drill, 5 in every pumpjack), because a script import leaves module slots empty and the poles unwired.
+3. The whole network needs its world prepared first: ore patches, crude-oil spots and water strips from [final_s2_setup.json](../v2/stage2/final_s2_setup.json), and after the import the speed modules (8 in every drill, 5 in every pumpjack), because a script import leaves module slots empty and the poles unwired.
 4. Required mods: Factorio 2.1 with the owner's 75-mod list (Bob's mods, Editor Extensions 2.7.1, Creative Mod items), see section 4.2 of the main README. The infinity entities come from Editor Extensions and are used only by the test setup, not by the factory design itself.
 
 ## What the measured numbers mean

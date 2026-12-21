@@ -1,0 +1,39 @@
+"""export/build_export.py: the committed export is current, and figures of another blueprint are refused."""
+import json, shutil, sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "export"))
+
+import build_export as be
+
+
+def test_committed_export_and_readme_figures_are_current():
+    assert be.main(["--check"]) == 0
+
+
+def test_a_blueprint_that_was_not_measured_is_refused(tmp_path, monkeypatch):
+    d = be.DELIVERABLES["factory"]
+    for rel in [d["base"] + s for s in be.SUFFIXES] + [d["run"]]:
+        (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / rel, tmp_path / rel)
+    monkeypatch.setattr(be, "ROOT", str(tmp_path))
+    be.collect("factory", d)
+    run = json.loads((tmp_path / d["run"]).read_text())
+    run["provenance"]["blueprint_sha256"] = "0" * 64
+    (tmp_path / d["run"]).write_text(json.dumps(run))
+    with pytest.raises(be.Stale, match="not been measured"):
+        be.collect("factory", d)
+    del run["provenance"]
+    (tmp_path / d["run"]).write_text(json.dumps(run))
+    with pytest.raises(be.Stale):
+        be.collect("factory", d)
+
+
+def test_a_changed_readme_figure_is_reported(monkeypatch):
+    real = be.read
+    monkeypatch.setattr(be, "read", lambda rel: real(rel).replace("134,589 entities", "134,019 entities") if rel == "README.md" else real(rel))
+    outputs, _ = be.render()
+    assert "134,589 entities" in outputs["README.md"]

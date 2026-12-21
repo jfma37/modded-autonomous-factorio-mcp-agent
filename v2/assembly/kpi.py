@@ -8,6 +8,7 @@ import argparse, collections, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import model as Mo
 from tesi.connect import load_protos
+from tesi.provenance import blueprint_digest
 
 MACHINES = ('bob-electronics-machine-3', 'bob-assembling-machine-6', 'bob-electric-chemical-mixing-furnace-2', 'bob-chemical-plant-4')
 INS_KW = {'fast-inserter': 24.3, 'long-fast-inserter': 24.3, 'bob-express-inserter': 90.7, 'long-bob-express-inserter': 90.7}   # measured full duty
@@ -102,6 +103,7 @@ def main():
     # ---- belt counts
     inserters = {n: total[n] for n in INS_KW}
     out = dict(
+        blueprint_sha256=blueprint_digest(a.out + '.txt'),
         area=dict(factory=[fw, fh, fw * fh], plant=[pw, ph, pw * ph], with_plant=[aw, ah, aw * ah], blocks=blk_area, occupied_tiles=len(occ), machine_tiles=mach_tiles),
         machines={m: total[m] for m in MACHINES}, recipes=rec_rows, robot_brain_capacity=robot_cap,
         entities=len(ents), counts=dict(total.most_common()), routed=dict(routed), routed_belt_tiles=belt_len, routed_ug_span_tiles=ug_span,

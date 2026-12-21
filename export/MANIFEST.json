@@ -14,8 +14,8 @@
     "bytes": 7247
    },
    "v2/assembly/final_kpi.json": {
-    "md5": "fa755624be66fb58b6476162fc165b16",
-    "bytes": 9476
+    "md5": "ec882d7c56f1f3e82feaa9ffe9534b86",
+    "bytes": 9565
    },
    "v2/assembly/final.png": {
     "md5": "20df6927c6836f0ac09a5b116d132c0d",
@@ -49,7 +49,10 @@
    "lowest_10_block": 0.9867,
    "power_mw_mean": 523.1,
    "idle": "6.1%",
-   "source": "v2/measured/balancers/run2/run.md"
+   "source": "v2/measured/balancers/run2/run.json",
+   "blueprint_sha256": "45d3682e449887ecc39af8a48341bbc50f56fd1cfb12e585abf1377e9e10590a",
+   "git_commit": "a55cdaa",
+   "mod_manifest": "not recorded for this run (mod list: README.md section 4.2)"
   }
  },
  "whole_network": {
@@ -63,16 +66,20 @@
     "bytes": 1096149
    },
    "v2/stage2/final_s2_kpi.md": {
-    "md5": "dc0e5bb40bf15d2625ae5ead2f0a7a29",
-    "bytes": 3734
+    "md5": "273f09afa1996277429872ef376987de",
+    "bytes": 3818
    },
    "v2/stage2/final_s2_kpi.json": {
-    "md5": "b6df68847c9b04a7cdb56524d7b6e905",
-    "bytes": 1994
+    "md5": "2b7cfe2135abba4913aca7432b904c5d",
+    "bytes": 2082
    },
    "v2/stage2/final_s2.png": {
     "md5": "df9212651c3f866d0d1d667bbd425340",
     "bytes": 402244
+   },
+   "v2/stage2/final_s2_setup.json": {
+    "md5": "b1a1d21af8b1a353db20b32d817190d0",
+    "bytes": 226578
    }
   },
   "stats": {
@@ -105,9 +112,12 @@
    "run": "stage 2 ferric run (current layout, cold start)",
    "mean_per_s": 0.99,
    "lowest_10_block": 0.93,
-   "power_mw_mean": 1736.0,
+   "power_mw_mean": 1736.1,
    "idle": "n/a",
-   "source": "v2/measured/stage2/ferric/run.md"
+   "source": "v2/measured/stage2/ferric/run.json",
+   "blueprint_sha256": "a7908f0deb86c00a117aae056aea548e6fe19363dcc7bda2e643b5625908a7c1",
+   "git_commit": "dbb133b",
+   "mod_manifest": "not recorded for this run (mod list: README.md section 4.2)"
   }
  }
 }

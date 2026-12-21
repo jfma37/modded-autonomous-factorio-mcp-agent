@@ -1,3 +1,3 @@
 deliverable,measured run,throughput /s (mean),lowest 10-window block /s,"power MW (mean, measured)",width,height,tiles2,entities,production machines,belt tiles,splitters,pipe pieces,inserters,poles and substations,drills,pumpjacks,offshore pumps
 factory,balancers run 2 (current layout),0.9961,0.9867,523.1,339,398,134922,52319,1306,41077,390,4286,4474,499,0,0,0
-whole_network,"stage 2 ferric run (current layout, cold start)",0.99,0.93,1736.0,564,803,452892,134589,3311,91114,587,29120,8200,1416,100,5,21
+whole_network,"stage 2 ferric run (current layout, cold start)",0.99,0.93,1736.1,564,803,452892,134589,3311,91114,587,29120,8200,1416,100,5,21

@@ -1,4 +1,11 @@
 {
+ "provenance": {
+  "blueprint": "v2/assembly/final.txt",
+  "blueprint_sha256": "45d3682e449887ecc39af8a48341bbc50f56fd1cfb12e585abf1377e9e10590a",
+  "git_commit": "a55cdaa",
+  "mod_manifest": "not recorded for this run (mod list: README.md section 4.2)",
+  "recorded": "backfilled 2026-12-21: setup.json in this folder names v2/assembly/final.txt at a55cdaa with md5 bba604b39f80ea5a08c49de2aa529430"
+ },
  "gates": {
   "robot brain mean >= 0.995 /s": true,
   "no block of 10 windows below 0.98 /s": true,

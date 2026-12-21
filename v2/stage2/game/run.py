@@ -4,6 +4,9 @@ from sampler import *
 
 NWIN = int(sys.argv[1]) if len(sys.argv) > 1 else 120
 r = connect()
+provenance = luaj(r, "rcon.print(helpers.table_to_json(storage.tesi_provenance or {}))") or None
+if not provenance:
+    print("WARNING: this world has no import record (import_bp.py), so export/build_export.py will not accept this run", flush=True)
 meter = Meter(r)
 need = {x["recipe"]: x["crafts_need"] for x in json.load(open(os.path.join(V2, "assembly", "final_kpi.json")))["recipes"]}
 lp = json.load(open(os.path.join(V2, "extraction", "lp.json")))  # planned at lp["scale"] brains /s; the need is at 1.0 /s
@@ -97,7 +100,7 @@ for w in windows:
     for k, d in w["type_status"].items():
         types[k].update(d)
 types = {k: {"idle_share": round(1 - d.get("working", 0) / sum(d.values()), 4), "statuses": dict(d)} for k, d in types.items()}
-dump("run.json", {"stopped_early": stop, "types": types, "warmup_windows": allw[:len(warm)], "mw_peak": max(w["power"]["demand"] for w in allw), "warmup": warm, "reached_0.98": reached, "gate": gate, "passed": all(gate.values()), "mean_brains_s": sum(b) / len(b),
+dump("run.json", {"provenance": provenance, "stopped_early": stop, "types": types, "warmup_windows": allw[:len(warm)], "mw_peak": max(w["power"]["demand"] for w in allw), "warmup": warm, "reached_0.98": reached, "gate": gate, "passed": all(gate.values()), "mean_brains_s": sum(b) / len(b),
                   "lowest_window": min(b), "lowest_block": min(blocks), "mw_mean": sum(w["power"]["demand"] for w in windows) / len(windows),
                   "recipes": recipes, "ore_per_drill": ore, "fluids": meter.fluids(), "windows": windows})
 L = ["# Stage 2 whole-chain run", "", "Gate: **%s**" % ("passed" if all(gate.values()) else "FAILED"), ""] + [f"- {k}: {'yes' if v else 'NO'}" for k, v in gate.items()]
