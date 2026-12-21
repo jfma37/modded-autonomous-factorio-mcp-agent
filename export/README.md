@@ -45,10 +45,15 @@ python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-item
 
 ## What the measured numbers mean
 
-- **Factory 0.9961 /s, 523 MW:** balancer layout, run 2. The mean, 10-window block and power gates passed; the every-recipe-at-need check missed by up to 1.1% on 12 recipes. The first layout measured 1.000 /s (run 5).
-- **Whole network 1.0047 /s, 1,736 MW:** stage 2 run 7 on the first-layout build, fed from the ground. The current balancer-layout stage 2 reaches 1.005 /s in steady state only after a 75-minute start-up.
+These are the runs of the exported files:
+
+- **Factory 0.9961 /s, 523 MW:** balancer layout, run 2. The mean, 10-window block and power gates passed; the every-recipe-at-need check missed by up to 1.1% on 12 recipes.
+- **Whole network 0.9900 /s, 1,736 MW:** balancer layout, ferric run, cold start, fed from the ground. The gate failed (mean, 10-window block and recipe checks).
 - **Crude oil was topped up by script** in all stage 2 runs (main README, section 4.7).
-- **1.05 /s design vs about 1.0 /s delivered:** [v2/plan/gap-1.0-vs-1.05.md](../v2/plan/gap-1.0-vs-1.05.md) (hypothesis, not confirmed).
+
+Historical peaks on older builds, which are **not** the exported files: factory 1.000 /s (first layout, run 5) and whole network 1.0047 /s with the crude top-up (first layout, stage 2 run 7).
+
+The design is sized for 1.05 /s and delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), see section 5, step 15 of the main README.
 
 ## Reproducing the files
 

@@ -50,11 +50,14 @@ while i <= b["ghosts"]:
     print("revived", revived, "failed", len(failed), "%.0f s" % (time.time() - t0), flush=True)
 lua(r, "storage.tmp_gh=nil storage.tmp_bp=nil")
 rec["import"] = {"ghosts": b["ghosts"], "revived": revived, "failed": failed, "seconds": round(time.time() - t0)}
+if failed or revived != len(E):  # a partial build is not set up or measured
+    dump("import.json", rec)
+    sys.exit("import failed: %d of %d entities revived, %d ghost revivals failed (listed in %s). Setup aborted: load the save from before the import, fix the cause and import again."
+             % (revived, len(E), len(failed), os.path.join(OUT, "import.json")))
 # what was built, kept inside the world so that it travels with the save; run.py copies it into run.json and the export checks it
-if not failed and revived == len(E):
-    rec["provenance"] = {"blueprint": rec["blueprint"], "blueprint_sha256": blueprint_digest(os.path.join(S2, "final_s2.txt")), "git_commit": git_commit(ROOT),
-                         "mod_manifest": luaj(r, "rcon.print(helpers.table_to_json(script.active_mods))"), "recorded": "at import, " + rec["started"]}
-    lua(r, "storage.tesi_provenance=helpers.json_to_table(%s)" % lua_str(json.dumps(rec["provenance"])))
+rec["provenance"] = {"blueprint": rec["blueprint"], "blueprint_sha256": blueprint_digest(os.path.join(S2, "final_s2.txt")), "git_commit": git_commit(ROOT),
+                     "mod_manifest": luaj(r, "rcon.print(helpers.table_to_json(script.active_mods))"), "recorded": "at import, " + rec["started"]}
+lua(r, "storage.tesi_provenance=helpers.json_to_table(%s)" % lua_str(json.dumps(rec["provenance"])))
 
 # recipes that Bob's mods leave locked (sulfur, sulfuric-acid): enable every recipe the design uses
 rec["recipes_enabled"] = luaj(r, """local f=game.forces.player local o={} for _,n in pairs({%s}) do local rc=f.recipes[n] if rc and not rc.enabled then rc.enabled=true o[#o+1]=n end end

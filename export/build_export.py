@@ -23,6 +23,7 @@ REFERENCE_RUNS = dict(overflow='v2/measured/stage2/overflow/run.json', first_lay
 MACHINES = {'bob-electronics-machine-3': 'electronics machine 3', 'bob-assembling-machine-6': 'assembling machine 6', 'bob-electric-chemical-mixing-furnace-2': 'mixing furnace 2',
             'bob-chemical-plant-4': 'chemical plant 4', 'bob-electrolyser-5': 'electrolyser 5', 'bob-oil-refinery-4': 'oil refinery 4', 'bob-distillery-5': 'distillery 5',
             'bob-air-pump-4': 'air pump 4', 'bob-void-pump': 'void pump'}
+REQUIRED_WINDOWS = 120  # a run with fewer measured windows (warm-up, interrupted) is not published
 BELTS = ('bob-ultimate-transport-belt', 'bob-ultimate-underground-belt'); PIPES = ('pipe', 'pipe-to-ground', 'bob-copper-tungsten-pipe-to-ground')
 
 
@@ -85,6 +86,9 @@ def collect(name, d):
     require(digest, kpi.get('blueprint_sha256'), base + '_kpi.json', 'Rerun the KPI generator.')
     run = load(d['run']); prov = run.get('provenance') or {}
     require(digest, prov.get('blueprint_sha256'), d['run'], 'This blueprint has not been measured: run it in the game and point DELIVERABLES at that run.')
+    done = len(run.get('windows') or [])
+    if done < REQUIRED_WINDOWS or run.get('stopped_early'):
+        raise Stale(f"{d['run']} is not a complete run ({done} of {REQUIRED_WINDOWS} windows, stopped early: {run.get('stopped_early')}). Run it again to the end.")
     st = stats(bp['blueprint'])
     st['width'], st['height'] = kpi['area']['factory'][:2] if 'area' in kpi else (kpi['W'], kpi['H'])  # factory: without its test power plant
     st['tiles'] = st['width'] * st['height']

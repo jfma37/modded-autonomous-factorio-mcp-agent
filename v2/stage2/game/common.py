@@ -65,13 +65,21 @@ def dump(name, obj):
         json.dump(obj, f, indent=1)
 
 
-def step_ticks(r, n):
-    """Advance the paused game by exactly n ticks and wait until they have run; returns ticks run."""
+STALL_S = 120  # seconds without one game tick before the server counts as stalled
+
+
+def step_ticks(r, n, stall_s=STALL_S):
+    """Advance the paused game by exactly n ticks and wait until they have run; returns ticks run. Raises if no tick passes for stall_s seconds."""
     start = int(lua(r, "game.tick_paused=true rcon.print(game.tick) game.ticks_to_run=%d" % n))
+    last, since = None, time.monotonic()
     while True:
         left, tick = lua(r, "rcon.print(game.ticks_to_run..' '..game.tick)").split()
         if int(left) == 0:
             return int(tick) - start
+        if tick != last:
+            last, since = tick, time.monotonic()
+        elif time.monotonic() - since > stall_s:
+            raise RuntimeError(f"the server stalled: no game tick for {stall_s} s, {left} of {n} ticks left")
         time.sleep(0.02)
 
 

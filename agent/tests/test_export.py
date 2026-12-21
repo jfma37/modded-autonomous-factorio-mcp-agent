@@ -37,3 +37,16 @@ def test_a_changed_readme_figure_is_reported(monkeypatch):
     monkeypatch.setattr(be, "read", lambda rel: real(rel).replace("134,589 entities", "134,019 entities") if rel == "README.md" else real(rel))
     outputs, _ = be.render()
     assert "134,589 entities" in outputs["README.md"]
+
+
+def test_an_incomplete_run_is_refused(tmp_path, monkeypatch):
+    d = be.DELIVERABLES["factory"]
+    for rel in [d["base"] + s for s in be.SUFFIXES] + [d["run"]]:
+        (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / rel, tmp_path / rel)
+    monkeypatch.setattr(be, "ROOT", str(tmp_path))
+    full = json.loads((tmp_path / d["run"]).read_text())
+    for change in ({"windows": full["windows"][:119]}, {"windows": []}, {"stopped_early": "interrupted"}):
+        (tmp_path / d["run"]).write_text(json.dumps({**full, **change}))
+        with pytest.raises(be.Stale, match="not a complete run"):
+            be.collect("factory", d)

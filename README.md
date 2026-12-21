@@ -2,19 +2,28 @@
 
 A modded Factorio 2.1 factory is used as a fully observable model of a multi-tier manufacturing supply chain. The aim is to design, validate, deploy and measure a production network that delivers **1.0 `bob-robot-brain-4` per second**. The design is judged on four KPIs: footprint (tiles²), belt and pipe length, power per unit of output (MW per unit/s), and machine idle time.
 
+**Measured on the currently exported blueprints** (`v2/assembly` and `v2/stage2`, balancer layout). These are the figures that belong to the files you can import.
+
 | Headline KPI | Value | Source |
 |---|---|---|
-| Whole network from ore, water and crude oil, measured (stage 2, run 7) | **1.0047 /s** mean over 2 game hours (steady about 1.008 /s; lowest 10-window block 0.948 during the start-buffer drain) | [v2/measured/stage2/run7/run.md](v2/measured/stage2/run7/run.md) |
-| Whole network, power measured | 1,736 MW mean, 1,751 MW peak (about 1,730 MW per robot brain /s) | [v2/measured/stage2/run7/run.md](v2/measured/stage2/run7/run.md) |
-| Boundary-fed factory, measured | **1.000 /s** with the first layout (run 5, 525 MW, idle 5.8%); **0.9961 /s** with the balancer layout (run 2, mean, 10-block and power gates passed; the every-recipe-at-need check missed by up to 1.1% on 12 recipes; 523 MW, idle 6.1%) | [final5](v2/measured/final5/run.md), [balancers/run2](v2/measured/balancers/run2/run.md) |
-| Current build size (balancer layout, offline KPI) | <!-- size:build -->Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 564 x 803 = 452,892 tiles, 134,589 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
+| Boundary-fed factory | **0.9961 /s** mean, lowest 10-window block 0.9867, 523 MW, idle 6.1%. Gate failed: the every-recipe-at-need check missed by up to 1.1% on 12 recipes | [balancers/run2](v2/measured/balancers/run2/run.md) |
+| Whole network from ore, water and crude oil (**crude oil topped up by script**) | **0.9900 /s** mean over 2 game hours from a cold start (0.998 to 1.010 /s from about minute 60), lowest 10-window block 0.930. Gate failed: mean, block and recipe checks | [stage2/ferric](v2/measured/stage2/ferric/run.md) |
+| Whole network, power | 1,736 MW mean, 1,747 MW peak (about 1,750 MW per robot brain /s) | [stage2/ferric](v2/measured/stage2/ferric/run.md) |
+| Build size (offline KPI) | <!-- size:build -->Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 564 x 803 = 452,892 tiles, 134,589 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
+
+**Historical peaks, measured on older builds.** These are not the exported files.
+
+| Build | Value | Source |
+|---|---|---|
+| Boundary-fed factory, first layout (run 5) | **1.000 /s**, 525 MW, idle 5.8%, all gates passed | [final5](v2/measured/final5/run.md) |
+| Whole network, first layout (stage 2 run 7, **crude oil topped up by script**) | **1.0047 /s** mean, 1,736 MW. Gate failed on the lowest 10-window block (0.948, start-buffer drain) and the recipe check; accepted by the owner | [stage2/run7](v2/measured/stage2/run7/run.md) |
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
 **Status and limits.**
-- The target is met in the game twice over: the boundary-fed factory (1.000 /s) and the whole network from ore, water and crude oil (1.0047 /s, run 7). Run 7 used the first-layout stage 2 build.
-- The current balancer-layout stage 2 reaches 1.005 /s only in steady state, from about minute 91. Its start-up took 75 minutes (a sodium hydroxide and chlorine stall), so the whole-run mean was 0.9364 /s and its gate failed. This is an open limitation, not fixed.
+- The exported builds deliver about 1.0 /s (factory 0.9961 /s, whole network 0.9900 /s), and neither passes every gate. The runs above 1.0 /s are on older layouts.
+- Each configuration has one game run, so differences of about 1% are within run-to-run variation (section 5, step 15).
 - Crude oil in every stage 2 run was **topped up by script** (the five infinite spots are reset to 100% yield every 10 game seconds). That is a deliberate shortcut, see [section 4.7](#47-assumptions-and-deliberate-shortcuts).
-- The factory is sized for 1.05 /s but delivers 1.000 /s or less. The gap is **partly traced offline, not confirmed in the game**: see [v2/plan/gap-1.0-vs-1.05.md](v2/plan/gap-1.0-vs-1.05.md).
+- The factory is sized for 1.05 /s but delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), which points to distribution and hand-over rather than machine count (section 5, step 15).
 
 ---
 
@@ -598,7 +607,7 @@ Every tool in the pipeline, in the order a design passes through it. Paths are r
 | `agent/tools/run_check.py` | Command line for the complete offline validation (layout, connectivity, pole wires, power) on any blueprint string, book or file; exit code 1 on errors. Used before every export. |
 | `agent/tesi/wires.py`, `v2/tools/add_wires.py` | Pole wiring (a script import leaves poles unwired). |
 | `agent/tesi/blueprint.py` | Blueprint string `0eN...` to JSON and back. |
-| `agent/tests/` | 33 unit tests (`python -m pytest tests` from `agent/`; all pass). |
+| `agent/tests/` | Unit tests (`python -m pytest` from the repository root). |
 
 **E. Game bridge and measurement (on the PC, over RCON)**
 
