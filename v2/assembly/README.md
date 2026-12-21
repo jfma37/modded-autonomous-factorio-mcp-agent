@@ -31,6 +31,8 @@ python3 kpi.py --out final
 python3 render.py final.json final_routes.json final.png 4
 ```
 
+If any mandatory check (validate, connect, wires, unpowered, underground pairing, foreign feeds; for stage 2 also extraction and pumps) reports an error, the script prints each failing category, writes the candidate files to `failed/` next to the script, leaves the published `final.*` untouched and exits non-zero. Stage 2 (`v2/stage2/assemble2.py`) does the same for `final_s2.*`.
+
 The output is deterministic (two runs give byte-identical `final.json` and `final.txt`).
 
 ## Settings and what the sweep showed

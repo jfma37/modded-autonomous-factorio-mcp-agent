@@ -766,7 +766,8 @@ def finish(a, blocks, nets, fl, paths, G, W, H, rows, sizes, protos, recipes, lp
                 vx, vy = DIRV[(d + 8) % 16]; t = (math.floor(x + vx), math.floor(y + vy))
             if tile.get(t, {}).get('name') != PIPE: e5.append(f"{e['name']} at {x},{y} outputs into {tile.get(t, {}).get('name')}")
     log(f'extraction checks: {len(e5)} errors {e5[:5]}')
-    json.dump(bp, open(a.out + '.json', 'w')); open(a.out + '.txt', 'w').write(encode(bp))
+    out, nerr = A1.gate_outputs(a.out, dict(validate=e1, connect=r['errors'], wires=e3, unpowered=e4, pairing=pe, foreign_feeds=ff, extraction=e5, pumps=perr), log)
+    json.dump(bp, open(out + '.json', 'w')); open(out + '.txt', 'w').write(encode(bp))
     # what the world needs before the import (blueprint coordinates; add the import offset)
     setup = dict(note='Blueprint coordinates. Create these before the import, then fill every drill with 8 and every pumpjack with 5 ee-super-speed-module '
                       '(a script import does not fill module requests).', resources=[], crude_oil=[], water=[])
@@ -782,12 +783,13 @@ def finish(a, blocks, nets, fl, paths, G, W, H, rows, sizes, protos, recipes, lp
             for (x0, y0, x1, y1) in (m.get('water') or []): setup['water'].append(dict(area=[x0 + dx, y0 + dy, x1 + dx, y1 + dy], block=b.id))
     # tiles of the belts that carry coal to the plants: the game start fills them so the plants do not run dry before the first drill coal arrives
     setup['coal_belts'] = sorted({(p[0], p[1]) for n in nets if n['kind'] == 'belt' and n['items'] == ['coal'] for p in paths.get(n['id'], [])})
-    json.dump(setup, open(a.out + '_setup.json', 'w'), indent=1)
+    json.dump(setup, open(out + '_setup.json', 'w'), indent=1)
     rep = dict(W=W, H=H, rows=rows, entities=len(ents), counts=collections.Counter(e['name'] for e in ents).most_common(), validate_errors=e1,
                connect_errors=r['errors'], connect_warnings=r['warnings'], connect_info=r['info'], wire_errors=e3, unpowered=e4, foreign_feeds=ff,
-               pairing_errors=pe, extraction_errors=e5, nets=len(nets), place={b.id: [b.ox, b.oy, b.w, b.h, b.kind] for b in blocks.values()})
-    json.dump(rep, open(a.out + '_report.json', 'w'), indent=1, default=str)
+               pairing_errors=pe, extraction_errors=e5, pump_errors=perr, nets=len(nets), place={b.id: [b.ox, b.oy, b.w, b.h, b.kind] for b in blocks.values()})
+    json.dump(rep, open(out + '_report.json', 'w'), indent=1, default=str)
     log(f'done in {time.time() - t0:.0f} s')
+    if nerr: raise SystemExit(f'{nerr} mandatory check errors; see {out}_report.json')
 
 
 if __name__ == '__main__':

@@ -524,6 +524,20 @@ def recipe_rates(ents, protos, recipes, linesheet):
     return {r: min(cps[r], need.get(r, 0) / c) for r, c in cnt.items()}
 
 
+def gate_outputs(out, checks, log):
+    """Count mandatory check failures (name -> list of errors), print every failing category and decide where the files go.
+    Returns (prefix, n_errors): the normal prefix when all checks pass, else <dir>/failed/<name> so a broken build never overwrites the published files."""
+    n = 0
+    for k, v in checks.items():
+        v = list(v or [])
+        n += len(v)
+        if v: log(f'CHECK FAILED  {k}: {len(v)} errors {v[:5]}')
+    if not n: log('all mandatory checks passed: publishing blueprint'); return out, 0
+    d = os.path.join(os.path.dirname(out) or '.', 'failed'); os.makedirs(d, exist_ok=True)
+    log(f'{n} mandatory check errors in {sum(1 for v in checks.values() if v)} categories: candidate files go to {d}/, published files are untouched')
+    return os.path.join(d, os.path.basename(out)), n
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=int, default=60)
@@ -603,12 +617,14 @@ def main():
     e3 = validate_wires(bp, reach); log(f'wires: {e3[:3]}')
     sup = {n: v for n, v in supply.items()}
     e4 = powered(ents, sizes, sup, consumers); log(f'unpowered consumers: {len(e4)} {e4[:5]}')
-    json.dump(bp, open(a.out + '.json', 'w')); open(a.out + '.txt', 'w').write(encode(bp))
+    out, nerr = gate_outputs(a.out, dict(validate=e1, connect=r['errors'], wires=e3, unpowered=e4, pairing=pe, foreign_feeds=ff), log)
+    json.dump(bp, open(out + '.json', 'w')); open(out + '.txt', 'w').write(encode(bp))
     rep = dict(W=W, H=H, rows=rows, entities=len(ents), counts=collections.Counter(e['name'] for e in ents).most_common(),
                validate_errors=e1, connect_errors=r['errors'], connect_warnings=r['warnings'], connect_info=r['info'], wire_errors=e3, unpowered=e4,
                foreign_feeds=ff, pairing_errors=pe, nets=len(nets))
-    json.dump(rep, open(a.out + '_report.json', 'w'), indent=1, default=str)
+    json.dump(rep, open(out + '_report.json', 'w'), indent=1, default=str)
     log(f'done in {time.time() - t0:.0f} s')
+    if nerr: raise SystemExit(f'{nerr} mandatory check errors; see {out}_report.json')
 
 
 if __name__ == '__main__':
