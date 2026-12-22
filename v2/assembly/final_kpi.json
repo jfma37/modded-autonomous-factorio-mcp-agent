@@ -1,5 +1,5 @@
 {
- "blueprint_sha256": "45d3682e449887ecc39af8a48341bbc50f56fd1cfb12e585abf1377e9e10590a",
+ "blueprint_sha256": "671cb1a4a300b031fd61fc978f5a1c88b1ae487f9a41650a99dde3e70f161392",
  "area": {
   "factory": [
    339,
@@ -19,9 +19,9 @@
   "blocks": {
    "block": 31083,
    "packer": 890,
-   "distributor": 2317
+   "distributor": 2253
   },
-  "occupied_tiles": 57968,
+  "occupied_tiles": 58038,
   "machine_tiles": 6934
  },
  "machines": {
@@ -339,12 +339,12 @@
   }
  ],
  "robot_brain_capacity": 1.2,
- "entities": 52319,
+ "entities": 52395,
  "counts": {
-  "bob-ultimate-transport-belt": 38701,
+  "bob-ultimate-transport-belt": 38765,
   "pipe": 3504,
   "fast-inserter": 2603,
-  "bob-ultimate-underground-belt": 2376,
+  "bob-ultimate-underground-belt": 2390,
   "long-fast-inserter": 1540,
   "bob-electronics-machine-3": 964,
   "pipe-to-ground": 750,
@@ -352,7 +352,7 @@
   "bob-medium-electric-pole-4": 349,
   "bob-express-inserter": 223,
   "bob-assembling-machine-6": 165,
-  "bob-substation-4": 150,
+  "bob-substation-4": 148,
   "bob-electric-chemical-mixing-furnace-2": 116,
   "long-bob-express-inserter": 108,
   "bob-steam-turbine-3": 90,
@@ -366,14 +366,14 @@
  },
  "routed": {
   "ee-infinity-loader": 67,
-  "bob-ultimate-transport-belt": 27368,
-  "bob-ultimate-underground-belt": 2246,
+  "bob-ultimate-transport-belt": 27494,
+  "bob-ultimate-underground-belt": 2252,
   "infinity-pipe": 31,
   "pipe": 1752,
   "bob-copper-tungsten-pipe-to-ground": 32
  },
- "routed_belt_tiles": 29614,
- "routed_ug_span_tiles": 20389,
+ "routed_belt_tiles": 29746,
+ "routed_ug_span_tiles": 20266,
  "routed_pipe_tiles": 1815,
  "routed_ptg_span_tiles": 176,
  "inserters": {
@@ -405,7 +405,7 @@
  "checks": {
   "validate": 0,
   "connect_errors": 0,
-  "connect_warnings": 405,
+  "connect_warnings": 401,
   "wires": 0,
   "unpowered": 0,
   "foreign_feeds": 0,

@@ -15,11 +15,11 @@ from tesi.provenance import blueprint_digest
 
 # which files make up a deliverable and which run measured it; the figures themselves are never typed in here
 DELIVERABLES = {
-    'factory': dict(base='v2/assembly/final', run='v2/measured/balancers/run2/run.json', label='balancers run 2 (current layout)', extra=[]),
+    'factory': dict(base='v2/assembly/final', run='v2/measured/regroup/run1/run.json', label='regroup run 1 (current layout)', extra=[]),
     'whole_network': dict(base='v2/stage2/final_s2', run='v2/measured/stage2/rebuild/run.json', label='stage 2 rebuild run (current layout, cold start)', extra=['_setup.json']),
 }
 SUFFIXES = ['.txt', '_kpi.md', '_kpi.json', '.png']
-REFERENCE_RUNS = dict(ferric='v2/measured/stage2/ferric/run.json', overflow='v2/measured/stage2/overflow/run.json', first_layout='v2/measured/stage2/run7/run.json')  # older builds, for comparison only
+REFERENCE_RUNS = dict(balancers2='v2/measured/balancers/run2/run.json', ferric='v2/measured/stage2/ferric/run.json', overflow='v2/measured/stage2/overflow/run.json', first_layout='v2/measured/stage2/run7/run.json')  # older builds, for comparison only
 MACHINES = {'bob-electronics-machine-3': 'electronics machine 3', 'bob-assembling-machine-6': 'assembling machine 6', 'bob-electric-chemical-mixing-furnace-2': 'mixing furnace 2',
             'bob-chemical-plant-4': 'chemical plant 4', 'bob-electrolyser-5': 'electrolyser 5', 'bob-oil-refinery-4': 'oil refinery 4', 'bob-distillery-5': 'distillery 5',
             'bob-air-pump-4': 'air pump 4', 'bob-void-pump': 'void pump'}
