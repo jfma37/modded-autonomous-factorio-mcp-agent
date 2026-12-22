@@ -6,7 +6,35 @@ from topup_crude import topup
 SUB, NSUB = 600, 6
 CHESTS = "s.find_entities_filtered{name='void-chest'}"
 OVER = ("bob-oxygen", "bob-chlorine", "bob-hydrogen-sulfide")  # fluids with an overflow valve and void pumps
+WATCH = ("bob-robot-brain-4", "bob-advanced-processing-unit", "cp-advanced-processing-board", "bob-integrated-electronics")  # what their starved machines miss
+MISSING = """local S=defines.entity_status local o={} for k,i in ipairs(storage.tw) do local e=storage.tm[i] local st=e.status
+if st==S.item_ingredient_shortage or st==S.fluid_ingredient_shortage or st==S.no_ingredients then local inv=e.get_inventory(defines.inventory.crafter_input) local t={}
+for _,g in pairs(e.get_recipe().ingredients) do local have=g.type=='fluid' and e.get_fluid_count(g.name) or inv.get_item_count(g.name) if have<g.amount then t[#t+1]=g.name end end
+o[#o+1]={k,table.concat(t,',')} end end rcon.print(helpers.table_to_json(o))"""
 PLANT_Y = (533, 614)  # plants start at y 456, 537, 618; a boiler belongs to the last threshold it is below
+
+
+def starved_summary(watched, samples):
+    """watched: (recipe, x, y) per watched machine; samples: per 10 s step the starved machines as [number from 1, "missing,ingredients"].
+    Per recipe: machine samples taken, how many were starved, how often each ingredient was missing and how often it was the only one, and the same per machine."""
+    out = {}
+    for rec, _, _ in watched:
+        out.setdefault(rec, {"samples": 0, "starved": 0, "missing": collections.Counter(), "only": collections.Counter(), "machines": {}})["samples"] += len(samples)
+    for sample in samples:
+        for k, names in sample or []:  # an empty Lua table arrives as {}
+            rec, x, y = watched[k - 1]
+            o, names = out[rec], [n for n in names.split(",") if n]
+            o["starved"] += 1
+            o["missing"].update(names)
+            if len(names) == 1:
+                o["only"][names[0]] += 1
+            o["machines"].setdefault("%g,%g" % (x, y), collections.Counter()).update(names or ["?"])
+    return out
+
+
+def fluid_by_recipe(crafts, amounts):
+    """crafts: per recipe crafts in the window; amounts: recipe -> [made, used] fluid per craft. Returns made and used per second per recipe."""
+    return {rec: {"made_s": round(crafts.get(rec, 0) * made / 60.0, 1), "used_s": round(crafts.get(rec, 0) * used / 60.0, 1)} for rec, (made, used) in amounts.items()}
 
 
 class Meter:
@@ -35,6 +63,15 @@ o[#o+1]={n=e.name,rec=rc and rc.name,x=e.position.x,y=e.position.y} end rcon.pri
         items = list(unset.items())
         for i in range(0, len(items), 100):
             lua(r, "".join("storage.tr[%d]='%s' " % kv for kv in items[i:i + 100]))
+        watch = [i for i, m in enumerate(self.machines) if m["rec"] in WATCH]
+        self.watched = [(self.machines[i]["rec"], self.machines[i]["x"], self.machines[i]["y"]) for i in watch]
+        lua(r, "storage.tw={}")
+        for i in range(0, len(watch), 200):
+            lua(r, "for _,i in ipairs({%s}) do storage.tw[#storage.tw+1]=i end" % ",".join(str(k + 1) for k in watch[i:i + 200]))
+        # oxygen per craft of every recipe in the design: [made, used]
+        self.oxygen = luaj(r, """local seen,o={},{} for i,e in ipairs(storage.tm) do local rc=e.get_recipe() local n=rc and rc.name or storage.tr[i] local p=n and prototypes.recipe[n]
+if p and not seen[n] then seen[n]=true local made,used=0,0 for _,g in pairs(p.products) do if g.name=='bob-oxygen' then made=made+(g.amount or (g.amount_min+g.amount_max)/2)*(g.probability or 1) end end
+for _,g in pairs(p.ingredients) do if g.name=='bob-oxygen' then used=used+g.amount end end if made>0 or used>0 then o[n]={made,used} end end end rcon.print(helpers.table_to_json(o))""") or {}
         self.status = {int(k): v for k, v in luaj(r, "local t={} for k,v in pairs(defines.entity_status) do t[tostring(v)]=k end rcon.print(helpers.table_to_json(t))").items()}
         self.drills = luaj(r, "local o={} for _,e in ipairs(storage.td) do o[#o+1]={x=e.position.x,y=e.position.y} end rcon.print(helpers.table_to_json(o))")
         self.ore_of = lambda x: next((a["name"] for a in self.setup["resources"] if a["area"][0] <= x < a["area"][2]), "?")
@@ -144,7 +181,7 @@ o[k]=f and f.amount/p.get_fluid_segment_capacity(1) or 0 end rcon.print(helpers.
         wall, hist, brains = 0.0, collections.Counter(), 0
         crude_low, spot_resets, reset_calls = 4000000000, 0, 0
         dstat, ostat, mstat = collections.Counter(), collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
-        ex, furn = [], collections.defaultdict(collections.Counter)
+        ex, furn, starved = [], collections.defaultdict(collections.Counter), []
         for _ in range(NSUB):
             if self.topup:
                 crude_low = min(crude_low, int(lua(self.r, "local lo=4e9 for _,e in pairs(game.surfaces.nauvis.find_entities_filtered{name='crude-oil'}) do lo=math.min(lo,e.amount) end rcon.print(lo)")))
@@ -156,6 +193,7 @@ o[k]=f and f.amount/p.get_fluid_segment_capacity(1) or 0 end rcon.print(helpers.
             wall += time.time() - t
             cur = self.sample()
             brains += cur["brains"]  # the chests are cleared at every sample
+            starved.append(luaj(self.r, MISSING))
             for i, m in enumerate(self.machines):
                 s = self.status.get(cur["m"][2 * i], str(cur["m"][2 * i]))
                 hist[(m["rec"], s)] += 1
@@ -186,7 +224,7 @@ o[k]=f and f.amount/p.get_fluid_segment_capacity(1) or 0 end rcon.print(helpers.
         self.fs = fb
         flows = {k: {"made_s": round((v["made"] - fa["flow"].get(k, v)["made"]) / 60.0, 1), "used_s": round((v["used"] - fa["flow"].get(k, v)["used"]) / 60.0, 1)} for k, v in fb["flow"].items()}
         over = {f: dict(flows.get(f, {}), voided_s=round((fb["over"][f]["voided"] - fa["over"][f]["voided"]) / 60.0, 1), header_fill=round(fb["over"][f]["header"], 3)) for f in OVER}
-        return {"oxygen": over["bob-oxygen"], "chlorine": over["bob-chlorine"], "h2s": over["bob-hydrogen-sulfide"], "alumina_belts": self.alumina_belts(), "fluid_levels": {k: {"max": round(v["max"], 3), "min": round(v["min"], 3), "fill": round(v["sum"] / v["cap"], 3), "segments": v["n"]} for k, v in fb["levels"].items()},
+        return {"starved": starved_summary(self.watched, starved), "oxygen_by_recipe": fluid_by_recipe(crafts, dict(self.oxygen)), "oxygen": over["bob-oxygen"], "chlorine": over["bob-chlorine"], "h2s": over["bob-hydrogen-sulfide"], "alumina_belts": self.alumina_belts(), "fluid_levels": {k: {"max": round(v["max"], 3), "min": round(v["min"], 3), "fill": round(v["sum"] / v["cap"], 3), "segments": v["n"]} for k, v in fb["levels"].items()},
                 "fluid_flows": flows, "tick": prev["tick"], "ups": round(3600 / wall) if wall else 0, "brains": brains, "power": p, "networks": prev["networks"],
                 "crafts_s": {k: round(v / 60.0, 4) for k, v in crafts.items()}, "status": st, "drill_status": dict(dstat),
                 "crude_low_before_topup": crude_low if self.topup else None, "crude_spot_resets": spot_resets, "crude_reset_calls": reset_calls,
