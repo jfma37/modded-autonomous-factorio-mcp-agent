@@ -12,6 +12,7 @@ from tesi.underground import partner
 import place as Pl
 import routecache as RC
 UG_PEN, UG_GAP = float(os.environ.get('UG_PEN', 3.0)), float(os.environ.get('UG_GAP', 1.0))      # underground belt: fixed + per tile passed under; at gap >= 1 a surface belt is never dearer than going under
+STALL_FROM, STALL_ITERS, STALL_REACH, STALL_PRES = 24, 8, 8, 3.0          # belt router: when and how it leaves a stalled negotiation (route_belts)
 PTG_PEN, PTG_GAP = float(os.environ.get('PTG_PEN', 4.0)), float(os.environ.get('PTG_GAP', 1.0))   # same for pipe-to-ground
 from model import DIRV, OPP, BELT, UG, PTG, PIPE, IPIPE, EELOADER, LOADER, VOID, UG_REACH, PTG_REACH, ent_tiles
 
@@ -325,7 +326,7 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
             x, y, d, _ = path[0]; path.insert(0, (x - VEC4[d][0], y - VEC4[d][1], d, 0))
         return path
     order = sorted(bn, key=lambda n: (n['src'][0] != 'wall', -abs(spec[n['id']][1][1])))
-    pres = 0.5; t0 = time.time(); failed = []
+    pres = 0.5; t0 = time.time(); failed = []; least, since = None, 0
     if iters < 1: raise ValueError(f'route_belts needs at least one iteration, got {iters}')
     for it in range(iters):
         if it == 0: todo = order
@@ -333,6 +334,13 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
             over = set(np.nonzero(occS > 1)[0].tolist()); overH = set(np.nonzero(occH > 1)[0].tolist()); overV = set(np.nonzero(occV > 1)[0].tolist())
             todo = [n for n in order if n['id'] in usage and (set(usage[n['id']][0]) & over or set(usage[n['id']][1]) & overH or set(usage[n['id']][2]) & overV)]
             todo += [n for n in order if n['id'] not in usage]
+            if least is None or nover < least: least, since = nover, it
+            elif it >= STALL_FROM and it - since >= STALL_ITERS:
+                # The last few nets only swap places: the price of sharing has grown so large that the history of a tile no longer counts, and the belts
+                # around them never move. Route everything near the spot again, at a low price. Layouts that converge earlier are not affected.
+                near = lambda i: any(abs(i % W - o % W) <= STALL_REACH and abs(i // W - o // W) <= STALL_REACH for o in over | overH | overV)
+                wake = {n['id'] for n in todo}; todo = [n for n in order if n['id'] in wake or n['id'] in usage and any(near(i) for k in range(3) for i in set(usage[n['id']][k]))]
+                log(f'iteration {it}: stalled at {nover} overused, routing {len(todo)} nets near them again'); pres = STALL_PRES; since = it
         failed = []
         for n in todo:
             if n['id'] in usage: add_usage(n['id'], paths[n['id']], -1); del usage[n['id']]
@@ -539,7 +547,7 @@ def positive_int(s):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=positive_int, default=60)
+    ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=positive_int, default=150)
     ap.add_argument('--out', default='final')
     a = ap.parse_args()
     RC.cache_dir()                                                     # fail now, not after routing

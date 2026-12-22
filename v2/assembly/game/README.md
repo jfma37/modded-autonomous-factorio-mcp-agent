@@ -15,4 +15,4 @@ Start the server with `testworld.py serve` from this checkout, then, with `v2/me
 
 Results go to `v2/measured/factory/`; set `FACTORY_OUT` to give each run its own folder. `FACTORY_DESIGN=candidate/final` imports and measures a rebuild in `v2/assembly/candidate/` that is not published yet (`v2/handover/` must be the one it was built from). To publish a run, point `DELIVERABLES` in `export/build_export.py` at its `run.json`.
 
-Status: tested with stand-ins (`agent/tests/test_factory_game.py`), and once in the game with a 3-minute trial run (2026-12-22, [verification record](../../../agent/docs/verification.md)). A full 120-window run with them has not been made yet.
+Status: tested with stand-ins (`agent/tests/test_factory_game.py`) and in the game: a 3-minute trial and a full 120-window run on 2026-12-22 ([regroup run 1](../../measured/regroup/run1/run.md), no script problem; [verification record](../../../agent/docs/verification.md)). To run everything with one command, use `v2/tools/run_series.py factory`.

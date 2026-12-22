@@ -43,7 +43,10 @@ The rebuilt Stage 2 blueprint, cold start, 120 windows of 60 game seconds, with 
 
 `ends.py` needs `v2/merged.json`, which is not committed: build it first (`python v2/tools/build_merged.py data/all-items.json v2/merged.json`).
 
+## First full factory run with the maintained scripts, 2026-12-22, commit 887e4ba
+
+`v2/tools/run_series.py factory` did the whole sequence in one call: copy the save, serve it, `world.py`, `import_bp.py`, `fidelity.py`, `ends.py`, `smoke.py`, the 120-window `run.py`, keep the world under its own name, stop. 52,395 entities built, no unexpected difference, no window lost, all gates passed ([regroup run 1](../../v2/measured/regroup/run1/run.md)). `python -m pytest tests` on the PC: 161 passed, 2 skipped (`test_native.py`, 26 tests, needs a compiler and is skipped as one file there).
+
 ## Not tried yet
 
-- The factory scripts over a full 120-window run.
 - A milestone with `--push`.
