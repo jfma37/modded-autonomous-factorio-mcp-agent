@@ -242,8 +242,11 @@ def plan_mixed(ins, outs, scale, min_spare, lanes=None, max_out=12):
             if balancer_passes(d, [kin[i] for i in expand(gi)], [kout[i][0] for i in expand(go)], 1 + min_spare): passed.add((gi, go, d['label']))
             else: banned[(gi, go)].add((d['label'], sum(gi), sum(go)))
         if all((gi, go, d['label']) in passed for gi, go, d in plan[2]): break
+    # groups in the order of their consumers, which stand in the caller's order in the factory: fewer belts cross on the way to them
+    middle = lambda k: sum(j for j, v in enumerate(ko) if v == k) / ko.count(k)
+    plan = sorted(plan[2], key=lambda g: sum(middle(kout[i]) for i in expand(g[1])) / sum(g[1]))
     left_i, left_o = {k: [i for i, v in enumerate(ki) if v == k] for k in kin}, {k: [j for j, v in enumerate(ko) if v == k] for k in kout}
-    return [([left_i[kin[i]].pop(0) for i in expand(gi)], [left_o[kout[i]].pop(0) for i in expand(go)], d) for gi, go, d in plan[2]]
+    return [([left_i[kin[i]].pop(0) for i in expand(gi)], [left_o[kout[i]].pop(0) for i in expand(go)], d) for gi, go, d in plan]
 
 
 def balancer_passes(d, ins, outs, factor):
