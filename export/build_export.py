@@ -16,10 +16,10 @@ from tesi.provenance import blueprint_digest
 # which files make up a deliverable and which run measured it; the figures themselves are never typed in here
 DELIVERABLES = {
     'factory': dict(base='v2/assembly/final', run='v2/measured/balancers/run2/run.json', label='balancers run 2 (current layout)', extra=[]),
-    'whole_network': dict(base='v2/stage2/final_s2', run='v2/measured/stage2/ferric/run.json', label='stage 2 ferric run (current layout, cold start)', extra=['_setup.json']),
+    'whole_network': dict(base='v2/stage2/final_s2', run='v2/measured/stage2/rebuild/run.json', label='stage 2 rebuild run (current layout, cold start)', extra=['_setup.json']),
 }
 SUFFIXES = ['.txt', '_kpi.md', '_kpi.json', '.png']
-REFERENCE_RUNS = dict(overflow='v2/measured/stage2/overflow/run.json', first_layout='v2/measured/stage2/run7/run.json')  # older builds, for comparison only
+REFERENCE_RUNS = dict(ferric='v2/measured/stage2/ferric/run.json', overflow='v2/measured/stage2/overflow/run.json', first_layout='v2/measured/stage2/run7/run.json')  # older builds, for comparison only
 MACHINES = {'bob-electronics-machine-3': 'electronics machine 3', 'bob-assembling-machine-6': 'assembling machine 6', 'bob-electric-chemical-mixing-furnace-2': 'mixing furnace 2',
             'bob-chemical-plant-4': 'chemical plant 4', 'bob-electrolyser-5': 'electrolyser 5', 'bob-oil-refinery-4': 'oil refinery 4', 'bob-distillery-5': 'distillery 5',
             'bob-air-pump-4': 'air pump 4', 'bob-void-pump': 'void pump'}
@@ -116,11 +116,11 @@ def render():
             ('Belt tiles (belts and undergrounds)', f"{f['belt_tiles']:,}", f"{g['belt_tiles']:,}"), ('Splitters', f"{f['splitters']:,}", f"{g['splitters']:,}"), ('Pipe pieces (pipes and pipes-to-ground)', f"{f['pipe_pieces']:,}", f"{g['pipe_pieces']:,}"),
             ('Inserters', f"{f['inserters']:,}", f"{g['inserters']:,}"), ('Poles and substations', f"{f['poles']:,}", f"{g['poles']:,}"), ('Mining drills / pumpjacks / offshore pumps', '-', f"{g['drills']} / {g['pumpjacks']} / {g['offshore_pumps']}")]
     L += [f'| {a_} | {b_} | {c_} |' for a_, b_, c_ in rows]
-    over, first = (measured(load(REFERENCE_RUNS[k])) for k in ('overflow', 'first_layout'))
+    ferric, over, first = (measured(load(REFERENCE_RUNS[k])) for k in ('ferric', 'overflow', 'first_layout'))
     early, middle, late = climb(runs['whole_network'])
     L += ['', 'Notes:', '', f"- Factory entities and counts include the boundary sources and the 810 MW steam plant that feed it in the factory-only test; the footprint is the factory box without that plant ({f['width']} x {f['height']}).",
           f'- Whole-network throughput is the 2 h run of the current build from a cold start. The mean includes the climb to full rate: {early:.2f} /s in game minutes 1 to 10, {middle:.2f} /s in minutes 11 to 40, {late:.2f} /s from minute 61.',
-          f"- For comparison, on other builds: the overflow-only run had a {over['mean_per_s']} /s mean (lowest 10-block {over['lowest_10_block']}); the best whole run is still run 7 on the first layout, {first['mean_per_s']} /s (lowest 10-block {first['lowest_10_block']}, {first['power_mw_mean']:,.0f} MW).",
+          f"- For comparison, on other builds: the same design with 10 instead of 11 coal belts (ferric run) had a {ferric['mean_per_s']} /s mean (lowest 10-block {ferric['lowest_10_block']}); the overflow-only run had a {over['mean_per_s']} /s mean (lowest 10-block {over['lowest_10_block']}); the best whole run is still run 7 on the first layout, {first['mean_per_s']} /s (lowest 10-block {first['lowest_10_block']}, {first['power_mw_mean']:,.0f} MW).",
           '- Crude oil was topped up by script in every stage 2 run (see the main README, section 4.7).', '', 'Machines by type:', '', '| Machine | Factory | Whole network |', '|---|---|---|']
     for m in sorted(set(f['machines']) | set(g['machines'])): L.append(f"| {m} | {f['machines'].get(m, 0):,} | {g['machines'].get(m, 0):,} |")
     readme = read('README.md')

@@ -108,9 +108,13 @@ Procedure as for the balancer stage 2 run, starting **cold** (fresh import, noth
 
 Known sampler leftovers: the alumina belt probe and the petroleum gas feed probe use coordinates of older layouts, so treat their numbers as noise.
 
-## Ferric chloride +3 machines (ramp fix, not yet game-tested)
+## Ferric chloride +3 machines (ramp fix; run 2026-12-18: 0.9900 /s)
 
 Stage 2 start-up climb (0.8 /s in minutes 11-40) coincides with ferric chloride pipe fill 0.40 -> 0.93 and circuit-board fluid shortage (22%) while the block had only 1% spare (10 machines built, 9.9 needed). `gen_stage2.py` now accepts `EXTRA_MACHINES=recipe:n,...`; the committed blocks were generated with `EXTRA_MACHINES=bob-ferric-chloride-solution:3` (since 2026-12-21 these 3 are in `v2/data/design.json`, `extra_machines`, so a plain `gen_stage2.py` gives them; before, a rebuild without the variable silently lost them) (13 machines, 9 x 39). Rebuild: `final_s2.txt` md5 `f54d9cfaf1433dd8b671649079d92a56`, 134,589 entities, 0 validate/connect/pairing/power/extraction errors (one sour-gas pipe failed on the first pass, fixed by the restart-first router; build 54 min). Run it like the overflow run (cold start, same setup) and compare the climb in minutes 11-40 with `v2/measured/stage2/overflow`.
+
+## Rebuild from the current plan (2026-12-22)
+
+`assemble2.py` on the current plan gives 11 coal belts instead of 10 (582.3 coal /s needed, 580 from 10 belts). Two builds, one of them with the re-dumped game data, gave the same file: SHA-256 `cd4ebf126c39edf7f891d0cd6517a713797e3f983dd9fccf7592aee80f0be2b3`, 134,956 entities, 0 errors. With the `lp.json` from before commit de6a00a the same code still gives the old file byte for byte, so the plan is the only cause of the difference. Game run, cold start: 0.9957 /s mean, 1,738 MW ([results](../measured/stage2/rebuild/run.md)); this is the exported build.
 
 ## Which blueprint a run measured
 

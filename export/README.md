@@ -13,14 +13,14 @@ Also here:
 - [MANIFEST.json](MANIFEST.json): md5 and size of every deliverable, plus the counts.
 - [build_export.py](build_export.py): regenerates the three files above and the build size figures in the main README from the blueprints and measurement files. It stops if a KPI file or a measured run belongs to another blueprint (SHA-256 of the string). `--check` only reports stale files; `--zip tesi-export.zip` also writes one archive that works on its own: this folder, the deliverables, the measured runs and the files linked from here, at their repository paths. Run it from a repository checkout.
 
-## Validation result (run 2026-12-21)
+## Validation result (run 2026-12-22)
 
 `agent/tools/run_check.py` runs the complete offline suite (`agent/tesi/suite.py`): layout (unknown prototypes, duplicate numbers, collisions, inserter ends, loaders), connectivity (belts, pipes, inserters, underground pairing, fluid mixing; rules in [agent/docs/connect-validator.md](../agent/docs/connect-validator.md)), pole wires and power coverage. It exits 1 if any check finds an error. The MCP tool `validate_blueprint` calls the same suite.
 
 | Blueprint | Entities | Errors | Warnings |
 |---|---|---|---|
 | Factory `final.txt` | 52,319 | **0** | 405 |
-| Whole network `final_s2.txt` | 134,589 | **0** | 521 |
+| Whole network `final_s2.txt` | 134,956 | **0** | 522 |
 
 The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 4 lane load notes per blueprint (each lane on its own, splitters divide the flow). Two of them are belts at 85% of a lane; the other two are a real limit, basic electronic component columns that make more than their part of the distributor passes on (see [v2/assembly/README.md](../v2/assembly/README.md)).
 
@@ -48,10 +48,10 @@ python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-item
 These are the runs of the exported files:
 
 - **Factory 0.9961 /s, 523 MW:** balancer layout, run 2. The mean, 10-window block and power gates passed; the every-recipe-at-need check missed by up to 1.1% on 12 recipes.
-- **Whole network 0.9900 /s, 1,736 MW:** balancer layout, ferric run, cold start, fed from the ground. The gate failed (mean, 10-window block and recipe checks).
+- **Whole network 0.9957 /s, 1,738 MW:** balancer layout, rebuild run of 2026-12-22, cold start, fed from the ground. The mean and power gates passed, the 10-window block and recipe checks failed.
 - **Crude oil was topped up by script** in all stage 2 runs (main README, section 4.7).
 
-Historical peaks on older builds, which are **not** the exported files: factory 1.000 /s (first layout, run 5) and whole network 1.0047 /s with the crude top-up (first layout, stage 2 run 7).
+Runs of older builds, which are **not** the exported files: factory 1.000 /s (first layout, run 5), whole network 1.0047 /s with the crude top-up (first layout, stage 2 run 7), and whole network 0.9900 /s (the export before 2026-12-22, 10 coal belts, ferric run).
 
 The design is sized for 1.05 /s and delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), see section 5, step 15 of the main README.
 

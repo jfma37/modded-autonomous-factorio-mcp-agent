@@ -54,28 +54,28 @@
  "whole_network": {
   "files": {
    "v2/stage2/final_s2.txt": {
-    "md5": "f54d9cfaf1433dd8b671649079d92a56",
-    "bytes": 1096149
+    "md5": "3413893e2e5a1269357aa1fb7799a5b3",
+    "bytes": 1099193
    },
    "v2/stage2/final_s2_kpi.md": {
-    "md5": "273f09afa1996277429872ef376987de",
-    "bytes": 3818
+    "md5": "1df911b573cb0b9ab1cc314903b2b61e",
+    "bytes": 3820
    },
    "v2/stage2/final_s2_kpi.json": {
-    "md5": "2b7cfe2135abba4913aca7432b904c5d",
-    "bytes": 2082
+    "md5": "80207446cdbc5db940fd047191a34d52",
+    "bytes": 2084
    },
    "v2/stage2/final_s2.png": {
-    "md5": "df9212651c3f866d0d1d667bbd425340",
-    "bytes": 402244
+    "md5": "a4a054e0a3262fdec90b6bb8944792b4",
+    "bytes": 404158
    },
    "v2/stage2/final_s2_setup.json": {
-    "md5": "b1a1d21af8b1a353db20b32d817190d0",
-    "bytes": 226578
+    "md5": "ca9f03d68332a6af487a17be91d85869",
+    "bytes": 224692
    }
   },
   "stats": {
-   "entities": 134589,
+   "entities": 134956,
    "machines": {
     "electronics machine 3": 964,
     "assembling machine 6": 165,
@@ -88,28 +88,106 @@
     "void pump": 78
    },
    "machines_total": 3311,
-   "belt_tiles": 91114,
-   "splitters": 587,
-   "pipe_pieces": 29120,
+   "belt_tiles": 91387,
+   "splitters": 599,
+   "pipe_pieces": 29185,
    "inserters": 8200,
-   "poles": 1416,
-   "drills": 100,
+   "poles": 1425,
+   "drills": 102,
    "pumpjacks": 5,
    "offshore_pumps": 21,
-   "width": 564,
-   "height": 803,
-   "tiles": 452892
+   "width": 572,
+   "height": 811,
+   "tiles": 463892
   },
   "measured": {
-   "run": "stage 2 ferric run (current layout, cold start)",
-   "mean_per_s": 0.99,
+   "run": "stage 2 rebuild run (current layout, cold start)",
+   "mean_per_s": 0.9957,
    "lowest_10_block": 0.93,
-   "power_mw_mean": 1736.1,
+   "power_mw_mean": 1738.3,
    "idle": "n/a",
-   "source": "v2/measured/stage2/ferric/run.json",
-   "blueprint_sha256": "a7908f0deb86c00a117aae056aea548e6fe19363dcc7bda2e643b5625908a7c1",
-   "git_commit": "dbb133b",
-   "mod_manifest": "not recorded for this run (mod list: README.md section 4.2)"
+   "source": "v2/measured/stage2/rebuild/run.json",
+   "blueprint_sha256": "cd4ebf126c39edf7f891d0cd6517a713797e3f983dd9fccf7592aee80f0be2b3",
+   "git_commit": "2399058",
+   "mod_manifest": {
+    "base": "2.1.25",
+    "belt-visualizer": "2.1.4",
+    "enable-all-feature-flags": "1.1.0",
+    "fdsl": "0.5.5",
+    "ferl": "0.1.0",
+    "QueueToFrontLimited": "2.1.0",
+    "squeak-through-2": "0.2.1",
+    "what-is-it-really-used-for": "1.9.0",
+    "WideChestsAllTypes": "2.1.0",
+    "WideChestsUnlimited": "2.1.0",
+    "Belt_Glow": "2.3.0",
+    "bobinserters": "3.0.0",
+    "boblibrary": "3.0.2",
+    "bplib": "2.1.4",
+    "clock": "3.0.0",
+    "creative-mod": "2.2.1",
+    "DiscoScience": "2.1.0",
+    "EvenMoreLight": "0.2.1",
+    "ExtraZoom": "3.1.0",
+    "factoryplanner": "2.1.22",
+    "FactorySearch": "1.15.0",
+    "far-reach": "2.1.0",
+    "Fill4Me": "1.0.2",
+    "FilterHelper": "0.2.30",
+    "Flare Stack": "4.3.1",
+    "flib": "0.17.2",
+    "fluid-void-extra": "1.7.0",
+    "FluidMustFlow": "1.5.1",
+    "FNEI": "0.4.7",
+    "ghost-counter": "2.1.1",
+    "helmod": "2.4.3",
+    "informatron": "0.5.0",
+    "InserterFuelLeech": "1.0.6",
+    "kry_stdlib": "2.2.28",
+    "light-overhaul": "0.3.0",
+    "lightorio": "2.1.0",
+    "LinkedBelts": "2.1.1",
+    "load-spreader": "2.0.0",
+    "Pro-Flashlight": "1.5.9",
+    "qol_research": "3.4.4",
+    "quality_glassware": "0.1.1",
+    "Shortcuts-ick": "2.1.0",
+    "show-max-underground-distance": "0.1.1",
+    "simple-area-screenshots": "1.1.0",
+    "Teleporters": "2.1.0",
+    "tesi-bridge": "0.1.0",
+    "valves-lib": "2.0.0",
+    "VoidChestInstant": "2.8.0",
+    "bobores": "3.0.1",
+    "BottleneckLite": "1.4.1",
+    "ChangeInserterDropLane": "1.3.0",
+    "EditorExtensions": "2.7.1",
+    "loaders-modernized": "2.1.4",
+    "RateCalculator": "3.4.2",
+    "StatsGui": "1.7.0",
+    "TaskList": "0.6.0",
+    "Unichest": "1.0.10",
+    "valves": "3.0.0",
+    "WideChests": "6.4.1",
+    "belt-balancer-3": "1.0.3",
+    "blueprint-sandboxes": "3.3.0",
+    "bobplates": "3.0.3",
+    "elevated-pipes": "1.5.0",
+    "bobassembly": "3.0.3",
+    "bobelectronics": "3.0.1",
+    "bobgreenhouse": "3.0.2",
+    "boblogistics": "3.0.3",
+    "bobmining": "3.0.2",
+    "bobpower": "3.0.2",
+    "bobrevamp": "3.0.1",
+    "bobtech": "3.0.1",
+    "bobmodules": "3.0.1",
+    "GUI_Unifyer": "2.0.2",
+    "kry-inserters": "5.2.7",
+    "loaders-modernized-integrations": "2.1.4",
+    "underground-pipe-pack": "2.0.7",
+    "CircuitProcessing": "2.1.0"
+   }
   }
  }
 }

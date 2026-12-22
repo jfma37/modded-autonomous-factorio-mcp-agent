@@ -37,6 +37,10 @@ Found and fixed after it (commit eac8bd4):
 | `v2/assembly/game/`: `world.py --wipe-surface --replace-water`, `import_bp.py`, `fidelity.py`, `ends.py`, `smoke.py` | first run in the game, all passed: 52,319 entities built, no unexpected difference, 545 belt nets, all six smoke gates yes |
 | `v2/assembly/game/run.py 3` | 1.0 /s, 515 MW, correctly **not accepted** (3 of 120 windows) |
 
+## Full benchmark, 2026-12-22, commit 2399058
+
+The rebuilt Stage 2 blueprint, cold start, 120 windows of 60 game seconds, with the scripts above: 134,956 entities built, fidelity passed, all six smoke gates yes, no window lost, 0.9957 /s mean and 1,738 MW. The mean and power gates passed, the 10-window block gate (0.930, needs 0.98) and the every-recipe gate failed. [Results](../../v2/measured/stage2/rebuild/run.md).
+
 `ends.py` needs `v2/merged.json`, which is not committed: build it first (`python v2/tools/build_merged.py data/all-items.json v2/merged.json`).
 
 ## Not tried yet

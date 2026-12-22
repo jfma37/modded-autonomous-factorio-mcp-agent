@@ -7,9 +7,9 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | Headline KPI | Value | Source |
 |---|---|---|
 | Boundary-fed factory | **0.9961 /s** mean, lowest 10-window block 0.9867, 523 MW, idle 6.1%. Gate failed: the every-recipe-at-need check missed by up to 1.1% on 12 recipes | [balancers/run2](v2/measured/balancers/run2/run.md) |
-| Whole network from ore, water and crude oil (**crude oil topped up by script**) | **0.9900 /s** mean over 2 game hours from a cold start (0.998 to 1.010 /s from about minute 60), lowest 10-window block 0.930. Gate failed: mean, block and recipe checks | [stage2/ferric](v2/measured/stage2/ferric/run.md) |
-| Whole network, power | 1,736 MW mean, 1,747 MW peak (about 1,750 MW per robot brain /s) | [stage2/ferric](v2/measured/stage2/ferric/run.md) |
-| Build size (offline KPI) | <!-- size:build -->Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 564 x 803 = 452,892 tiles, 134,589 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
+| Whole network from ore, water and crude oil (**crude oil topped up by script**) | **0.9957 /s** mean over 2 game hours from a cold start (1.007 to 1.020 /s from about minute 50), lowest 10-window block 0.930. The mean and power gates passed; the block and recipe checks failed | [stage2/rebuild](v2/measured/stage2/rebuild/run.md) |
+| Whole network, power | 1,738 MW mean, 1,748 MW peak (about 1,746 MW per robot brain /s) | [stage2/rebuild](v2/measured/stage2/rebuild/run.md) |
+| Build size (offline KPI) | <!-- size:build -->Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 572 x 811 = 463,892 tiles, 134,956 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
 
 **Historical peaks, measured on older builds.** These are not the exported files.
 
@@ -20,7 +20,7 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
 **Status and limits.**
-- The exported builds deliver about 1.0 /s (factory 0.9961 /s, whole network 0.9900 /s), and neither passes every gate. The runs above 1.0 /s are on older layouts.
+- The exported builds deliver about 1.0 /s (factory 0.9961 /s, whole network 0.9957 /s), and neither passes every gate. The runs above 1.0 /s are on older layouts.
 - Each configuration has one game run, so differences of about 1% are within run-to-run variation (section 5, step 15).
 - Crude oil in every stage 2 run was **topped up by script** (the five infinite spots are reset to 100% yield every 10 game seconds). That is a deliberate shortcut, see [section 4.7](#47-assumptions-and-deliberate-shortcuts).
 - The factory is sized for 1.05 /s but delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), which points to distribution and hand-over rather than machine count (section 5, step 15).
@@ -463,7 +463,7 @@ Extraction sized to the material balance (stage 2):
 |---|---|---|---|
 | Copper ore | 862.8 | 15 belts, 30 drills | 870 |
 | Tin ore | 567.4 | 10 belts, 20 drills | 580 |
-| Coal (processing and 3 plants) | 548.1 | 10 belts, 20 drills | 580 |
+| Coal (processing and 3 plants) | 548.1, 582.3 with the plants' 8% margin | 11 belts, 22 drills | 638 |
 | Iron ore | 148.2 | 3 belts, 6 drills | 174 |
 | Stone | 127.9 | 3 belts, 6 drills | 174 |
 | Quartz | 120.5 | 3 belts, 6 drills | 174 |
@@ -615,7 +615,7 @@ Every tool in the pipeline, in the order a design passes through it. Paths are r
 |---|---|
 | `agent/mod/tesi-bridge`, `agent/mcp_server/` | Factorio mod and MCP server that let the agent import blueprints, place sources and read statistics without a player. |
 | `agent/tools/testworld.py`, `agent/tesi/milestone.py`, `saves.py` | Server control, named saves, and milestone recording (a block is recorded only when validated and at target). |
-| Game run scripts (`v2/measured/*/setup.py`, `fidelity.py`, `smoke.py`, `run.py`, `sampler.py`; stage 2: `v2/stage2/game/`) | Setup, fidelity check (every built entity against the blueprint), 10-minute smoke test, then the 2-hour run in 120 windows of 60 game seconds with gates (mean, 10-window block, per-recipe need, power). Stage 2 adds a cold-start bootstrap (coal into the boilers) and the crude top-up (section 4.7). |
+| Game run scripts (factory: `v2/assembly/game/`, stage 2: `v2/stage2/game/`; the ones in `v2/measured/` are records) | Setup, fidelity check (every built entity against the blueprint), 10-minute smoke test, then the 2-hour run in 120 windows of 60 game seconds with gates (mean, 10-window block, per-recipe need, power). Stage 2 adds a cold-start bootstrap (coal into the boilers) and the crude top-up (section 4.7). |
 
 **F. First-world audit tools (archived in `agent/phase1/`, not maintained)**
 
@@ -678,13 +678,13 @@ These are stated so the results are not read as more than they are:
 12. **Stage 2: supply from ore, water and oil.** Numbers below are the current balancer build (step 14); the first build had 78 drills, 28 pumps and 553 x 900 tiles. [v2/stage2/](v2/stage2/README.md)
     - **Factory:** the tested factory is kept unchanged.
     - **Supply:** its 98 boundary sources are replaced by:
-      - 10 infinite ore fields with 100 `bob-mining-drill-4` (8 super speed modules each);
+      - 10 infinite ore fields with 102 `bob-mining-drill-4` (8 super speed modules each);
       - 5 `bob-pumpjack-3`;
       - 21 offshore pumps;
       - 1,993 max-tier processing machines chosen by linear program.
     - **Power:** 3 coal-fired steam plants.
     - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
-    - **Result:** <!-- size:network -->564 x 803 tiles, 134,589 entities<!-- /size -->, 0 errors in every check. Game results: steps 13 and 14.
+    - **Result:** <!-- size:network -->572 x 811 tiles, 134,956 entities<!-- /size -->, 0 errors in every check. Game results: steps 13 and 14.
 13. **Stage 2 in the game (2026-12-14 to 2026-12-17).** Seven whole-chain runs of 2 game hours each. [Run 7 results](v2/measured/stage2/run7/run.md)
 
     | Run | Output | Limited by | Fix that followed |
@@ -710,10 +710,11 @@ These are stated so the results are not read as more than they are:
     - **Undergrounds.** [Audit and findings](v2/plan/undergrounds-and-compaction.md): factory 1,188 underground pairs, stage 2 2,070; the average jump is 17 tiles over 2 to 5 belts, and only 40 pairs cross nothing. A block-order optimiser predicted 34% fewer crossings but the real routing gave 4.5% more undergrounds, so it was dropped. A trim pass (`v2/assembly/trim_ug.py`) shortens every jump to the crossed span: 4,339 tiles (factory) and 7,997 tiles (stage 2) go back to the surface, 0 new errors; not applied to the committed blueprints yet. The number of ends only falls with fewer crossings by design.
     - **Ramp fix 2: ferric chloride +3 machines (stage 2, 13 instead of 10).** The block had 1% spare and its pipe filled slowly (0.40 to 0.93 over an hour) while circuit boards lost 22% to fluid shortage early. Game result (cold start, 2 h, [results](v2/measured/stage2/ferric/run.md)): **mean 0.9900 /s**, lowest 10-block 0.930 (overflow run 0.810), 1,736 MW; minutes 11 to 40 are 0.08 to 0.14 /s higher than before; steady state from about minute 60 is 0.998 to 1.010 /s. Ferric chloride 13.64 /s against 13.2 needed. The gate still fails on the ramp; the remaining tail is the oil and sulfur chain (bob-sulfur-3 0.978, CO2 oil processing 0.979 of need), a hypothesis not yet tested.
     - **Cap diagnostic and hand-over experiment (factory).** A read-only per-machine trace on the tested build's end state (0.9872 /s) put the shortage at the last machine of each cp-advanced-circuit-board column (electronic components, basic electronic components, circuit board) and at the advanced processing unit block. In the generator, balancer groups of equal-rate consumers had only 0.2% supply margin (a balancer cannot move items to a neighbouring group). Option `SPREAD=1` in `v2/handover/distlib.py` pairs one large and one small consumer per balancer (circuit board margin 0.2% to 5%). Game result: **0.9868 /s**, the targeted starvation disappeared (circuit board never missing, pack3 lanes full, cp-advanced-circuit-board, advanced circuit and processing unit at 1.0027 of need) but the limit moved to the advanced processing unit block (electronic circuit 7.8% short) and 22 distributor outputs ran hungry. **Not adopted**; the committed factory is the 0.9961 /s build. [Results](v2/measured/spread/run.md), [diagnostic](v2/measured/diag-cap/).
-    - **Limits of the evidence (for the thesis).** Every configuration has one game run, no repeats; the same factory build gave 0.9961 /s in its run and 0.9872 /s in the diagnostic, so run-to-run variation is about 1%: claim about 1.0 /s (0.99 to 1.0), not exactly 1.0. The factory build passes the 0.995 mean gate (0.9961) but not "every recipe at or above need". Stage 2 passes the mean gate only in run 7 (1.0047 /s); later runs (overflow 0.9636, ferric 0.990) shortened the ramp but did not pass it. The crude oil top-up (300,000 every 10 s) is a deliberate simplification. The 0.5% counting tolerance comes from the slice tests (inserter and sampling granularity).
+    - **Rebuild from the current plan (2026-12-22).** The committed stage 2 file was built before the drill rate and the design scale moved into one place, so a fresh build no longer matched it: the planner now asks for 582.3 coal /s, and 10 belts bring 580. The rebuild has 11 coal belts and 22 coal drills. That is the only planning difference; everything east and south of the coal field moves by one block width. Size 572 x 811 tiles (was 564 x 803, +2.4%), 134,956 entities (+367), +273 belt tiles, +12 splitters, +65 pipe pieces, +6 pumps, estimated power +3 MW, 0 errors. Game result (cold start, 2 h, [results](v2/measured/stage2/rebuild/run.md)): **mean 0.9957 /s** against 0.9900 before, lowest 10-block 0.930 as before, blocks from minute 50 on at 1.007 to 1.020, 1,738 MW. The difference is within the variation between runs, and both builds used about 526 coal /s, so the 11th belt is margin and not the reason for the better mean.
+    - **Limits of the evidence (for the thesis).** Every configuration has one game run, no repeats; the same factory build gave 0.9961 /s in its run and 0.9872 /s in the diagnostic, so run-to-run variation is about 1%: claim about 1.0 /s (0.99 to 1.0), not exactly 1.0. The factory build passes the 0.995 mean gate (0.9961) but not "every recipe at or above need". Stage 2 passes the mean gate in run 7 (1.0047 /s, first layout) and with the current build (0.9957 /s); the runs between them (overflow 0.9636, ferric 0.990) shortened the ramp but did not pass it. The crude oil top-up (300,000 every 10 s) is a deliberate simplification. The 0.5% counting tolerance comes from the slice tests (inserter and sampling granularity).
 16. **Remaining work.**
     - Shorten the stage 2 tail (minutes 20 to 60): heavy oil and sulfur chain overflow (optional).
-    - Cap of the factory plateau (0.987 to 0.996 /s): end of the cp-advanced-circuit-board columns and the advanced processing unit block; electronic components and basic electronic components distributors (optional).
+    - Cap of the factory plateau (0.987 to 0.996 /s): end of the cp-advanced-circuit-board columns and the advanced processing unit block; electronic components and basic electronic components distributors (optional). The per-lane check now names the spot: two basic electronic component groups make 119 /s per lane where their part of the distributor passes about 100.
     - One or two repeats of the final factory run to get a mean and a spread (optional).
     - Layout: bus-style channels or distributors in placed order to cut crossings; apply the trim pass to the final export.
     - Optional: a Power BI report on the exported data.

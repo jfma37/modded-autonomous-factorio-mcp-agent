@@ -34,9 +34,11 @@ def test_a_blueprint_that_was_not_measured_is_refused(tmp_path, monkeypatch):
 
 def test_a_changed_readme_figure_is_reported(monkeypatch):
     real = be.read
-    monkeypatch.setattr(be, "read", lambda rel: real(rel).replace("134,589 entities", "134,019 entities") if rel == "README.md" else real(rel))
+    figure = "%s entities" % format(json.loads(real("v2/stage2/final_s2_kpi.json"))["entities"], ",")
+    assert figure in real("README.md")
+    monkeypatch.setattr(be, "read", lambda rel: real(rel).replace(figure, "134,019 entities") if rel == "README.md" else real(rel))
     outputs, _ = be.render()
-    assert "134,589 entities" in outputs["README.md"]
+    assert figure in outputs["README.md"]
 
 
 def test_an_incomplete_run_is_refused(tmp_path, monkeypatch):
