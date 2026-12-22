@@ -5973,13 +5973,13 @@
     7
    ],
    "output_columns": [
-    0,
     4,
     1,
+    0,
     5,
-    2,
     6,
     3,
+    2,
     7
    ],
    "width": 8,
@@ -6005,8 +6005,8 @@
       0
      ],
      "outputs": [
-      0,
-      2
+      2,
+      1
      ],
      "design": "1-2 [2x1] (UT)"
     },
@@ -6015,8 +6015,8 @@
       1
      ],
      "outputs": [
-      4,
-      6
+      6,
+      5
      ],
      "design": "1-2 [2x1] (UT)"
     },
@@ -6025,7 +6025,7 @@
       2
      ],
      "outputs": [
-      1,
+      0,
       3
      ],
      "design": "1-2 [2x1] (UT)"
@@ -6035,7 +6035,7 @@
       3
      ],
      "outputs": [
-      5,
+      4,
       7
      ],
      "design": "1-2 [2x1] (UT)"
@@ -6058,8 +6058,9 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
-   "group_margin": 0.0023,
-   "order": "sorted",
+   "group_margin": 0.05,
+   "order": "mixed groups",
+   "min_spare": 0.045,
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7032,65 +7033,74 @@
    "input_columns": [
     0,
     1,
+    4,
+    5,
+    6,
+    7,
     2,
     3,
-    4,
-    5,
-    7,
+    8,
     9,
     10,
-    11,
-    12,
-    13
-   ],
-   "output_columns": [
-    6,
-    9,
-    10,
-    12,
-    13,
-    14,
-    1,
-    2,
-    4,
-    0,
-    5,
     11
    ],
-   "width": 15,
-   "height": 12,
-   "splitters": 19,
-   "belts": 109,
-   "undergrounds": 14,
+   "output_columns": [
+    2,
+    3,
+    9,
+    5,
+    7,
+    11,
+    4,
+    6,
+    8,
+    0,
+    1,
+    10
+   ],
+   "width": 12,
+   "height": 10,
+   "splitters": 14,
+   "belts": 80,
+   "undergrounds": 8,
    "supply": 638.4,
    "demand": 633.37,
    "maxflow": null,
    "feasible": true,
    "errors": [],
-   "warnings": [
-    "belt bob-ultimate-transport-belt#1 dead end at (3, 10) without pickup",
-    "belt bob-ultimate-transport-belt#62 dead end at (7, 3) without pickup"
-   ],
+   "warnings": [],
    "balancers": [
     "4-4 [4x8] (UT)",
     "2-2 [2x1] (UT)",
-    "1-2 [2x1] (UT)",
-    "6-6 [7x10] ([item=fast-transport-belt]+)"
+    "2-2 [2x1] (UT)",
+    "4-4 [4x8] (UT)"
    ],
    "groups": [
     {
      "inputs": [
       0,
       1,
+      6,
+      7
+     ],
+     "outputs": [
+      9,
+      10,
+      0,
+      1
+     ],
+     "design": "4-4 [4x8] (UT)"
+    },
+    {
+     "inputs": [
       2,
       3
      ],
      "outputs": [
-      9,
       6,
-      7
+      3
      ],
-     "design": "4-4 [4x8] (UT)"
+     "design": "2-2 [2x1] (UT)"
     },
     {
      "inputs": [
@@ -7098,37 +7108,25 @@
       5
      ],
      "outputs": [
-      8,
-      10
+      7,
+      4
      ],
      "design": "2-2 [2x1] (UT)"
     },
     {
      "inputs": [
-      6
-     ],
-     "outputs": [
-      0
-     ],
-     "design": "1-2 [2x1] (UT)"
-    },
-    {
-     "inputs": [
-      7,
       8,
       9,
       10,
       11
      ],
      "outputs": [
-      1,
+      8,
       2,
       11,
-      3,
-      4,
       5
      ],
-     "design": "6-6 [7x10] ([item=fast-transport-belt]+)"
+     "design": "4-4 [4x8] (UT)"
     }
    ],
    "sim": {
@@ -7152,8 +7150,9 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
-   "group_margin": 0.0068,
-   "order": "sorted",
+   "group_margin": 0.0571,
+   "order": "mixed groups",
+   "min_spare": 0.045,
    "file": "modules/dist_silicon_wafer.txt"
   },
   "bob-solder": {
@@ -7250,9 +7249,9 @@
     3
    ],
    "output_columns": [
+    2,
     0,
     1,
-    2,
     3
    ],
    "width": 4,
@@ -7276,8 +7275,8 @@
       0
      ],
      "outputs": [
-      0,
-      1
+      1,
+      2
      ],
      "design": "1-2 [2x1] (UT)"
     },
@@ -7286,7 +7285,7 @@
       1
      ],
      "outputs": [
-      2,
+      0,
       3
      ],
      "design": "1-2 [2x1] (UT)"
@@ -7305,8 +7304,9 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
-   "group_margin": 0.0023,
-   "order": "sorted",
+   "group_margin": 0.05,
+   "order": "mixed groups",
+   "min_spare": 0.045,
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [

@@ -4,6 +4,6 @@
   "ore_belt_rate": 58.0,
   "drills_per_ore_belt": 2,
   "extra_machines": {"bob-ferric-chloride-solution": 3},
-  "mixed_groups": {"bob-basic-electronic-components": 0.045},
+  "mixed_groups": {"bob-basic-electronic-components": 0.045, "bob-circuit-board": 0.045, "bob-superior-circuit-board": 0.045, "bob-silicon-wafer": 0.045},
   "item_overflow": {"bob-sodium-hydroxide": 70.0}
 }
