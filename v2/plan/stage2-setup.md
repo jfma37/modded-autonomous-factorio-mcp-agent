@@ -114,7 +114,11 @@ Stage 2 start-up climb (0.8 /s in minutes 11-40) coincides with ferric chloride 
 
 ## Rebuild from the current plan (2026-12-22)
 
-`assemble2.py` on the current plan gives 11 coal belts instead of 10 (582.3 coal /s needed, 580 from 10 belts). Two builds, one of them with the re-dumped game data, gave the same file: SHA-256 `cd4ebf126c39edf7f891d0cd6517a713797e3f983dd9fccf7592aee80f0be2b3`, 134,956 entities, 0 errors. With the `lp.json` from before commit de6a00a the same code still gives the old file byte for byte, so the plan is the only cause of the difference. Game run, cold start: 0.9957 /s mean, 1,738 MW ([results](../measured/stage2/rebuild/run.md)); this is the exported build.
+`assemble2.py` on the current plan gives 11 coal belts instead of 10 (582.3 coal /s needed, 580 from 10 belts). Two builds, one of them with the re-dumped game data, gave the same file: SHA-256 `cd4ebf126c39edf7f891d0cd6517a713797e3f983dd9fccf7592aee80f0be2b3`, 134,956 entities, 0 errors. With the `lp.json` from before commit de6a00a the same code still gives the old file byte for byte, so the plan is the only cause of the difference. Game run, cold start: 0.9957 /s mean, 1,738 MW ([results](../measured/stage2/rebuild/run.md)); it was the exported build until the start-up fix.
+
+## Start-up fix (2026-12-22)
+
+New factory (`v2/assembly/final.txt`, SHA-256 8d528d26...), silicon plates behind one balancer, 3 more water electrolysers, 1 more pure water machine; causes and figures in step 16 of the [main README](../../README.md). `final_s2.txt` SHA-256 `f2d3b70a73827c069b44b1bd5ddc3fee3f352bb862514f835b5b6e0df9b3649e`, 134,620 entities, 0 errors. Game run, cold start: 1.0003 /s mean, lowest 10-window block 0.972, 1,745 MW ([results](../measured/stage2/ramp-fix/run.md)); this is the exported build. One command does the whole run: `python v2/tools/run_series.py stage2 OUT --live-copy NAME --base SAVE`, where SAVE is a world without water in the stage 2 area.
 
 ## Which blueprint a run measured
 

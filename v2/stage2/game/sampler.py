@@ -6,7 +6,8 @@ from topup_crude import topup
 SUB, NSUB = 600, 6
 CHESTS = "s.find_entities_filtered{name='void-chest'}"
 OVER = ("bob-oxygen", "bob-chlorine", "bob-hydrogen-sulfide")  # fluids with an overflow valve and void pumps
-WATCH = ("bob-robot-brain-4", "bob-advanced-processing-unit", "cp-advanced-processing-board", "bob-integrated-electronics")  # what their starved machines miss
+WATCH = ("bob-robot-brain-4", "bob-advanced-processing-unit", "cp-advanced-processing-board", "bob-integrated-electronics",
+         "cp-advanced-circuit-board", "bob-electronic-components")  # what their starved machines miss
 MISSING = """local S=defines.entity_status local o={} for k,i in ipairs(storage.tw) do local e=storage.tm[i] local st=e.status
 if st==S.item_ingredient_shortage or st==S.fluid_ingredient_shortage or st==S.no_ingredients then local inv=e.get_inventory(defines.inventory.crafter_input) local t={}
 for _,g in pairs(e.get_recipe().ingredients) do local have=g.type=='fluid' and e.get_fluid_count(g.name) or inv.get_item_count(g.name) if have<g.amount then t[#t+1]=g.name end end

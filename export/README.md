@@ -48,10 +48,10 @@ python3 run_check.py ../../v2/assembly/final.txt --all-items ../../data/all-item
 These are the runs of the exported files:
 
 - **Factory 1.0007 /s, 525 MW:** four distributors regrouped, regroup run 2 of 2026-12-22. Every gate passed.
-- **Whole network 0.9957 /s, 1,738 MW:** balancer layout, rebuild run of 2026-12-22, cold start, fed from the ground. The mean and power gates passed, the 10-window block and recipe checks failed.
+- **Whole network 1.0003 /s, 1,745 MW:** ramp-fix run of 2026-12-22, cold start, fed from the ground. The mean and power gates passed; the 10-window block check (0.972, gate 0.98) and the recipe check (four recipes, lowest 0.984) failed.
 - **Crude oil was topped up by script** in all stage 2 runs (main README, section 4.7).
 
-Runs of older builds, which are **not** the exported files: factory 1.000 /s (first layout, run 5), 0.9961 /s (balancer layout before the regrouping, run 2; this factory is still inside the exported whole network) and 0.9982 /s (first regrouped build), whole network 1.0047 /s with the crude top-up (first layout, stage 2 run 7), and whole network 0.9900 /s (the export before 2026-12-22, 10 coal belts, ferric run).
+Runs of older builds, which are **not** the exported files: factory 1.000 /s (first layout, run 5), 0.9961 /s (balancer layout before the regrouping, run 2) and 0.9982 /s (first regrouped build), whole network 1.0047 /s with the crude top-up (first layout, stage 2 run 7), whole network 0.9900 /s (10 coal belts, ferric run) and 0.9957 /s (11 coal belts, the export before the start-up fix, rebuild run).
 
 The design is sized for 1.05 /s and delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), see section 5, step 15 of the main README.
 

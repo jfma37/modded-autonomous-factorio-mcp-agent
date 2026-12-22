@@ -7,9 +7,9 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | Headline KPI | Value | Source |
 |---|---|---|
 | Boundary-fed factory | **1.0007 /s** mean, lowest 10-window block 0.9917, 525 MW, idle 5.7%. Every gate passed, lowest recipe at 99.8% of need | [regroup/run2](v2/measured/regroup/run2/run.md) |
-| Whole network from ore, water and crude oil (**crude oil topped up by script**) | **0.9957 /s** mean over 2 game hours from a cold start (1.007 to 1.020 /s from about minute 50), lowest 10-window block 0.930. The mean and power gates passed; the block and recipe checks failed | [stage2/rebuild](v2/measured/stage2/rebuild/run.md) |
-| Whole network, power | 1,738 MW mean, 1,748 MW peak (about 1,746 MW per robot brain /s) | [stage2/rebuild](v2/measured/stage2/rebuild/run.md) |
-| Build size (offline KPI) | <!-- size:build -->Factory 339 x 396 = 134,244 tiles, 1,306 machines. Whole network 572 x 811 = 463,892 tiles, 134,956 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
+| Whole network from ore, water and crude oil (**crude oil topped up by script**) | **1.0003 /s** mean over 2 game hours from a cold start, lowest 10-window block 0.972. The mean and power gates passed; the block check (0.98) and the recipe check failed | [stage2/ramp-fix](v2/measured/stage2/ramp-fix/run.md) |
+| Whole network, power | 1,745 MW mean, 1,785 MW peak (about 1,745 MW per robot brain /s) | [stage2/ramp-fix](v2/measured/stage2/ramp-fix/run.md) |
+| Build size (offline KPI) | <!-- size:build -->Factory 339 x 396 = 134,244 tiles, 1,306 machines. Whole network 572 x 809 = 462,748 tiles, 134,620 entities, 3,315 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
 
 **Historical peaks, measured on older builds.** These are not the exported files.
 
@@ -20,7 +20,7 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
 **Status and limits.**
-- The exported builds deliver about 1.0 /s. The factory (1.0007 /s) passes every gate; the whole network (0.9957 /s) still fails the block and recipe checks because of its slow start, and it contains the previous factory build (0.9961 /s).
+- The exported builds deliver about 1.0 /s. The factory (1.0007 /s) passes every gate. The whole network (1.0003 /s) passes the mean and power gates but still dips to 0.972 /s for ten minutes about half an hour after the cold start, and four recipes stay up to 1.6% under their planned rate (section 5, step 16).
 - Each configuration has one game run, so differences of about 1% are within run-to-run variation (section 5, step 15).
 - Crude oil in every stage 2 run was **topped up by script** (the five infinite spots are reset to 100% yield every 10 game seconds). That is a deliberate shortcut, see [section 4.7](#47-assumptions-and-deliberate-shortcuts).
 - The factory is sized for 1.05 /s but delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), which points to distribution and hand-over rather than machine count (section 5, step 15).
@@ -684,7 +684,7 @@ These are stated so the results are not read as more than they are:
       - 1,993 max-tier processing machines chosen by linear program.
     - **Power:** 3 coal-fired steam plants.
     - **Layout:** ore fields on the north edge, then three processing bands (smelting, chemistry, oil), the factory to the south and the plants to the west.
-    - **Result:** <!-- size:network -->572 x 811 tiles, 134,956 entities<!-- /size -->, 0 errors in every check. Game results: steps 13 and 14.
+    - **Result:** <!-- size:network -->572 x 809 tiles, 134,620 entities<!-- /size -->, 0 errors in every check. Game results: steps 13 and 14.
 13. **Stage 2 in the game (2026-12-14 to 2026-12-17).** Seven whole-chain runs of 2 game hours each. [Run 7 results](v2/measured/stage2/run7/run.md)
 
     | Run | Output | Limited by | Fix that followed |
@@ -726,8 +726,23 @@ These are stated so the results are not read as more than they are:
       | Gates | recipe gate failed | all passed | all passed |
 
       Build 2 is the exported factory ([run 1](v2/measured/regroup/run1/run.md), [run 2](v2/measured/regroup/run2/run.md)). The steps in the mean are smaller than the 1% seen between runs, so one run each does not prove them; the stronger evidence is that the recipes behind the changed distributors moved most (cp-electronic-circuit-board 0.990, 0.9987, 0.9997 of need) and that no recipe is under its need any more. The router needed one addition for build 2: when the last few belts only swap places, it routes their neighbourhood again (`--stall-from`).
+    - **Slow start of the whole network.** The sampler now also records which ingredient a waiting machine misses. A 60-window [diagnosis](v2/measured/stage2/diag-ramp/run.md) of the previous build from a cold start found two causes that do not depend on each other. (1) Robot brains waited for advanced processing units, those for their boards, those for integrated electronics and those for silicon wafers: the wafer machines on five of the seven silicon plate belts had 2% spare supply, the other two belts 19%. (2) Sulfur ran 8% short of oxygen: until the nitric acid pipes are full (about 65 minutes) their makers use 119 oxygen/s instead of 42, and all 26 electrolysers were already at full speed. The heavy oil suspected in step 15 was not the cause. Fix, both in `v2/data/design.json`: one balancer for all seven silicon plate belts (7% spare for each), 3 more water electrolysers and 1 more pure water machine. Rebuilt once with the new factory inside, 0 errors, measured from a cold start without pre-filled belts or pipes:
+
+      | | before (stage2/rebuild) | now (stage2/ramp-fix) |
+      |---|---|---|
+      | Robot brains, mean of 120 windows | 0.9957 /s | **1.0003 /s** |
+      | Lowest 10-window block (gate 0.98) | 0.930 | 0.972 |
+      | Minutes 1 to 10, 11 to 20, 21 to 30 | 0.99, 0.94, 0.96 | 1.01, 1.05, 0.975 |
+      | Ramp-up: every later 10-window block at least 0.98 | 45 min after the cold start | 42 min |
+      | Mean after the ramp-up | 1.007 /s, partly from stock | 0.995 /s |
+      | bob-sulfur-3, share of need | 0.978 | 1.018 |
+      | Recipes under 0.995 of need | 14 | 4 |
+      | Power | 1,738 MW | 1,745 MW |
+      | Tiles, entities | 572 x 811, 134,956 | 572 x 809, 134,620 |
+
+      The sulfur goal is met, the block goal is missed by 0.8%. What is left has another cause: electronic components are made at a flat 1.00 of need, and while the belts behind cp-processing-board fill (until about minute 26) those boards run at 1.05 and take the parts that cp-advanced-circuit-board then lacks (0.94), so processing units dip about ten minutes later. The balance of electronic components closes within 0.5% in every 4-minute block, but which part the waiting board machines missed was not recorded in this run. The higher rate after the ramp-up in the previous build came from stock: from minute 60 it used processing units at 1.015 of need and made 0.993. bob-carbon-dioxide-oil-processing (0.984) is not a shortage: the heavy oil it makes is full, because advanced oil processing runs above its plan. The other three recipes under 0.995 are cp-advanced-circuit-board (0.990), wooden board and basic circuit board (0.994). Crude oil was topped up by script.
 17. **Remaining work.**
-    - Shorten the stage 2 tail (minutes 20 to 60): heavy oil and sulfur chain overflow (optional).
+    - Whole network, minutes 20 to 32 (0.972 /s): more electronic component capacity, or a priority for cp-advanced-circuit-board (optional, changes the factory).
     - One or two repeats of the final factory run to get a mean and a spread (optional).
     - Layout: bus-style channels or distributors in placed order to cut crossings; apply the trim pass to the final export.
     - Optional: a Power BI report on the exported data.

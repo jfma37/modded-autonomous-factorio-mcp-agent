@@ -132,61 +132,61 @@
  "whole_network": {
   "files": {
    "v2/stage2/final_s2.txt": {
-    "md5": "3413893e2e5a1269357aa1fb7799a5b3",
-    "bytes": 1099193
+    "md5": "4b88220411bc46eb4cb49c1353a856ee",
+    "bytes": 1098013
    },
    "v2/stage2/final_s2_kpi.md": {
-    "md5": "1df911b573cb0b9ab1cc314903b2b61e",
+    "md5": "7bad70a74149fe409f7268b5e9c5e020",
     "bytes": 3820
    },
    "v2/stage2/final_s2_kpi.json": {
-    "md5": "80207446cdbc5db940fd047191a34d52",
-    "bytes": 2084
+    "md5": "ea799bd52dbf0fb3563332c85efd9c97",
+    "bytes": 2081
    },
    "v2/stage2/final_s2.png": {
-    "md5": "a4a054e0a3262fdec90b6bb8944792b4",
-    "bytes": 404158
+    "md5": "3f2a9289ef6616ec3491d3329e9884d5",
+    "bytes": 402655
    },
    "v2/stage2/final_s2_setup.json": {
-    "md5": "ca9f03d68332a6af487a17be91d85869",
-    "bytes": 224692
+    "md5": "e5cf752a744bc5797f194778dc71036f",
+    "bytes": 227818
    }
   },
   "stats": {
-   "entities": 134956,
+   "entities": 134620,
    "machines": {
     "electronics machine 3": 964,
     "assembling machine 6": 165,
     "mixing furnace 2": 1559,
     "chemical plant 4": 319,
-    "electrolyser 5": 172,
+    "electrolyser 5": 175,
     "oil refinery 4": 43,
-    "distillery 5": 10,
+    "distillery 5": 11,
     "air pump 4": 1,
     "void pump": 78
    },
-   "machines_total": 3311,
-   "belt_tiles": 91387,
-   "splitters": 599,
-   "pipe_pieces": 29185,
+   "machines_total": 3315,
+   "belt_tiles": 91023,
+   "splitters": 594,
+   "pipe_pieces": 29234,
    "inserters": 8200,
-   "poles": 1425,
+   "poles": 1424,
    "drills": 102,
    "pumpjacks": 5,
    "offshore_pumps": 21,
    "width": 572,
-   "height": 811,
-   "tiles": 463892
+   "height": 809,
+   "tiles": 462748
   },
   "measured": {
-   "run": "stage 2 rebuild run (current layout, cold start)",
-   "mean_per_s": 0.9957,
-   "lowest_10_block": 0.93,
-   "power_mw_mean": 1738.3,
+   "run": "stage 2 ramp-fix run (current layout, cold start)",
+   "mean_per_s": 1.0003,
+   "lowest_10_block": 0.9717,
+   "power_mw_mean": 1745.3,
    "idle": "n/a",
-   "source": "v2/measured/stage2/rebuild/run.json",
-   "blueprint_sha256": "cd4ebf126c39edf7f891d0cd6517a713797e3f983dd9fccf7592aee80f0be2b3",
-   "git_commit": "2399058",
+   "source": "v2/measured/stage2/ramp-fix/run.json",
+   "blueprint_sha256": "f2d3b70a73827c069b44b1bd5ddc3fee3f352bb862514f835b5b6e0df9b3649e",
+   "git_commit": "74dbdd5",
    "mod_manifest": {
     "base": "2.1.25",
     "belt-visualizer": "2.1.4",

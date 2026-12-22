@@ -34,7 +34,7 @@ Picture: [final_s2.png](final_s2.png). KPI table: [final_s2_kpi.md](final_s2_kpi
 | Band 1, smelting | Copper, tin, iron, silver, gold, limestone, carbon, salt, pure water | |
 | Band 2, chemistry | Waterworks (9 offshore pumps, one every 2 tiles), brine, electrolysis, HCl, calcium chloride, silicon, titanium, alumina, aluminium, ferric chloride, liquid air, nitrogen, steel | |
 | Band 3, oil | Oilfield (5 pumpjacks), advanced oil processing, cracking, sweetening, sulfur, acids, ammonia, nitrogen oxides, peroxide, voids | |
-| Factory | The tested v2 assembly, 337 x 396, unchanged | |
+| Factory | The tested v2 assembly, 337 x 394, unchanged | |
 | West of the factory | 3 steam plants (90 boilers and 90 turbines each, 4 offshore pumps each), fed with coal by belt from the coal field | 67 x 59 each |
 
 Belts run south, from fields to bands to the factory, in corridors between the blocks. Hand-overs work the same way as inside the factory:
@@ -63,6 +63,14 @@ After the import (the scripts in `game/` do all of this):
 
 1. Put 8 `ee-super-speed-module` into every drill, 5 into every pumpjack and 1 into every electric incinerator. A script import does not fill module requests.
 2. **Bootstrap the power.** The drills need power before the coal belts reach the boilers. Put coal into every boiler once, for example 50 each by script.
+
+## Added against shortages in the first hour
+
+A cold start asks more of some parts than the steady plan, because every pipe and belt fills at the same time. Three settings in [../data/design.json](../data/design.json) cover that, each found in a run:
+
+- `extra_machines`: 3 ferric chloride machines (circuit boards waited for it), 3 water electrolysers and 1 pure water machine (oxygen: the nitric acid makers use 119/s instead of 42/s for about 65 minutes);
+- `stage2_mixed_groups`: all seven silicon plate belts behind one balancer, so that no wafer machine has less spare supply than another;
+- `item_overflow`: the sodium hydroxide incinerators above.
 
 ## Coal: 11 belts
 
