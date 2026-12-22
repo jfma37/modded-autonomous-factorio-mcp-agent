@@ -1,0 +1,42 @@
+{
+ "kind": "stage2",
+ "design": "published",
+ "start_delay_s": 0,
+ "windows": 120,
+ "base_save": "factorio-testworld-v2-before-stage2-20261222-010532.zip",
+ "base_sha256": "2b3dc1c134901702d0dd196edb0909e637db17951ef5765621cddaef6a0dc97d",
+ "started": "2026-12-22 04:30:50",
+ "steps": [
+  {
+   "script": "world.py --wipe-surface",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "script": "import_bp.py",
+   "exit": 0,
+   "seconds": 17
+  },
+  {
+   "script": "fidelity.py",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "script": "bootstrap.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "script": "smoke.py",
+   "exit": 0,
+   "seconds": 40
+  },
+  {
+   "script": "run.py",
+   "exit": 0,
+   "seconds": 604
+  }
+ ],
+ "failed": null
+}

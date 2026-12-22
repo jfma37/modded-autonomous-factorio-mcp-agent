@@ -1,0 +1,47 @@
+{
+ "kind": "factory",
+ "design": "published",
+ "start_delay_s": 3,
+ "windows": 120,
+ "base_save": "factorio-testworld-v2-live-before-improvements.zip",
+ "base_sha256": "5901ac150eb10695873cb05bfaf68e51fb08d0c54e5c00a2f55988ba02de61d4",
+ "started": "2026-12-22 05:06:14",
+ "steps": [
+  {
+   "script": "ends.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "script": "world.py --wipe-surface --replace-water",
+   "exit": 0,
+   "seconds": 5
+  },
+  {
+   "script": "import_bp.py",
+   "exit": 0,
+   "seconds": 6
+  },
+  {
+   "script": "fidelity.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "script": "delay.py 3",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "script": "smoke.py",
+   "exit": 0,
+   "seconds": 27
+  },
+  {
+   "script": "run.py",
+   "exit": 0,
+   "seconds": 350
+  }
+ ],
+ "failed": null
+}

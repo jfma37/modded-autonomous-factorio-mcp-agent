@@ -1,0 +1,19 @@
+warm 1 46 MW 478.6 ups 1358.4
+warm 2 57 MW 502.0 ups 1336.2
+warm 3 57 MW 515.7 ups 1313.8
+warm 4 61 MW 519.0 ups 1298.2
+window 1 brains 61 MW 519.2 coal_min 7 ups 1341.0
+window 10 brains 62 MW 535.4 coal_min 7 ups 1315.7
+window 20 brains 62 MW 530.9 coal_min 7 ups 1303.7
+window 30 brains 60 MW 526.0 coal_min 7 ups 1329.4
+window 40 brains 61 MW 527.8 coal_min 7 ups 1330.1
+window 50 brains 60 MW 524.3 coal_min 7 ups 1320.8
+window 60 brains 61 MW 520.6 coal_min 7 ups 1344.3
+window 70 brains 62 MW 521.7 coal_min 7 ups 1335.5
+window 80 brains 58 MW 521.7 coal_min 7 ups 1297.1
+window 90 brains 59 MW 520.8 coal_min 7 ups 1338.0
+window 100 brains 59 MW 523.0 coal_min 7 ups 1316.6
+window 110 brains 60 MW 522.0 coal_min 7 ups 1334.2
+window 120 brains 60 MW 524.5 coal_min 7 ups 1325.0
+{"gates": {"all 120 measurement windows completed": true, "robot brain mean >= 0.995 /s": true, "no block of 10 windows below 0.98 /s": true, "every recipe at or above need (0.5% tolerance)": true, "no machine in no_power": true, "power below 805 MW": true}, "robot_brain_per_s": {"mean": 1.0001, "min_window": 0.95, "max_window": 1.05, "min_10_window_block": 0.9933, "total": 7201}, "power_MW": {"mean": 524.5, "min": 514.7, "max": 535.4, "coal_min_in_boiler": 7}, "ups": {"mean": 1325, "min_window": 1285.7, "wall_seconds_total": 350}}
+short: [] idle {'samples': 940320, 'not_working': 0.0574, 'why': {'full_output': 0.0429, 'item_ingredient_shortage': 0.0145}} low machines 186 hungry dist outputs 20
