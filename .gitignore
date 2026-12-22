@@ -27,6 +27,7 @@ failed/
 
 # uncompressed copies of the large blueprints; the .txt string is the committed form (v2/tools/blueprint_json.py writes them)
 v2/assembly/final.json
+v2/assembly/candidate/final.json
 v2/stage2/final_s2.json
 v2/stage2/candidate/final_s2.json
 v2/experiments/gap-1.05/final.json

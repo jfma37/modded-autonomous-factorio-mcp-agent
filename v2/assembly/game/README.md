@@ -13,6 +13,6 @@ Start the server with `testworld.py serve` from this checkout, then, with `v2/me
 | 4 | `smoke.py` | Starts the boilers, 10 game minutes |
 | 5 | `run.py` | Warm-up, then 120 windows of 60 s. A shorter, stalled or interrupted run is written but not accepted |
 
-Results go to `v2/measured/factory/`; set `FACTORY_OUT` to give each run its own folder. To publish a run, point `DELIVERABLES` in `export/build_export.py` at its `run.json`.
+Results go to `v2/measured/factory/`; set `FACTORY_OUT` to give each run its own folder. `FACTORY_DESIGN=candidate/final` imports and measures a rebuild in `v2/assembly/candidate/` that is not published yet (`v2/handover/` must be the one it was built from). To publish a run, point `DELIVERABLES` in `export/build_export.py` at its `run.json`.
 
 Status: tested with stand-ins (`agent/tests/test_factory_game.py`), and once in the game with a 3-minute trial run (2026-12-22, [verification record](../../../agent/docs/verification.md)). A full 120-window run with them has not been made yet.

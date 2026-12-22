@@ -12,7 +12,7 @@ provenance = luaj(r, "rcon.print(helpers.table_to_json(storage.tesi_provenance o
 if not provenance:
     print("WARNING: this world has no import record (import_bp.py), so export/build_export.py will not accept this run", flush=True)
 rects = of_this_build("rects.json", "rects")
-kpi = json.load(open(os.path.join(V2, "assembly", "final_kpi.json")))
+kpi = json.load(open(os.path.join(V2, "assembly", DESIGN + "_kpi.json")))
 need = {x["recipe"]: x["crafts_need"] for x in kpi["recipes"]}
 meter = Meter(r)
 t_start = time.time()

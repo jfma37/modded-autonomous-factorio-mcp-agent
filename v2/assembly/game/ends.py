@@ -7,7 +7,7 @@ import model as Mo
 sizes, protos, recipes, blocks, util = Mo.load_all(os.path.join(Mo.REPO, "data", "all-items.json"),
                                                    os.environ.get("MERGED_JSON", os.path.join(V2, "merged.json")), os.path.join(Mo.V2, "data", "linesheet-v2.json"))
 nets, chk = Mo.build_netlist(blocks, sizes, os.path.join(Mo.V2, "handover"))
-routes = json.load(open(os.path.join(V2, "assembly", "final_routes.json")))
+routes = json.load(open(os.path.join(V2, "assembly", DESIGN + "_routes.json")))
 by_id = {str(n["id"]): n for n in nets}
 ends = []
 for nid, path in routes["belts"].items():

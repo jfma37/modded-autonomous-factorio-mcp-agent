@@ -15,7 +15,8 @@ json, time = stage2.json, stage2.time
 V2, REPO, ROOT, COUNT = stage2.V2, stage2.REPO, stage2.ROOT, stage2.COUNT
 connect, lua, luaj, step_ticks = stage2.connect, stage2.lua, stage2.luaj, stage2.step_ticks
 
-BLUEPRINT = "v2/assembly/final.txt"
+DESIGN = os.environ.get("FACTORY_DESIGN", "final")  # files to import, below v2/assembly; candidate/final measures a rebuild before it is published
+BLUEPRINT = "v2/assembly/%s.txt" % DESIGN
 AREA = ((-100, -30), (370, 480))  # generated and checked area: the factory and its steam plant to the west
 OUT = os.environ.get("FACTORY_OUT", os.path.join(V2, "measured", "factory"))  # results; one folder per run
 os.makedirs(OUT, exist_ok=True)
@@ -26,12 +27,12 @@ def backup_world(r):
 
 
 def blueprint():
-    j = stage2.load_blueprint(os.path.join(V2, "assembly", "final.txt"))
+    j = stage2.load_blueprint(os.path.join(REPO, BLUEPRINT))
     return j.get("blueprint", j)
 
 
 def digest():
-    return blueprint_digest(os.path.join(V2, "assembly", "final.txt"))
+    return blueprint_digest(os.path.join(REPO, BLUEPRINT))
 
 
 def dump(name, obj):
