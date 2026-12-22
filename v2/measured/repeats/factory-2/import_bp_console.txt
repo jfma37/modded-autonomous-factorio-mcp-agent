@@ -1,0 +1,28 @@
+build at [133, 198] {'code': 0, 'ghosts': 51890, 'min_x': -72, 'min_y': 0.5} shift [0, 0.0]
+revived 2000 failed 0 0 s
+revived 4000 failed 0 0 s
+revived 6000 failed 0 0 s
+revived 8000 failed 0 0 s
+revived 10000 failed 0 1 s
+revived 12000 failed 0 1 s
+revived 14000 failed 0 1 s
+revived 16000 failed 0 1 s
+revived 18000 failed 0 1 s
+revived 20000 failed 0 1 s
+revived 22000 failed 0 1 s
+revived 24000 failed 0 1 s
+revived 26000 failed 0 1 s
+revived 28000 failed 0 1 s
+revived 30000 failed 0 1 s
+revived 32000 failed 0 1 s
+revived 34000 failed 0 1 s
+revived 36000 failed 0 1 s
+revived 38000 failed 0 1 s
+revived 40000 failed 0 2 s
+revived 42000 failed 0 2 s
+revived 44000 failed 0 2 s
+revived 46000 failed 0 2 s
+revived 48000 failed 0 2 s
+revived 50000 failed 0 2 s
+revived 51890 failed 0 2 s
+total after: 53266 of 51890

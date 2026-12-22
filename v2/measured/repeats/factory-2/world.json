@@ -1,0 +1,82 @@
+{
+ "started": "2026-12-22 04:01:05",
+ "wipe_surface": true,
+ "replace_water": true,
+ "backup": "C:\\projects\\modded-bobs-automation-test\\factorio-test\\saves\\factorio-testworld-v2-before-factory-20261222-040105.zip",
+ "before": {
+  "nauvis": {
+   "fast-inserter": 6189,
+   "bob-ultimate-transport-belt": 86988,
+   "bob-medium-electric-pole-4": 1077,
+   "assembler-lamp": 3328,
+   "bob-electric-chemical-mixing-furnace-2": 1559,
+   "bob-substation-4": 339,
+   "bob-ultimate-underground-belt": 4126,
+   "pipe": 25848,
+   "offshore-pump": 21,
+   "bob-pump-4": 147,
+   "bob-copper-tungsten-pipe-to-ground": 522,
+   "bob-pumpjack-3": 5,
+   "crude-oil": 5,
+   "item-request-proxy": 126,
+   "pipe-to-ground": 2750,
+   "bob-steam-turbine-3": 270,
+   "bob-boiler-5": 270,
+   "creative-mod_infinite-copper-ore": 605,
+   "bob-mining-drill-4": 100,
+   "bob-chemical-plant-4": 319,
+   "bob-oil-refinery-4": 43,
+   "bob-ultimate-splitter": 587,
+   "bob-electrolyser-5": 172,
+   "bob-express-inserter": 303,
+   "electric-incinerator": 21,
+   "bob-overflow-valve": 3,
+   "bob-void-pump": 78,
+   "bob-assembling-machine-6": 165,
+   "bob-electronics-machine-3": 964,
+   "long-bob-express-inserter": 108,
+   "long-fast-inserter": 1600,
+   "creative-mod_infinite-bob-quartz": 125,
+   "creative-mod_infinite-bob-rutile-ore": 45,
+   "mdrn-ultimate-loader": 2,
+   "void-chest": 2,
+   "creative-mod_infinite-bob-bauxite-ore": 85,
+   "creative-mod_infinite-bob-tin-ore": 405,
+   "bob-air-pump-4": 1,
+   "creative-mod_infinite-iron-ore": 125,
+   "creative-mod_infinite-bob-silver-ore": 45,
+   "creative-mod_infinite-bob-gold-ore": 85,
+   "creative-mod_infinite-stone": 125,
+   "creative-mod_infinite-coal": 405,
+   "bob-distillery-5": 10
+  }
+ },
+ "preflight": {
+  "water": 60,
+  "cliffs": 0
+ },
+ "clear": {
+  "left": {
+   "crude-oil": 5,
+   "creative-mod_infinite-copper-ore": 605,
+   "creative-mod_infinite-bob-quartz": 125,
+   "creative-mod_infinite-bob-rutile-ore": 45,
+   "creative-mod_infinite-bob-bauxite-ore": 85,
+   "creative-mod_infinite-bob-tin-ore": 405,
+   "creative-mod_infinite-iron-ore": 125,
+   "creative-mod_infinite-bob-silver-ore": 45,
+   "creative-mod_infinite-bob-gold-ore": 85,
+   "creative-mod_infinite-stone": 125,
+   "creative-mod_infinite-coal": 405
+  },
+  "failed": {}
+ },
+ "water_tiles_replaced": 60,
+ "ground": {
+  "water": 0,
+  "cliffs": 0
+ },
+ "after": {
+  "nauvis": {}
+ }
+}

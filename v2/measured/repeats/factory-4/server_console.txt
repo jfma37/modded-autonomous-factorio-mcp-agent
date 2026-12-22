@@ -1,0 +1,37 @@
+serving factorio-testworld-v2: game 127.0.0.1:34198, RCON 127.0.0.1:27016. Stop with stop-server or Ctrl+C
+entities in the world: 140098
+warning: save factorio-testworld-v2-before-diag-cap has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-factory-20261222-010125 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-factory-20261222-021950 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-factory-20261222-025407 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-factory-20261222-035136 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-factory-20261222-040105 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-factory-20261222-040823 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-gap-105 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-issue-checks-20261222-002104 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-rebuild-bench has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-round2-checks has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-run-s2-ferric has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-run-s2-overflow has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-spread has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-002221 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-002338 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-002655 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-005651 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-005653 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-010532 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-023342 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-024407 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-before-stage2-20261222-033022 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-gap-105 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-live-before-improvements has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-regroup-run1 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-regroup-run2 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-spread has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-stage2-diag-ramp-2 has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-stage2-diag-ramp has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-stage2-ferric has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-stage2-overflow has no entry in milestones/TIMELINE.md
+warning: save factorio-testworld-v2-stage2-ramp-fix has no entry in milestones/TIMELINE.md
+lost the connection to the server: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione
+server stopped, work saved in C:\projects\modded-bobs-automation-test\factorio-test\saves\factorio-testworld-v2.zip (written 04:22:42)

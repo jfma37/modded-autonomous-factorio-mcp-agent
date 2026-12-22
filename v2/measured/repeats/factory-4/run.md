@@ -1,0 +1,171 @@
+# Whole-chain run, 120 of 120 windows of 60 game seconds
+
+Gates: **all passed**
+
+- all 120 measurement windows completed: yes
+- robot brain mean >= 0.995 /s: yes
+- no block of 10 windows below 0.98 /s: yes
+- every recipe at or above need (0.5% tolerance): yes
+- no machine in no_power: yes
+- power below 805 MW: yes
+
+## Numbers
+
+- Warm-up: 4 game min (0.98 /s reached), after the 10 min smoke test.
+- Robot brain 4: mean 1.0006 /s, lowest window 0.95, highest 1.05, lowest 10-window block 0.995; 7204 delivered.
+- Power demand: mean 524.8 MW, min 512.3, max 536.2; lowest coal in any boiler 7.
+- UPS: 1240 ticks per real second (21x real time), slowest window 1125.9; 374 s wall clock for warm-up and run; most players connected: 0.
+
+## Recipes
+
+| recipe | need crafts/s | mean | mean/need | windows below 99.5% | first such window |
+|---|---|---|---|---|---|
+| bob-gilded-copper-cable | 24.000 | 23.973 | 0.9989 | 41 | 1 |
+| bob-processing-electronics | 14.400 | 14.384 | 0.9989 | 40 | 1 |
+| cp-advanced-processing-board | 18.000 | 17.983 | 0.9991 | 37 | 1 |
+| bob-integrated-electronics | 67.200 | 67.146 | 0.9992 | 22 | 1 |
+| bob-silicon-wafer | 75.400 | 75.343 | 0.9992 | 20 | 1 |
+| bob-solder | 61.800 | 61.751 | 0.9992 | 22 | 1 |
+| bob-solder-alloy | 22.473 | 22.455 | 0.9992 | 23 | 1 |
+| bob-basic-circuit-board | 104.000 | 103.935 | 0.9994 | 25 | 1 |
+| bob-wooden-board | 52.000 | 51.968 | 0.9994 | 25 | 1 |
+| cp-processing-board | 32.000 | 31.981 | 0.9994 | 14 | 3 |
+| bob-electronic-components | 124.000 | 123.961 | 0.9997 | 8 | 1 |
+| bob-tinned-copper-cable | 274.133 | 274.051 | 0.9997 | 16 | 1 |
+| copper-cable | 667.200 | 666.978 | 0.9997 | 21 | 1 |
+| bob-basic-electronic-components | 90.800 | 90.834 | 1.0004 | 17 | 2 |
+| plastic-bar | 108.600 | 108.652 | 1.0005 | 8 | 1 |
+| bob-robot-brain-4 | 1.000 | 1.001 | 1.0007 | 44 | 1 |
+| advanced-circuit | 32.000 | 32.026 | 1.0008 | 6 | 2 |
+| bob-advanced-processing-unit | 2.000 | 2.002 | 1.0009 | 40 | 3 |
+| cp-advanced-circuit-board | 64.000 | 64.055 | 1.0009 | 6 | 2 |
+| cp-electronic-circuit-board | 104.000 | 104.090 | 1.0009 | 30 | 2 |
+| electronic-circuit | 104.000 | 104.091 | 1.0009 | 25 | 3 |
+| processing-unit | 8.000 | 8.007 | 1.0009 | 12 | 3 |
+| carbon | 45.400 | 45.574 | 1.0038 | 13 | 4 |
+| bob-superior-circuit-board | 32.000 | 32.145 | 1.0045 | 3 | 48 |
+| bob-circuit-board | 64.000 | 64.461 | 1.0072 | 7 | 2 |
+| bob-synthetic-wood | 88.900 | 89.673 | 1.0087 | 3 | 61 |
+| bob-resin-wood | 93.800 | 94.641 | 1.0090 | 6 | 55 |
+| bob-phenolic-board | 32.000 | 32.557 | 1.0174 | 15 | 1 |
+| bob-multi-layer-circuit-board | 18.000 | 18.331 | 1.0184 | 31 | 48 |
+| bob-fibreglass-board | 25.000 | 25.492 | 1.0197 | 25 | 50 |
+| bob-glass | 25.000 | 25.542 | 1.0217 | 0 | - |
+| bob-silicon-nitride | 14.400 | 14.864 | 1.0322 | 0 | - |
+| bob-silicon-powder | 14.400 | 15.400 | 1.0694 | 0 | - |
+| bob-module-case | 1.000 | 1.200 | 1.2000 | 0 | - |
+
+Idle time over all machines: 5.7%.
+
+## Idle time per machine
+
+| machine | not working | why |
+|---|---|---|
+| bob-chemical-plant-4 | 7.0% | full_output 7.0% |
+| bob-electronics-machine-3 | 5.8% | full_output 4.0%, item_ingredient_shortage 1.7% |
+| bob-assembling-machine-6 | 5.1% | full_output 4.8%, item_ingredient_shortage 0.2% |
+| bob-electric-chemical-mixing-furnace-2 | 4.9% | full_output 3.7%, item_ingredient_shortage 1.2% |
+
+## Idle time per recipe
+
+| recipe | not working | why |
+|---|---|---|
+| bob-phenolic-board | 32.0% | full_output 24.8%, item_ingredient_shortage 7.1% |
+| bob-gilded-copper-cable | 24.5% | full_output 23.3%, item_ingredient_shortage 1.2% |
+| bob-fibreglass-board | 20.0% | item_ingredient_shortage 10.6%, full_output 9.4% |
+| bob-robot-brain-4 | 16.8% | item_ingredient_shortage 16.8% |
+| bob-solder | 9.0% | full_output 6.0%, item_ingredient_shortage 2.9% |
+| plastic-bar | 8.5% | full_output 8.5% |
+| bob-basic-circuit-board | 7.2% | full_output 6.9%, item_ingredient_shortage 0.3% |
+| cp-electronic-circuit-board | 7.2% | full_output 4.5%, item_ingredient_shortage 2.7% |
+| electronic-circuit | 7.1% | full_output 5.6%, item_ingredient_shortage 1.5% |
+| bob-wooden-board | 6.9% | full_output 4.2%, item_ingredient_shortage 2.7% |
+| bob-resin-wood | 6.9% | full_output 6.3%, item_ingredient_shortage 0.6% |
+| bob-processing-electronics | 6.9% | full_output 6.8%, item_ingredient_shortage 0.1% |
+| bob-solder-alloy | 6.4% | full_output 5.6%, item_ingredient_shortage 0.8% |
+| cp-advanced-processing-board | 6.2% | full_output 4.2%, item_ingredient_shortage 2.0% |
+| bob-advanced-processing-unit | 6.2% | item_ingredient_shortage 6.2% |
+| advanced-circuit | 5.8% | item_ingredient_shortage 5.8% |
+| bob-integrated-electronics | 5.8% | full_output 5.7%, item_ingredient_shortage 0.1% |
+| bob-silicon-wafer | 5.6% | full_output 5.4%, item_ingredient_shortage 0.2% |
+| bob-basic-electronic-components | 5.4% | full_output 5.0%, item_ingredient_shortage 0.4% |
+| copper-cable | 5.3% | full_output 4.0%, item_ingredient_shortage 1.4% |
+| bob-synthetic-wood | 5.2% | full_output 5.2% |
+| carbon | 5.0% | full_output 4.2%, item_ingredient_shortage 0.8% |
+| bob-electronic-components | 4.9% | full_output 3.9%, item_ingredient_shortage 1.0% |
+| processing-unit | 4.8% | item_ingredient_shortage 4.8% |
+| cp-processing-board | 4.8% | full_output 4.0%, item_ingredient_shortage 0.8% |
+| bob-tinned-copper-cable | 4.8% | full_output 4.1%, item_ingredient_shortage 0.7% |
+| cp-advanced-circuit-board | 4.7% | item_ingredient_shortage 4.7% |
+| bob-multi-layer-circuit-board | 4.4% | full_output 4.2%, item_ingredient_shortage 0.1% |
+| bob-superior-circuit-board | 4.3% | full_output 4.2%, item_ingredient_shortage 0.1% |
+| bob-silicon-nitride | 4.1% | item_ingredient_shortage 2.9%, full_output 1.2% |
+| bob-circuit-board | 4.1% | full_output 3.7%, item_ingredient_shortage 0.4% |
+| bob-glass | 2.7% | full_output 2.7%, item_ingredient_shortage 0.0% |
+| bob-module-case | 0.0% |  |
+| bob-silicon-powder | 0.0% |  |
+
+## Machines more than 2 points below the utilisation their recipe needs
+
+184 of 1306. Grouped by block and recipe:
+
+| block | recipe | machines | lowest utilisation | needed |
+|---|---|---|---|---|
+| 5:basic_components | bob-basic-electronic-components | 17 | 0.458 | 0.946 |
+| 6:cp_electronic_board | cp-electronic-circuit-board | 16 | 0.866 | 0.929 |
+| 3:wafer_slice | bob-silicon-wafer | 14 | 0.096 | 0.945 |
+| 5:electronic_components | bob-electronic-components | 9 | 0.000 | 0.952 |
+| 2:solder_slice | bob-solder-alloy | 9 | 0.346 | 0.936 |
+| 2:solder_slice | bob-solder | 9 | 0.498 | 0.909 |
+| 5:integrated_electronics | bob-integrated-electronics | 8 | 0.009 | 0.944 |
+| 1a:cable_slice_slice | copper-cable | 8 | 0.660 | 0.948 |
+| 1a:cable_slice_slice | bob-tinned-copper-cable | 8 | 0.764 | 0.952 |
+| 7:advanced_circuit | advanced-circuit | 7 | 0.112 | 0.941 |
+| 6:cp_advanced_board | cp-advanced-circuit-board | 7 | 0.134 | 0.952 |
+| 4:slice4 | plastic-bar | 6 | 0.005 | 0.913 |
+| 6:circuit_board | bob-circuit-board | 6 | 0.157 | 0.952 |
+| 1b:cable_slice_1b | copper-cable | 5 | 0.563 | 0.948 |
+| 4:slice4 | carbon | 5 | 0.655 | 0.946 |
+| 4:slice4 | bob-resin-wood | 4 | 0.187 | 0.924 |
+| 6:cp_processing_board | cp-processing-board | 4 | 0.498 | 0.952 |
+| 4:slice4 | bob-silicon-nitride | 4 | 0.594 | 0.931 |
+| 6:cp_advanced_processing_board | cp-advanced-processing-board | 4 | 0.611 | 0.937 |
+| 6:multi_layer_board | bob-multi-layer-circuit-board | 4 | 0.684 | 0.937 |
+| 7:electronic_circuit | electronic-circuit | 4 | 0.719 | 0.929 |
+| 6:wooden_board | bob-wooden-board | 4 | 0.858 | 0.929 |
+| 6:basic_circuit_board | bob-basic-circuit-board | 3 | 0.250 | 0.929 |
+| 5:processing_electronics | bob-processing-electronics | 3 | 0.296 | 0.933 |
+| 4:slice4 | bob-synthetic-wood | 3 | 0.537 | 0.941 |
+| 6:superior_board | bob-superior-circuit-board | 2 | 0.122 | 0.952 |
+| 6:phenolic_board | bob-phenolic-board | 2 | 0.050 | 0.667 |
+| 7:processing_unit | processing-unit | 2 | 0.339 | 0.952 |
+| 1b:cable_slice_1b | bob-gilded-copper-cable | 2 | 0.497 | 0.750 |
+| 7:advanced_processing_unit | bob-advanced-processing-unit | 2 | 0.754 | 0.938 |
+| 8:robot_brain_4 | bob-robot-brain-4 | 1 | 0.119 | 0.833 |
+| 4:slice4 | bob-glass | 1 | 0.435 | 0.952 |
+| 6:fibreglass_board | bob-fibreglass-board | 1 | 0.658 | 0.781 |
+
+## Distributor outputs: belt tile in front of the consumer
+
+238 outputs, 720 samples each (every 10 s). Empty in more than 1% of samples: 18.
+
+| distributor | consumer | port | mean items on the tile (max 8) | samples empty |
+|---|---|---|---|---|
+| dist:bob-silicon-powder | 4:slice4 | in118 | 0.00 | 100.0% |
+| dist:cp-advanced-circuit-board | pack12@7:advanced_circuit:14 | P | 0.10 | 89.9% |
+| dist:processing-unit | 7:advanced_processing_unit | in2 | 0.31 | 69.6% |
+| dist:bob-advanced-processing-unit | pack15@8:robot_brain_4:7 | Q | 0.42 | 61.7% |
+| dist:cp-advanced-circuit-board | pack12@7:advanced_circuit:13 | P | 0.45 | 56.8% |
+| dist:processing-unit | 7:advanced_processing_unit | in15 | 0.47 | 53.2% |
+| dist:plastic-bar | 5:electronic_components | in28 | 1.17 | 36.8% |
+| dist:bob-wooden-board | 6:basic_circuit_board | in54 | 1.14 | 14.3% |
+| dist:advanced-circuit | 7:processing_unit | in8 | 1.58 | 12.1% |
+| dist:plastic-bar | 5:electronic_components | in41 | 2.73 | 11.7% |
+| dist:bob-phenolic-board | 6:circuit_board | in2 | 3.32 | 5.8% |
+| dist:bob-fibreglass-board | 6:superior_board | in2 | 3.19 | 5.7% |
+| dist:bob-fibreglass-board | 6:superior_board | in15 | 3.27 | 5.0% |
+| dist:bob-phenolic-board | 6:circuit_board | in15 | 3.45 | 4.2% |
+| dist:bob-silicon-powder | 4:slice4 | in128 | 3.80 | 2.9% |
+| dist:bob-silicon-powder | 4:slice4 | in131 | 5.05 | 2.5% |
+| dist:bob-circuit-board | pack4@6:cp_advanced_board:13 | P | 6.17 | 1.2% |
+| dist:bob-resin | 6:phenolic_board | in6 | 4.23 | 1.1% |
