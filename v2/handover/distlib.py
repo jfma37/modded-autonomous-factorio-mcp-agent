@@ -1,6 +1,7 @@
 """Hand-over modules as functions (moved out of gen_handover.py on 2026-12-13 so that stage 2 can build its own): lane packers and
 distributors with the max-flow check and the splitter simulation. ctx(...) sets the prototypes and the line sheet scale once."""
-import math, collections
+import collections, functools, itertools, math
+import numpy as np
 from tesi.validate import validate, validate_power
 from tesi.connect import check
 from tesi.wires import wire_poles
@@ -192,9 +193,91 @@ def plan_groups(ins, outs, scale, margin=1.0005, hom=1.03, banned=()):
     return groups[::-1]
 
 
-def distributor(item, ins, outs, label, lanes=None):
+def plan_mixed(ins, outs, scale, min_spare, lanes=None, max_out=12):
+    """Groups of any mix of consumers, for a distributor whose sorted plan (plan_groups) leaves some groups with almost no spare supply while others
+    have more than they can use. Every group must get at least (1 + min_spare) x the need of its consumers from its producers, each belt lane (half
+    the supply) must cover what that lane is asked for, and the group's balancer must pass (1 + min_spare) x the need on to every consumer in the
+    simulation (balancer_passes). Of all such plans: the fewest balancer tiles, then the largest smallest spare. lanes: as in distributor().
+    Consumers of one rate and lane are interchangeable, and so are producers of one rate, so the search runs over how many of each kind are left.
+    Returns [(producer indices, consumer indices, design)] or None."""
+    lanes = lanes or [None] * len(outs)
+    ki = [round(v, 2) for v in ins]; ko = [(round(v / scale, 2), 2 if l is None else l) for v, l in zip(outs, lanes)]
+    kin, kout = sorted(set(ki), reverse=True), sorted(set(ko), reverse=True); nin, nout = tuple(map(ki.count, kin)), tuple(map(ko.count, kout))
+    supply = lambda c: sum(k * n for k, n in zip(kin, c))
+    need = lambda c: sum(k * n for (k, _), n in zip(kout, c))
+    lane_need = lambda c, lane: sum(n * (k if l == lane else k / 2 if l == 2 else 0) for (k, l), n in zip(kout, c))
+    mixes = lambda c: itertools.product(*(range(n + 1) for n in c))
+    expand = lambda c: [i for i, n in enumerate(c) for _ in range(n)]
+    slack = supply(nin) - (1 + min_spare) * need(nout)                     # supply all groups together may leave unused
+    prod_mixes = sorted((supply(gi), gi) for gi in mixes(nin) if any(gi)); options = collections.defaultdict(list)
+    for go in mixes(nout):                                                 # every group that could be part of a plan, by its largest kind of consumer
+        if not 0 < sum(go) <= max_out: continue
+        want = (1 + min_spare) * need(go); lane = max(lane_need(go, 0), lane_need(go, 1))
+        for sup, gi in prod_mixes:
+            if want - 1e-9 <= sup <= want + slack + 1e-9 and lane <= sup / 2 + 1e-9: options[expand(go)[0]].append((gi, go, sup / need(go) - 1))
+    table = {k: (np.array([gi for gi, _, _ in v]), np.array([go for _, go, _ in v])) for k, v in options.items()}
+    kin_, kout_ = np.array(kin), np.array([k for k, _ in kout]) * (1 + min_spare)
+    banned = collections.defaultdict(set); passed = set()
+    while True:
+        memo = {}; design = functools.cache(lambda gi, go: best_design(sum(gi), sum(go), banned[(gi, go)]))
+        def best(ri, ro):
+            """Cheapest (tiles, -smallest spare, groups) that serves the consumers ro with the producers ri."""
+            if not any(ro): return (0, -1e9, ())
+            if (ri, ro) not in memo:
+                b = None; lead = expand(ro)[0]; fits = []
+                if lead in table:                                              # groups that fit in what is left and leave enough supply for the rest
+                    li, lo = np.array(ri) - table[lead][0], np.array(ro) - table[lead][1]
+                    fits = np.flatnonzero((li >= 0).all(1) & (lo >= 0).all(1) & (li @ kin_ >= lo @ kout_ - 1e-9))
+                for q in fits:
+                    gi, go, spare = options[lead][q]; d = design(gi, go)
+                    if d is None or b is not None and d[0] > b[0]: continue
+                    t = best(tuple(li[q].tolist()), tuple(lo[q].tolist()))
+                    if t and (b is None or (d[0] + t[0], max(-spare, t[1])) < b[:2]): b = (d[0] + t[0], max(-spare, t[1]), ((gi, go, d[1]),) + t[2])
+                memo[(ri, ro)] = b
+            return memo[(ri, ro)]
+        plan = best(nin, nout)
+        if plan is None: return None
+        for gi, go, d in plan[2]:
+            if (gi, go, d['label']) in passed: continue
+            if balancer_passes(d, [kin[i] for i in expand(gi)], [kout[i][0] for i in expand(go)], 1 + min_spare): passed.add((gi, go, d['label']))
+            else: banned[(gi, go)].add((d['label'], sum(gi), sum(go)))
+        if all((gi, go, d['label']) in passed for gi, go, d in plan[2]): break
+    left_i, left_o = {k: [i for i, v in enumerate(ki) if v == k] for k in kin}, {k: [j for j, v in enumerate(ko) if v == k] for k in kout}
+    return [([left_i[kin[i]].pop(0) for i in expand(gi)], [left_o[kout[i]].pop(0) for i in expand(go)], d) for gi, go, d in plan[2]]
+
+
+def balancer_passes(d, ins, outs, factor):
+    """One balancer alone, first ports used: does it pass on `factor` x every consumer's need from the producers' rates?"""
+    res = BSIM.simulate(d['ents'], {(c, 0): v for c, v in zip(d['in_cols'], ins)}, {(c, d['H'] - 1): v * factor for c, v in zip(d['out_cols'], outs)}, T=40.0, measure=15.0)
+    return min(res[(c, d['H'] - 1)] / (v * factor) for c, v in zip(d['out_cols'], outs)) >= SIM_TOL
+
+
+def distributor_mixed(item, ins, outs, label, min_spare, lanes=None):
+    """Distributor from plan_mixed, or None when no plan passes the simulation, the lane simulation and the blueprint checks."""
+    plan = plan_mixed(ins, outs, C['scale'], min_spare, lanes)
+    if plan is None: return None
+    oi, oo, groups = [], [], []
+    for gi, go, d in plan:
+        groups.append((len(oi), len(oi) + len(gi), len(oo), len(oo) + len(go), d)); oi += gi; oo += go
+    r = build_balanced(item, ins, outs, label, groups, oi, oo)
+    if r is None: return None
+    bp, rep = r; rep['group_margin'] = round(min(sum(ins[i] for i in gi) / (sum(outs[j] for j in go) / C['scale']) for gi, go, _ in plan) - 1, 4)
+    rep['order'] = 'mixed groups'; rep['min_spare'] = min_spare
+    if lanes is not None and any(l is not None for l in lanes):
+        rep['lane_sim'] = lane_sim(bp['blueprint']['entities'], rep, ins, outs, lanes)
+        if rep['lane_sim']['min_ratio'] < LANE_TOL: return None
+    return r
+
+
+def distributor(item, ins, outs, label, lanes=None, min_spare=None):
     """lanes: per consumer None (takes both lanes) or 0/1 (a lane packer that empties only that lane): the result is also simulated per lane and
-    the splitter rows used when the balancer fails it (a balancer is lane-blind and may move items between lanes)."""
+    the splitter rows used when the balancer fails it (a balancer is lane-blind and may move items between lanes).
+    min_spare: search mixed groups with at least this spare supply each (plan_mixed); None keeps the sorted plan. No quiet fall-back: an item
+    for which the search is asked and finds nothing stops the build."""
+    if min_spare is not None:
+        r = distributor_mixed(item, ins, outs, label, min_spare, lanes)
+        if r is None: raise SystemExit(f'{item}: no mixed grouping gives every group {min_spare:.1%} spare supply; lower it in design.json (mixed_groups)')
+        return r
     if item in BRICK_ITEMS: return distributor_bricks(item, ins, outs, label)
     r = _distributor(item, ins, outs, label, lanes)
     if lanes is None or all(l is None for l in lanes): return r

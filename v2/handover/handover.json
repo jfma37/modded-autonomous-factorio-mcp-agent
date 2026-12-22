@@ -5769,69 +5769,64 @@
    "inputs": 16,
    "outputs": 23,
    "input_columns": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    16,
-    17,
-    18,
-    19
-   ],
-   "output_columns": [
-    6,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
     2,
     3,
     4,
     5,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
     18,
-    20,
     19,
+    20,
     21,
     22,
-    23,
-    24,
-    25,
-    14,
-    15,
-    16,
-    17
+    23
    ],
-   "width": 26,
-   "height": 14,
+   "output_columns": [
+    1,
+    9,
+    13,
+    19,
+    20,
+    21,
+    22,
+    0,
+    8,
+    12,
+    18,
+    11,
+    3,
+    15,
+    6,
+    4,
+    7,
+    5,
+    24,
+    2,
+    14,
+    10,
+    23
+   ],
+   "width": 25,
+   "height": 12,
    "splitters": 38,
-   "belts": 219,
-   "undergrounds": 30,
+   "belts": 157,
+   "undergrounds": 38,
    "supply": 960.0,
    "demand": 953.4,
    "maxflow": null,
    "feasible": true,
    "errors": [],
-   "warnings": [
-    "belt bob-ultimate-splitter#37 meets splitter bob-ultimate-splitter#33 from the side",
-    "belt bob-ultimate-transport-belt#65 dead end at (7, 3) without pickup"
-   ],
+   "warnings": [],
    "balancers": [
-    "6-4 [6x9]",
-    "1-2 [2x1] (UT)",
-    "2-2 [2x1] (UT)",
-    "2-2 [2x1] (UT)",
-    "2-2 [2x1] (UT)",
-    "8-12 [12x12] ([item=express-transport-belt]+)"
+    "4-8 [8x10] (UT)",
+    "4-4 [4x8] (UT)",
+    "4-4 [4x8] (UT)",
+    "7-7 [9x10]"
    ],
    "groups": [
     {
@@ -5839,81 +5834,67 @@
       0,
       1,
       2,
-      3,
-      4
+      3
      ],
      "outputs": [
       7,
+      0,
+      19,
+      12,
+      15,
+      17,
+      14,
+      16
+     ],
+     "design": "4-8 [8x10] (UT)"
+    },
+    {
+     "inputs": [
+      4,
+      5,
+      6
+     ],
+     "outputs": [
       8,
-      9,
-      10
-     ],
-     "design": "6-4 [6x9]"
-    },
-    {
-     "inputs": [
-      5
-     ],
-     "outputs": [
-      0
-     ],
-     "design": "1-2 [2x1] (UT)"
-    },
-    {
-     "inputs": [
-      6,
-      7
-     ],
-     "outputs": [
       1,
-      2
+      21,
+      11
      ],
-     "design": "2-2 [2x1] (UT)"
+     "design": "4-4 [4x8] (UT)"
     },
     {
      "inputs": [
+      7,
       8,
       9
      ],
      "outputs": [
-      3,
-      4
+      9,
+      2,
+      20,
+      13
      ],
-     "design": "2-2 [2x1] (UT)"
+     "design": "4-4 [4x8] (UT)"
     },
     {
      "inputs": [
       10,
-      11
-     ],
-     "outputs": [
-      5,
-      6
-     ],
-     "design": "2-2 [2x1] (UT)"
-    },
-    {
-     "inputs": [
+      11,
       12,
       13,
       14,
       15
      ],
      "outputs": [
-      19,
-      20,
-      21,
+      10,
+      3,
+      4,
+      5,
+      6,
       22,
-      11,
-      13,
-      12,
-      14,
-      15,
-      16,
-      17,
       18
      ],
-     "design": "8-12 [12x12] ([item=express-transport-belt]+)"
+     "design": "7-7 [9x10]"
     }
    ],
    "sim": {
@@ -5948,8 +5929,9 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
-   "group_margin": 0.0096,
-   "order": "sorted",
+   "group_margin": 0.0467,
+   "order": "mixed groups",
+   "min_spare": 0.045,
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [

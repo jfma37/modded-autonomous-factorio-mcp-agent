@@ -52,7 +52,7 @@ Supply = what the producer belts carry with every producing machine at full spee
 | advanced-circuit | 4 | 1 | 0 | 4 x 4 | 3 | 34 | 33.6 | - | 100.0% | yes | 0 |
 | advanced-processing-unit | 2 | 1 | 0 | 2 x 3 | 1 | 2.13 | 2.1 | - | 100.0% | yes | 0 |
 | basic-circuit-board | 10 | 14 | 0 | 18 x 4 | 13 | 112 | 109.2 | - | 100.0% | yes | 0 |
-| basic-electronic-components | 16 | 23 | 0 | 26 x 14 | 38 | 960 | 953.4 | - | 100.0% | yes | 0 |
+| basic-electronic-components | 16 | 23 | 0 | 25 x 12 | 38 | 960 | 953.4 | - | 100.0% | yes | 0 |
 | circuit-board | 4 | 8 | 0 | 8 x 3 | 4 | 67.2 | 67.2 | - | 100.0% | yes | 0 |
 | electronic-components | 12 | 12 | 15 | 12 x 17 | 83 | 651.43 | 651 | 651 | 100.0% | yes | 0 |
 | fibreglass-board | 2 | 4 | 0 | 4 x 4 | 3 | 64 | 52.5 | - | 100.0% | yes | 0 |
@@ -82,7 +82,7 @@ Supply = what the producer belts carry with every producing machine at full spee
 | processing-unit | 2 | 3 | 3 | 3 x 5 | 3 | 8.4 | 8.4 | 8.4 | 100.0% | yes | 0 |
 | wood | 4 | 6 | 0 | 6 x 4 | 4 | 189 | 186.69 | - | 100.0% | yes | 0 |
 
-32 distributors, 390 splitters, 1151 belt tiles, 2317 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
+32 distributors, 390 splitters, 1089 belt tiles, 2253 tiles in their boxes. Max flow = the most the module can pass from the producer rates to the consumer demands with 75 /s per belt; feasible = it passes all the demand.
 
 ## Lane packers
 

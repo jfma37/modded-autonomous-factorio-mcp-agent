@@ -35,6 +35,7 @@ CAP, PER_FAST, PER_EXP = 75.0, 7.5, 0.7 * 26.1
 sizes = load_sizes(a.all_items); protos, recipes = load_protos(a.merged); supply, consumers = load_power(a.all_items); reach = load_wire_reach(a.all_items)
 F.SIZES = sizes
 _LS = json.load(open(a.linesheet)); need = {r['recipe']: r['crafts_per_s'] for r in _LS['recipes']}
+MIXED = json.load(open('../data/design.json')).get('mixed_groups', {})      # items whose balancer groups may mix consumers of any rate, with their minimum spare supply
 SCALE = _LS['params'].get('scale', 1.0)   # line sheet sized for SCALE x 1.0 robot brains/s (1.05 since 2026-12-13): the splitter simulation checks the
                                           # 1.0/s demand (design demand / SCALE) against the producers' full capacity, as before; an item whose machines
                                           # fit the 1.05 demand exactly (tinned cable 864 vs 863.6) cannot be split evenly to 99.5% at 1.05
@@ -91,6 +92,8 @@ for pt in pack_types.values():
     for j, u in enumerate(pt['used_by']):
         _, s_, b_, xs_ = u.split(' '); k_ = (s_, b_, int(xs_.split('=')[1])); LANE[(k_, pt['P'])] = 1 if j % 2 else 0; LANE[(k_, pt['Q'])] = 0 if j % 2 else 1
 dists, plan = {}, {}
+unknown = sorted(set(MIXED) - set(inter))
+if unknown: raise SystemExit(f'design.json: mixed_groups for items without a hand-over: {unknown}')
 for it in inter:
     P = producers[it]; C = consumers_[it]
     ins = [capacity[(p['slice'], p['block'], p['x'], it)] for p in P]; outs = [c['rate'] for c in C]
@@ -98,7 +101,8 @@ for it in inter:
     if len(P) == 1 and len(C) == 1: entry['module'] = 'direct belt'
     else:
         safe = it.replace('bob-', '').replace('-', '_')
-        bp, rep = distributor(it, ins, outs, f'tesi v2 hand-over {it}: {len(P)} belts in, {len(C)} out', lanes=[LANE.get(((str(c['slice']), str(c['block']), c['x']), it)) if c['split'] else None for c in C])
+        bp, rep = distributor(it, ins, outs, f'tesi v2 hand-over {it}: {len(P)} belts in, {len(C)} out', lanes=[LANE.get(((str(c['slice']), str(c['block']), c['x']), it)) if c['split'] else None for c in C],
+                              min_spare=MIXED.get(it))
         json.dump(bp, open(f'modules/dist_{safe}.json', 'w')); open(f'modules/dist_{safe}.txt', 'w').write(encode(bp))
         rep['file'] = f'modules/dist_{safe}.txt'; dists[it] = rep; entry['module'] = rep['file']
     plan[it] = entry
