@@ -1,0 +1,1 @@
+start delayed by 10 game seconds
