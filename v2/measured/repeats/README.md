@@ -21,6 +21,8 @@ The game is deterministic. The first factory run here gave the same 120 window c
 
 ## Results
 
+![Repeated runs of both blueprints](../../gallery/improvements/3_repeat-runs.png)
+
 <!-- repeats:begin -->
 Written by `python v2/tools/repeats.py` from the committed run files; do not edit between the markers.
 
@@ -88,7 +90,7 @@ One further run of this blueprint would fall between 0.9981 and 1.0038 /s with 9
 ## What the tables say
 
 - **Factory:** every run passes every gate, and the whole confidence interval of the mean lies above the gate of 0.995 /s. The target of 1.0 /s lies inside the interval, so the honest claim is "1.0 robot brains /s", not "more than 1.0".
-- **Whole network:** the mean passes in every run. The lowest 10-window block misses 0.98 in every run and the interval lies fully below the gate, so the dip in measured minutes 21 to 30 (about 30 to 40 minutes after the cold start) belongs to the design and is not bad luck of one run. It is also a little deeper than the single published run showed (0.967 against 0.972). After the ramp-up the network makes slightly less than 1.0 /s: the interval ends below 1.0. The mean over the two hours is higher because the first 20 minutes run above 1.0 /s while the belts fill.
+- **Whole network:** the mean passes in every run. The lowest 10-window block misses 0.98 in every run and the interval lies fully below the gate, so the dip between measured minutes 20 and 31 (about 30 to 40 minutes after the cold start) belongs to the design and is not bad luck of one run. It is also a little deeper than the single published run showed (0.967 against 0.972). After the ramp-up the network makes slightly less than 1.0 /s: the interval ends below 1.0. The mean over the two hours is higher because the first 20 minutes run above 1.0 /s while the belts fill.
 - **What causes the dip.** Measured in all three runs: in measured minutes 9 to 24 the machines of cp-advanced-circuit-board work at 0.95 of their need, and whenever one waits for items it misses bob-electronic-components. In the same minutes cp-processing-board, which uses the same component, runs at 1.05, and the component itself is made at 1.00. Processing units follow in minutes 25 to 32 with 0.97 to 0.99. Assumed, not measured: that the processing boards take exactly the parts the other boards miss.
 - **Earlier builds.** They have one run each. The gain from the first factory build (0.9961) and from the previous whole network (0.9957) to the current ones is larger than the start state explains, if those builds spread as much as the current ones. The step from the first to the second regrouped factory is not.
 

@@ -192,6 +192,9 @@ def add_legend(pic, ents, rep, setup, LW=440):
     except OSError: F = FB = ImageFont.load_default()
     cnt = lambda *k: sum(1 for e in ents if any(x in e['name'] for x in k))
     ex = lambda n: sum(1 for e in ents if e['name'] == n); nd, npj, npump = ex('bob-mining-drill-4'), ex('bob-pumpjack-3'), ex('offshore-pump')
+    fx, fy, fw, fh, _ = rep['place']['factory']
+    made = sum(1 for e in ents if any(k in e['name'] for k in ('mixing-furnace', 'chemical-plant', 'electrolyser', 'refinery', 'distillery', 'air-pump', 'void-pump')) and not (fx <= e['position']['x'] < fx + fw and fy <= e['position']['y'] < fy + fh))
+    errors = sum(len(rep[k]) for k in ('validate_errors', 'connect_errors', 'wire_errors', 'foreign_feeds', 'pairing_errors', 'extraction_errors', 'pump_errors', 'unpowered'))
     leg = Image.new('RGB', (LW, pic.size[1]), (248, 248, 248)); d = ImageDraw.Draw(leg); d.line([(LW - 1, 0), (LW - 1, pic.size[1])], fill=(120, 120, 120))
     y = [10]
     def head(t): d.text((10, y[0]), t, fill=(0, 0, 0), font=FB); y[0] += 24
@@ -233,11 +236,11 @@ def add_legend(pic, ents, rep, setup, LW=440):
     line('Black label: block or product name; black frame: factory')
     y[0] += 6; head('PROCESSES')
     para('1. Mining and pumping: drills put ore on belts, pumps fill pipes.')
-    para('2. Smelting and chemistry: ore, water and oil are turned into the 19 boundary items (plates, wafer inputs, fluids) by 1,993 machines chosen with a linear program.')
+    para(f'2. Smelting and chemistry: ore, water and oil are turned into the 19 boundary items (plates, wafer inputs, fluids) by {made:,} machines chosen with a linear program.')
     para('3. Factory: the 19 items go through 34 recipes in 26 blocks, with splitter distributors and lane packers, to 1.0 robot brain per second.')
-    para('4. Power: 3 coal plants (810 MW each) feed one network, about 1,840 MW at full output.')
+    para('4. Power: 3 coal plants (810 MW each) feed one network.')
     y[0] += 4; head('STATUS')
-    para('Factory measured in the game at 1.000 /s (525 MW). Stage 2 is an offline design with 0 validation errors; it is not built in the game.')
+    para(f'{len(ents):,} entities, {errors} errors in the offline checks. The game runs of the exported file are listed in export/KPI.md.')
     out = Image.new('RGB', (LW + pic.size[0], pic.size[1]), 'white'); out.paste(leg, (0, 0)); out.paste(pic, (LW, 0))
     if y[0] > pic.size[1]: print('WARNING: legend taller than picture', y[0], pic.size[1])
     return out

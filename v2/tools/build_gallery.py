@@ -1,7 +1,8 @@
-"""Builds v2/gallery: thumbs, per-step pages, slider index.html, README block. Run from repo root."""
+"""Builds v2/gallery: thumbs, per-step pages, slider index.html, README block. Run from repo root: build_gallery.py [folder with explained/, milestones/, originals/ to copy in]
+M13 and M14 come from improvement_pictures.py."""
 import os, re, sys, shutil
 from PIL import Image
-SRC = sys.argv[1]  # png-final
+SRC = sys.argv[1] if len(sys.argv) > 1 else None  # png-final; without it the pictures already in the gallery are used
 G = 'v2/gallery'
 M = [
 ("M01","2026-12-09","Tidy lanes in the first test world","First world (0.2/s module). Step: connection entities (9,662) rebuilt as straight lanes with splitter taps, so the owner's blueprints feed each other without crossings.","M01_2026-12-09_connection-lanes.png"),
@@ -16,9 +17,11 @@ M = [
 ("M10","2026-12-17","Stage 2 after solder lane fix","Step: solder and lane fix. Factory run 0.9961/s passed; stage 2 steady 1.005/s but with a 75 minute start-up stall.","M10_2026-12-17_stage2-after-solder-lane-fix.png"),
 ("M11","2026-12-18","Main factory picture","Current factory on main. Same family as M08; it does not show the 12-17 lane fix.","M11_2026-12-18_main-factory.png"),
 ("M12","2026-12-18","Main stage 2","Step: sodium hydroxide overflow into electric incinerators removes the start-up stall. Steady 0.98/s from minute 46 instead of 91.","M12_2026-12-18_main-stage2.png"),
+("M13","2026-12-22","Factory with regrouped distributors","Step: four splitter distributors grouped again so that no group runs with almost no spare supply. 1.0007/s, every gate passed, 12 recipes under need before and none now.","M13_2026-12-22_factory-regrouped-distributors.png"),
+("M14","2026-12-22","Whole network with a faster start","Step: silicon plates behind one balancer and more oxygen, with the M13 factory inside. 1.0003/s from a cold start, lowest ten minutes 0.972 instead of 0.930 (gate 0.98 still missed).","M14_2026-12-22_stage2-faster-start.png"),
 ]
 for d in ('explained','milestones','originals','thumbs','steps'): os.makedirs(f'{G}/{d}',exist_ok=True)
-for d in ('explained','milestones','originals'):
+for d in ('explained','milestones','originals') if SRC else ():
     for f in os.listdir(f'{SRC}/{d}'):
         if f.endswith('.png'): shutil.copy(f'{SRC}/{d}/{f}',f'{G}/{d}/{f}')
 def thumb(src,dst,w=240,h=320):
