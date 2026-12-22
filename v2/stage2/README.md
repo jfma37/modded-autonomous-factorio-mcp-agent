@@ -1,8 +1,8 @@
 # Stage 2: the final assembly fed from ore, water and oil
 
-Offline result, 2026-12-13, revised 2026-12-14 after the first game test (see `../plan/stage2-setup.md`): ore amount 60,000 instead of 8,000, offshore pumps one per 2 tiles (the pump is 1.2 wide), the locked sulfur and sulfuric-acid recipes enabled by script, coal belts pre-filled at the start.
+Built and checked offline, then measured in the game. How it got here, run by run: [../plan/stage2-setup.md](../plan/stage2-setup.md) and steps 12 to 15 of the [main README](../../README.md). The run of the exported blueprint is named in [export/KPI.md](../../export/KPI.md).
 
-The tested factory (`v2/assembly/final.json`, built for 1.05 robot brains /s, the build that made 1.000 /s in the fifth run) is kept unchanged. Its boundary sources are taken out:
+The tested factory (`v2/assembly/final.txt`, sized for 1.05 robot brains /s) is kept unchanged. Its boundary sources are taken out:
 
 - 64 infinity loaders and 34 infinity pipes at the wall;
 - its own infinity-fed steam plant.
@@ -30,11 +30,11 @@ Picture: [final_s2.png](final_s2.png). KPI table: [final_s2_kpi.md](final_s2_kpi
 
 | Row | What | Size |
 |---|---|---|
-| Ore fields | 10 fields side by side on the top edge, 78 drills. Copper uses 12 belts, tin and coal 8 each, iron, stone, quartz and gold 2 each, silver, bauxite and rutile 1 each. | 553 x 3 |
+| Ore fields | 10 fields side by side on the top edge, 102 drills, two per belt. Copper uses 15 belts, coal 11, tin 10, iron, stone and quartz 3 each, gold and bauxite 2 each, silver and rutile 1 each. | 3 high |
 | Band 1, smelting | Copper, tin, iron, silver, gold, limestone, carbon, salt, pure water | |
 | Band 2, chemistry | Waterworks (9 offshore pumps, one every 2 tiles), brine, electrolysis, HCl, calcium chloride, silicon, titanium, alumina, aluminium, ferric chloride, liquid air, nitrogen, steel | |
 | Band 3, oil | Oilfield (5 pumpjacks), advanced oil processing, cracking, sweetening, sulfur, acids, ammonia, nitrogen oxides, peroxide, voids | |
-| Factory | The tested v2 assembly, 337 x 443, unchanged | |
+| Factory | The tested v2 assembly, 337 x 396, unchanged | |
 | West of the factory | 3 steam plants (90 boilers and 90 turbines each, 4 offshore pumps each), fed with coal by belt from the coal field | 67 x 59 each |
 
 Belts run south, from fields to bands to the factory, in corridors between the blocks. Hand-overs work the same way as inside the factory:
@@ -43,32 +43,13 @@ Belts run south, from fields to bands to the factory, in corridors between the b
 - lane packers for two-item belts;
 - fluid manifolds with a `bob-pump-4` per branch.
 
-Pipe runs longer than 320 tiles get a `bob-pump-4`. There are 24 in routed pipes, and the longest segment is 319 tiles.
+Pipe runs longer than 320 tiles get a `bob-pump-4`; the longest segment without one is 320 tiles, the game's limit.
 
-## Numbers
+## Numbers and checks
 
-These come from `final_s2_kpi.md`.
+Sizes, counts, headroom per ore, the power estimate and the result of every offline check are in [final_s2_kpi.md](final_s2_kpi.md), written by `kpi2.py` from the blueprint, so they are not repeated here. The recipe plan is a linear program: [../extraction/lp.md](../extraction/lp.md) (38 recipes, no leftover byproduct).
 
-| | |
-|---|---|
-| Footprint | 553 x 900 = 497,700 tiles (the factory alone is 150,855) |
-| Entities | 64,961 (34,776 outside the factory) |
-| Stage 2 machines | 1,993 processing machines, 78 drills, 5 pumpjacks, 21 offshore pumps |
-| Routed between blocks | 283 belts (6,879 tiles) and 93 pipes (2,824 pieces) |
-| Power, estimate | About 1,870 MW. The factory takes 525 MW (measured in the fifth run) and stage 2 about 1,345 MW. Capacity is 3 x 810 MW, so each plant runs at about 623 MW. |
-| Recipe plan | Linear program: [../extraction/lp.md](../extraction/lp.md) (38 recipes, no leftover byproduct) |
-
-## Checks (all pass)
-
-- Collisions: 0.
-- Connections (`connect.py`, strict, with rates): 0 errors and 524 warnings. The warnings are the same kinds as in the factory, plus packers and dead-end belt stubs.
-- Routed belts fed only by their own net: 0 errors.
-- Underground pairing: 0 errors.
-- Pole wires: 0 errors.
-- Unpowered consumers: 0.
-- Extraction:
-  - every drill drops onto a belt;
-  - every pumpjack and offshore pump outputs into a pipe.
+Three overflows keep a standing-still factory from blocking the chemistry: void pumps behind a valve for oxygen, chlorine and hydrogen sulfide, and 21 electric incinerators for sodium hydroxide. Each incinerator burns 3.5 /s, 73.5 /s together; the most the game ever needed was 54.5 /s, with all electrolysers running. The amount to burn is `item_overflow` in [../data/design.json](../data/design.json), the speed comes from the data export.
 
 ## World setup before the import
 
@@ -78,16 +59,14 @@ These come from `final_s2_kpi.md`.
 - 5 crude-oil spots;
 - 7 water strips (1 waterworks + 6 at the plants).
 
-After the import:
+After the import (the scripts in `game/` do all of this):
 
-1. Put 8 `ee-super-speed-module` into every drill and 5 into every pumpjack. A script import does not fill module requests.
+1. Put 8 `ee-super-speed-module` into every drill, 5 into every pumpjack and 1 into every electric incinerator. A script import does not fill module requests.
 2. **Bootstrap the power.** The drills need power before the coal belts reach the boilers. Put coal into every boiler once, for example 50 each by script.
 
-## Open points for the game test
+## Coal: 11 belts
 
-1. **Drill output.** Measured since: the two drills of a belt deliver 58 /s together (`v2/data/design.json`), not the 75 /s belt limit, because the drop onto the belt is the limit.
-2. **Coal to the plants.** About 202 coal /s per plant at full load. They need about 613 MW each, so less in practice.
-3. **Long pipe runs.** Flow at the far end of each fluid branch, compared with the need.
+The design needs 582.3 coal /s at 1.05 robot brains /s: 486 for the plants (1,807 MW plus an 8% margin) and 96 for the processing blocks. A coal belt brings 58 /s, so 10 belts (580 /s) are 0.4% short and the planner takes 11. In the game the network used about 526 /s at 1,736 MW, which 10 belts also cover: the 11th belt is margin, not a need.
 
 ## Rebuilding
 
@@ -95,7 +74,7 @@ From `v2/stage2`, with `../merged.json` built (see `v2/README.md`):
 
 ```
 python3 gen_stage2.py --all-items ../../data/all-items.json --merged ../merged.json --tesi-path ../../agent   # blocks/ (38 processing blocks)
-python3 assemble2.py        # final_s2.* (about 1 minute; compiles the router and splitter simulation on first use)
+python3 assemble2.py        # final_s2.* (35 to 55 minutes, 25 with FLUID_CACHE set to a folder of an earlier build)
 python3 kpi2.py             # final_s2_kpi.md/.json, final_s2.png
 ```
 

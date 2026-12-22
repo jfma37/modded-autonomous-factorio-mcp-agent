@@ -43,4 +43,4 @@ The client's master volume is set to 2% in `factorio-test/config/config-client.i
 
 ## Known gaps
 - Validator does not check belt/pipe connectivity; its power check only sees substations in the blueprint.
-- Stage 2 (ore patches + drills) tools are not written yet.
+- What has run in the real game and on Windows, and what has not: [verification.md](verification.md).
