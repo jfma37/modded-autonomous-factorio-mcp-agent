@@ -15,7 +15,7 @@ from tesi.provenance import blueprint_digest
 
 # which files make up a deliverable and which run measured it; the figures themselves are never typed in here
 DELIVERABLES = {
-    'factory': dict(base='v2/assembly/final', run='v2/measured/regroup/run1/run.json', label='regroup run 1 (current layout)', extra=[]),
+    'factory': dict(base='v2/assembly/final', run='v2/measured/regroup/run2/run.json', label='regroup run 2 (current layout)', extra=[]),
     'whole_network': dict(base='v2/stage2/final_s2', run='v2/measured/stage2/rebuild/run.json', label='stage 2 rebuild run (current layout, cold start)', extra=['_setup.json']),
 }
 SUFFIXES = ['.txt', '_kpi.md', '_kpi.json', '.png']

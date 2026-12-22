@@ -2,24 +2,24 @@
  "factory": {
   "files": {
    "v2/assembly/final.txt": {
-    "md5": "01ec7250a9d6ab61c2fe4ef4b16db1f8",
-    "bytes": 434749
+    "md5": "debb27b8bcb38ad4b31b62e9e1243e92",
+    "bytes": 430789
    },
    "v2/assembly/final_kpi.md": {
-    "md5": "b2df8c8cacddfb277b4d8caa68a64e37",
+    "md5": "5f6185ee26a6c41a42767fd48c239399",
     "bytes": 7311
    },
    "v2/assembly/final_kpi.json": {
-    "md5": "c5d7a04f0ee4087f875d0c88ab29b669",
+    "md5": "4a7e9c08c7e9ce5331414a97c90ae62b",
     "bytes": 9565
    },
    "v2/assembly/final.png": {
-    "md5": "eb6b33d220c8fc2e882e1edfadaeb671",
-    "bytes": 214579
+    "md5": "96edc818b5eb541a0af26b60016b97c8",
+    "bytes": 215453
    }
   },
   "stats": {
-   "entities": 52395,
+   "entities": 51890,
    "machines": {
     "electronics machine 3": 964,
     "assembling machine 6": 165,
@@ -27,27 +27,27 @@
     "chemical plant 4": 61
    },
    "machines_total": 1306,
-   "belt_tiles": 41155,
-   "splitters": 390,
-   "pipe_pieces": 4286,
+   "belt_tiles": 40656,
+   "splitters": 385,
+   "pipe_pieces": 4284,
    "inserters": 4474,
-   "poles": 497,
+   "poles": 498,
    "drills": 0,
    "pumpjacks": 0,
    "offshore_pumps": 0,
    "width": 339,
-   "height": 398,
-   "tiles": 134922
+   "height": 396,
+   "tiles": 134244
   },
   "measured": {
-   "run": "regroup run 1 (current layout)",
-   "mean_per_s": 0.9982,
-   "lowest_10_block": 0.99,
-   "power_mw_mean": 523.4,
-   "idle": "5.9%",
-   "source": "v2/measured/regroup/run1/run.json",
-   "blueprint_sha256": "671cb1a4a300b031fd61fc978f5a1c88b1ae487f9a41650a99dde3e70f161392",
-   "git_commit": "887e4ba",
+   "run": "regroup run 2 (current layout)",
+   "mean_per_s": 1.0007,
+   "lowest_10_block": 0.9917,
+   "power_mw_mean": 524.8,
+   "idle": "5.7%",
+   "source": "v2/measured/regroup/run2/run.json",
+   "blueprint_sha256": "8d528d2648cf817bcf4d30d76c3243a436f11c4989bf6238a47344375ea32531",
+   "git_commit": "6c0409a",
    "mod_manifest": {
     "base": "2.1.25",
     "belt-visualizer": "2.1.4",

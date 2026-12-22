@@ -6,10 +6,10 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 
 | Headline KPI | Value | Source |
 |---|---|---|
-| Boundary-fed factory | **0.9961 /s** mean, lowest 10-window block 0.9867, 523 MW, idle 6.1%. Gate failed: the every-recipe-at-need check missed by up to 1.1% on 12 recipes | [balancers/run2](v2/measured/balancers/run2/run.md) |
+| Boundary-fed factory | **1.0007 /s** mean, lowest 10-window block 0.9917, 525 MW, idle 5.7%. Every gate passed, lowest recipe at 99.8% of need | [regroup/run2](v2/measured/regroup/run2/run.md) |
 | Whole network from ore, water and crude oil (**crude oil topped up by script**) | **0.9957 /s** mean over 2 game hours from a cold start (1.007 to 1.020 /s from about minute 50), lowest 10-window block 0.930. The mean and power gates passed; the block and recipe checks failed | [stage2/rebuild](v2/measured/stage2/rebuild/run.md) |
 | Whole network, power | 1,738 MW mean, 1,748 MW peak (about 1,746 MW per robot brain /s) | [stage2/rebuild](v2/measured/stage2/rebuild/run.md) |
-| Build size (offline KPI) | <!-- size:build -->Factory 339 x 398 = 134,922 tiles, 1,306 machines. Whole network 572 x 811 = 463,892 tiles, 134,956 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
+| Build size (offline KPI) | <!-- size:build -->Factory 339 x 396 = 134,244 tiles, 1,306 machines. Whole network 572 x 811 = 463,892 tiles, 134,956 entities, 3,311 production machines<!-- /size --> | [factory KPI](v2/assembly/final_kpi.md), [stage 2 KPI](v2/stage2/final_s2_kpi.md) |
 
 **Historical peaks, measured on older builds.** These are not the exported files.
 
@@ -20,7 +20,7 @@ A modded Factorio 2.1 factory is used as a fully observable model of a multi-tie
 | First world (owner's blueprints, one module) | 0.22 /s against a 0.2 /s target, 523 MW average | [milestones/TIMELINE.md](milestones/TIMELINE.md) |
 
 **Status and limits.**
-- The exported builds deliver about 1.0 /s (factory 0.9961 /s, whole network 0.9957 /s), and neither passes every gate. The runs above 1.0 /s are on older layouts.
+- The exported builds deliver about 1.0 /s. The factory (1.0007 /s) passes every gate; the whole network (0.9957 /s) still fails the block and recipe checks because of its slow start, and it contains the previous factory build (0.9961 /s).
 - Each configuration has one game run, so differences of about 1% are within run-to-run variation (section 5, step 15).
 - Crude oil in every stage 2 run was **topped up by script** (the five infinite spots are reset to 100% yield every 10 game seconds). That is a deliberate shortcut, see [section 4.7](#47-assumptions-and-deliberate-shortcuts).
 - The factory is sized for 1.05 /s but delivers about 1.0 /s. A test with 31 more machines delivered less (0.9471 /s), which points to distribution and hand-over rather than machine count (section 5, step 15).
@@ -524,7 +524,7 @@ Only two things cross between the halves: blueprint data going to the game, and 
 
 0. **Prerequisites.** The install and compiler from 4.2, step 5. From the repo root, build the merged recipe file, which is not committed: `python3 v2/tools/build_merged.py data/all-items.json v2/merged.json`.
 1. **Planning data and slices.** Rebuild them with the commands in [v2/README.md](v2/README.md#rebuilding). The generators are deterministic, so the files come out identical.
-2. **Factory.** `cd v2/assembly && FLUID_CACHE=/tmp/fcache python3 assemble.py --channel 10 --side-gap 3` writes `final.json` and `final.txt` with 0 errors (about 13 minutes on 4 cores, mostly pipe and belt routing; a second run with the same `FLUID_CACHE` skips the pipe stage), then `python3 kpi.py`. Checked on 2026-12-18: the rebuilt `final.json` and `final.txt` are byte-identical to the committed files (md5 of `final.txt` bba604b3...).
+2. **Factory.** `cd v2/assembly && FLUID_CACHE=/tmp/fcache python3 assemble.py --channel 10 --side-gap 3 --stall-from 24` writes `final.json` and `final.txt` with 0 errors (about 13 minutes on 4 cores, mostly pipe and belt routing; a second run with the same `FLUID_CACHE` skips the pipe stage), then `python3 kpi.py`. Checked on 2026-12-22: the rebuilt `final.txt` is byte-identical to the committed file (SHA-256 8d528d26...).
 3. **Stage 2.** From `v2/stage2`, run `gen_stage2.py`, `assemble2.py` and `kpi2.py`. With the balancer layout the router takes about 45 minutes the first time (pipes about 25 minutes, belts about 18); set `FLUID_CACHE` to a directory to reuse the pipe routing on later runs. The full commands are in [v2/stage2/README.md](v2/stage2/README.md). The factory and stage 2 outputs must be byte-identical between runs; see [export/README.md](export/README.md) for the checks.
 4. **Deploy in the game.** Follow [v2/plan/final-assembly-setup.md](v2/plan/final-assembly-setup.md):
    1. backup save;
@@ -712,9 +712,22 @@ These are stated so the results are not read as more than they are:
     - **Cap diagnostic and hand-over experiment (factory).** A read-only per-machine trace on the tested build's end state (0.9872 /s) put the shortage at the last machine of each cp-advanced-circuit-board column (electronic components, basic electronic components, circuit board) and at the advanced processing unit block. In the generator, balancer groups of equal-rate consumers had only 0.2% supply margin (a balancer cannot move items to a neighbouring group). Option `SPREAD=1` in `v2/handover/distlib.py` pairs one large and one small consumer per balancer (circuit board margin 0.2% to 5%). Game result: **0.9868 /s**, the targeted starvation disappeared (circuit board never missing, pack3 lanes full, cp-advanced-circuit-board, advanced circuit and processing unit at 1.0027 of need) but the limit moved to the advanced processing unit block (electronic circuit 7.8% short) and 22 distributor outputs ran hungry. **Not adopted**; the committed factory is the 0.9961 /s build. [Results](v2/measured/spread/run.md), [diagnostic](v2/measured/diag-cap/).
     - **Rebuild from the current plan (2026-12-22).** The committed stage 2 file was built before the drill rate and the design scale moved into one place, so a fresh build no longer matched it: the planner now asks for 582.3 coal /s, and 10 belts bring 580. The rebuild has 11 coal belts and 22 coal drills. That is the only planning difference; everything east and south of the coal field moves by one block width. Size 572 x 811 tiles (was 564 x 803, +2.4%), 134,956 entities (+367), +273 belt tiles, +12 splitters, +65 pipe pieces, +6 pumps, estimated power +3 MW, 0 errors. Game result (cold start, 2 h, [results](v2/measured/stage2/rebuild/run.md)): **mean 0.9957 /s** against 0.9900 before, lowest 10-block 0.930 as before, blocks from minute 50 on at 1.007 to 1.020, 1,738 MW. The difference is within the variation between runs, and both builds used about 526 coal /s, so the 11th belt is margin and not the reason for the better mean.
     - **Limits of the evidence (for the thesis).** Every configuration has one game run, no repeats; the same factory build gave 0.9961 /s in its run and 0.9872 /s in the diagnostic, so run-to-run variation is about 1%: claim about 1.0 /s (0.99 to 1.0), not exactly 1.0. The factory build passes the 0.995 mean gate (0.9961) but not "every recipe at or above need". Stage 2 passes the mean gate in run 7 (1.0047 /s, first layout) and with the current build (0.9957 /s); the runs between them (overflow 0.9636, ferric 0.990) shortened the ramp but did not pass it. The crude oil top-up (300,000 every 10 s) is a deliberate simplification. The 0.5% counting tolerance comes from the slice tests (inserter and sampling granularity).
-16. **Remaining work.**
+16. **Three improvements (2026-12-22): distributors, stage 2 start, repeat runs.**
+    - **Thin distributors regrouped (factory).** A splitter balancer cannot pass items to a neighbouring balancer of the same distributor, so what counts is the spare supply of each group, not of the item as a whole. The old planner cut the consumers into groups in order of size. For basic electronic components that left 1.0 to 1.7% spare in the groups of the board belts while another group had 17% it could not use. The new search (`plan_mixed` in `v2/handover/distlib.py`, switched on per item by `mixed_groups` in `v2/data/design.json`) may mix consumers of any size; it keeps the two belt lanes balanced and simulates every balancer at the need plus the spare. Two builds, one change each:
+
+      | | before (balancers run 2) | build 1: basic electronic components | build 2: plus circuit board, superior circuit board, silicon wafer |
+      |---|---|---|---|
+      | Smallest spare supply of the changed groups | 1.0% (0.2% circuit boards, 0.7% wafers) | 4.7% | 4.7% |
+      | Robot brains, mean of 120 windows | 0.9961 /s | 0.9982 /s | **1.0007 /s** |
+      | Lowest 10-window block | 0.9867 | 0.990 | 0.9917 |
+      | Lowest recipe, share of need | 0.989 (12 recipes under 0.995) | 0.9955 | 0.9978 |
+      | Power, idle share | 523 MW, 6.1% | 523 MW, 5.9% | 525 MW, 5.7% |
+      | Tiles, entities | 339 x 398, 52,319 | 339 x 398, 52,395 | 339 x 396, 51,890 |
+      | Gates | recipe gate failed | all passed | all passed |
+
+      Build 2 is the exported factory ([run 1](v2/measured/regroup/run1/run.md), [run 2](v2/measured/regroup/run2/run.md)). The steps in the mean are smaller than the 1% seen between runs, so one run each does not prove them; the stronger evidence is that the recipes behind the changed distributors moved most (cp-electronic-circuit-board 0.990, 0.9987, 0.9997 of need) and that no recipe is under its need any more. The router needed one addition for build 2: when the last few belts only swap places, it routes their neighbourhood again (`--stall-from`).
+17. **Remaining work.**
     - Shorten the stage 2 tail (minutes 20 to 60): heavy oil and sulfur chain overflow (optional).
-    - Cap of the factory plateau (0.987 to 0.996 /s): end of the cp-advanced-circuit-board columns and the advanced processing unit block; electronic components and basic electronic components distributors (optional). The per-lane check now names the spot: two basic electronic component groups make 119 /s per lane where their part of the distributor passes about 100.
     - One or two repeats of the final factory run to get a mean and a spread (optional).
     - Layout: bus-style channels or distributors in placed order to cut crossings; apply the trim pass to the final export.
     - Optional: a Power BI report on the exported data.

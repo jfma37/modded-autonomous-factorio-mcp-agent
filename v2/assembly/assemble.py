@@ -12,7 +12,7 @@ from tesi.underground import partner
 import place as Pl
 import routecache as RC
 UG_PEN, UG_GAP = float(os.environ.get('UG_PEN', 3.0)), float(os.environ.get('UG_GAP', 1.0))      # underground belt: fixed + per tile passed under; at gap >= 1 a surface belt is never dearer than going under
-STALL_FROM, STALL_ITERS, STALL_REACH, STALL_PRES = 24, 8, 8, 3.0          # belt router: when and how it leaves a stalled negotiation (route_belts)
+STALL_ITERS, STALL_REACH, STALL_PRES = 8, 8, 3.0          # belt router: when and how it leaves a stalled negotiation (route_belts, stall_from)
 PTG_PEN, PTG_GAP = float(os.environ.get('PTG_PEN', 4.0)), float(os.environ.get('PTG_GAP', 1.0))   # same for pipe-to-ground
 from model import DIRV, OPP, BELT, UG, PTG, PIPE, IPIPE, EELOADER, LOADER, VOID, UG_REACH, PTG_REACH, ent_tiles
 
@@ -267,7 +267,7 @@ def fluid_entities(pieces, fluid):
 
 
 # ---------------------------------------------------------------- belts
-def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
+def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None, stall_from=60):
     bn = [n for n in nets if n['kind'] == 'belt']
     W, H = G.W, G.H
     occS = np.zeros(W * H, np.int32); occH = np.zeros(W * H, np.int32); occV = np.zeros(W * H, np.int32)
@@ -335,9 +335,9 @@ def route_belts(G, nets, blocks, L, log, iters=60, seed_order=None):
             todo = [n for n in order if n['id'] in usage and (set(usage[n['id']][0]) & over or set(usage[n['id']][1]) & overH or set(usage[n['id']][2]) & overV)]
             todo += [n for n in order if n['id'] not in usage]
             if least is None or nover < least: least, since = nover, it
-            elif it >= STALL_FROM and it - since >= STALL_ITERS:
+            elif it >= stall_from and it - since >= STALL_ITERS:
                 # The last few nets only swap places: the price of sharing has grown so large that the history of a tile no longer counts, and the belts
-                # around them never move. Route everything near the spot again, at a low price. Layouts that converge earlier are not affected.
+                # around them never move. Route everything near the spot again, at a low price. Layouts that converge before stall_from are not affected.
                 near = lambda i: any(abs(i % W - o % W) <= STALL_REACH and abs(i // W - o // W) <= STALL_REACH for o in over | overH | overV)
                 wake = {n['id'] for n in todo}; todo = [n for n in order if n['id'] in wake or n['id'] in usage and any(near(i) for k in range(3) for i in set(usage[n['id']][k]))]
                 log(f'iteration {it}: stalled at {nover} overused, routing {len(todo)} nets near them again'); pres = STALL_PRES; since = it
@@ -548,6 +548,7 @@ def positive_int(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--channel', type=int, default=8); ap.add_argument('--side-gap', type=int, default=3); ap.add_argument('--iters', type=positive_int, default=150)
+    ap.add_argument('--stall-from', type=positive_int, default=60, help='belt router: first iteration at which a stalled negotiation is reopened (route_belts); 60 was the last iteration before 2026-12-22')
     ap.add_argument('--out', default='final')
     a = ap.parse_args()
     RC.cache_dir()                                                     # fail now, not after routing
@@ -581,7 +582,7 @@ def main():
     fl = route_fluids(G, nets, blocks, log)
     log(f'fluids: {len(fl)} of {sum(1 for n in nets if n["kind"] == "fluid")} routed ({time.time() - t0:.0f} s)')
     L = lib()
-    paths, failed, nover = route_belts(G, nets, blocks, L, log, iters=a.iters)
+    paths, failed, nover = route_belts(G, nets, blocks, L, log, iters=a.iters, stall_from=a.stall_from)
     log(f'belts: {len(paths)} routed, {len(failed)} failed, {nover} overused resources ({time.time() - t0:.0f} s)')
     json.dump(dict(W=W, H=H, place={b.id: [b.ox, b.oy] for b in blocks.values()}, fluids={str(k): v for k, v in fl.items()},
                    belts={str(k): v for k, v in paths.items()}, failed=failed, overused=nover, extra=extra), open(a.out + '_routes.json', 'w'))
