@@ -1,0 +1,15 @@
+{
+ "frozen": {"git_commit": "3727ad3", "game_version": "2.1.25", "modpack_sha256": "275c8d270f6037a11c30dee0da0356c4ea9bf57d983570df3f517feb5f73ff54"},
+ "blueprints": {
+  "factory": {
+   "label": "Factory, fed at its boundary", "blueprint": "v2/assembly/final.txt", "blueprint_sha256": "8d528d2648cf817bcf4d30d76c3243a436f11c4989bf6238a47344375ea32531", "planned": 5,
+   "runs": [
+    {"folder": "v2/measured/repeats/factory-1", "start_delay_s": 0},
+    {"folder": "v2/measured/repeats/factory-2", "start_delay_s": 7},
+    {"folder": "v2/measured/repeats/factory-3", "start_delay_s": 13},
+    {"folder": "v2/measured/repeats/factory-4", "start_delay_s": 23},
+    {"folder": "v2/measured/repeats/factory-5", "start_delay_s": 37}
+   ]
+  }
+ }
+}

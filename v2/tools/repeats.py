@@ -6,6 +6,8 @@ Reads v2/measured/repeats/series.json (the frozen blueprints and the list of run
 The run is the unit: the 120 windows inside one run depend on each other, so they are never treated as 120 samples.
 Every run in series.json is listed. A run leaves the statistics only for a technical reason ("technical_failure" in series.json), and only if its
 files show one: fewer than 120 windows, stopped early, another blueprint than the frozen one, or a failed entity comparison. A low result is not one.
+The game is deterministic, so a run that starts from the same state is the same run again. A run whose 120 window counts all equal those of an earlier
+run is listed as its copy and counts once; counted twice it would make the spread look smaller than it is.
 --check writes nothing and exits 1 if a generated file is out of date."""
 import argparse, json, math, statistics, sys
 from pathlib import Path
@@ -31,6 +33,11 @@ def ramp(warm, rates):
     start = low[-1] + 1 if low else 0
     if start >= len(blocks): return None, None
     return SMOKE_MINUTES + warm + start, statistics.fmean(rates[start:])
+
+
+def counts(run):
+    """Robot brains per window, the fingerprint of a run."""
+    return [w['brains'] if 'brains' in w else w['brains_per_s'] for w in run['windows']]
 
 
 def figures(run):
@@ -76,16 +83,18 @@ def evaluate(series, root=REPO):
     for key, s in series['blueprints'].items():
         digest = blueprint_digest(root / s['blueprint'])
         if digest != s['blueprint_sha256']: raise SystemExit(f"{key}: {s['blueprint']} is not the frozen blueprint any more, the series has to start again")
-        runs = []
+        runs, seen = [], []
         for r in s['runs']:
             run = json.loads((root / r['folder'] / 'run.json').read_text(encoding='utf-8'))
             why = technical_reasons(run, digest, r.get('fidelity_ok')); said = r.get('technical_failure')
             if said and not why: raise SystemExit(f"{r['folder']}: excluded as '{said}', but its files show a complete run of the frozen blueprint; it counts")
             if why and not said: raise SystemExit(f"{r['folder']}: {'; '.join(why)}; name the technical_failure in series.json and repeat the run")
-            runs.append(dict(folder=r['folder'], start_delay_s=r.get('start_delay_s', 0), excluded=f"{said} ({'; '.join(why)})" if said else None, **({} if said else figures(run))))
-        counted = [r for r in runs if not r['excluded']]
+            copy = None if said else next((f for f, c in seen if c == counts(run)), None)
+            if not said and not copy: seen.append((r['folder'], counts(run)))
+            runs.append(dict(folder=r['folder'], start_delay_s=r.get('start_delay_s', 0), excluded=f"{said} ({'; '.join(why)})" if said else None, copy_of=copy, **({} if said else figures(run))))
+        complete = [r for r in runs if not r['excluded']]; counted = [r for r in complete if not r['copy_of']]
         out[key] = dict(label=s['label'], blueprint=s['blueprint'], blueprint_sha256=digest, runs=runs, planned=s['planned'],
-                        summary={m: summary([r[m] for r in counted]) for m, _, _ in METRICS + RAMP_METRICS}, ramp_reported=bool(s.get('ramp')))
+                        summary={m: summary([r[m] for r in counted]) for m, _, _ in METRICS + RAMP_METRICS}, with_copies=summary([r['brains_s'] for r in complete]), ramp_reported=bool(s.get('ramp')))
     return out
 
 
@@ -98,16 +107,18 @@ def tables(series, result):
          f"Frozen for the whole series: git commit `{f['git_commit']}`, Factorio {f['game_version']}, mods and settings as pinned in [`data/modpack/`](../../../data/modpack/README.md) (`{f['modpack_sha256'][:12]}`).", '']
     for key, r in result.items():
         rows = METRICS + (RAMP_METRICS if r['ramp_reported'] else []); n = r['summary']['brains_s']['n']
-        L += [f"### {r['label']}", '', f"`{r['blueprint']}`, SHA-256 `{r['blueprint_sha256']}`. {n} of {r['planned']} planned runs.", '',
-              '| Per run | ' + ' | '.join(['Extra start delay, s'] + [t for _, t, _ in rows] + ['Gates failed']) + ' |', '|---' * (len(rows) + 3) + '|']
+        L += [f"### {r['label']}", '', f"`{r['blueprint']}`, SHA-256 `{r['blueprint_sha256']}`. {n} different runs of {r['planned']} planned" + (f", {len(r['runs']) - n} more listed but not counted" if len(r['runs']) > n else '') + '.', '',
+              '| Per run | ' + ' | '.join(['Extra start delay, s'] + [t for _, t, _ in rows] + ['Gates failed', 'Counted']) + ' |', '|---' * (len(rows) + 4) + '|']
         for x in r['runs']:
             link = f"[{Path(x['folder']).name}]({'../' * 3}{x['folder']}/run.md)"
-            if x['excluded']: L.append(f"| {link} | {x['start_delay_s']} |" + ' - |' * len(rows) + f" not counted: {x['excluded']} |")
-            else: L.append(f"| {link} | {x['start_delay_s']} | " + ' | '.join(fmt(x[m], d) for m, _, d in rows) + f" | {'; '.join(x['gates_failed']) or 'none'} |")
+            if x['excluded']: L.append(f"| {link} | {x['start_delay_s']} |" + ' - |' * (len(rows) + 1) + f" no: {x['excluded']} |")
+            else: L.append(f"| {link} | {x['start_delay_s']} | " + ' | '.join(fmt(x[m], d) for m, _, d in rows) + f" | {'; '.join(x['gates_failed']) or 'none'} | {'no: same run as ' + Path(x['copy_of']).name if x['copy_of'] else 'yes'} |")
         L += ['', '| Over the runs | n | Mean | Sample SD | Minimum | Maximum | 95% confidence interval of the mean |', '|---|---|---|---|---|---|---|']
         for m, t, d in rows:
             s = r['summary'][m]; e = d + 1 if m in ('mw', 'mw_per_brain', 'ramp_minutes') else d
             L.append(f"| {t} | {s['n']} | " + ('- | - | - | - | - |' if not s['n'] else f"{fmt(s['mean'], e)} | {fmt(s['sd'], e)} | {fmt(s['min'], d)} | {fmt(s['max'], d)} | {'-' if not s['ci95'] else ' to '.join(fmt(x, e) for x in s['ci95'])} |"))
+        if any(x['copy_of'] for x in r['runs']):
+            s = r['with_copies']; L += ['', f"A start delay that gives the same 120 window counts as an earlier run is that run again, so it counts once. With the copies counted too, robot brains would be {fmt(s['mean'], 4)} /s with a sample SD of {fmt(s['sd'], 4)} over {s['n']} runs."]
         L.append('')
     return '\n'.join(L)
 

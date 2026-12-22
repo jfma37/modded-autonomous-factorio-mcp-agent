@@ -1,0 +1,171 @@
+{
+ "factory": {
+  "label": "Factory, fed at its boundary",
+  "blueprint": "v2/assembly/final.txt",
+  "blueprint_sha256": "8d528d2648cf817bcf4d30d76c3243a436f11c4989bf6238a47344375ea32531",
+  "runs": [
+   {
+    "folder": "v2/measured/repeats/factory-1",
+    "start_delay_s": 0,
+    "excluded": null,
+    "copy_of": null,
+    "brains_s": 1.0007,
+    "lowest_block": 0.9917,
+    "mw": 524.8,
+    "idle": 0.0569,
+    "mw_per_brain": 524.4328969721195,
+    "ramp_minutes": 14,
+    "steady_s": 1.0006944444444443,
+    "gates_failed": []
+   },
+   {
+    "folder": "v2/measured/repeats/factory-2",
+    "start_delay_s": 7,
+    "excluded": null,
+    "copy_of": null,
+    "brains_s": 0.9986,
+    "lowest_block": 0.9883,
+    "mw": 524.1,
+    "idle": 0.0579,
+    "mw_per_brain": 524.8347686761466,
+    "ramp_minutes": 13,
+    "steady_s": 0.9986111111111111,
+    "gates_failed": []
+   },
+   {
+    "folder": "v2/measured/repeats/factory-3",
+    "start_delay_s": 13,
+    "excluded": null,
+    "copy_of": null,
+    "brains_s": 1.0006,
+    "lowest_block": 0.995,
+    "mw": 524.8,
+    "idle": 0.0566,
+    "mw_per_brain": 524.4853088147112,
+    "ramp_minutes": 14,
+    "steady_s": 1.0005555555555554,
+    "gates_failed": []
+   },
+   {
+    "folder": "v2/measured/repeats/factory-4",
+    "start_delay_s": 23,
+    "excluded": null,
+    "copy_of": "v2/measured/repeats/factory-3",
+    "brains_s": 1.0006,
+    "lowest_block": 0.995,
+    "mw": 524.8,
+    "idle": 0.0566,
+    "mw_per_brain": 524.4853088147112,
+    "ramp_minutes": 14,
+    "steady_s": 1.0005555555555554,
+    "gates_failed": []
+   },
+   {
+    "folder": "v2/measured/repeats/factory-5",
+    "start_delay_s": 37,
+    "excluded": null,
+    "copy_of": "v2/measured/repeats/factory-3",
+    "brains_s": 1.0006,
+    "lowest_block": 0.995,
+    "mw": 524.8,
+    "idle": 0.0566,
+    "mw_per_brain": 524.4853088147112,
+    "ramp_minutes": 14,
+    "steady_s": 1.0005555555555554,
+    "gates_failed": []
+   }
+  ],
+  "planned": 5,
+  "summary": {
+   "brains_s": {
+    "n": 3,
+    "mean": 0.9999666666666666,
+    "min": 0.9986,
+    "max": 1.0007,
+    "sd": 0.001184623709594391,
+    "ci95": [
+     0.997023660722436,
+     1.0029096726108973
+    ]
+   },
+   "lowest_block": {
+    "n": 3,
+    "mean": 0.9916666666666667,
+    "min": 0.9883,
+    "max": 0.995,
+    "sd": 0.003350124375800616,
+    "ci95": [
+     0.9833438246772311,
+     0.9999895086561023
+    ]
+   },
+   "mw": {
+    "n": 3,
+    "mean": 524.5666666666666,
+    "min": 524.1,
+    "max": 524.8,
+    "sd": 0.40414518843269864,
+    "ci95": [
+     523.5626333333333,
+     525.5706999999999
+    ]
+   },
+   "mw_per_brain": {
+    "n": 3,
+    "mean": 524.5843248209925,
+    "min": 524.4328969721195,
+    "max": 524.8347686761466,
+    "sd": 0.218468175598496,
+    "ci95": [
+     524.0415759850505,
+     525.1270736569345
+    ]
+   },
+   "idle": {
+    "n": 3,
+    "mean": 0.057133333333333335,
+    "min": 0.0566,
+    "max": 0.0579,
+    "sd": 0.0006806859285554057,
+    "ci95": [
+     0.05544227927315535,
+     0.05882438739351132
+    ]
+   },
+   "ramp_minutes": {
+    "n": 3,
+    "mean": 13.666666666666666,
+    "min": 13,
+    "max": 14,
+    "sd": 0.5773502691896257,
+    "ci95": [
+     12.232333333333333,
+     15.100999999999999
+    ]
+   },
+   "steady_s": {
+    "n": 3,
+    "mean": 0.9999537037037035,
+    "min": 0.9986111111111111,
+    "max": 1.0006944444444443,
+    "sd": 0.001164791261611882,
+    "ci95": [
+     0.9970599682677604,
+     1.0028474391396467
+    ]
+   }
+  },
+  "with_copies": {
+   "n": 5,
+   "mean": 1.00022,
+   "min": 0.9986,
+   "max": 1.0007,
+   "sd": 0.0009066421565314007,
+   "ci95": [
+    0.9990944355485359,
+    1.0013455644514644
+   ]
+  },
+  "ramp_reported": false
+ }
+}

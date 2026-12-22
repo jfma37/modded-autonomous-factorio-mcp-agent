@@ -60,7 +60,14 @@ def test_a_technical_failure_is_listed_but_not_counted(series, bad):
     s['blueprints']['factory']['runs'][1]['technical_failure'] = 'server stalled'
     r = R.evaluate(s, root)['factory']
     assert r['summary']['brains_s']['n'] == 1 and 'server stalled' in r['runs'][1]['excluded']
-    assert 'not counted: server stalled' in R.tables(s, dict(factory=r))
+    assert 'no: server stalled' in R.tables(s, dict(factory=r))
+
+
+def test_a_copy_of_a_run_is_listed_but_counts_once(series):
+    s, root = series((factory(1.0), {}), (factory(0.99), dict(start_delay_s=13)), (factory(0.99), dict(start_delay_s=23)))
+    r = R.evaluate(s, root)['factory']; text = R.tables(s, dict(factory=r))
+    assert r['summary']['brains_s']['n'] == 2 and r['runs'][2]['copy_of'] == 'run2' and r['with_copies']['n'] == 3
+    assert r['summary']['brains_s']['sd'] > r['with_copies']['sd'] and 'no: same run as run2' in text and 'over 3 runs' in text
 
 
 def test_a_changed_blueprint_stops_the_series(series):
