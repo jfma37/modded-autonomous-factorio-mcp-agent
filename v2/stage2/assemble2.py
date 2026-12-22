@@ -264,7 +264,7 @@ def build(sizes, protos, recipes, fnets, lp, log):
         if len(P) == 1 and len(Cn) == 1 and not (kind != 'belt' and it in X.OVERFLOW):   # an overflow fluid always gets a manifold (its valve)
             net(kind if kind == 'belt' else 'fluid', [it], Cn[0][2], ('block', P[0][0], P[0][1]), ('block', Cn[0][0], Cn[0][1]), 'direct'); continue
         if kind == 'belt':
-            bp, rep = DL.distributor(it, [p[2] for p in P], [c[2] for c in Cn], f'tesi v2 stage 2 distributor {it}')
+            bp, rep = DL.distributor(it, [p[2] for p in P], [c[2] for c in Cn], f'tesi v2 stage 2 distributor {it}', min_spare=DESIGN['stage2_mixed_groups'].get(it))
             if not (rep['feasible'] and rep['sim_pass']) or rep['errors']: bal.append(f"{it}: distributor fails (maxflow {rep['maxflow']}, sim {rep['sim']['min_ratio']})")
             rep['lane_sim'] = lane_sim(bp['blueprint']['entities'], rep, P, Cn)
             if rep['lane_sim']['min_ratio'] < LANE_TOL and rep.get('groups'):      # lane-blind balancers can move items between lanes; where the packers' lanes need them kept, use splitter rows
@@ -287,6 +287,8 @@ def build(sizes, protos, recipes, fnets, lp, log):
         blocks[did] = b
         for i, p in enumerate(P): net(kind if kind == 'belt' else 'fluid', [it], p[2], ('block', p[0], p[1]), ('block', did, f'i{i}'), 'to hand-over')
         for i, c in enumerate(Cn): net(kind if kind == 'belt' else 'fluid', [it], c[2], ('block', did, f'o{i}'), ('block', c[0], c[1]), 'from hand-over')
+    unknown = [it for it in DESIGN['stage2_mixed_groups'] if f'dist2:{it}' not in blocks]
+    if unknown: raise SystemExit(f'design.json: stage2_mixed_groups for items without a distributor: {unknown}')
     used = collections.Counter()
     for n in nets:
         for end in (n['src'], n['dst']): used[(end[1], end[2])] += 1
@@ -509,7 +511,7 @@ def _route_fluids(G, nets, blocks, log, max_exp, first=()):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='final_s2'); ap.add_argument('--side-gap', type=int, default=8)
-    ap.add_argument('--channel', type=int, default=14); ap.add_argument('--corr', type=int, default=24); ap.add_argument('--iters', type=A1.positive_int, default=80)
+    ap.add_argument('--channel', type=int, default=14); ap.add_argument('--corr', type=int, default=24); ap.add_argument('--iters', type=A1.positive_int, default=150); ap.add_argument('--stall-from', type=A1.positive_int, default=80)
     ap.add_argument('--netlist-only', action='store_true'); a = ap.parse_args()
     RC.cache_dir()                                                     # fail now, not after routing
     t0 = time.time(); logf = open(a.out + '.log', 'w')
@@ -562,7 +564,7 @@ def main():
     fl, ffail = route_fluids(G, nets, blocks, log)
     log(f'fluids: {len(fl)} of {sum(1 for n in nets if n["kind"] == "fluid")} routed, {len(ffail)} failed ({time.time() - t0:.0f} s)')
     L = A1.lib()
-    paths, failed, nover = A1.route_belts(G, nets, blocks, L, log, iters=a.iters)
+    paths, failed, nover = A1.route_belts(G, nets, blocks, L, log, iters=a.iters, stall_from=a.stall_from)
     log(f'belts: {len(paths)} routed, {len(failed)} failed, {nover} overused ({time.time() - t0:.0f} s)')
     json.dump(dict(W=W, H=H, place={b.id: [b.ox, b.oy] for b in blocks.values()}, fluids={str(k): v for k, v in fl.items()},
                    belts={str(k): v for k, v in paths.items()}, failed=failed, fluid_failed=ffail, overused=nover), open(a.out + '_routes.json', 'w'))

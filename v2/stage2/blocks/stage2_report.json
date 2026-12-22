@@ -2773,24 +2773,24 @@
  "bob-water-electrolysis": {
   "recipe": "bob-water-electrolysis",
   "machine": "bob-electrolyser-5",
-  "machines": 26,
+  "machines": 29,
   "cols": [
-   13,
-   13
+   15,
+   14
   ],
   "mode": "columns",
-  "crafts_per_s": 45.5,
+  "crafts_per_s": 50.75,
   "crafts_needed": 44.793,
   "bbox": [
    20,
-   47
+   53
   ],
-  "bbox_tiles": 940,
+  "bbox_tiles": 1060,
   "counts": {
-   "bob-electrolyser-5": 26,
-   "pipe": 273,
-   "pipe-to-ground": 110,
-   "bob-medium-electric-pole-4": 8
+   "bob-electrolyser-5": 29,
+   "pipe": 306,
+   "pipe-to-ground": 122,
+   "bob-medium-electric-pole-4": 10
   },
   "ports": [
    {
@@ -2801,44 +2801,44 @@
     "items": [
      "bob-pure-water"
     ],
-    "machines": 26,
+    "machines": 29,
     "rate": {
      "bob-pure-water": 447.928
     },
     "cap": {
-     "bob-pure-water": 455.0
+     "bob-pure-water": 507.5
     }
    },
    {
     "dir": "out",
     "kind": "pipe",
     "x": 5,
-    "y": 43,
+    "y": 49,
     "items": [
      "bob-oxygen"
     ],
-    "machines": 26,
+    "machines": 29,
     "rate": {
      "bob-oxygen": 559.91
     },
     "cap": {
-     "bob-oxygen": 568.75
+     "bob-oxygen": 634.375
     }
    },
    {
     "dir": "out",
     "kind": "pipe",
     "x": 12,
-    "y": 43,
+    "y": 49,
     "items": [
      "bob-hydrogen"
     ],
-    "machines": 26,
+    "machines": 29,
     "rate": {
      "bob-hydrogen": 895.857
     },
     "cap": {
-     "bob-hydrogen": 910.0
+     "bob-hydrogen": 1015.0
     }
    }
   ],
@@ -2847,7 +2847,7 @@
   "connect_errors": [],
   "connect_warnings": [],
   "fluid_errors": [],
-  "fluid_ports": 78,
+  "fluid_ports": 87,
   "slot_errors": []
  },
  "light-oil-cracking": {
@@ -3628,21 +3628,21 @@
  "bob-pure-water": {
   "recipe": "bob-pure-water",
   "machine": "bob-distillery-5",
-  "machines": 10,
+  "machines": 11,
   "cols": [
-   10
+   11
   ],
   "mode": "columns",
-  "crafts_per_s": 17.5,
+  "crafts_per_s": 19.25,
   "crafts_needed": 17.212,
   "bbox": [
    5,
-   20
+   22
   ],
-  "bbox_tiles": 100,
+  "bbox_tiles": 110,
   "counts": {
-   "bob-distillery-5": 10,
-   "pipe": 40,
+   "bob-distillery-5": 11,
+   "pipe": 44,
    "bob-medium-electric-pole-4": 2
   },
   "ports": [
@@ -3654,28 +3654,28 @@
     "items": [
      "water"
     ],
-    "machines": 10,
+    "machines": 11,
     "rate": {
      "water": 1721.158
     },
     "cap": {
-     "water": 1750.0
+     "water": 1925.0
     }
    },
    {
     "dir": "out",
     "kind": "pipe",
     "x": 3,
-    "y": 19,
+    "y": 21,
     "items": [
      "bob-pure-water"
     ],
-    "machines": 10,
+    "machines": 11,
     "rate": {
      "bob-pure-water": 1721.158
     },
     "cap": {
-     "bob-pure-water": 1750.0
+     "bob-pure-water": 1925.0
     }
    }
   ],
@@ -3684,7 +3684,7 @@
   "connect_errors": [],
   "connect_warnings": [],
   "fluid_errors": [],
-  "fluid_ports": 20,
+  "fluid_ports": 22,
   "slot_errors": []
  },
  "bob-carbon-dioxide-oil-processing": {
