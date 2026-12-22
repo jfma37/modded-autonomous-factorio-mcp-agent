@@ -1,0 +1,14 @@
+backup: C:\projects\modded-bobs-automation-test\factorio-test\saves\factorio-testworld-v2-before-stage2-20261222-044225.zip
+clear: {"left": {}, "failed": {}}
+ground: {'water': 0, 'cliffs': 0, 'trees': 0, 'resources': 0, 'entities': 0}
+ore creative-mod_infinite-bob-quartz 125 tiles
+ore creative-mod_infinite-coal 445 tiles
+ore creative-mod_infinite-copper-ore 605 tiles
+ore creative-mod_infinite-bob-tin-ore 405 tiles
+ore creative-mod_infinite-iron-ore 125 tiles
+ore creative-mod_infinite-stone 125 tiles
+ore creative-mod_infinite-bob-gold-ore 85 tiles
+ore creative-mod_infinite-bob-silver-ore 45 tiles
+ore creative-mod_infinite-bob-bauxite-ore 85 tiles
+ore creative-mod_infinite-bob-rutile-ore 45 tiles
+water tiles {'n': 100} expected 100 | surface cleared and painted
