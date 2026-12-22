@@ -70,6 +70,15 @@ def test_a_copy_of_a_run_is_listed_but_counts_once(series):
     assert r['summary']['brains_s']['sd'] > r['with_copies']['sd'] and 'no: same run as run2' in text and 'over 3 runs' in text
 
 
+def test_earlier_builds_are_compared_with_the_range_of_one_further_run(series):
+    s, root = series((factory(1.0), {}), (factory(0.99), {}), (factory(0.98), {}))
+    s['blueprints']['factory']['earlier_builds'] = [dict(label='far', run='run4/run.json'), dict(label='near', run='run2/run.json')]
+    (root / 'run4').mkdir(); (root / 'run4/run.json').write_text(json.dumps(factory(0.9)))
+    r = R.evaluate(s, root)['factory']; text = R.tables(s, dict(factory=r))
+    assert r['one_more_run'] == pytest.approx([0.99 - 4.303 * 0.01 * (4 / 3) ** 0.5, 0.99 + 4.303 * 0.01 * (4 / 3) ** 0.5], abs=1e-4)
+    assert '[far]' in text and '0.9000 | below' in text and '0.9900 | inside' in text
+
+
 def test_a_changed_blueprint_stops_the_series(series):
     s, root = series((factory(1.0), {})); (root / 'final.txt').write_text('0abd')
     with pytest.raises(SystemExit, match='start again'):

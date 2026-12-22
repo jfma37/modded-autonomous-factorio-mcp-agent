@@ -1,7 +1,7 @@
 {
  "started": "2026-12-22 03:30:22",
  "wipe_surface": true,
- "backup": "C:\\projects\\modded-bobs-automation-test\\factorio-test\\saves\\factorio-testworld-v2-before-stage2-20261222-033022.zip",
+ "backup": "factorio-test\\saves\\factorio-testworld-v2-before-stage2-20261222-033022.zip",
  "before": {
   "nauvis": {
    "bob-substation-4": 172,

@@ -1,2 +1,2 @@
-backup: C:\projects\modded-bobs-automation-test\factorio-test\saves\factorio-testworld-v2-before-factory-20261222-035136.zip
+backup: factorio-test\saves\factorio-testworld-v2-before-factory-20261222-035136.zip
 factory area cleared: {'nauvis': {}}

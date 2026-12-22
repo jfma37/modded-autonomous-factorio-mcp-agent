@@ -2,7 +2,7 @@
 """Build the export package from the committed blueprints and measurement files: export/build_export.py [--zip OUT.zip] [--check]
 
 Writes export/MANIFEST.json (md5, size, entity counts of every deliverable), export/kpi.csv, export/KPI.md and the build size figures in the root
-README.md (between <!-- size:... --> markers). Every figure is read from a file. It stops if a KPI file or a measured run belongs to another
+README.md (between <!-- size:... --> and <!-- repeats:... --> markers). Every figure is read from a file. It stops if a KPI file or a measured run belongs to another
 blueprint than the committed one (SHA-256 of the blueprint string). --check writes nothing and exits 1 if a generated file is out of date.
 --zip also packs the export folder, the deliverables, the measured runs and every file export/README.md links to, at their repository paths.
 The blueprint files themselves stay where the generators write them (v2/assembly, v2/stage2); nothing is copied into git twice."""
@@ -18,6 +18,7 @@ DELIVERABLES = {
     'factory': dict(base='v2/assembly/final', run='v2/measured/regroup/run2/run.json', label='regroup run 2 (current layout)', extra=[]),
     'whole_network': dict(base='v2/stage2/final_s2', run='v2/measured/stage2/ramp-fix/run.json', label='stage 2 ramp-fix run (current layout, cold start)', extra=['_setup.json']),
 }
+REPEATS = ('v2/measured/repeats/repeats.json', {'factory': 'factory', 'whole_network': 'stage2'})  # repeated runs of the exported builds, written by v2/tools/repeats.py
 SUFFIXES = ['.txt', '_kpi.md', '_kpi.json', '.png']
 REFERENCE_RUNS = dict(balancers2='v2/measured/balancers/run2/run.json', rebuild='v2/measured/stage2/rebuild/run.json', ferric='v2/measured/stage2/ferric/run.json', overflow='v2/measured/stage2/overflow/run.json', first_layout='v2/measured/stage2/run7/run.json')  # older builds, for comparison only
 MACHINES = {'bob-electronics-machine-3': 'electronics machine 3', 'bob-assembling-machine-6': 'assembling machine 6', 'bob-electric-chemical-mixing-furnace-2': 'mixing furnace 2',
@@ -78,6 +79,14 @@ def climb(run):
     return mean(rate[:10]), mean(rate[10:40]), mean(rate[60:])
 
 
+def repeated(name, digest):
+    """Mean, sample SD and confidence interval of the repeated runs of this blueprint; None if the committed series is about another build."""
+    source, keys = REPEATS; series = load(source).get(keys[name]) or {}
+    if series.get('blueprint_sha256') != digest: return None
+    s = series['summary']; b, low, mw = s['brains_s'], s['lowest_block'], s['mw']
+    return dict(runs=b['n'], source=source, blueprint_sha256=digest, mean_per_s=round(b['mean'], 4), sd_per_s=round(b['sd'], 4), ci95_per_s=[round(x, 4) for x in b['ci95']], lowest_10_block_mean=round(low['mean'], 4), lowest_10_block_min=round(low['min'], 4), power_mw_mean=round(mw['mean'], 1), power_mw_sd=round(mw['sd'], 1))
+
+
 def collect(name, d):
     base = d['base']; digest = blueprint_digest(path(base + '.txt')); bp = decode(read(base + '.txt'))
     kpi = load(base + '_kpi.json')
@@ -99,7 +108,7 @@ def render():
     """{repository path: new content} of every generated file."""
     manifest = {}; runs = {}
     for name, d in DELIVERABLES.items():
-        manifest[name], runs[name] = collect(name, d)
+        manifest[name], runs[name] = collect(name, d); manifest[name]['repeated'] = repeated(name, manifest[name]['measured']['blueprint_sha256'])
     rows_in = [(n, v['stats'], v['measured']) for n, v in manifest.items()]
     cols = ['deliverable', 'measured run', 'throughput /s (mean)', 'lowest 10-window block /s', 'power MW (mean, measured)', 'width', 'height', 'tiles2', 'entities', 'production machines',
             'belt tiles', 'splitters', 'pipe pieces', 'inserters', 'poles and substations', 'drills', 'pumpjacks', 'offshore pumps']
@@ -115,6 +124,10 @@ def render():
             ('Footprint (tiles squared)', f"{f['tiles']:,}", f"{g['tiles']:,}"), ('Entities', f"{f['entities']:,}", f"{g['entities']:,}"), ('Production machines', f"{f['machines_total']:,}", f"{g['machines_total']:,}"),
             ('Belt tiles (belts and undergrounds)', f"{f['belt_tiles']:,}", f"{g['belt_tiles']:,}"), ('Splitters', f"{f['splitters']:,}", f"{g['splitters']:,}"), ('Pipe pieces (pipes and pipes-to-ground)', f"{f['pipe_pieces']:,}", f"{g['pipe_pieces']:,}"),
             ('Inserters', f"{f['inserters']:,}", f"{g['inserters']:,}"), ('Poles and substations', f"{f['poles']:,}", f"{g['poles']:,}"), ('Mining drills / pumpjacks / offshore pumps', '-', f"{g['drills']} / {g['pumpjacks']} / {g['offshore_pumps']}")]
+    reps = [v['repeated'] for v in manifest.values()]
+    cells = lambda text: [text(r) if r else 'not repeated for this build' for r in reps]
+    rows[4:4] = [('Repeated runs: different runs of this blueprint', *cells(lambda r: r['runs'])), ('Repeated runs: throughput, mean and sample SD (/s)', *cells(lambda r: f"{r['mean_per_s']:.4f}, SD {r['sd_per_s']:.4f}")),
+                 ('Repeated runs: 95% confidence interval of the mean (/s)', *cells(lambda r: f"{r['ci95_per_s'][0]:.4f} to {r['ci95_per_s'][1]:.4f}")), ('Repeated runs: lowest 10-window block, mean and worst (/s)', *cells(lambda r: f"{r['lowest_10_block_mean']:.4f}, {r['lowest_10_block_min']:.4f}"))]
     L += [f'| {a_} | {b_} | {c_} |' for a_, b_, c_ in rows]
     before, ferric, over, first = (measured(load(REFERENCE_RUNS[k])) for k in ('rebuild', 'ferric', 'overflow', 'first_layout'))
     early, middle, late = climb(runs['whole_network'])
@@ -129,6 +142,10 @@ def render():
     for key, text in size.items():
         readme, n = re.subn(f'(<!-- size:{key} -->).*?(<!-- /size -->)', lambda m_: m_[1] + text + m_[2], readme)
         if not n: raise Stale(f'README.md has lost its <!-- size:{key} --> marker')
+    for name, r in zip(manifest, reps):
+        text = f"{r['mean_per_s']:.4f} /s mean of {r['runs']} different runs, sample SD {r['sd_per_s']:.4f}, 95% confidence interval {r['ci95_per_s'][0]:.4f} to {r['ci95_per_s'][1]:.4f}; lowest 10-window block of any run {r['lowest_10_block_min']:.3f}" if r else 'not repeated for this build'
+        readme, n = re.subn(f'(<!-- repeats:{name} -->).*?(<!-- /repeats -->)', lambda m_: m_[1] + text + m_[2], readme)
+        if not n: raise Stale(f'README.md has lost its <!-- repeats:{name} --> marker')
     return {'export/MANIFEST.json': json.dumps(manifest, indent=1), 'export/kpi.csv': buf.getvalue(), 'export/KPI.md': '\n'.join(L) + '\n', 'README.md': readme}, manifest
 
 
@@ -141,7 +158,7 @@ def zip_members(manifest):
     members = ['export/README.md', 'export/MANIFEST.json', 'export/KPI.md', 'export/kpi.csv']
     for v in manifest.values():
         run = v['measured']['source']
-        members += list(v['files']) + [run, run[:-len('json')] + 'md']
+        members += list(v['files']) + [run, run[:-len('json')] + 'md'] + ([v['repeated']['source']] if v['repeated'] else [])
     for link in re.findall(r'\]\(([^)\s]+)\)', read('export/README.md')):
         if '://' not in link and not link.startswith('#'):
             members.append(os.path.normpath(os.path.join('export', link.split('#')[0])).replace(os.sep, '/'))

@@ -15,7 +15,7 @@ r = connect()
 rec = {"started": time.strftime("%Y-%m-%d %H:%M:%S"), "wipe_surface": args.wipe_surface, "replace_water": args.replace_water}
 (x0, y0), (x1, y1) = AREA
 box = "{{%d,%d},{%d,%d}}" % (x0, y0, x1, y1)
-rec["backup"] = str(backup_world(r))  # before anything changes
+rec["backup"] = backup_world(r).name  # before anything changes
 print("backup:", rec["backup"])
 lua(r, "game.tick_paused=true game.speed=1")
 rec["before"] = luaj(r, COUNT)

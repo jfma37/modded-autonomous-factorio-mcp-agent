@@ -19,10 +19,10 @@ Also here:
 
 | Blueprint | Entities | Errors | Warnings |
 |---|---|---|---|
-| Factory `final.txt` | 52,319 | **0** | 405 |
-| Whole network `final_s2.txt` | 134,956 | **0** | 522 |
+| Factory `final.txt` | 51,890 | **0** | 399 |
+| Whole network `final_s2.txt` | 134,620 | **0** | 517 |
 
-The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 4 lane load notes per blueprint (each lane on its own, splitters divide the flow). Two of them are belts at 85% of a lane; the other two are a real limit, basic electronic component columns that make more than their part of the distributor passes on (see [v2/assembly/README.md](../v2/assembly/README.md)).
+The warnings are packer inserters that move belt to belt, belt tails after the last pickup inside a lane packer, splitter-meets-splitter notes in the balancer distributors, and 2 lane load notes per blueprint (each lane on its own, splitters divide the flow): belts at 85% of a lane, see [v2/assembly/README.md](../v2/assembly/README.md).
 
 The generators also write their own errors-and-checks list into `final_report.json` and `final_s2_report.json`, which adds checks that need the design data (belts fed only by their own net, drill and pump outputs).
 
@@ -49,6 +49,7 @@ These are the runs of the exported files:
 
 - **Factory 1.0007 /s, 525 MW:** four distributors regrouped, regroup run 2 of 2026-12-22. Every gate passed.
 - **Whole network 1.0003 /s, 1,745 MW:** ramp-fix run of 2026-12-22, cold start, fed from the ground. The mean and power gates passed; the 10-window block check (0.972, gate 0.98) and the recipe check (four recipes, lowest 0.984) failed.
+- **Repeated runs:** both files were built and started again from different start states, five different factory runs and three of the whole network. [KPI.md](KPI.md) has the mean and the spread, [measured/repeats](../v2/measured/repeats/README.md) every run and the limits. The factory passed every gate each time, the whole network missed the block and recipe checks each time (lowest block 0.967).
 - **Crude oil was topped up by script** in all stage 2 runs (main README, section 4.7).
 
 Runs of older builds, which are **not** the exported files: factory 1.000 /s (first layout, run 5), 0.9961 /s (balancer layout before the regrouping, run 2) and 0.9982 /s (first regrouped build), whole network 1.0047 /s with the crude top-up (first layout, stage 2 run 7), whole network 0.9900 /s (10 coal belts, ferric run) and 0.9957 /s (11 coal belts, the export before the start-up fix, rebuild run).

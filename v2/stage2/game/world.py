@@ -14,7 +14,7 @@ r = connect()
 setup = load(DESIGN + "_setup.json")
 rec = {"started": time.strftime("%Y-%m-%d %H:%M:%S"), "wipe_surface": args.wipe_surface}
 (x0, y0), (x1, y1) = AREA
-rec["backup"] = str(backup_world(r))  # before anything changes (and before pausing, so the save is written)
+rec["backup"] = backup_world(r).name  # before anything changes (and before pausing, so the save is written)
 print("backup:", rec["backup"])
 lua(r, "game.tick_paused=true game.speed=1")
 rec["before"] = luaj(r, COUNT)

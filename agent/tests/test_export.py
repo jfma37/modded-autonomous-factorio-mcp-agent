@@ -41,6 +41,16 @@ def test_a_changed_readme_figure_is_reported(monkeypatch):
     assert figure in outputs["README.md"]
 
 
+def test_repeats_of_another_blueprint_are_not_shown(monkeypatch):
+    real = be.load; digest = real("export/MANIFEST.json")["factory"]["measured"]["blueprint_sha256"]
+    shown = be.repeated("factory", digest); runs = real(be.REPEATS[0])["factory"]["summary"]["brains_s"]
+    assert shown["runs"] == runs["n"] and shown["mean_per_s"] == round(runs["mean"], 4)
+    assert be.repeated("factory", "0" * 64) is None
+    monkeypatch.setattr(be, "repeated", lambda name, digest: None)
+    outputs, manifest = be.render()
+    assert "not repeated for this build" in outputs["export/KPI.md"] and manifest["factory"]["repeated"] is None
+
+
 def test_an_incomplete_run_is_refused(tmp_path, monkeypatch):
     d = be.DELIVERABLES["factory"]
     for rel in [d["base"] + s for s in be.SUFFIXES] + [d["run"]]:

@@ -78,6 +78,11 @@ def summary(values):
     return out
 
 
+def one_more_run(s):
+    """The range in which one further run of the same blueprint falls with 95% confidence (prediction interval)."""
+    half = T975[s['n'] - 1] * s['sd'] * math.sqrt(1 + 1 / s['n']); return [s['mean'] - half, s['mean'] + half]
+
+
 def evaluate(series, root=REPO):
     out = {}
     for key, s in series['blueprints'].items():
@@ -94,7 +99,9 @@ def evaluate(series, root=REPO):
             runs.append(dict(folder=r['folder'], start_delay_s=r.get('start_delay_s', 0), excluded=f"{said} ({'; '.join(why)})" if said else None, copy_of=copy, **({} if said else figures(run))))
         complete = [r for r in runs if not r['excluded']]; counted = [r for r in complete if not r['copy_of']]
         out[key] = dict(label=s['label'], blueprint=s['blueprint'], blueprint_sha256=digest, runs=runs, planned=s['planned'],
-                        summary={m: summary([r[m] for r in counted]) for m, _, _ in METRICS + RAMP_METRICS}, with_copies=summary([r['brains_s'] for r in complete]), ramp_reported=bool(s.get('ramp')))
+                        summary={m: summary([r[m] for r in counted]) for m, _, _ in METRICS + RAMP_METRICS}, with_copies=summary([r['brains_s'] for r in complete]), ramp_reported=bool(s.get('ramp')),
+                        earlier=[dict(label=e['label'], run=e['run'], brains_s=figures(json.loads((root / e['run']).read_text(encoding='utf-8')))['brains_s']) for e in s.get('earlier_builds', [])])
+        if len(counted) > 1: out[key]['one_more_run'] = one_more_run(out[key]['summary']['brains_s'])
     return out
 
 
@@ -119,6 +126,13 @@ def tables(series, result):
             L.append(f"| {t} | {s['n']} | " + ('- | - | - | - | - |' if not s['n'] else f"{fmt(s['mean'], e)} | {fmt(s['sd'], e)} | {fmt(s['min'], d)} | {fmt(s['max'], d)} | {'-' if not s['ci95'] else ' to '.join(fmt(x, e) for x in s['ci95'])} |"))
         if any(x['copy_of'] for x in r['runs']):
             s = r['with_copies']; L += ['', f"A start delay that gives the same 120 window counts as an earlier run is that run again, so it counts once. With the copies counted too, robot brains would be {fmt(s['mean'], 4)} /s with a sample SD of {fmt(s['sd'], 4)} over {s['n']} runs."]
+        if r['earlier'] and r.get('one_more_run'):
+            lo, hi = r['one_more_run']
+            L += ['', f"One further run of this blueprint would fall between {fmt(lo, 4)} and {fmt(hi, 4)} /s with 95% confidence. Earlier builds have one run each; assuming that they spread as much as this one:", '',
+                  '| Earlier build | Robot brains /s, one run | Compared with that range |', '|---|---|---|']
+            for e in r['earlier']:
+                where = 'below: the difference is larger than the start explains' if e['brains_s'] < lo else 'above: the difference is larger than the start explains' if e['brains_s'] > hi else 'inside: the difference may come from the start alone'
+                L.append(f"| [{e['label']}]({'../' * 3}{str(Path(e['run']).with_suffix('.md').as_posix())}) | {fmt(e['brains_s'], 4)} | {where} |")
         L.append('')
     return '\n'.join(L)
 

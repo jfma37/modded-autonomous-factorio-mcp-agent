@@ -1,4 +1,4 @@
-backup: C:\projects\modded-bobs-automation-test\factorio-test\saves\factorio-testworld-v2-before-stage2-20261222-044225.zip
+backup: factorio-test\saves\factorio-testworld-v2-before-stage2-20261222-044225.zip
 clear: {"left": {}, "failed": {}}
 ground: {'water': 0, 'cliffs': 0, 'trees': 0, 'resources': 0, 'entities': 0}
 ore creative-mod_infinite-bob-quartz 125 tiles

@@ -21,4 +21,4 @@ warning: save factorio-testworld-v2-spread has no entry in milestones/TIMELINE.m
 warning: save factorio-testworld-v2-stage2-ferric has no entry in milestones/TIMELINE.md
 warning: save factorio-testworld-v2-stage2-overflow has no entry in milestones/TIMELINE.md
 lost the connection to the server: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione
-server stopped, work saved in C:\projects\modded-bobs-automation-test\factorio-test\saves\factorio-testworld-v2.zip (written 02:27:24)
+server stopped, work saved in factorio-test\saves\factorio-testworld-v2.zip (written 02:27:24)

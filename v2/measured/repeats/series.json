@@ -1,14 +1,81 @@
 {
- "frozen": {"git_commit": "3727ad3", "game_version": "2.1.25", "modpack_sha256": "275c8d270f6037a11c30dee0da0356c4ea9bf57d983570df3f517feb5f73ff54"},
+ "frozen": {
+  "git_commit": "3727ad3",
+  "game_version": "2.1.25",
+  "modpack_sha256": "275c8d270f6037a11c30dee0da0356c4ea9bf57d983570df3f517feb5f73ff54"
+ },
  "blueprints": {
   "factory": {
-   "label": "Factory, fed at its boundary", "blueprint": "v2/assembly/final.txt", "blueprint_sha256": "8d528d2648cf817bcf4d30d76c3243a436f11c4989bf6238a47344375ea32531", "planned": 5,
+   "label": "Factory, fed at its boundary",
+   "blueprint": "v2/assembly/final.txt",
+   "blueprint_sha256": "8d528d2648cf817bcf4d30d76c3243a436f11c4989bf6238a47344375ea32531",
+   "planned": 5,
    "runs": [
-    {"folder": "v2/measured/repeats/factory-1", "start_delay_s": 0},
-    {"folder": "v2/measured/repeats/factory-2", "start_delay_s": 7},
-    {"folder": "v2/measured/repeats/factory-3", "start_delay_s": 13},
-    {"folder": "v2/measured/repeats/factory-4", "start_delay_s": 23},
-    {"folder": "v2/measured/repeats/factory-5", "start_delay_s": 37}
+    {
+     "folder": "v2/measured/repeats/factory-1",
+     "start_delay_s": 0
+    },
+    {
+     "folder": "v2/measured/repeats/factory-2",
+     "start_delay_s": 7
+    },
+    {
+     "folder": "v2/measured/repeats/factory-3",
+     "start_delay_s": 13
+    },
+    {
+     "folder": "v2/measured/repeats/factory-4",
+     "start_delay_s": 23
+    },
+    {
+     "folder": "v2/measured/repeats/factory-5",
+     "start_delay_s": 37
+    },
+    {
+     "folder": "v2/measured/repeats/factory-6",
+     "start_delay_s": 3
+    },
+    {
+     "folder": "v2/measured/repeats/factory-7",
+     "start_delay_s": 10
+    }
+   ],
+   "earlier_builds": [
+    {
+     "label": "before the regrouping (balancers run 2)",
+     "run": "v2/measured/balancers/run2/run.json"
+    },
+    {
+     "label": "first regrouped build (regroup run 1)",
+     "run": "v2/measured/regroup/run1/run.json"
+    }
+   ]
+  },
+  "stage2": {
+   "label": "Whole network, fed from ore, water and crude oil (crude oil topped up by script)",
+   "blueprint": "v2/stage2/final_s2.txt",
+   "blueprint_sha256": "f2d3b70a73827c069b44b1bd5ddc3fee3f352bb862514f835b5b6e0df9b3649e",
+   "planned": 3,
+   "ramp": true,
+   "runs": [
+    {
+     "folder": "v2/measured/repeats/stage2-1",
+     "start_delay_s": 0
+    },
+    {
+     "folder": "v2/measured/repeats/stage2-2",
+     "start_delay_s": 7
+    },
+    {
+     "folder": "v2/measured/repeats/stage2-3",
+     "start_delay_s": 13
+    }
+   ],
+   "earlier_builds": [
+    {
+     "label": "before the start-up fix (rebuild run)",
+     "run": "v2/measured/stage2/rebuild/run.json"
+    }
    ]
   }
  }

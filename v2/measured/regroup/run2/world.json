@@ -2,7 +2,7 @@
  "started": "2026-12-22 02:54:07",
  "wipe_surface": true,
  "replace_water": true,
- "backup": "C:\\projects\\modded-bobs-automation-test\\factorio-test\\saves\\factorio-testworld-v2-before-factory-20261222-025407.zip",
+ "backup": "factorio-test\\saves\\factorio-testworld-v2-before-factory-20261222-025407.zip",
  "before": {
   "nauvis": {
    "fast-inserter": 6189,

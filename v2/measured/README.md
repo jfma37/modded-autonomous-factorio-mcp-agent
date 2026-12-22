@@ -6,3 +6,5 @@ For a new run use the maintained scripts:
 
 - factory only: [../assembly/game/](../assembly/game/README.md)
 - whole network: `../stage2/game/` (steps in [../plan/stage2-setup.md](../plan/stage2-setup.md))
+
+[repeats/](repeats/README.md) holds the repeated runs of the two exported blueprints with their mean and spread. The table is rebuilt from the run files with `python v2/tools/repeats.py`.

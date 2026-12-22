@@ -127,6 +127,21 @@
     "underground-pipe-pack": "2.0.7",
     "CircuitProcessing": "2.1.0"
    }
+  },
+  "repeated": {
+   "runs": 5,
+   "source": "v2/measured/repeats/repeats.json",
+   "blueprint_sha256": "8d528d2648cf817bcf4d30d76c3243a436f11c4989bf6238a47344375ea32531",
+   "mean_per_s": 0.9999,
+   "sd_per_s": 0.0009,
+   "ci95_per_s": [
+    0.9988,
+    1.001
+   ],
+   "lowest_10_block_mean": 0.992,
+   "lowest_10_block_min": 0.9883,
+   "power_mw_mean": 524.5,
+   "power_mw_sd": 0.3
   }
  },
  "whole_network": {
@@ -266,6 +281,21 @@
     "underground-pipe-pack": "2.0.7",
     "CircuitProcessing": "2.1.0"
    }
+  },
+  "repeated": {
+   "runs": 3,
+   "source": "v2/measured/repeats/repeats.json",
+   "blueprint_sha256": "f2d3b70a73827c069b44b1bd5ddc3fee3f352bb862514f835b5b6e0df9b3649e",
+   "mean_per_s": 1.0009,
+   "sd_per_s": 0.0006,
+   "ci95_per_s": [
+    0.9995,
+    1.0024
+   ],
+   "lowest_10_block_mean": 0.9672,
+   "lowest_10_block_min": 0.9667,
+   "power_mw_mean": 1746.1,
+   "power_mw_sd": 0.1
   }
  }
 }
