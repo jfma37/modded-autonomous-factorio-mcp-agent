@@ -129,6 +129,8 @@
    "one_lane_groups": [
     "bob-ultimate-transport-belt#35"
    ],
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 24,
    "belt_groups": 6,
    "one_lane_fills": 1,
@@ -359,6 +361,8 @@
     "bob-ultimate-transport-belt#43",
     "bob-ultimate-transport-belt#47"
    ],
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 32,
    "belt_groups": 8,
    "one_lane_fills": 2,
@@ -557,6 +561,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 16,
    "belt_groups": 4,
    "one_lane_fills": 0,
@@ -911,6 +917,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 120,
    "belt_groups": 20,
    "one_lane_fills": 0,
@@ -1337,6 +1345,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 756,
    "belt_groups": 12,
    "one_lane_fills": 0,
@@ -1648,6 +1658,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 378,
    "belt_groups": 6,
    "one_lane_fills": 0,
@@ -1871,6 +1883,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 216,
    "belt_groups": 6,
    "one_lane_fills": 0,
@@ -2525,6 +2539,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 210,
    "belt_groups": 42,
    "one_lane_fills": 0,
@@ -3356,6 +3372,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 576,
    "belt_groups": 24,
    "one_lane_fills": 0,
@@ -4009,6 +4027,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 312,
    "belt_groups": 24,
    "one_lane_fills": 0,
@@ -4678,6 +4698,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 168,
    "belt_groups": 24,
    "one_lane_fills": 0,

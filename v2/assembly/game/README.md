@@ -15,4 +15,4 @@ Start the server with `testworld.py serve` from this checkout, then, with `v2/me
 
 Results go to `v2/measured/factory/`; set `FACTORY_OUT` to give each run its own folder. To publish a run, point `DELIVERABLES` in `export/build_export.py` at its `run.json`.
 
-Status: tested with stand-ins (`agent/tests/test_factory_game.py`), not yet run in the game.
+Status: tested with stand-ins (`agent/tests/test_factory_game.py`), and once in the game with a 3-minute trial run (2026-12-22, [verification record](../../../agent/docs/verification.md)). A full 120-window run with them has not been made yet.

@@ -5565,6 +5565,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0625,
+   "order": "sorted",
    "file": "modules/dist_advanced_circuit.txt"
   },
   "bob-advanced-processing-unit": {
@@ -5614,6 +5616,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.067,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -5756,6 +5760,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_basic_circuit_board.txt"
   },
   "bob-basic-electronic-components": {
@@ -5942,6 +5948,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0096,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6068,6 +6076,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0023,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6221,6 +6231,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.28,
+   "order": "sorted",
    "file": "modules/dist_fibreglass_board.txt"
   },
   "bob-gilded-copper-cable": {
@@ -6281,6 +6293,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.2857,
+   "order": "sorted",
    "file": "modules/dist_gilded_copper_cable.txt"
   },
   "bob-glass": {
@@ -6330,6 +6344,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.05,
+   "order": "sorted",
    "file": "modules/dist_glass.txt"
   },
   "bob-integrated-electronics": {
@@ -6452,6 +6468,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0476,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6525,6 +6543,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.1887,
+   "order": "sorted",
    "file": "modules/dist_module_case.txt"
   },
   "bob-multi-layer-circuit-board": {
@@ -6591,6 +6611,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0678,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6672,6 +6694,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.3333,
+   "order": "sorted",
    "file": "modules/dist_phenolic_board.txt"
   },
   "bob-processing-electronics": {
@@ -6762,6 +6786,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0318,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -6871,6 +6897,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0464,
+   "order": "sorted",
    "file": "modules/dist_resin.txt"
   },
   "bob-silicon-nitride": {
@@ -6943,6 +6971,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0476,
+   "order": "sorted",
    "file": "modules/dist_silicon_nitride.txt"
   },
   "bob-silicon-powder": {
@@ -7009,6 +7039,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0339,
+   "order": "sorted",
    "file": "modules/dist_silicon_powder.txt"
   },
   "bob-silicon-wafer": {
@@ -7138,6 +7170,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0068,
+   "order": "sorted",
    "file": "modules/dist_silicon_wafer.txt"
   },
   "bob-solder": {
@@ -7289,6 +7323,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0023,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7480,6 +7516,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0222,
+   "order": "sorted",
    "file": "modules/dist_tinned_copper_cable.txt"
   },
   "bob-wooden-board": {
@@ -7555,6 +7593,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_wooden_board.txt"
   },
   "carbon": {
@@ -7653,6 +7693,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.057,
+   "order": "sorted",
    "file": "modules/dist_carbon.txt"
   },
   "copper-cable": {
@@ -7732,6 +7774,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0545,
+   "order": "sorted",
    "file": "modules/dist_copper_cable.txt"
   },
   "cp-advanced-circuit-board": {
@@ -7821,6 +7865,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0298,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7891,6 +7937,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0667,
+   "order": "sorted",
    "lane_sim": {
     "min_ratio": 1.0,
     "delivered": [
@@ -7984,6 +8032,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_cp_electronic_circuit_board.txt"
   },
   "cp-processing-board": {
@@ -8045,6 +8095,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.05,
+   "order": "sorted",
    "file": "modules/dist_cp_processing_board.txt"
   },
   "electronic-circuit": {
@@ -8104,6 +8156,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0769,
+   "order": "sorted",
    "file": "modules/dist_electronic_circuit.txt"
   },
   "plastic-bar": {
@@ -8264,6 +8318,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0161,
+   "order": "sorted",
    "file": "modules/dist_plastic_bar.txt"
   },
   "processing-unit": {
@@ -8385,6 +8441,8 @@
    },
    "brick_rows": 0,
    "sim_pass": true,
+   "group_margin": 0.0448,
+   "order": "sorted",
    "file": "modules/dist_wood.txt"
   }
  },

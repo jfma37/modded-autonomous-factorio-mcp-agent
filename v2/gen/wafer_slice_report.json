@@ -4,6 +4,8 @@
  "connect_errors": [],
  "connect_warnings": [],
  "info": {
+  "lanes_over_80": 0,
+  "lanes_overloaded": 0,
   "belt_pieces": 693,
   "belt_groups": 21,
   "one_lane_fills": 0,

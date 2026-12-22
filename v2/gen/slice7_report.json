@@ -149,6 +149,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 64,
    "belt_groups": 8,
    "one_lane_fills": 0,
@@ -454,6 +456,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 348,
    "belt_groups": 12,
    "one_lane_fills": 0,
@@ -724,6 +728,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 198,
    "belt_groups": 6,
    "one_lane_fills": 0,
@@ -953,6 +959,8 @@
   "connect_errors": [],
   "connect_warnings": [],
   "info": {
+   "lanes_over_80": 0,
+   "lanes_overloaded": 0,
    "belt_pieces": 72,
    "belt_groups": 6,
    "one_lane_fills": 0,

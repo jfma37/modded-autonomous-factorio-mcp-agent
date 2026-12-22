@@ -22,3 +22,24 @@ Found and fixed after it (commit eac8bd4):
 - `world.py` only warned about entities outside the stage 2 area, and `fidelity.py` failed on them later. It now stops before anything is cleared.
 - The smoke test no longer counts idle overflow pumps as dry inputs.
 - `v2/native.py` also finds a compiler installed with `pip install ziglang`.
+
+## Round 2, 2026-12-22, commit eac8bd4
+
+| Checked | Result |
+|---|---|
+| `python v2/native.py` on Windows 11 with `ziglang` | both DLLs built. Windows blocked the first load of the new, unsigned file (error 4551); the second start worked. The script now explains this |
+| `python -m pytest tests` on Windows 11, Python 3.14.8 | **165 passed**, none skipped, 37 s |
+| Stage 2 `world.py` with 584 entities outside the area | stopped, nothing cleared |
+| Stage 2 `world.py --wipe-surface`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py` | passed, all six smoke gates yes: 1,075 fluid inputs, none dry, 6 idle overflow pumps |
+| Stage 2 `run.py 3` | not accepted, as it should be; afterwards the game runs on and the void chests empty themselves again |
+| `complete-milestone` on a paused game | refused after 31 s, nothing written |
+| `complete-milestone` on a small gear cell | recorded 1.01 /s against a 0.9 /s target: save, four files, timeline line and a local commit of exactly those files (removed again after the check) |
+| `v2/assembly/game/`: `world.py --wipe-surface --replace-water`, `import_bp.py`, `fidelity.py`, `ends.py`, `smoke.py` | first run in the game, all passed: 52,319 entities built, no unexpected difference, 545 belt nets, all six smoke gates yes |
+| `v2/assembly/game/run.py 3` | 1.0 /s, 515 MW, correctly **not accepted** (3 of 120 windows) |
+
+`ends.py` needs `v2/merged.json`, which is not committed: build it first (`python v2/tools/build_merged.py data/all-items.json v2/merged.json`).
+
+## Not tried yet
+
+- The factory scripts over a full 120-window run.
+- A milestone with `--push`.

@@ -76,7 +76,7 @@ Same as step 3 of `final-assembly-setup.md`: warm up until a 60 s window reaches
 
 Expect several rounds: the factory needed five runs.
 
-## Scripts (written, in `v2/stage2/game/`, adapted from `v2/measured/final5/`; not yet run in the game)
+## Scripts (written, in `v2/stage2/game/`, adapted from `v2/measured/final5/`)
 
 Order: `world.py`, `import_bp.py`, `fidelity.py`, `bootstrap.py`, `smoke.py`, then `run.py`. Results go to `v2/measured/stage2/`. Ore areas are half-open `[x0,y0,x1,y1)`; `world.py` stops, before clearing anything, if the terrain is not clean. All scripts refuse a server that was not started by `testworld.py serve` (restart an older server once). They take code, blueprint and data from their own checkout; in a git worktree set `TESI_ROOT` to the main checkout, which holds `factorio-test/` and `.rcon-password`. `S2_DESIGN=candidate/final_s2` imports and measures a rebuild that is not published yet.
 

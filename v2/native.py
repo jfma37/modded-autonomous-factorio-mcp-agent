@@ -47,7 +47,14 @@ def build(name):
 
 
 def load(name):
-    return ctypes.CDLL(build(name))
+    lib = build(name)
+    try:
+        return ctypes.CDLL(lib)
+    except OSError as why:
+        if getattr(why, 'winerror', None) != 4551:  # an application control policy (Smart App Control) refused the file
+            raise
+        raise SystemExit(f'Windows blocked the library that was just built, because it is not signed: {lib}\n'
+                         'Run the command again. If it stays blocked, allow the file in Windows Security, or use WSL.')
 
 
 if __name__ == '__main__':
