@@ -56,5 +56,5 @@ def test_built_distributors_match_design():
     for item, spare in DESIGN['mixed_groups'].items():
         d = HANDOVER['distributors'][item]
         assert d['order'] == 'mixed groups' and d['min_spare'] == spare and d['group_margin'] >= spare
-        assert d['lane_sim']['min_ratio'] >= 0.99 and not d['errors']
+        assert d.get('lane_sim', d['sim'])['min_ratio'] >= 0.99 and not d['errors']      # no lane simulation when nothing takes a single lane
     assert {i for i, d in HANDOVER['distributors'].items() if d.get('order') == 'mixed groups'} == set(DESIGN['mixed_groups'])
